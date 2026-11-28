@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-11-27T00:43:51+00:00</updated>
+  <updated>2026-11-28T16:18:31+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,49 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136295</id>
-    <title>How to Save Video Frame as Still Photo on iPhone &amp; iPad</title>
-    <updated>2026-11-12T13:24:32+00:00</updated>
-    <author>
-      <name>Jamie Cuevas</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-610x639.jpg" alt="Save video frame as photo on iPhone or iPad" class="aligncenter size-large wp-image-136300" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-610x639.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-287x300.jpg 287w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-768x804.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1467x1536.jpg 1467w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad.jpg 1796w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;Ever wished you could easily capture a single frame of a video as a still photo? That’s now much easier to do on iPhone and iPad with the latest versions of iOS and iPadOS.&lt;/p&gt;
-&lt;p&gt;Longtime iPhone and iPad users have likely found themselves in this situation before; you recorded a video of something, maybe an event, or get together, and you decide you want to capture a still image from the video as a photo, so you then use the playback scrubbing tool to navigate to the frame of the video, then screenshot on your iPhone or iPad, to then crop the screenshot down to make the still photo. That has worked, but it’s cumbersome, and very much a workaround. &lt;/p&gt;
-&lt;p&gt;But with iOS 27 onward, you don’t need to go through that rigmarole just to get a still image from a video, as there’s now a super easy to use feature to accomplish the same feat. &lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136295"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;How to Save a Video Frame as Photo on iPhone &amp;amp; iPad&lt;/h2&gt;
-&lt;p&gt;Capturing a single video frame as a photo is now easier than ever, here’s how it works:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Open the Photos app and then open the video that you’d like to capture a still photo from&lt;/li&gt;
-&lt;li&gt;Pause the video if it’s playing, and use the scrub tool to find the exact frame you want to capture as a photo&lt;/li&gt;
-&lt;li&gt;Tap the three dot button (…) in the top corner&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-2-369x800.jpg" alt="How to Save Video Frame as Photo on iPhone or iPad" class="aligncenter size-large wp-image-136296" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-2-369x800.jpg 369w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-2-139x300.jpg 139w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-2-768x1663.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-2-709x1536.jpg 709w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-2-946x2048.jpg 946w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-2.jpg 960w" sizes="(max-width: 369px) 100vw, 369px"&gt;&lt;/p&gt;
-&lt;li&gt;Now choose “Save Video Frame as Photo” from the dropdown menu options&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1-369x800.jpg" alt="How to Save Video Frame as Photo on iPhone or iPad" class="aligncenter size-large wp-image-136297" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1-369x800.jpg 369w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1-139x300.jpg 139w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1-768x1663.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1-709x1536.jpg 709w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1-946x2048.jpg 946w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/save-video-frame-as-photo-iphone-ipad-1.jpg 960w" sizes="(max-width: 369px) 100vw, 369px"&gt;&lt;/p&gt;
-&lt;li&gt;Return to your Photos camera roll to find the photo saved from the video&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Nice and direct, and no need to screenshot and then crop the image like was commonplace until this direct export feature existed.&lt;/p&gt;
-&lt;p&gt;Obviously the higher resolution of your video, the higher resolution the resulting photo will be, so for best results you’ll want to be recording 4k video. &lt;/p&gt;
-&lt;p&gt;This was introduced in iOS 27 and is &lt;a href="https://osxdaily.com/2026/09/16/7-new-ios-27-features-youll-want-to-try-out/"&gt;a nice feature&lt;/a&gt;, and guess what? This trick works basically exactly the same on Photos app for Mac too, where the requirements are MacOS 27 or later to be able to perform the same action. &lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/12/how-to-save-video-frame-as-still-photo-on-iphone-ipad/"/>
-    <published>2026-11-12T13:24:32+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136028</id>
     <title>How to Adjust Liquid Glass in MacOS 27 Golden Gate</title>
@@ -613,5 +570,50 @@ You’ll obviously need to have &lt;a href="https://osxdaily.com/2015/12/29/crea
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/11/26/black-friday-deals-400-off-m5-macbook-air-airpods-pro-3-for-149/"/>
     <published>2026-11-27T00:43:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136211</id>
+    <title>MacSnow Makes It Snow on Your Mac Desktop</title>
+    <updated>2026-11-28T16:18:31+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-610x423.jpg" alt="MacSnow lets you adjust falling snow speed and size of snowflakes" class="aligncenter size-large wp-image-136389" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-610x423.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-300x208.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-768x532.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-1536x1064.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-2048x1419.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Want to add a little seasonal wintery atmosphere to your Mac? Grab MacSnow, a lightweight free MacOS app that adds a fun snowfall effect, bringing animated falling snowflakes to your Mac desktop. It’s tiny with virtually no impact on CPU or battery, so you can leave it running in the background while you work, browser the web, or just to enjoy a wintery scene on your Mac. &lt;/p&gt;
+&lt;p&gt;MacSnow is simple, with a few basics settings controls that you can use to customize your snowfall experience, adjusting the speed of the snowfall, or the sizes of snow flakes. And if you prefer, you can have the snowfall fall over all of your windows, or just behind your foreground window (which is my personal preference, and it actually kind of makes it easier to identify the foreground window on your Mac). And that’s it, it’s a simple app with a simple task; snow falling on your desktop!&lt;/p&gt;
+&lt;p&gt;If you have ever used Xsnow on Linux/BSD/Unix, or wsnow on Windows, MacSnow is very much in that tradition; just a simple snowfall app for your desktop to decorate for the holiday season. So yea, it’s kind of like an wsnow or xsnow for Mac.&lt;/p&gt;
+
+&lt;p&gt;The app is free an open source, so if you feel like poking around or modifying it you can do so. &lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136211"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h2&gt;How to Open MacSnow &amp;amp; Bring Snowfall to Your Mac Desktop&lt;/h2&gt;
+&lt;p&gt;MacSnow is not from a registered developer, so you will need to bypass Gatekeeper to open the app successfully. Generally speaking you don’t want to do this with apps you don’t trust, but since this is an open source project and a pretty simple app that doesn’t do anything except draw snow on the screen, it’s not the craziest thing in the world. Here’s how to get around the Gatekeeper check warning:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href="https://github.com/rblackthorne/MacSnow/releases" target="_blank"&gt;Download MacSnow&lt;/a&gt; app and extract the zip archive, then move MacSnow.app to the /Applications folder&lt;/li&gt;
+&lt;li&gt;Open MacSnow, where you will probably see a warning because it is from an unidentified developer and therefore can’t be malware checked&lt;/li&gt;
+&lt;li&gt;Now go to  Apple menu &amp;gt; System Settings &amp;gt; Security &amp;amp; Privacy&amp;gt; and scroll all the way down to where you see “MacSnow.app was blocked to protect your Mac” and choose “Open Anyway”, and then verify you wish to open MacSnow&lt;/li&gt;
+&lt;li&gt;MacSnow will open, and you can adjust snow flake size and speed, and toggle whether you want the snow to fall behind the foreground app window or not&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-610x432.jpg" alt="MacSnow shows falling snow on the Mac display" class="aligncenter size-large wp-image-136390" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-610x432.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-300x213.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-768x544.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-1536x1088.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-2048x1451.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;I find the larger flakes to look more visually appealing, but the smaller flakes to be easier to work with. Experiment with the settings yourself to find the snowfall look that you prefer, and then you can just let it run in the background or close the control panel window. Snow will continue to fall on your desktop as it runs in the background on your Mac. &lt;/p&gt;
+&lt;p&gt;MacSnow is a simple free desktop app in the tradition of oldschool shareware, and designed to do one thing: make your Mac feel a little more like winter, and to that end, it does the job just fine.&lt;/p&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-610x420.jpeg" alt="MacSnow brings snow fall to your Mac desktop" class="aligncenter size-large wp-image-136392" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-610x420.jpeg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-300x207.jpeg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-768x529.jpeg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow.jpeg 1363w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Cheers to the developer &lt;a href="https://x.com/ryanblackthorne" target="_blank"&gt;@ryanblackthorne on X&lt;/a&gt; for the heads up about this neat little app!&lt;/p&gt;
+&lt;p&gt;And yes we have covered similar apps before, including ones that are much more full featured, including &lt;a href="https://osxdaily.com/2026/11/26/griswold-adds-christmas-lights-santa-snow-more-to-the-mac-desktop/"&gt;all the Christmas bells-and-whistles of Griswold&lt;/a&gt;, a slightly simpler &lt;a href="https://osxdaily.com/2025/12/10/falling-snow-xmas-lights-on-mac/"&gt;Christmas lights of Snowy&lt;/a&gt; or just a simple &lt;a href="https://osxdaily.com/2023/12/17/get-a-twinkling-lit-christmas-tree-on-your-mac-desktop/"&gt;Christmas tree countdown&lt;/a&gt; on your Mac, you can do that too. Tis the season!&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/11/28/macsnow-makes-it-snow-on-your-mac-desktop/"/>
+    <published>2026-11-28T16:18:31+00:00</published>
   </entry>
 </feed>
