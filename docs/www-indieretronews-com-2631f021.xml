@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-11-28T09:51:44+00:00</updated>
+  <updated>2026-11-29T15:37:35+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,54 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5004511307790690019</id>
-    <title>Blade of Victory - Another fabulous platformer for the C64 by Donut 80!</title>
-    <updated>2026-11-23T19:32:01+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhV0Jz47dXBLTtF6BO6h8w5tc2n37N2rJX1yF-3BV87CIYJZnRVtt-6eMAmWGSXvfojo_TCIkzK0AeUofP2Y5PyTEd-IJvajgKQVaTPvm2mnagI-Fh444ICBq_gt0PTo4Oc5cpJkcx5r23lBxnre5UTYnbIcq2bZKPLDi9s1D9Z16WzH0uvMPUGaiP3T7o/w640-h400/blade.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5004511307790690019" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Welcome to 'Blade of Victory', a new fantasy action-platformer from developer Donut 80. Players grab their sword and set off across eight distinct regions—ranging from blistering deserts and shadowy caverns to treacherous lakes and towering castles—in a mission to overthrow the Evil Warlock and bring peace back to the land. Along the way, you'll have to fend off a bizarre rogues' gallery of skeletons, armoured knights, ghosts, and strange winged beasts, using both sharp blade work and well-timed enemy stomps to survive. Every stage hides its own secrets and builds up to a showdown against one of eight unique bosses guarding the path to the final battle.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/zP5C2Rpfn-Y" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=zP5C2Rpfn-Y"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Players will need to gather coins and track down travelling merchants tucked away inside the levels. Managing your gold carefully is key, since those hard-earned coins can be traded for extra lives, health-boosting hearts, or score-multiplying diamonds. Knowing the right moment to hoard your cash versus spending it on vital upgrades can easily make or break a run. For C64 owners looking to test their grit, Blade of Victory offers a classic mix of exploration, combat, and old-school resource management. So yes, if this sounds like the sort of game you might enjoy, then make sure to check it out below!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://donut80.com/c64.html"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/blade-of-victory-another-fabulous.html"/>
-    <published>2026-11-23T19:32:01+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-7290428017162560665</id>
-    <title>Lands of Lore AGA - Westwood's incredible PC Dungeon Crawler could be coming to the Amiga!</title>
-    <updated>2026-11-23T23:53:59+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMqzdSIigeMqws2Ned99bnlYxZMQMCBLLJEiASDbmKMxUu2vJHtj0bKdD_mCw3n3Q7SqTwaLHXa1jaKxD5U44g2_BVAQ05EihE636RVX94bo5Qf4gXXXBIxsiB4zyZrrh2_EmzdM8Ga-IzFjw92rRGYRaT79nR2E1s2Mg90ax59IKVFbgMqfghtTqkPKU/w640-h400/Lands%20of%20Lore.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-7290428017162560665" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;After more than six years of blood, sweat, and tears, developer Vairn has revealed a native Commodore Amiga port of Westwood Studios' classic dungeon crawler, Lands of Lore is in the works. Prompted into the final stretch after seeing fellow coder Cfou experiment with an AI-assisted port, Vairn is building Lands of Lore AGA entirely with hand-rolled C code—zero AI and zero chunky-to-planar (C2P) routines involved. Powered by the &lt;a href="https://github.com/AmigaPorts/ACE"&gt;Amiga C Engine (ACE&lt;/a&gt;), which actually gained AGA chipset support specifically because of this project, the port converts the original PC chunky graphics, MT-32 tracks, and audio into Amiga Blitter-friendly assets, MODs, and 8SVX files. While Vairn initially got a stripped-down version running on a base machine without Fast RAM, the sheer volume of monster animations, multi-textured wallsets, and extra colours far surpasses games like Eye of the Beholder, making an 020 Amiga 1200 with 4MB of Fast RAM a firm requirement.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/920UnQqYnyg" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=920UnQqYnyg"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;Lands of Lore AGA - Vairn&lt;/p&gt;&lt;p&gt;Although the game is already playable, Vairn notes that a few finishing touches are still needed before release, including squashing some graphical bugs, polishing the music, and wrapping up the spell system. Currently, the heavy lifting of asset conversion is handled externally via Python scripts on PC, Mac, or Linux—which crunch the data roughly 10,000 times faster than native hardware—though a standalone Amiga conversion executable is planned for the future. Even with a bit of polish left to go, Lands of Lore AGA is shaping up to be an impressive labour of love for classic Amiga RPG fans.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://eab.abime.net/showthread.php?t=124552"&gt;Source &lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;Lands Of Lore AGA (EOB2 AGA update) - CFou!&lt;/p&gt;&lt;p&gt;In parallel to Vairn’s hand-rolled effort, veteran Amiga coder CFou!—known for his previous AGA ports of Eye of the Beholder I &amp;amp; II and Dune II—is also tackling a port of Lands of Lore, though he has turned to artificial intelligence to help cross the finish line on a goal he first set back in 2006. After hitting a wall with the game's complex EMC2 scripts, CFou! decided to test AI tools like Claude and Fable 5.2 to build a brand-new assembly engine from scratch, using the AI to reverse-engineer internal game logic, generate format documentation, adapt music, and build extraction tools. The resulting build already features working intros, endings, level exploration, fog, shadows, and even CD voice support via .TLK files. Yet, despite the impressive technical progress, CFou! admits the experience feels bittersweet; while he is astounded by what the AI can accomplish, he laments that his own coding skills feel increasingly obsolete, leaving him feeling more like a beta-tester than a programmer on what will likely be his final Amiga project.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Features&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;- Lands of Lore intro, ending and history animations supported (English, German and French versions)&lt;/li&gt;&lt;li&gt;- AGA Level Tester (LolLevel)&lt;/li&gt;&lt;li&gt;* F1/F2 to switch between level maps / SPACE to open or close doors&lt;/li&gt;&lt;li&gt;* Mouse and cursor controls for movement&lt;/li&gt;&lt;li&gt;* CPS/WSA/SHP/VCM/VMP/INI/INF (partial)/TIM (partial) support&lt;/li&gt;&lt;li&gt;* CD voices supported if ".TLK" files are found&lt;/li&gt;&lt;li&gt;* Sound effects, voices and music supported&lt;/li&gt;&lt;li&gt;* Map support ('C' key to see all map/'Tab' key to see and to leave map)&lt;/li&gt;&lt;li&gt;* Spell book&lt;/li&gt;&lt;li&gt;* compass support&lt;/li&gt;&lt;li&gt;* money and items&lt;/li&gt;&lt;li&gt;* Load/Save game support&lt;/li&gt;&lt;li&gt;* management of poisoning effects&lt;/li&gt;&lt;li&gt;* management of various color palettes for monsters&lt;/li&gt;&lt;li&gt;* facial animation for team members when they speak&lt;/li&gt;&lt;li&gt;* Script support: 70%&lt;/li&gt;&lt;li&gt;- Mazes, walls, fog, shadows, dialogue, level entrances and exits&lt;/li&gt;&lt;li&gt;- first quests (Roland, Thimothy, ...)&lt;/li&gt;&lt;li&gt;- key/switch/Fake wall and support&lt;/li&gt;&lt;li&gt;- item-throwing animation support&lt;/li&gt;&lt;li&gt;- traders support &amp;amp; money&lt;/li&gt;&lt;li&gt;- lantern &amp;amp; oil support (management of brightness levels, with or without lanterns)&lt;/li&gt;&lt;li&gt;- Door opening and closing animation while moving (max 5 at the same time)&lt;/li&gt;&lt;li&gt;- shadow door added when some door animations are played&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://eab.abime.net/showthread.php?t=124432&amp;amp;page=3"&gt;Discussion/Download&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/lands-of-lore-aga-westwoods-incredible.html"/>
-    <published>2026-11-23T23:53:59+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1555899651749075107</id>
-    <title>Ultracore AGA -  Digital Illusions platform blaster is finally coming to the Amiga via AI/MrDig (TEST BUILD g106)</title>
-    <updated>2026-11-24T00:06:46+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIGArzv0_ijMQF7OMl8c3cIdeMj_xN_U0U-rAV6s9VOcHwSAznNRGOrn1cEuuXi1R9NMfI4EUVIBNVI5fXDA8uD9gCiA0EfuvWUuUUY2aB02V_2uac6nCsuWnmw5Vgu5qaIVjoEzSHeGl3yrciFFQHQE-MoYT_0BiQVppFdoHzQF89JIRe-KCun0HdSiU/w640-h408/ultracore.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1555899651749075107" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;MrDig has announced via EAB a new project called Ultracore AGA, a work-in-progress port of the classic run-and-gun shooter. The game has a bit of a history. It originally started development for the Amiga by Digital Illusions under the name Hardcore but was sadly cancelled before completion. Decades later via Strictly Limited Games, the project was resurrected and officially released for modern platforms like the Sega Mega Drive, PlayStation, Xbox, and Nintendo Switch under the title Ultracore. Now, inspired by community discussions on the English Amiga Board (EAB), MrDig has taken on the challenge of bringing this action-packed title back to its original roots.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/FvNQ1fIZ7_8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=FvNQ1fIZ7_8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;[UPDATE]&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The early progress on the port looks promising. A newly released gameplay video showcases the title screen and attract mode, leading into actual gameplay with full sound effects and streaming audio. The "Ultracore" build runs at stock Amiga 1200 speeds for music and sound effects with the music and effects being a Paula mix of the Mega Drive sound. The "Ultracore+" build however, requires a 68030 or better and 64 MB Fast RAM or more (about 46 MB in one block), with the original Mega Drive music and sound effects as recordings. MrDig still considers the project a work in progress but has ambitions for the final version. The target machine is an A1200 with a 68020 and 8 MB Fast RAM. Faster machines simply run smoother. In emulators (FS-UAE, WinUAE) set up an A1200 with 68020 and 8 MB Fast RAM, or a 68030 with Zorro III RAM for Ultracore+.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://mrdig.itch.io/ultracore-aga"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/ultracore-aga-digital-illusions.html"/>
-    <published>2026-11-24T00:06:46+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-6094324389482020970</id>
     <title>Scion Ex - Seibu Denshi's 1980's Arcade shoot em up comes to the Amiga via AI/Peppe74</title>
@@ -355,5 +307,38 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/11/wizonk-plus-creeping-me-out-hex-night.html"/>
     <published>2026-11-28T09:51:44+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1327637632803223661</id>
+    <title>Pitfall II: Lost Caverns - An Activision classic is in dev for the Amiga via AI/Anthonello Phallani</title>
+    <updated>2026-11-29T12:54:24+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Looking through the itch io website, we've come across Anthonello Phallani's upcoming Commodore Amiga development of Activision's retro classic of Pitfall II: Lost Caverns. Rather than adapting the standard Atari 2600 version of David Crane's iconic platformer, this unofficial port draws directly from Mike Lorenzen's expanded 1984 release from the Atari 8-bit and Atari 5200. That specific edition</content>
+    <link href="https://www.indieretronews.com/2026/11/pitfall-ii-lost-caverns-activision.html"/>
+    <published>2026-11-29T12:54:24+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9110491489660968371</id>
+    <title>Zezito and the Lost Stars - A rather lovely platformer is teased with a demo for the C64 by Iapetus</title>
+    <updated>2026-11-29T15:17:20+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Commodore 64 owners have a charming new platformer to keep an eye on from developer Iapetus that isn't being developed with any AI assistance. Titled as Zezito and the Lost Stars, the game puts you in charge of saving the night sky after a witch named Malandra locks 99 stars away inside her castle. With Malandra out of town for the annual general witch meeting, Zezito seizes his chance to sneak</content>
+    <link href="https://www.indieretronews.com/2026/11/zezito-and-lost-stars-rather-lovely.html"/>
+    <published>2026-11-29T15:17:20+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9089547047578342687</id>
+    <title>Sparky Dave - An Amiga AGA Super Mario Bros by ChrisFranklyn is in development</title>
+    <updated>2026-11-29T15:37:35+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">A new Commodore Amiga platformer inspired by Super Mario Bros is currently in development under the name Sparky Dave. Built by developer ChrisFranklyn using AmiBlitz with the assistance of AI, the project serves as a personal redemption arc twenty-five years after his teenage struggles with AMOS and Blitz Basic. Back then, he blamed the tools when his early coding efforts stalled, only to realise</content>
+    <link href="https://www.indieretronews.com/2026/11/sparky-dave-amiga-aga-super-mario-bros.html"/>
+    <published>2026-11-29T15:37:35+00:00</published>
   </entry>
 </feed>
