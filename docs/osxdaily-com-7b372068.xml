@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-11-28T16:18:31+00:00</updated>
+  <updated>2026-11-29T21:58:25+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,78 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136028</id>
-    <title>How to Adjust Liquid Glass in MacOS 27 Golden Gate</title>
-    <updated>2026-11-13T13:40:13+00:00</updated>
-    <author>
-      <name>Paul Horowitz</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-3-610x506.jpg" alt="How to adjust Liquid Glass transparent or opacity on Mac" class="aligncenter size-large wp-image-136055" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-3-610x506.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-3-300x249.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-3-768x637.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-3-1536x1274.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-3.jpg 1856w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;MacOS 27 Golden Gate brought with it a variety of tweaks and adjustments to the Liquid Glass interface that was first introduced in Tahoe, and overall it’s a much more refined experience with a cleaner visual aesthetic. And, new to the latest versions of MacOS from 27 onward, you can now adjust Liquid Glass to control how transparent or tinted the user interface is with granular control. &lt;/p&gt;
-&lt;p&gt;This new setting differs from Tahoe, where users just had the “Clear” or “Tinted” options to choose from, and combined with the other visual refinements to the user interface in MacOS 27 Golden Gate, Mac users should be able to find a look they’re happy with. If you’re already familiar with &lt;a href="https://osxdaily.com/2026/10/07/how-to-adjust-liquid-glass-on-iphone-ipad/"&gt;tweaking Liquid Glass on an iPhone or iPad&lt;/a&gt;, this will be familiar to you. &lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136028"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;How to Adjust Liquid Glass in MacOS&lt;/h2&gt;
-&lt;p&gt;From MacOS 27 Golden Gate onward, here’s how you can change and adjust the intensity of Liquid Glass:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;From the  Apple menu, choose ‘System Settings’&lt;/li&gt;
-&lt;li&gt;Choose “Appearance”&lt;/li&gt;
-&lt;li&gt;Locate the “Liquid Glass” section and adjust the slider as you like, all the way to the left is fully transparent Liquid Glass, whereas all the way to the right is an opaque tinted look, you can choose anywhere in between the extremes as well to completely customize the look&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-1-610x552.jpg" alt="How to adjust Liquid Glass on Mac" class="aligncenter size-large wp-image-136053" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-1-610x552.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-1-300x271.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-1-768x695.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-1-1536x1390.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-1.jpg 1704w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;li&gt;The visual change is instantaneously applied throughout MacOS and you can see live feedback as you adjust, so if you aren’t happy with the look you can easily change it again&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-4-610x552.jpg" alt="Liquid Glass adjusted to be fully glass and transparent" class="aligncenter size-large wp-image-136056" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-4-610x552.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-4-300x271.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-4-768x695.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-4-1536x1390.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/howto-adjust-liquid-glass-mac-4.jpg 1704w" sizes="(max-width: 610px) 100vw, 610px"&gt;
-&lt;/p&gt;&lt;/ol&gt;
-&lt;p&gt;You don’t need to be all the way to the left or right, you can choose a middle ground or anywhere else on the slider as you like.. &lt;/p&gt;
-&lt;p&gt;Your choice will be reflected everywhere in the MacOS interface, including windows, menus, drop-down, titlebars, Control Center, the Lock Screen clock, basically every part of the interface that &lt;/p&gt;
-&lt;p&gt;You can perform &lt;a href="https://osxdaily.com/2026/10/07/how-to-adjust-liquid-glass-on-iphone-ipad/"&gt;similar Liquid Glass adjustments on iPhone and iPad&lt;/a&gt; if you’d like to change the interface a bit on that side of things as well, where you fan also choose more transparent or opaque look. &lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/13/how-adjust-liquid-glass-mac/"/>
-    <published>2026-11-13T13:40:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://osxdaily.com/?p=136315</id>
-    <title>Enjoy a Nifty Apple Moon Logo Wallpaper</title>
-    <updated>2026-11-15T08:19:03+00:00</updated>
-    <author>
-      <name>Paul Horowitz</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;a target="_blank" href="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-moon-logo-saudiuae-wallpaper-r.jpeg"&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-moon-logo-saudiuae-wallpaper-r.jpeg" alt="Apple Moon Logo wallpaper" class="aligncenter size-large wp-image-136317"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;We’re big fans of nice wallpapers around here, and Apple often includes some great default wallpapers as well as occasional wallpaper packs that are available through their websites. In this case, apparently earlier this year Apple’s Saudi Arabia and UAE websites offered downloadable wallpapers featuring a glowing  Apple logo accented with a crescent moon against a starry night sky backdrop, as part of a regional Ramadan wallpaper offering. Because these wallpapers were only offered in certain middle eastern countries it’s no surprise that those of in the USA or elsewhere in the world never saw these wallpapers, but I stumbled into the image on someones desktop recently that used this wallpaper, and so I asked them to share where they got it, and now I am sharing it with you, our readers.&lt;/p&gt;
-&lt;p&gt;Click the image below to open the full sized version into a new window, it’s 6018 × 3386 resolution so works on nearly any display size or type:&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136315"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a target="_blank" href="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-moon-logo-saudiuae-wallpaper-r.jpeg"&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-moon-logo-saudiuae-wallpaper-r.jpeg" alt="Apple Moon Logo wallpaper" class="aligncenter size-large wp-image-136317"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;And sure I suppose there is some regional or religious connotation to this wallpaper, but I just like the way it looks on my Mac desktop regardless of that, so you either like the wallpaper yourself, or you don’t, and either is OK! If this one isn’t for you, &lt;a href="https://osxdaily.com/tag/wallpaper/"&gt;we have many other wallpaper posts&lt;/a&gt; that might better suit your tastes.&lt;/p&gt;
-&lt;p&gt;Cheers to &lt;a href="https://basicappleguy.com/haberdashery/appleramadan" target="_blank"&gt;BasicAppleGuy&lt;/a&gt; for preserving the wallpaper after it was no longer available on the web through Apple.&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/15/enjoy-a-nifty-apple-moon-logo-wallpaper/"/>
-    <published>2026-11-15T08:19:03+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136324</id>
     <title>Beta 2 of iOS 27.3 &amp; MacOS 27.3 Available for Testing</title>
@@ -615,5 +543,113 @@ You’ll obviously need to have &lt;a href="https://osxdaily.com/2015/12/29/crea
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/11/28/macsnow-makes-it-snow-on-your-mac-desktop/"/>
     <published>2026-11-28T16:18:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136436</id>
+    <title>Cyber Monday Deals: $300 Off 16″ PROLED MacBook Pro, $100 Off AirPods Pro 3, $100 Off iPad Air, &amp; More</title>
+    <updated>2026-11-29T21:24:09+00:00</updated>
+    <author>
+      <name>OSXDaily</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/06/amazon-apple-deals-610x381.jpg" alt="Amazon offers some great Cyber Monday deals" class="aligncenter size-large wp-image-134992" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/06/amazon-apple-deals-610x381.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/06/amazon-apple-deals-300x188.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/06/amazon-apple-deals-768x480.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/06/amazon-apple-deals-1536x960.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/06/amazon-apple-deals-2048x1280.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Amazon is back with a range of great deals for Cyber Monday, with up to $300 off the all-new touchscreen MacBook Pro 16″ model, $100 off iPad Air and iPad Mini, big discounts on iPad accessories, $100 off AirPods Pro 3 and AirPods Max, up to $300 off M5 MacBook Air models, $100 off MacBook Neo, $100 off Apple Watch Series 12, and more. And if you’re shopping for gift cards, Amazon has a great free credit offer available now too. Check these deals out and explore Amazon stock, things move fast!&lt;/p&gt;
+&lt;h3&gt;Free $15 Amazon Credit with Purchase of $100+ Apple Gift Card&lt;/h3&gt;
+&lt;p&gt;Amazon is &lt;a href="https://link.amazon/B0gjKGSqd" target="_blank"&gt;offering free $15 Amazon credit&lt;/a&gt; with the purchase of any $100 or up Apple Gift Card.&lt;/p&gt;
+
+&lt;p&gt;To get the deal, add the Apple gift card to your cart, then Go to Cart, and you should see the offer automatically applied at checkout.&lt;/p&gt;
+&lt;h3&gt;Up to $300 Off 16″ PROLED XDR MacBook Pro&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://link.amazon/B0dBHBd2u" target="_blank" rel="nofollow"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/touchscreen-proled-macbook-pro-610x370.jpg" alt="PROLED touchscreen MacBook Pro" class="aligncenter size-large wp-image-136438" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/touchscreen-proled-macbook-pro-610x370.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/touchscreen-proled-macbook-pro-300x182.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/touchscreen-proled-macbook-pro-768x466.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/touchscreen-proled-macbook-pro.jpg 1500w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The all-new PROLED XDR touchscreen MacBook Pro 16″ models are up to $300 off on Amazon right now. These just-released MacBook Pro are the first to debut with a touch screen, are faster and lighter than their predecessors, and are well equipped pro-level Macs:&lt;/p&gt;
+
+&lt;p&gt;There are a few other configs available at discounts as well, but stock is changing quickly so check those out. &lt;/p&gt;
+&lt;h3&gt;$100 off M4 iPad Air 11″ and 13″, &amp;amp; Deals on iPad Air Accessories&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://amzn.to/3V51xu0" target="_blank" rel="nofollow"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-610x515.jpg" alt="M4 iPad Air" class="aligncenter size-large wp-image-134018" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-610x515.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-300x253.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-768x649.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air.jpg 1018w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;iPad Air M4 is available at $100 off for both the 11″ and 13″ display sizes, in various color and storage options. &lt;/p&gt;
+
+&lt;p&gt;The iPad Magic Keyboard and Apple Pencil Pro are also some of the best accessories for iPad Air, providing a fantastic keyboard and trackpad for the device, while the Pencil offers great handwriting, doodling, drawing, and painting functionality. &lt;/p&gt;
+
+&lt;p&gt;&lt;span id="more-136436"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h3&gt;$100 Off OLED iPad Mini&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://link.amazon/B08PRFDNc" target="_blank" rel="nofollow"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-610x387.jpg" alt="iPad Mini OLED and A20 chip" class="aligncenter size-large wp-image-136158" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-610x387.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-300x190.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-768x487.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-1536x974.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled.jpg 1874w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The all new redesigned iPad Mini with OLED display is available at a nice discount from Amazon:&lt;/p&gt;
+
+&lt;h3&gt;Up to $300 Off M5 MacBook Air&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://amzn.to/3TrUZVC" rel="nofollow" target="_blank"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-610x359.jpg" alt="MacBook Air in midnight" class="aligncenter size-large wp-image-123638" srcset="https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-610x359.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-300x177.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-768x452.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-1536x904.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight.jpg 1570w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Amazon is now cutting up to $250 off the price of the M5 MacBook Air in select models, colors, and configurations.&lt;/p&gt;
+&lt;h3&gt;Up to $300 Off M5 MacBook Air 15″ &amp;amp; 13″&lt;/h3&gt;
+
+&lt;h3&gt;AirPods Pro 3 from $149, $100 off!&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://amzn.to/4aiWHyO" target="_blank" rel="nofollow"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2025/12/airpods-pro-3-610x462.jpg" alt="AirPods Pro 3" class="aligncenter size-large wp-image-133745"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Great discounts are available on AirPods Pro 3 and AirPods Max:&lt;/p&gt;
+
+&lt;h3&gt;$100 Off Apple Watch Series 12&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://amzn.to/3TLZtGK" target="_blank" rel="nofollow"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2025/11/apple-watch-ultra-3-610x571.jpg" alt="Apple Watch Ultra 3" class="aligncenter size-large wp-image-133479" srcset="https://cdn.osxdaily.com/wp-content/uploads/2025/11/apple-watch-ultra-3-610x571.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2025/11/apple-watch-ultra-3-300x281.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2025/11/apple-watch-ultra-3-768x719.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2025/11/apple-watch-ultra-3.jpg 1282w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Apple Watch Series 12 is available at $100 off on Amazon as well in select color and band combinations:&lt;/p&gt;
+
+&lt;h3&gt;MacBook Neo from $599 ($100 off)&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://amzn.to/4uDSFIn" target="_blank" rel="nofollow"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-610x457.jpg" alt="MacBook Neo in Citrus color" class="aligncenter size-large wp-image-134032" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-610x457.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-300x225.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-768x575.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus.jpg 1514w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Amazon is taking $100 off the retail price for both the 256GB model and the 512GB with Touch ID model. &lt;/p&gt;
+
+&lt;h3&gt;Up to $200 Off Mac Studio, Mac mini&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://amzn.to/474b5YV" target="_blank" rel="nofollow"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/mac-studio-610x298.jpg" alt="Mac Studio" class="aligncenter size-large wp-image-135900" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/10/mac-studio-610x298.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/mac-studio-300x147.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/mac-studio-768x376.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/mac-studio.jpg 1500w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The latest Mac mini and Mac Studio models are available at deal prices:&lt;/p&gt;
+
+&lt;h3&gt;AirTags 2 4-pack for $80&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://amzn.to/3SisrgH" rel="nofollow noopener" target="_blank"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-610x328.jpg" alt="AirTags" class="aligncenter size-large wp-image-124228" srcset="https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-610x328.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-300x161.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-768x413.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-1536x826.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags.jpg 1844w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The 4-pack of AirTags 2 are a href=”https://osxdaily.com/2024/11/21/7-helpful-uses-of-airtags-from-pets-to-packages/”&amp;gt;useful personal trackers that rely on the Find My network and can be had at a nice discount:&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;FTC: OSXDaily is an affiliate partner with Amazon, meaning if you click a link and make a purchase, we may receive a small payment which goes towards keeping the site running.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/11/29/cyber-monday-deals-300-off-16-proled-macbook-pro-100-off-airpods-pro-3-100-off-ipad-air-more/"/>
+    <published>2026-11-29T21:24:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136425</id>
+    <title>Enjoy a Beautiful Wood Apple Logo Wallpaper</title>
+    <updated>2026-11-29T21:58:25+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/mac-apple-logo-wood-wallpaper-brisbane-store-australia-610x395.jpg" alt="Apple logo wood paneling wallpaper for Brisbane Chermside store" class="aligncenter size-large wp-image-136426" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/mac-apple-logo-wood-wallpaper-brisbane-store-australia-610x395.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/mac-apple-logo-wood-wallpaper-brisbane-store-australia-300x194.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/mac-apple-logo-wood-wallpaper-brisbane-store-australia-768x497.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/mac-apple-logo-wood-wallpaper-brisbane-store-australia-1536x994.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/mac-apple-logo-wood-wallpaper-brisbane-store-australia-2048x1326.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Apple opened a new store in Brisbane Australia at Chermside, and with the announcement they posted a beautiful Apple logo image made from wood paneling. While they sometimes create celebratory wallpapers for new store opening occasions, this time around they did not, but thankfully the image they include on the homepage is high resolution enough for some iPad devices, and Basic Apple Guy upscaled the image further to sizes perfect for Mac, iPad, and iPhone. The result is a gorgeous and classy wood paneling Apple logo wallpaper, and it looks just fantastic on any Apple device.&lt;/p&gt;
+&lt;p&gt;Click the image below to open the full size version for Mac in a new window, or click the link below to grab the wallpaper sized for iPhone and iPad:&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136425"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://cdn.osxdaily.com/wp-content/uploads/2026/11/AppleBrisbane_Mac.jpg" target="_blank"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/AppleBrisbane_Mac.jpg" alt="Apple wood logo wallpaper" class="aligncenter size-large wp-image-136427"&gt;&lt;br&gt;
+Apple Brisbane wood panel logo (6000 x 3900 resolution)&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;The original image from &lt;a href="https://www.apple.com/au/retail/chermside/" target="_blank"&gt;Chermside Apple retail page&lt;/a&gt; is posted below, at 2048×2048 resolution:&lt;/p&gt;
+&lt;p&gt;&lt;a target="_blank" href="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo.jpeg"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo.jpeg" alt="square Apple brisbane wood logo" class="aligncenter size-large wp-image-136428" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo.jpeg 2080w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo-300x300.jpeg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo-610x610.jpeg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo-150x150.jpeg 150w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo-768x768.jpeg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo-1536x1536.jpeg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-store-brisbane-wood-logo-2048x2048.jpeg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Cheers to Apple for the original design, and BasicAppleGuy for upscaling the image for Mac wallpaper usage!&lt;/p&gt;
+&lt;p&gt;This wallpaper looks particularly classy with &lt;a href="https://osxdaily.com/2025/11/11/how-to-make-icons-clear-in-ios-26-for-iphone-ipad/"&gt;Clear Icons enabled&lt;/a&gt; and &lt;a href="https://osxdaily.com/2026/11/13/how-adjust-liquid-glass-mac/"&gt;Liquid Glass in full effect&lt;/a&gt;, so give it a try on your Mac, iPhone, and iPad, and enjoy. &lt;/p&gt;
+&lt;p&gt;And if you feel so inclined, you can make it a little bit more seasonal with some &lt;a href="https://osxdaily.com/2026/11/28/macsnow-makes-it-snow-on-your-mac-desktop/"&gt;falling snow with MacSnow&lt;/a&gt; or &lt;a href="https://osxdaily.com/2026/11/26/griswold-adds-christmas-lights-santa-snow-more-to-the-mac-desktop/"&gt;with Christmas Lights and Santa with Griswold for Mac&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/11/29/enjoy-a-beautiful-wood-apple-logo-wallpaper/"/>
+    <published>2026-11-29T21:58:25+00:00</published>
   </entry>
 </feed>
