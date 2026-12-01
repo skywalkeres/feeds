@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-11-30T08:18:53+00:00</updated>
+  <updated>2026-11-30T21:21:43+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,154 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47784</id>
-    <title>El jorobado de Notre Dame regresa en su versión más oscura: “Quasimodo” ya está en Netflix</title>
-    <updated>2026-11-27T22:37:34+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47784.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    El mítico jorobado de Notre Dame regresa hoy a las pantallas, aunque en una versión bastante alejada de la que muchos recordarán por la película animada de Disney. &lt;i&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=79396" class="am-entity-link" data-tipo="indie" data-id="79396"&gt;Quasimodo: El alma de París&lt;/a&gt;&lt;/i&gt; acaba de incorporarse al catálogo de &lt;b&gt;Netflix España&lt;/b&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=961" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="961"&gt;Vincent Cassel&lt;/a&gt; dando vida al célebre personaje creado por Victor Hugo.
-&lt;/p&gt;
-&lt;p&gt;La historia nos lleva hasta el París de 1830, una ciudad amenazada por una epidemia de cólera y las revueltas políticas. Allí encontramos a un cantero jorobado que trabaja en Notre Dame y que termina perseguido por las autoridades y por un médico interesado en utilizarlo para sus experimentos. Mientras intenta escapar de quienes quieren aprovecharse de él, también tratará de proteger a una bailarina de la que está enamorado.
-
-&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/mryGSSOXSFo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=mryGSSOXSFo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una reinterpretación más cercana al drama gótico&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La película está dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=54520" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="54520"&gt;Jean-François Richet&lt;/a&gt; y cuenta también en su reparto con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=323749" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="323749"&gt;Karim Leklou&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=526355" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="526355"&gt;Benjamin Voisin&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=469417" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="469417"&gt;Daphné Patakia&lt;/a&gt;. A diferencia de otras adaptaciones de la novela, esta versión se inspira en la teoría de que Quasimodo pudo estar basado en un cantero real que trabajó en la restauración de la catedral.
-&lt;/p&gt;
-&lt;p&gt;La producción francesa apuesta por una ambientación más sombría, mezclando el drama histórico con elementos de suspense y una historia de amor imposible. &lt;/p&gt;&lt;p&gt;&lt;b&gt;Ya puede verse en Netflix España desde hoy, 27 de noviembre&lt;/b&gt;, incluida en la suscripción de la plataforma.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47784"/>
-    <published>2026-11-27T22:37:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47785</id>
-    <title>“Los Anillos de Poder” pierde audiencia en Estados Unidos pese a liderar las series originales</title>
-    <updated>2026-11-28T08:02:38+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47785.jpg" /&gt;&lt;/p&gt;La tercera temporada de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=3414"&gt;El Señor de los Anillos: Los Anillos de Poder&lt;/a&gt; ha comenzado su recorrido en Estados Unidos con un dato bastante contradictorio. Por un lado, se ha convertido en la serie original más vista del streaming durante su semana de estreno, pero por otro, &lt;b&gt;ha firmado el arranque más flojo de las tres temporadas&lt;/b&gt;, según las mediciones de Nielsen.
-&lt;br /&gt;
-&lt;br /&gt;Entre el 9 y el 15 de noviembre, la producción de Prime Video acumuló 866 millones de minutos reproducidos, quedándose por primera vez por debajo de los 1.000 millones. La primera temporada arrancó con 1.250 millones en 2022, mientras que la segunda consiguió 1.020 millones en 2024. Un descenso que resulta significativo, especialmente tratándose de una de las producciones más costosas de la televisión.
-&lt;br /&gt;
-&lt;br /&gt; &lt;b&gt;Amazon ofrece unas cifras bastante más optimistas&lt;/b&gt;La compañía, sin embargo, maneja otros números. Coincidiendo con la renovación oficial por una cuarta temporada, Amazon anunció que los nuevos episodios habían alcanzado los &lt;b&gt;33 millones de espectadores en todo el mundo durante sus primeros doce días&lt;/b&gt;, situándose entre las diez temporadas de regreso más vistas de la historia de Prime Video.
-&lt;br /&gt;
-&lt;br /&gt;Eso sí, conviene recordar que Nielsen mide los minutos reproducidos en televisores estadounidenses, mientras que Amazon contabiliza espectadores a escala mundial. Son datos que no pueden compararse directamente, aunque permiten conocer dos perspectivas bastante diferentes sobre el rendimiento de la serie.
-&lt;br /&gt;
-&lt;br /&gt;Imagen de Los Anillos de Poder   
-&lt;br /&gt;Los ocho episodios de la tercera temporada ya están disponibles en Prime Video, con una recepción crítica más favorable que la de sus predecesoras. De hecho, uno de sus últimos capítulos ha conseguido convertirse en el mejor valorado de toda la serie por los usuarios de IMDb, con una nota inicial de 8,5 sobre 10.
-&lt;br /&gt;
-&lt;br /&gt;Mientras tanto, la cuarta temporada ya está confirmada y tiene previsto comenzar su rodaje en primavera de 2027. Amazon mantiene así su intención de desarrollar la historia a lo largo de cinco temporadas, pese a que las cifras estadounidenses muestran cierto desgaste en el interés por la franquicia.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47785"/>
-    <published>2026-11-28T08:02:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47786</id>
-    <title>Una amistad que se convierte en pesadilla: “Amigo” ya puede verse gratis en Playmoviez</title>
-    <updated>2026-11-28T08:32:03+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47786.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    Seguimos incorporando cine español a &lt;b&gt;Playmoviez&lt;/b&gt;, nuestra plataforma de películas gratuitas y legales. Esta vez le toca el turno a &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=39778" class="am-entity-link" data-tipo="pelicula" data-id="39778"&gt;Amigo&lt;/a&gt;&lt;/i&gt; (2019), una pequeña pero inquietante producción que mezcla el thriller psicológico con el humor negro y que &lt;b&gt;ya puede verse gratis en España a través de Rakuten TV&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;La historia nos presenta a David, un hombre que decide hacerse cargo de su mejor amigo Javi después de que este sufra un grave accidente. Lo que inicialmente parece un acto de generosidad acaba convirtiéndose en una convivencia cada vez más enfermiza, donde las discusiones y los viejos rencores van dejando al descubierto una amistad bastante más peligrosa de lo que parecía.
-
-&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Rlqz_WIp0kQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Rlqz_WIp0kQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Javier Botet y David Pareja, frente a frente&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=181529" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="181529"&gt;Óscar Martín&lt;/a&gt;, la película está protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=16339" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="16339"&gt;Javier Botet&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=352055" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="352055"&gt;David Pareja&lt;/a&gt;, que también participaron en la escritura del guion. Su propuesta, apoyada principalmente en el enfrentamiento entre ambos personajes, pasó por festivales como Sitges, Fancine de Málaga y Molins de Rei, donde consiguió diversos reconocimientos.
-&lt;/p&gt;
-&lt;p&gt;&lt;i&gt;Amigo&lt;/i&gt; se suma así al catálogo de Playmoviez, donde puedes encontrar películas de terror, ciencia ficción y fantástico que se pueden disfrutar sin pagar una suscripción. Puedes acceder directamente a &lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-39778"&gt;Amigo en Playmoviez&lt;/a&gt; para verla gratis y legalmente en Rakuten TV.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47786"/>
-    <published>2026-11-28T08:32:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47787</id>
-    <title>El creador de “Spawn” prepara otra posible película: un Papá Noel enfrentado a un asesino en serie</title>
-    <updated>2026-11-28T12:58:56+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47787.jpg" /&gt;&lt;/p&gt;Mientras el regreso cinematográfico de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1524"&gt;Spawn&lt;/a&gt; continúa sin terminar de arrancar, su creador, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58542"&gt;Todd McFarlane&lt;/a&gt;, ya tiene otro posible proyecto sobre la mesa. Se trata de &lt;i&gt;I Saw Santa&lt;/i&gt;, un cómic de terror navideño que podría dar el salto al cine y que tiene una premisa bastante peculiar: &lt;b&gt;un Papá Noel perseguido por un asesino en serie&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La historia original, publicada en 2025, nos presenta a un asesino que culpa a Santa Claus de sus desgracias infantiles después de haber recibido carbón por Navidad. Su particular venganza terminó dando lugar a &lt;i&gt;I Saw Spawn&lt;/i&gt;, una continuación publicada este año en la que &lt;b&gt;el propio Spawn entra en escena para ayudar a Papá Noel&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;¿Una película de Spawn o una historia independiente?&lt;/b&gt;En una entrevista con &lt;a href="https://comicbook.com/comics/news/spawns-todd-mcfarlane-teases-i-saw-santa-movie-potential-and-series-future-exclusive/" rel="noopener noreferrer" target="_blank"&gt;ComicBook.com&lt;/a&gt;, McFarlane ha confirmado que &lt;b&gt;actualmente existen conversaciones para adaptar esta historia al cine&lt;/b&gt;, aunque todavía no está decidido cómo se llevaría a cabo.
-&lt;br /&gt;
-&lt;br /&gt;Una de las posibilidades sería mantener su conexión con el universo de Spawn, mientras que la otra pasaría por eliminar algunos de esos elementos y convertirla en una película completamente independiente. Según el creador, ambas opciones están sobre la mesa, ya que considera que los personajes tienen suficiente atractivo para funcionar por sí solos.
-&lt;br /&gt;
-&lt;br /&gt;Por ahora, el proyecto se encuentra en una fase muy temprana y no cuenta con director, reparto ni fecha de estreno. Mientras tanto, la nueva adaptación cinematográfica de Spawn, conocida como &lt;i&gt;King Spawn&lt;/i&gt; y vinculada a Blumhouse, continúa pendiente de cerrar un guion que convenza a McFarlane.
-&lt;br /&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47787"/>
-    <published>2026-11-28T12:58:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47788</id>
-    <title>Villeneuve, decepcionado con Disney por enfrentar “Vengadores: Doomsday” a “Dune 3”</title>
-    <updated>2026-11-28T14:44:03+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47788.jpg" /&gt;&lt;/p&gt;El próximo mes de diciembre tendremos uno de los enfrentamientos cinematográficos más importantes del año, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte Tres&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt; llegando a los cines prácticamente al mismo tiempo. Una coincidencia que no ha sentado precisamente bien a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58228"&gt;Denis Villeneuve&lt;/a&gt;, quien ha reconocido sentirse &lt;b&gt;profundamente decepcionado con la decisión de Disney&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;En una entrevista concedida a &lt;a href="https://time.com/article/2026/11/27/denis-villeneuve-dune-part-three-james-bond/" rel="noopener noreferrer" target="_blank"&gt;TIME&lt;/a&gt;, el cineasta recordó que las dos primeras entregas de &lt;i&gt;Dune&lt;/i&gt; tuvieron que enfrentarse a circunstancias complicadas. La primera llegó durante la pandemia, mientras que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41347"&gt;Dune: Parte dos&lt;/a&gt; sufrió un importante retraso por las huelgas de Hollywood. Ahora que esperaba un estreno sin contratiempos, Disney decidió trasladar su gran apuesta de Marvel a las mismas fechas.
-&lt;br /&gt;
-&lt;br /&gt;Villeneuve reconoció que enfrentarse a una franquicia de semejante tamaño no será sencillo, llegando a comparar a los Vengadores con un T-Rex. También explicó que Warner no tenía margen para modificar el calendario, ya que &lt;b&gt;había adquirido compromisos con las salas IMAX&lt;/b&gt; y tenía cerrado su lanzamiento desde hacía tiempo.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Dos superproducciones frente a frente&lt;/b&gt;Pese a su preocupación, el director considera que ambas películas podrían protagonizar uno de los fines de semana más importantes de la historia de la taquilla. Además, asegura estar muy satisfecho con el resultado de &lt;i&gt;Dune: Parte Tres&lt;/i&gt;, que pondrá fin a su trilogía protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=269495"&gt;Timothée Chalamet&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=228519"&gt;Zendaya&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La película de Villeneuve contará con una ventana exclusiva de tres semanas en IMAX, una ventaja importante para una producción que ha hecho de la experiencia en pantalla grande uno de sus principales atractivos. De hecho, algunas sesiones en 70 mm llevan semanas agotadas.
-&lt;br /&gt;
-&lt;br /&gt;En España, &lt;b&gt;Vengadores: Doomsday llegará el 17 de diciembre&lt;/b&gt;, mientras que &lt;b&gt;Dune: Parte Tres lo hará un día después, el 18 de diciembre&lt;/b&gt;. Dos grandes estrenos que competirán por buena parte del público durante las vacaciones navideñas, aunque habrá que esperar para comprobar cuál de ellos consigue imponerse en taquilla.
-&lt;br /&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47788"/>
-    <published>2026-11-28T14:44:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47789</id>
-    <title>Una liberación animal acaba en una sangrienta pesadilla: “Instinto animal” ya puede verse gratis</title>
-    <updated>2026-11-28T17:17:20+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47789.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    El cine de terror y supervivencia suma una nueva incorporación a &lt;b&gt;Playmoviez&lt;/b&gt;, nuestra plataforma de películas gratuitas y legales. Se trata de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49438" class="am-entity-link" data-tipo="pelicula" data-id="49438"&gt;Instinto animal&lt;/a&gt;&lt;/i&gt; (2025), una producción dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=62299" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="62299"&gt;Martijn Smits&lt;/a&gt; que nos lleva hasta una granja porcina donde una operación de liberación animal termina convirtiéndose en una auténtica carnicería.
-&lt;/p&gt;
-&lt;p&gt;La historia sigue a Mirthe, una joven que decide unirse a un grupo radical de activistas con la intención de liberar a los animales de una explotación ganadera. Sin embargo, la misión se descontrola cuando sus compañeros emprenden una violenta venganza contra la familia del granjero, dejando a la protagonista atrapada entre ambos bandos en una lucha por sobrevivir.
-
-&lt;/p&gt;&lt;p&gt;Protagonizada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673188" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673188"&gt;Caro Derkx&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673189" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673189"&gt;Juliëtte van de Weerdt&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673190" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673190"&gt;Tommy Zonneveld&lt;/a&gt;, la película combina violencia, venganza y situaciones de supervivencia extrema. &lt;b&gt;Ya puede verse gratis y en castellano a través de acontra+&lt;/b&gt;, aunque es necesario crear una cuenta gratuita (sin necesidad de poner tarjeta de pago ni nada).  
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;   &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/cn1leDPB6NQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=cn1leDPB6NQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47789"/>
-    <published>2026-11-28T17:17:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47790</id>
-    <title>“Assassin’s Creed” ya está en montaje y su director promete acción por los tejados en la serie de Netflix</title>
-    <updated>2026-11-29T07:40:49+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47790.jpg" /&gt;&lt;/p&gt;La adaptación televisiva de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=3199"&gt;Assassin’s Creed&lt;/a&gt;&lt;/i&gt; continúa avanzando después de varios años de desarrollo. La serie de imagen real que prepara Netflix &lt;b&gt;ya ha terminado su rodaje y se encuentra en fase de montaje&lt;/b&gt;, según ha confirmado &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=101484"&gt;Stefan Schwartz&lt;/a&gt;, uno de los directores de sus episodios.
-&lt;br /&gt;
-&lt;br /&gt;En declaraciones a &lt;a href="https://www.gamesradar.com/entertainment/live-action-shows/despite-not-being-a-direct-adaptation-director-of-netflixs-assassins-creed-series-says-its-very-much-in-the-lore-of-the-game/" rel="noopener noreferrer" target="_blank"&gt;GamesRadar+&lt;/a&gt;, Schwartz ha explicado que la producción ha rodado en localizaciones de Roma y Bulgaria, y que actualmente sigue trabajando en la edición de los episodios. También ha querido tranquilizar a los seguidores del videojuego, asegurando que, aunque la serie contará una historia original, estará muy ligada a su universo.
-&lt;br /&gt;
-&lt;br /&gt;Entre los elementos que adelanta encontramos &lt;b&gt;acción a gran escala y numerosas persecuciones por los tejados&lt;/b&gt;, una de las señas de identidad de la franquicia de Ubisoft.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Una historia original en la antigua Roma&lt;/b&gt;La serie nos trasladará hasta el año 64 d. C., en pleno Imperio romano, y desarrollará una nueva historia alrededor del conflicto entre los Asesinos y los Templarios. No adaptará directamente ninguno de los videojuegos, aunque mantendrá su ambientación histórica y la lucha entre ambas organizaciones.
-&lt;br /&gt;
-&lt;br /&gt;El reparto incluye a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=487701"&gt;Lola Petticrew&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=80728"&gt;Toby Wallace&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9665"&gt;Noomi Rapace&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9666"&gt;Sean Harris&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=233585"&gt;Laura Marcus&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=23653"&gt;Ramzy Bedia&lt;/a&gt;, entre otros. Roberto Patino y David Wiener ejercen como responsables creativos de esta adaptación, desarrollada por Netflix en colaboración con Ubisoft.
-&lt;br /&gt;
-&lt;br /&gt;Por ahora, &lt;b&gt;Netflix no ha anunciado una fecha de estreno&lt;/b&gt;, aunque la finalización del rodaje supone un paso importante para una serie que fue anunciada originalmente en 2020 y que ha pasado por diferentes etapas de desarrollo antes de llegar finalmente a su producción.
-&lt;br /&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47790"/>
-    <published>2026-11-29T07:40:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47791</id>
-    <title>Arrow anuncia nuevas ediciones 4K de “Hidden”, “Los ojos del gato” y “Bahía de sangre” para EE. UU. y Reino Unido</title>
-    <updated>2026-11-29T08:14:18+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47791.jpg" /&gt;&lt;/p&gt;Arrow Video ha anunciado sus lanzamientos de febrero de 2027 para Estados Unidos y Reino Unido, y entre ellos encontramos tres títulos bastante conocidos por los amantes del cine fantástico: &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=139"&gt;Hidden (Lo oculto)&lt;/a&gt;&lt;/i&gt;, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=349"&gt;Los ojos del gato&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=210"&gt;Bahía de sangre&lt;/a&gt;&lt;/i&gt;. Las tres películas contarán con ediciones en &lt;b&gt;4K Ultra HD, Dolby Vision y abundante material adicional&lt;/b&gt;, aunque hay una mala noticia para los coleccionistas españoles: &lt;b&gt;ninguna de las ediciones anunciadas incluye nuestro idioma&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Quizás la más interesante sea &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=139"&gt;Hidden (Lo oculto)&lt;/a&gt;&lt;/i&gt; (1987), el clásico de ciencia ficción y terror dirigido por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52496"&gt;Jack Sholder&lt;/a&gt; y protagonizado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=874"&gt;Kyle MacLachlan&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=876"&gt;Michael Nouri&lt;/a&gt;. La película, donde un extraterrestre se dedica a robar Ferraris, atracar bancos y sembrar el caos cambiando de cuerpo, tendrá una &lt;b&gt;nueva restauración en 4K realizada directamente desde el negativo original de 35 mm&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La edición incluirá sonido mono original y DTS-HD Master Audio 5.1, además de comentarios, entrevistas y contenidos dedicados a sus efectos especiales. Su lanzamiento estadounidense está previsto para el &lt;b&gt;9 de febrero&lt;/b&gt;, con audio en inglés y subtítulos en ese mismo idioma para personas con dificultades auditivas.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Stephen King y Mario Bava completan los lanzamientos&lt;/b&gt;Otro de los títulos anunciados es &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=349"&gt;Los ojos del gato&lt;/a&gt;&lt;/i&gt; (1985), la antología de terror dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52634"&gt;Lewis Teague&lt;/a&gt; y escrita por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=516"&gt;Stephen King&lt;/a&gt;. Sus tres historias, conectadas por un gato callejero y con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=647"&gt;Drew Barrymore&lt;/a&gt; entre sus protagonistas, llegarán al 4K estadounidense el &lt;b&gt;23 de febrero&lt;/b&gt;. La edición incorporará nuevas entrevistas, comentarios y material de archivo, también exclusivamente con audio y subtítulos en inglés.
-&lt;br /&gt;
-&lt;br /&gt;Por último tenemos &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=210"&gt;Bahía de sangre&lt;/a&gt;&lt;/i&gt; (1971), una de las películas más influyentes de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=45119"&gt;Mario Bava&lt;/a&gt; y todo un antecedente del cine slasher. Arrow lanzará una edición limitada de dos discos el &lt;b&gt;8 de febrero en Reino Unido&lt;/b&gt;, con &lt;b&gt;tres montajes diferentes de la película restaurados en 4K&lt;/b&gt;. En este caso, los audios estarán disponibles en inglés o italiano, dependiendo de la versión, con subtítulos en inglés.
-&lt;br /&gt;  FORMATO FÍSICO · ABANDOMOVIEZ  ¿Coleccionas películas en Blu-ray y 4K?
-&lt;br /&gt;  Consulta nuestro calendario de lanzamientos y descubre las próximas novedades en formato físico.  &lt;a href="https://www.abandomoviez.net/formato-fisico/" style="display: inline-block; background: #e83d49; color: #ffffff; text-decoration: none; padding: 12px 20px; border-radius: 7px; font-size: 13px; font-weight: 700; letter-spacing: 0.3px;"&gt;VER CALENDARIO BLU-RAY Y 4K &amp;#8594;&lt;/a&gt;&lt;b&gt;¿Llegarán estas ediciones con castellano?&lt;/b&gt;De momento, las características técnicas publicadas por Arrow &lt;b&gt;no contemplan doblaje ni subtítulos en español para ninguna de las tres películas&lt;/b&gt;. Eso sí, los discos UHD de &lt;i&gt;Hidden&lt;/i&gt; y &lt;i&gt;Los ojos del gato&lt;/i&gt; figuran como libres de región, por lo que podrán reproducirse en equipos españoles compatibles con el formato.
-&lt;br /&gt;
-&lt;br /&gt;Por ahora tampoco hay confirmación de que estas restauraciones vayan a editarse en España. Así que, para quienes quieran disfrutar de ellas en castellano, solo queda esperar a que alguna distribuidora nacional se anime a recuperarlas o a que aparezcan futuras ediciones con más opciones de idiomas.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47791"/>
-    <published>2026-11-29T08:14:18+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47792</id>
     <title>Elijah Wood desmiente unas falsas imágenes de “La caza de Gollum” creadas con IA</title>
@@ -435,5 +287,160 @@
 &lt;br /&gt;Fuera de esta selección, el calendario arranca el &lt;b&gt;10 de diciembre con ocho ediciones de Resen&lt;/b&gt; y continúa el 23 con doce de Selecta Visión y el 30 con cuatro Blu-ray de Gabita Barbieri Films. Las 48 ediciones del día 15 y las 26 del día 18 completan un mes cuyo detalle de idiomas, subtítulos, presentaciones y contenidos puede consultarse en el &lt;b&gt;&lt;a href="https://www.abandomoviez.net/formato-fisico/?estado=todo&amp;amp;mes=12"&gt;calendario completo de diciembre&lt;/a&gt;&lt;/b&gt;.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47803"/>
     <published>2026-11-30T08:18:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47804</id>
+    <title>La serie de “Jeepers Creepers” podría recuperar la secuela que nunca llegó a rodarse</title>
+    <updated>2026-11-30T14:52:15+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47804.jpg" /&gt;&lt;/p&gt;Hace unas semanas conocíamos que se estaba intentando sacar adelante una serie de televisión de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=165"&gt;Jeepers Creepers&lt;/a&gt;&lt;/i&gt;, aunque todavía sin estudio ni plataforma interesados en producirla. Ahora han aparecido nuevos detalles sobre lo que sus responsables tendrían en mente, y uno de ellos resulta especialmente curioso: &lt;b&gt;recuperar la historia de “Jeepers Creepers: Cathedral”, aquella secuela que se anunció hace años y que nunca llegó a rodarse&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Según informa &lt;a href="https://ihorror.com/jeepers-creepers-tv-pitch-would-retell-the-first-two-films-then-send-survivors-after-the-creeper/" rel="noopener noreferrer" target="_blank"&gt;iHorror&lt;/a&gt;, a partir de una información difundida por Critical Overlord, la propuesta estaría concebida para tres temporadas. La primera volvería a contar los acontecimientos de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=165"&gt;Jeepers Creepers&lt;/a&gt;&lt;/i&gt; (2001) y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=212"&gt;Jeepers Creepers 2&lt;/a&gt;&lt;/i&gt; (2003), mientras que la segunda adaptaría el mencionado guion de Cathedral.
+&lt;br /&gt;
+&lt;br /&gt; Jeepers Creepers   &lt;b&gt;El regreso de Trish y una cacería contra el Creeper&lt;/b&gt;Para quienes no recuerden aquel proyecto, &lt;i&gt;Jeepers Creepers: Cathedral&lt;/i&gt; era una historia escrita por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52553"&gt;Victor Salva&lt;/a&gt; que recuperaba a Trish Jenner, el personaje interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1007"&gt;Gina Philips&lt;/a&gt; en la primera película. La trama transcurría 23 años después, con Trish convertida en madre y decidida a impedir que su hijo sufriera el mismo destino que su hermano Darry.
+&lt;br /&gt;
+&lt;br /&gt;Aquella secuela nunca llegó a materializarse y terminó siendo sustituida por &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=8239"&gt;Jeepers Creepers 3&lt;/a&gt;&lt;/i&gt; (2017), que situó su historia entre las dos primeras entregas. Ahora, según esta nueva información, el proyecto televisivo recuperaría parte de aquel material descartado.
+&lt;br /&gt;
+&lt;br /&gt;La tercera temporada estaría centrada en &lt;b&gt;los supervivientes de las películas originales organizándose para dar caza al Creeper&lt;/b&gt;, aprovechando que la criatura despierta cada 23 años y dispone de 23 días para alimentarse.
+&lt;br /&gt;
+&lt;br /&gt;Eso sí, conviene recordar que todo esto procede de una fuente anónima y &lt;b&gt;no existe confirmación oficial de que la serie vaya a producirse&lt;/b&gt;. La propuesta continúa buscando estudio y todavía no tiene reparto, equipo creativo ni calendario de rodaje anunciado.
+&lt;br /&gt;
+&lt;br /&gt;Por ahora, son planes sobre el papel, aunque permitirían recuperar una historia que los seguidores de la franquicia llevan casi dos décadas esperando ver en pantalla.
+&lt;br /&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47804"/>
+    <published>2026-11-30T14:52:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47805</id>
+    <title>Ryan Gosling se lanza a la batalla espacial en el primer tráiler de “Star Wars: Starfighter”</title>
+    <updated>2026-11-30T19:54:53+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47805.jpg" /&gt;&lt;/p&gt;La nueva película de &lt;b&gt;Star Wars&lt;/b&gt; protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3623"&gt;Ryan Gosling&lt;/a&gt; ya tiene su primer tráiler oficial. Lucasfilm ha presentado el avance de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44361"&gt;Star Wars: Starfighter&lt;/a&gt;&lt;/i&gt;, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7819"&gt;Shawn Levy&lt;/a&gt;, que nos llevará a una etapa de la galaxia todavía poco explorada, con personajes completamente nuevos y una historia independiente de las trilogías de los Skywalker.
+&lt;br /&gt;
+&lt;br /&gt;Gosling interpreta a Kade Auberon, un piloto de pasado misterioso que termina involucrado en una peligrosa aventura cuando un niño, interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=586836"&gt;Flynn Gray&lt;/a&gt;, acude a buscarlo por petición de su madre. El avance combina humor, persecuciones y &lt;b&gt;espectaculares combates entre cazas espaciales&lt;/b&gt;, además de mostrarnos nuevos vehículos, criaturas y un inquietante sable láser rojo.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Una nueva historia lejos de los Skywalker&lt;/b&gt;Entre las novedades del tráiler encontramos los primeros vistazos a los personajes interpretados por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=18349"&gt;Amy Adams&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=29127"&gt;Matt Smith&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=326043"&gt;Mia Goth&lt;/a&gt;. El reparto también incluye a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=454243"&gt;Aaron Pierre&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=543355"&gt;Jamael Westman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=359075"&gt;Daniel Ings&lt;/a&gt;, mientras que el guion corre a cargo de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=124155"&gt;Jonathan Tropper&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La historia se sitúa aproximadamente cinco años después de los acontecimientos de &lt;i&gt;Star Wars: El ascenso de Skywalker&lt;/i&gt;, aunque sus responsables han dejado claro que no será una continuación directa de aquella película. La intención es explorar nuevos rincones de la galaxia sin depender de los personajes habituales de la franquicia.
+&lt;br /&gt;
+&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44361"&gt;Star Wars: Starfighter&lt;/a&gt;&lt;/i&gt; llegará a los cines el &lt;b&gt;28 de mayo de 2027&lt;/b&gt;, coincidiendo con el fin de semana del 50.º aniversario del estreno de la primera &lt;i&gt;Star Wars&lt;/i&gt;. La película también ha sido rodada con cámaras certificadas para IMAX y contará con exhibiciones en 70 mm en salas seleccionadas.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47805"/>
+    <published>2026-11-30T19:54:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47806</id>
+    <title>Henry Cavill se transforma en el rey Alfor en el primer vistazo a “Voltron”</title>
+    <updated>2026-11-30T20:04:46+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47806.jpg" /&gt;&lt;/p&gt;Después de un largo periodo sin apenas novedades, Amazon MGM Studios ha presentado las &lt;b&gt;primeras imágenes oficiales de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=9713"&gt;Voltron&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, la adaptación cinematográfica de la popular serie de animación de los años 80. Las fotografías nos permiten ver por primera vez a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16310"&gt;Henry Cavill&lt;/a&gt; caracterizado como el rey Alfor, además de a otros integrantes del reparto, entre ellos &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=321076"&gt;Sterling K. Brown&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Cavill aparece luciendo una armadura blanca y dorada, además de una corona con el emblema de Voltron. Su personaje es el gobernante de Altea, mientras que Brown interpreta a Zarkon, uno de los grandes enemigos de la franquicia. La película también estará protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=641184"&gt;Daniel Quinn-Toye&lt;/a&gt;, que dará vida al joven Keith, uno de los pilotos de los leones robóticos.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;El primer tráiler llega mañana&lt;/b&gt;La película está dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=100875"&gt;Rawson Marshall Thurber&lt;/a&gt;, responsable de &lt;i&gt;Alerta roja&lt;/i&gt; y &lt;i&gt;El rascacielos&lt;/i&gt;, a partir de un guion escrito junto a Ellen Shanman. En el reparto también encontramos a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=334605"&gt;Rita Ora&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=484451"&gt;Alba Baptista&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=547203"&gt;John Harlan Kim&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=453018"&gt;Samson Kayo&lt;/a&gt;, entre otros.
+&lt;br /&gt;
+&lt;br /&gt;Esta nueva versión recuperará el concepto original de cinco pilotos que controlan diferentes leones robóticos capaces de unirse para formar al gigantesco Voltron. Sus responsables han adelantado que introducirán una nueva generación de personajes, manteniendo los elementos más reconocibles de la serie animada.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;Amazon también ha confirmado que &lt;b&gt;el primer tráiler se estrenará mañana, 1 de diciembre, a través de IGN&lt;/b&gt;, por lo que pronto tendremos un primer vistazo al resultado de trasladar estos robots gigantes a la imagen real.
+&lt;br /&gt;
+&lt;br /&gt;&lt;i&gt;Voltron&lt;/i&gt; llegará directamente a &lt;b&gt;Prime Video en 2027&lt;/b&gt;, sin estreno cinematográfico previsto. Por ahora, la plataforma todavía no ha anunciado una fecha concreta para su lanzamiento.
+&lt;br /&gt;
+&lt;br /&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47806"/>
+    <published>2026-11-30T20:04:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47807</id>
+    <title>Un juego de mesa libera a un payaso demoníaco: tráiler de “Grin”, del director de “The Jack in the Box”</title>
+    <updated>2026-11-30T20:08:34+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47807.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Los juegos de mesa también pueden convertirse en una auténtica pesadilla, especialmente cuando terminan liberando a un payaso sediento de sangre. Esa es la propuesta de &lt;i&gt;Grin&lt;/i&gt;, la nueva película de terror de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=587416" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="587416"&gt;Lawrence Fowler&lt;/a&gt;, responsable de la trilogía &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=39383" class="am-entity-link" data-tipo="pelicula" data-id="39383"&gt;The Jack in the Box&lt;/a&gt;&lt;/i&gt;, que acaba de presentar su tráiler oficial antes de su estreno digital en Estados Unidos el &lt;b&gt;8 de diciembre&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;La historia sigue a Eva, una mujer británica que regresa a Estados Unidos para reunirse con su familia y conocer a Lucien, la nueva pareja de su madre. Durante el encuentro, el hombre propone jugar a un antiguo juego de mesa llamado Grin, que pronto despierta las sospechas de Eva y su hermano Joe. Lo que inicialmente parece una broma termina liberando a &lt;/p&gt;&lt;p&gt;&lt;b&gt;un grotesco payaso demoníaco que persigue a quienes esconden terribles pecados de su pasado&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/viAHCCDSX_Q" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=viAHCCDSX_Q"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Del payaso de la caja a un nuevo demonio&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Fowler vuelve así a uno de sus terrenos habituales después de las tres entregas de &lt;/p&gt;&lt;p&gt;&lt;i&gt;The Jack in the Box&lt;/i&gt;, esta vez sustituyendo la caja de sorpresas por un juego maldito. La película está protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=570592" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="570592"&gt;Gareth Tidball&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=662250" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="662250"&gt;Lucas Edwards&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=392568" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="392568"&gt;Simon Davies&lt;/a&gt;, con una propuesta que combina terror sobrenatural, secretos familiares y muertes sangrientas.
+&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;Grin&lt;/i&gt; pasó por el festival FrightFest de 2026 y llegará al mercado digital estadounidense de la mano de Cineverse el próximo &lt;b&gt;8 de diciembre&lt;/b&gt;. Por ahora, no tenemos información sobre una posible fecha de lanzamiento en España.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47807"/>
+    <published>2026-11-30T20:08:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47808</id>
+    <title>Markiplier descarta por ahora “Iron Lung 2” pese al éxito de la primera película</title>
+    <updated>2026-11-30T21:05:36+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47808.jpg" /&gt;&lt;/p&gt;Los más de &lt;b&gt;50 millones de dólares recaudados por &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49183"&gt;Iron Lung&lt;/a&gt;&lt;/i&gt;&lt;/b&gt; parecían argumentos suficientes para plantearse una segunda entrega, especialmente teniendo en cuenta que su presupuesto apenas rondaba los cinco millones. Sin embargo, su director y protagonista, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=669257"&gt;Mark Fischbach&lt;/a&gt;, más conocido como Markiplier, ha dejado bastante claro que no tiene intención de regresar a este universo por ahora.
+&lt;br /&gt;
+&lt;br /&gt;En una reciente actualización publicada en su canal de YouTube, el cineasta habló sobre los últimos preparativos del lanzamiento doméstico de la película y reconoció que, después de tantos años dedicado al proyecto, le cuesta creer que esté llegando a su fin. Al mencionar que pronto podría comenzar otra aventura, quiso aclarar que &lt;b&gt;no se refería a una posible secuela de Iron Lung&lt;/b&gt;, asegurando que ya había tenido suficiente con esta historia.
+&lt;br /&gt;
+&lt;br /&gt; &lt;b&gt;Más de 130.000 copias físicas encargadas&lt;/b&gt;Lo que sí continúa dando alegrías a Markiplier es el lanzamiento en formato físico. Las reservas de las ediciones en Blu-ray y DVD han superado las &lt;b&gt;130.000 unidades&lt;/b&gt;, una demanda que obligó a su equipo a buscar una empresa adicional para poder fabricar todas las copias.
+&lt;br /&gt;
+&lt;br /&gt;Recordemos que &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49183"&gt;Iron Lung&lt;/a&gt;&lt;/i&gt; adapta el videojuego de terror creado por David Szymanski, trasladándonos a un futuro donde un prisionero debe explorar un océano de sangre en una luna desolada, encerrado en un diminuto submarino.
+&lt;br /&gt;
+&lt;br /&gt;Por ahora, Markiplier ya está planteando su próxima película, que pretende volver a desarrollar de manera independiente y sin la participación de un gran estudio. Todavía no ha revelado su argumento ni cuándo comenzará la producción, pero sus últimas palabras dejan bastante pocas posibilidades de que ese proyecto sea &lt;i&gt;Iron Lung 2&lt;/i&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47808"/>
+    <published>2026-11-30T21:05:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47809</id>
+    <title>¿Una cuarta película Cornetto? Simon Pegg confirma que ya está desarrollando ideas con Edgar Wright</title>
+    <updated>2026-11-30T21:14:55+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47809.jpg" /&gt;&lt;/p&gt;Han pasado trece años desde que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2942"&gt;Simon Pegg&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52810"&gt;Edgar Wright&lt;/a&gt; cerraron su particular trilogía Cornetto con &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=22380"&gt;Bienvenidos al fin del mundo&lt;/a&gt;&lt;/i&gt;, y parece que ambos están cada vez más cerca de volver a trabajar juntos. El actor ha confirmado que &lt;b&gt;ya mantienen conversaciones para desarrollar una nueva película&lt;/b&gt;, aunque todavía se encuentran en una fase bastante temprana.
+&lt;br /&gt;
+&lt;br /&gt;Durante un encuentro recogido por &lt;a href="https://bloody-disgusting.com/movie/3977091/simon-pegg-edgar-wright-cornetto-trilogy-new-movie/" rel="noopener noreferrer" target="_blank"&gt;Bloody Disgusting&lt;/a&gt;, a partir de unas declaraciones a LADbible Ireland, Pegg explicó que él y Wright están dando forma a una idea y que incluso tenían prevista una nueva reunión por videollamada para continuar trabajando en ella.
+&lt;br /&gt;
+&lt;br /&gt;Eso sí, todavía no sabemos si esta colaboración se convertirá oficialmente en una cuarta película Cornetto o si será una historia completamente independiente. Por ahora no hay argumento, género ni calendario de producción anunciados.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;¿Volverá también Nick Frost?&lt;/b&gt;Recordemos que la llamada trilogía Cornetto está formada por &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=613"&gt;Zombies Party&lt;/a&gt;&lt;/i&gt; (2004), &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=5248"&gt;Arma fatal&lt;/a&gt;&lt;/i&gt; (2007) y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=22380"&gt;Bienvenidos al fin del mundo&lt;/a&gt;&lt;/i&gt; (2013). Tres películas independientes que mezclaban comedia con terror, acción y ciencia ficción, y que compartían a Pegg, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2938"&gt;Nick Frost&lt;/a&gt; y Wright como principales responsables.
+&lt;br /&gt;
+&lt;br /&gt;Precisamente Frost ya había manifestado su interés por volver a reunir al trío, planteando incluso la posibilidad de explorar cómo cambian las amistades a medida que sus protagonistas envejecen. Sin embargo, &lt;b&gt;su participación en esta nueva película todavía no está confirmada&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Tampoco parece que debamos esperar una continuación directa de &lt;i&gt;Zombies Party&lt;/i&gt;. Tanto Pegg como Wright han defendido en anteriores ocasiones que aquella historia ya estaba cerrada y que preferían explorar nuevos argumentos antes que recuperar personajes únicamente por nostalgia.
+&lt;br /&gt;
+&lt;br /&gt;Por ahora, la noticia es que ambos han retomado las conversaciones creativas para una nueva película, aunque todavía queda camino por recorrer antes de que el proyecto pueda ponerse en marcha.
+&lt;br /&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47809"/>
+    <published>2026-11-30T21:14:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47810</id>
+    <title>Una baraja maldita y un destino mortal: “Tarot” se incorpora a Prime Video</title>
+    <updated>2026-11-30T21:19:19+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47810.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    El terror sobrenatural suma una nueva incorporación al catálogo de Prime Video España. &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43560" class="am-entity-link" data-tipo="pelicula" data-id="43560"&gt;Tarot&lt;/a&gt;&lt;/i&gt;, la película estrenada en nuestros cines en mayo de 2024, figura entre las novedades de hoy, &lt;b&gt;30 de noviembre&lt;/b&gt;, ofreciendo una nueva oportunidad para descubrir esta historia de maldiciones y muertes relacionadas con las cartas del tarot.
+&lt;/p&gt;
+&lt;p&gt;La trama sigue a un grupo de amigos que, durante una reunión, comete el error de utilizar una baraja de tarot que no les pertenece. Lo que comienza como una lectura aparentemente inofensiva termina liberando una fuerza sobrenatural que empieza a perseguirlos uno a uno, convirtiendo las predicciones de cada carta en una auténtica sentencia de muerte.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/GYssDcpxYzA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=GYssDcpxYzA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una producción de terror de bajo presupuesto&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=376364" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="376364"&gt;Spenser Cohen&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=376365" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="376365"&gt;Anna Halberg&lt;/a&gt;, la película cuenta con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=578769" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="578769"&gt;Harriet Slater&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=416514" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="416514"&gt;Jacob Batalon&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=575842" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="575842"&gt;Avantika&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=43473" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="43473"&gt;Olwen Fouéré&lt;/a&gt; entre sus protagonistas. Con un presupuesto estimado de 8 millones de dólares, consiguió recaudar alrededor de &lt;b&gt;49 millones en todo el mundo&lt;/b&gt;, aunque su recepción crítica fue bastante más discreta.
+&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43560" class="am-entity-link" data-tipo="pelicula" data-id="43560"&gt;Tarot&lt;/a&gt;&lt;/i&gt; ya había pasado anteriormente por Netflix España y ahora figura como incorporación de Prime Video, ampliando las opciones para quienes todavía no se hayan acercado a esta propuesta de terror adolescente.
+&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47810"/>
+    <published>2026-11-30T21:19:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47811</id>
+    <title>“Godzilla Minus Zero” se convierte en la película japonesa de Godzilla más taquillera de la historia</title>
+    <updated>2026-11-30T21:21:43+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47811.jpg" /&gt;&lt;/p&gt;El nuevo &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45765"&gt;Godzilla Minus Zero&lt;/a&gt;&lt;/i&gt; acaba de conseguir un récord importante para la franquicia japonesa. La película dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54190"&gt;Takashi Yamazaki&lt;/a&gt; ha superado los &lt;b&gt;20.000 millones de yenes de recaudación mundial, unos 125 millones de dólares&lt;/b&gt;, convirtiéndose en la producción japonesa de Godzilla más taquillera de la historia.
+&lt;br /&gt;
+&lt;br /&gt;La cifra deja atrás los aproximadamente 16.000 millones de yenes con los que &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44501"&gt;Godzilla Minus One&lt;/a&gt;&lt;/i&gt; terminó su recorrido comercial. Y todo ello cuando la nueva entrega todavía lleva menos de un mes en cartelera, por lo que su recaudación continuará creciendo durante las próximas semanas.
+&lt;br /&gt;
+&lt;br /&gt; &lt;b&gt;También supera a Minus One en Estados Unidos&lt;/b&gt;El mercado norteamericano está siendo especialmente importante para conseguir este récord. Allí, &lt;i&gt;Godzilla Minus Zero&lt;/i&gt; acumula unos &lt;b&gt;57,9 millones de dólares&lt;/b&gt;, superando los 57,1 millones que consiguió su predecesora durante toda su exhibición.
+&lt;br /&gt;
+&lt;br /&gt;En Japón, la película también continúa funcionando bien y ha conseguido mantenerse en el primer puesto de la taquilla durante cuatro fines de semana consecutivos. Su recaudación en el país supera ya los 5.900 millones de yenes, con unos 3,68 millones de espectadores.
+&lt;br /&gt;
+&lt;br /&gt;Eso sí, conviene aclarar que hablamos de las películas japonesas de Godzilla producidas por Toho, no de las entregas estadounidenses del MonsterVerse, que manejan cifras de recaudación bastante superiores.
+&lt;br /&gt;
+&lt;br /&gt;La situación en España es muy diferente. Pese a haber mejorado los resultados de su predecesora, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45765"&gt;Godzilla Minus Zero&lt;/a&gt;&lt;/i&gt; ha tenido un recorrido bastante discreto en nuestras salas, donde apenas ha conseguido superar los 300.000 euros según los datos de recaudación disponibles.
+&lt;br /&gt;
+&lt;br /&gt;Un contraste bastante llamativo para una película que está consiguiendo hacer historia fuera de nuestras fronteras y que demuestra que el tirón del Godzilla japonés sigue siendo muy desigual dependiendo del mercado.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47811"/>
+    <published>2026-11-30T21:21:43+00:00</published>
   </entry>
 </feed>

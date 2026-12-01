@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-11-30T14:30:20+00:00</updated>
+  <updated>2026-11-30T22:13:53+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,18 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136329</id>
-    <title>Deals: MacBook Neo from $649</title>
-    <updated>2026-11-17T23:28:07+00:00</updated>
-    <author>
-      <name>OSXDaily</name>
-    </author>
-    <content type="html">&lt;p&gt;Amazon is offering the biggest discount available yet on MacBook Neo, taking $50 off the retail price for both the 256GB model and the 512GB with Touch ID model. The deal is available in all color options as well. MacBook Neo is the most affordable Mac in Apple&amp;#8217;s lineup and is rarely discounted by much ... &lt;a class="read-more" href="https://osxdaily.com/2026/11/17/deals-macbook-neo-from-650/"&gt;Read More&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://osxdaily.com/2026/11/17/deals-macbook-neo-from-650/"&gt;Deals: MacBook Neo from $649&lt;/a&gt; appeared first on &lt;a href="https://osxdaily.com"&gt;OS X Daily&lt;/a&gt;.&lt;/p&gt;</content>
-    <link href="https://osxdaily.com/2026/11/17/deals-macbook-neo-from-650/"/>
-    <published>2026-11-17T23:28:07+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136326</id>
     <title>Troubleshooting Common HomeView Problems &amp; Issues</title>
@@ -649,5 +637,37 @@ Apple Brisbane wood panel logo (6000 x 3900 resolution)&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/11/30/cyber-monday-deals-15-amazon-credit-with-purchase-of-100-apple-gift-card/"/>
     <published>2026-11-30T14:30:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136446</id>
+    <title>3rd Beta of iOS 27.3 &amp; MacOS 27.3 Available for Testing</title>
+    <updated>2026-11-30T22:13:53+00:00</updated>
+    <author>
+      <name>Jamie Cuevas</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-610x262.jpg" alt="new iOS 27.3 and MacOS 27.3 betas are out" class="aligncenter size-large wp-image-135173" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-610x262.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-300x129.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-768x330.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-1536x659.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.jpg 1584w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;The third beta versions of iOS 27.3, MacOS 27.3 Golden Gate, and iPadOS 27.3, are now available for testing to individuals enrolled in the beta testing programs for Apple system software. &lt;/p&gt;
+&lt;p&gt;Betas of iOS 27.3, iPadOS 27.3, and MacOS 27.3 Golden Gate include a few new features and capabilities, including Face Unlock for iPhone Duo, new vertical tab options in Safari, an automatic dark mode feature for Safari, Reachability for iPhone Duo, new Standby Mode features for iPhone Duo, new countries like China gain Apple Intelligence support, and new options around disk access for Mac users who let AI agents control their Mac. Bug fixes and security enhancements are also set to be included in these versions of system software. &lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136446"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;For iPhone and iPad beta testers, iOS/iPadOS 27.3 beta 3 is available as an update in Settings &amp;gt; General &amp;gt; Software Update&lt;/p&gt;
+&lt;p&gt;For Mac beta testers, MacOS 27.3 beta 3 is available to download in System Settings &amp;gt; General &amp;gt; Software Update.&lt;/p&gt;
+&lt;p&gt;The latest stable builds of current system software are &lt;a href="https://osxdaily.com/2026/11/09/ios-27-2-1-update-released-for-iphone-ipad-with-bug-fixes/"&gt;iOS 27.2.1 for iPhone, iPadOS 27.2.1 for iPad&lt;/a&gt;, and &lt;a href="https://osxdaily.com/2026/11/09/macos-golden-gate-27-2-1-update-with-security-patches-bug-fixes-released/"&gt;MacOS 27.2.1 Golden Gate for Mac&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Apple has said that iOS 27.3, MacOS 27.3, and ipadOS 27.3, will be released sometime in December, which is in line with current beta release pacing.&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/11/30/3rd-beta-of-ios-27-3-macos-27-3-available-for-testing/"/>
+    <published>2026-11-30T22:13:53+00:00</published>
   </entry>
 </feed>

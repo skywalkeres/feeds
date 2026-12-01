@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-11-29T15:37:35+00:00</updated>
+  <updated>2026-11-30T19:34:50+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,38 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6094324389482020970</id>
-    <title>Scion Ex - Seibu Denshi's 1980's Arcade shoot em up comes to the Amiga via AI/Peppe74</title>
-    <updated>2026-11-24T10:29:24+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1a_7k7vq7zQlJkT7r9h-BQY4oEa4i-ShhKA3oAa7dN1k4Bfc0wLJEai4iyNQCo12PM9Y588JZa1r-4p12FFecs6TD7CoUUpTZkLMNW2HF-sF8FBXNF7Y2Gl7rxZ73PKT9qY5yRaU4FaiZ-Fg0tLonc-TiVovIEAJyOZMycOklLd8dvE-9y7YB1qku5nY/w450-h640/aCxjym.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6094324389482020970" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;Original Arcade Version&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Checking the itch io listing for new games, I've come across Peppe74's latest release of Scion Ex for the Commodore Amiga. Built with the help of AI tools, this fresh port unofficially brings Seibu Denshi’s 1984 coin-op shoot 'em up—which previously only saw a Japanese MSX home release back in 1985—to the 16-bit computer. Best of all, you won't need a heavily souped-up machine to play it, as the game is tailored to run on a stock Amiga 500 with 512K of RAM or an Amiga 1000 fitted with the A1050 front panel expansion.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/HL0pbb7oA2E" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=HL0pbb7oA2E"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The developer notes that he opted for a classic side panel to display scores and lives so the screen would look more complete. However, redrawing that sidebar on every frame while trying to keep the dual-playfield scrolling silky smooth just wasn't doable—the frame rate took too much of a hit. Shifting the HUD to a bottom status bar turned out to be the best workaround, which explains why the gameplay area doesn't fill the entire display. Considering the game runs on a base OCS Amiga 500 with 512K of RAM, it feels like a solid trade-off for now.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-52SR2zEvQATN1asqEEAnzbfqQB326Jh13ouqc_geIAhoiFKUEnwq2jljrGcfjealDZkv8n1987ckFoZyD4JAJwiAJatPwxfz1FAmiLmNG38xHt7G0MW1rZf8NCrblPV8nITRnIjdR48KOlngf0Q85Q6NXGkscJbvV2sKVLV3heIrvvMfrpVNh8b7vL0/s752/t5BZOw%20(1).png"&gt;&lt;img border="0" data-original-height="576" data-original-width="752" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-52SR2zEvQATN1asqEEAnzbfqQB326Jh13ouqc_geIAhoiFKUEnwq2jljrGcfjealDZkv8n1987ckFoZyD4JAJwiAJatPwxfz1FAmiLmNG38xHt7G0MW1rZf8NCrblPV8nITRnIjdR48KOlngf0Q85Q6NXGkscJbvV2sKVLV3heIrvvMfrpVNh8b7vL0/w640-h490/t5BZOw%20(1).png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;In Scion Ex, you take the controls of a nimble fighter aircraft in a fast-paced, vertically scrolling battle against relentless waves of alien spaceships. Surviving the aerial dogfight is only half the job, though, as you also have to level a massive, latticed ground structure below. To pull this off, you'll need to shoot down a special mid-air vessel to unlock an extra weapon, allowing you to drop bombs onto the structure's square targets until the entire complex collapses—clearing the way to advance to the next stage and square off against the end-boss base.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://peppe74.itch.io/scion-ex"&gt;Source&lt;/a&gt; ( Check for latest updates )  2) &lt;a href="https://transfert.free.fr/YNWLNpi"&gt;Download&lt;/a&gt; (Not Updated)  - Thanks AmigaFrance&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/scion-ex-seibu-denshis-1980s-arcade.html"/>
-    <published>2026-11-24T10:29:24+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5656759267446735593</id>
-    <title>Race or Destroy -  A fast top-down Amiga AGA racing game for 1 to 3 players via AI/qupe75</title>
-    <updated>2026-11-24T10:48:13+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiocUqYdEfhbLcnjrGjBFKdVpukyOFPy6q9RFuYIFLp6epEULVaMw7ltGE-OVLFVWKtllZbSGBz20ojfeNDXHxxh1ia05Pgfydb527FrQk-j0sQpc0ggyrf9t3dJNbraX0nts7UVBF72CJm_rKjtD_cmaimUxmNRZGz2PRQD8BRhcvHRVfj0cFunQUUKLs/w1200-h630-p-k-no-nu/racer.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5656759267446735593" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Sitting at home with a bunch of friends round for a drink then developer qupe75 might have you covered with his latest release for the Commodore Amiga called Race or Destroy. Drawing heavy inspiration from retro favorites like Super Sprint, Super Cars, and Off Road Racer, this fast-paced, single-screen top-down racer lets one to three players battle it out on the same machine using a mix of joysticks and the keyboard. You can stick to standard weapon-assisted laps, crank up the carnage in the "Race or Destroy" mode where pickups can completely wreck your rivals, or ditch the tracks altogether for last-car-standing brawls across five Destruction Derby arenas complete with sudden death overtime.&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnA339fQHa7XOTO9VSB6FT2Pz7MIjkFeODaP-eZT5Y3B27bufAl5GDBdJfERhRg5_2vMolgyokF4pZ0LyMi7PDGSXRqjF-z7keMVAPb3O8sz0k2LlNFRVPF7Q_yt76d5Bhp3HcYEXUNET2LikeVL1Wk8RmCD7R0Hrc9i8tiBGbB95BgHQxYJVbkNNZ104/s692/qBd9Le.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="540" data-original-width="692" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnA339fQHa7XOTO9VSB6FT2Pz7MIjkFeODaP-eZT5Y3B27bufAl5GDBdJfERhRg5_2vMolgyokF4pZ0LyMi7PDGSXRqjF-z7keMVAPb3O8sz0k2LlNFRVPF7Q_yt76d5Bhp3HcYEXUNET2LikeVL1Wk8RmCD7R0Hrc9i8tiBGbB95BgHQxYJVbkNNZ104/w640-h500/qBd9Le.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Beyond quick single races and time trials, the game has further replay value with six full championship cups—ranging from Warm Up to Ultimate—plus a custom "Own Cup" creator that supports up to eight racers at once and 20 saveable achievements. Even getting blown up doesn't mean the action stops: while a rescue helicopter hauls smashed vehicles off the asphalt, surviving drivers have to sprint for a safe zone on foot. That creates a frantic mini-game where you're desperately trying to escape on foot while rivals swerve to run you down for a bonus championship point.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Requirements&lt;/b&gt;&lt;/p&gt;&lt;div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;An AGA Amiga (A1200, A4000 or CD32 with a keyboard), PAL.&lt;/li&gt;&lt;li&gt;2 MB chip RAM and at least 4 MB fast RAM. It uses nearly all of a stock A1200's chip RAM, so close other programs first. 8 MB fast is comfortable.&lt;/li&gt;&lt;li&gt;A hard disk. The game saves a small file in its own drawer.&lt;/li&gt;&lt;li&gt;It runs from Workbench or a Shell. It is not a WHDLoad install.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;b&gt;Race or Destroy was a personal feature request by the developer&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://qupe75.itch.io/race-or-destroy-amiga-aga"&gt;Source&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/race-or-destroy-fast-top-down-amiga-aga.html"/>
-    <published>2026-11-24T10:48:13+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-8647832741407307488</id>
     <title>Cyclone CPC - 1984 Speccy game gets an Amstrad 128k port via NBSystems</title>
@@ -355,5 +323,37 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/11/sparky-dave-amiga-aga-super-mario-bros.html"/>
     <published>2026-11-29T15:37:35+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6561108654255689046</id>
+    <title>Green Scapes! - A charming speccy 48k game by YRISOFT</title>
+    <updated>2026-11-30T19:19:24+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz_a0xmXCFMkUt1WeuhtTJzWjUD6SjGG670FBX9KvlXVHtKsi0jX5rlt8ISkngXafo43oKDBqfdNrBEam131-aJde5DXLM2IUEUfMpJJGxP0CxDGCNF6ni7oivQt0vnM6oFP1X9mfBBLJq2HGI3Wry4MHn9IJzNQo6NJZiWYVdfFngj3plzkq223l_Fbc/w640-h360/green.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6561108654255689046" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Retro gamers have a brand-new ZX Spectrum challenge to play through this week with the release of Green Scapes from developer YRISOFT. The game drops you straight into the murky depths of a sewer system, putting you in control of a nameless, slimy creature with a single-minded goal: to escape to the surface. It is a fragile little protagonist that does not handle hazards well, though players are mercifully given a generous pool of nine lives to navigate the underground labyrinth and make it out alive.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Created with the ZXS Maker engine, the game carries a few unintended sprite and collision anomalies inherent to the development tool. These minor technical oddities give the title it's own distinct personality as you help the creature navigate its way to freedom! So if this sounds like your sort of game , visit the link below and check it out.&lt;/p&gt;&lt;p&gt;Thanks @GamingRoom for the heads up!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://yrisoft-games.itch.io/green-scapes"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/11/green-scapes-charming-speccy-48k-game.html"/>
+    <published>2026-11-30T19:19:24+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4251941532073349451</id>
+    <title>Sixgun Sully - A rather cool looking Wild West platformer for the Commodore 64 by mmethodz</title>
+    <updated>2026-11-30T19:34:50+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrIMz8IASe_007CzjQqqJbdfBPxNMl6nmMTmos9jzvlUJZhtnmsbXM4pdIHon6f9FRbGHrmbCZLlaM8Ex6huVy_08uPX5Yuq_eZ1hl1769vyBP-pqQmhTvrYPy-0U8gy7CXe8M4RWPGehm6RzMoBD6QdlyQGYLTMk32rGiVNiJLRPKupZn0lpeGLiTZa8/w640-h426/six.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4251941532073349451" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;It's time to hit the Wild West and saddle up for the Commodore 64, as developer mmethodz has just unveiled Sixgun Sully, a classic platformer that puts players in the boots of a stout, big-nosed sheriff sporting an oversized hat and a six-shooter. After the notorious Bullhorn Gang cleans out the bank in Tumbleweed Gulch, it’s up to the town's lone lawman to track them down and recover the stolen gold—which the outlaws are using to feed a terrifying mechanical beast known as the Iron Bull.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/K55OgcM-e5U" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=K55OgcM-e5U"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The chase spans eight distinct stages, each packed with its own custom graphics, soundtrack, enemies, and clever gameplay twists. You'll leap across dusk-lit boardwalks in Tumbleweed Gulch, roll under tight overhangs along Rattlesnake Canyon, and blow open rockfalls in Deadwood Mine before hopping aboard runaway mine carts. The pursuit ramps up as Sully battles across the roof of a speeding night train, braves howling winds and wolves in Coldwater Pass, outclimbs stampedes in the Wagon Graveyard, shoots switches to navigate the machinery of The Gold Works, and races across vanishing ghost planks in Dead Man's Gulch on his way to the final showdown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Features&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;8 stages, 2 boss fights and 3 bonus rounds on one disk&lt;/li&gt;&lt;li&gt;Smooth scrolling, a cartoon sheriff with a black outline layer, and a fully animated status panel&lt;/li&gt;&lt;li&gt;16 SID tunes: a theme for every stage, the bosses, the title and the ending&lt;/li&gt;&lt;li&gt;Fast loading between stages, with a story card for each one&lt;/li&gt;&lt;li&gt;Continue from the start of the stage you fell on&lt;/li&gt;&lt;li&gt;High score on the title screen&lt;/li&gt;&lt;li&gt;Collect the gold in each stage to open the gate at its end. Campfires are checkpoints.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://mmethodz.itch.io/sixgun-sully"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/11/sixgun-sully-rather-cool-looking-wild.html"/>
+    <published>2026-11-30T19:34:50+00:00</published>
   </entry>
 </feed>
