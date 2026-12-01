@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-11-23T17:10:13+00:00</updated>
+  <updated>2026-12-01T10:45:40+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,111 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709810</id>
-    <title>Wizball recibe una actualización con mejoras</title>
-    <updated>2026-10-15T09:10:11+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/wizball-spectrum.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;article id="the-post" class="container-wrapper post-content tie-standard"&gt;
-
-		
-
-		&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Muchos recuerdan Wizball (OCEAN) como un juego con una jugabilidad muy original. Esa idea de pintar el mundo gris de Zark recolectando gotas de color con tu bola y tu gato (Catellite) sigue siendo de las más raras y divertidas que salieron en Spectrum. Tenía su encanto, pero también algunos problemas: sprites que parpadeaban, colisiones demasiado duras, controles mejorables y la sensación de que te faltaba un poco de pulido respecto a la versión de C64.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Ahora llega una Enhanced Edition hecha por Leigh Ashton, un fan que se ha pasado un mes retocando el juego. Es una modificación no oficial, hecha con cariño y sin ánimo de lucro, y cuenta con la colaboración y el feedback de Mark R. Jones, el artista original de Ocean que hizo los gráficos de la versión Spectrum y que siempre recordamos con cariño por haber sido el primer entrevistado en El Mundo del Spectrum en los inicios.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Entre las mejoras encontraremos:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Un nuevo sistema de renderizado con doble buffer que elimina el parpadeo y el tearing de los sprites.&lt;/li&gt;
-
-
-
-&lt;li&gt;Campo de estrellas con doble parallax.&lt;/li&gt;
-
-
-
-&lt;li&gt;Balas enemigas que cambian de color (tomadas de la versión C64).&lt;/li&gt;
-
-
-
-&lt;li&gt;Disparos del power-up Purple Blazor también traídos de C64.&lt;/li&gt;
-
-
-
-&lt;li&gt;Fuente original de Wizball que no se había usado.&lt;/li&gt;
-
-
-
-&lt;li&gt;Menús con más color y una secuencia de atractivo que rota entre menú, créditos, high scores y título.&lt;/li&gt;
-
-
-
-&lt;li&gt;Por primera vez en la versión Spectrum: tabla de high scores (top 10) que se mantiene durante la sesión.&lt;/li&gt;
-
-
-
-&lt;li&gt;Contador de enemigos restantes en la oleada y de la salud del gato.&lt;/li&gt;
-
-
-
-&lt;li&gt;Lecturas más claras de SCORE, LIVES y ZONE.&lt;/li&gt;
-
-
-
-&lt;li&gt;Colisiones más justas (cajas de colisión más pequeñas y redondas para Wizball) y menos muertes “baratas”.&lt;/li&gt;
-
-
-
-&lt;li&gt;Mejor control del gato (menos atracción automática hacia Wizball) y un gesto de activación de power-ups más permisivo.&lt;/li&gt;
-
-
-
-&lt;li&gt;Optimizaciones que mejoran el rendimiento entre un 16 y un 22 %, de modo que el juego va más fluido.&lt;/li&gt;
-
-
-
-&lt;li&gt;Página de créditos, menú de música, pistas de juego en la pantalla de Get Ready e instrucciones adaptadas de la C64.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El resultado es un Wizball que conserva el alma del original pero se siente más jugable y agradable. Es solo para 128K.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Puedes descargar la versión mejorada gratis &lt;a href="https://gravious.itch.io/wizball-enhanced-edition" target="_blank" rel="noreferrer noopener nofollow"&gt;aquí&lt;/a&gt;.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;p class="clearfix"&gt;&lt;/p&gt;
-		
-
-		
-
-		
-	&lt;/article&gt;
-
-	
-	&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/wizball-recibe-una-actualizacion-con-mejoras/"/>
-    <published>2026-10-15T09:10:11+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709819</id>
     <title>Go 9×9: el ZX Spectrum aprende a jugar al Go con inteligencia artificial</title>
@@ -2180,5 +2075,59 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/the-secret-of-monkey-island-llega-al-zx-spectrum-128k/"/>
     <published>2026-11-23T17:10:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197709961</id>
+    <title>Anubis, el juego de MSX portado al Spectrum que ha tardado 40 años en terminarse</title>
+    <updated>2026-12-01T10:45:40+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/Anubis-spectrum.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;La IA está de moda y mucho se está hablando de si es ético usarse en unos escenarios o en otros, para unos objetivos u otros. A día de hoy nos hemos hecho eco de lanzamientos de todo tipo con IA pero esta es una modalidad que nos ha llamado poderosamente la atención. Juegos casi terminados hace décadas que gracias a la IA reciben el empujón necesario para verlos culminados. El caso que nos ocupa, se llama: Anubis.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Anubis&lt;/strong&gt;, un proyecto originalmente creado (e inacabado) para MSX, ha sido ampliado con decoración, monstruos, objetos y un final completo, y ahora llega convertido al ZX Spectrum 48K gracias a Rafael y Pablo Pérez Daniëls (con ayuda de Claude).&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Ayuda a nuestro intrépido aventurero a explorar un intrincado laberinto en un templo egipcio olvidado en la noche de los tiempos. El explorador lleva un jet pack para subir por los pozos y debe recoger escarabajos verdes (+25 puntos) y ankhs (+1 vida; se empieza con 10). Por el camino hay que esquivar serpientes, escorpiones, momias, arañas, murciélagos y gotas.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Lo más especial son los &lt;strong&gt;cuatro vasos canopos&lt;/strong&gt; (Imsety, Hapy, Duamutef y Qebehsenuef), escondidos en pantallas lejanas. El marcador muestra desde el principio cuatro huecos con la silueta de un vaso en cian que se vuelven blancos al recoger cada uno. Solo con los cuatro se abre el loto cian gigante de la pantalla 240, al fondo de un pasillo sin salida. Si falta alguno aparece el aviso «NECESITAS LOS CUATRO VASOS».&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La conversión al Spectrum usa una capa de compatibilidad (HAL) que gestiona la VRAM en sombra, sprites por software, teclado/Kempston y la emulación de los sonidos del PSG en el altavoz (incluida la melodía del título). El resultado es perfectamente jugable en 48K.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Cómo jugar&lt;/strong&gt;&lt;br&gt;En el menú: 1 para teclado, 2 para joystick y 0 para empezar. Controles con cursores (también OPQA ó 5678 en Spectrum) y joystick Kempston.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Descarga y versión web&lt;/strong&gt;&lt;br&gt;Todo está disponible de forma gratuita en el repositorio de GitHub: versiones MSX (CAS y ROM), Spectrum (TAP y snapshot Z80), fuentes, mapa del laberinto y capturas.&lt;/p&gt;
+
+
+
+
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Un bonito rescate y ampliación de un proyecto de la época en la que éramos chavales y que ahora podemos disfrutar también en nuestro querido Spectrum.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/anubis-el-juego-de-msx-portado-al-spectrum-que-ha-tardado-40-anos-en-terminarse/"/>
+    <published>2026-12-01T10:45:40+00:00</published>
   </entry>
 </feed>
