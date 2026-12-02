@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-01T17:28:53+00:00</updated>
+  <updated>2026-12-02T10:43:43+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,54 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5819209069849996544</id>
-    <title>The Hobbit – They're Taking the Hobbits to Isengard in this new Amiga AGA AI Enhanced Edition by thall72!</title>
-    <updated>2026-11-25T11:56:20+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRS24Ove78HrQ9K7LFC-4QHWotrBfiwdoGvYptXQJyjqxtiHVbt8inuUu_mZoU01YrFhd7DDUzcgV7xNBZadTr2ONSIhx1Xn6pu73kbWWyyxkNssao-3n-QbY_EIutXXBkM4uxBAFF1NbJo3hQQv6lLP7d299Tbk7pT9BEYT3NioZuJNIsEjceItg1dsY/w640-h532/hobbit.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5819209069849996544" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Thanks to a heads up by my good friend AmigaGuru, I've been told that thall72 has just released The Hobbit – Amiga AGA Enhanced Edition. Built with the help of AI, this new port brings Melbourne House’s beloved 1982 text adventure to the Amiga 1200 and other AGA-equipped machines. Inspired by how Magnetic Scrolls classics like The Pawn and The Guild of Thieves elevated the genre on the platform, the project reimagines how J.R.R. Tolkien’s world could have looked with full 16-bit flair, albeit with AI graphics.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;MSX Version&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;Rather than changing the core gameplay, thall72 ported the MSX version directly into native 68000 code, running it side-by-side against the original to to have total accuracy. Players will find the exact same text parser, puzzles, and independent NPCs, wrapped in a graphical AI presentation. The overhaul features a 256-colour hi-res intro and credits sequence, more than 60 new 256-colour paintings that dynamically update as the story progresses, and a brand-new victory screen. Classic Topaz text now includes a handy "press SPACE" pause so you never miss a line, while Neil Brennan’s iconic C64 disk soundtrack has been rearranged for the Amiga’s Paula chip using sampled instruments.&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/fC9e5bYb_Yg" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=fC9e5bYb_Yg"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;The release is designed to be as accessible as possible, supporting both PAL and NTSC modes out of the box alongside proper disk-saving functionality. You can grab the game either as a crazy seven-disk floppy ADF set or as a dedicated WHDLoad package for hard drive setups. To run it, you will need Kickstart 3.x and 2 MB of chip RAM, with fast RAM strongly recommended to cut down on disk swaps—or a minimum of 2 MB fast RAM if you are using WHDLoad. The port has already been thoroughly put through its paces across real NTSC A1200 hardware, MiSTer setups, and standard emulators.&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Graphics&lt;/b&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;b&gt;[UPDATE] &lt;/b&gt;I asked the creator if it would it be possible to switch to the MSX artwork to give people a choice over AI art and the response was positive. "I will look into offering a “classic” version after the Thanksgiving holiday is over. "&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://thall72.itch.io/the-hobbit-amiga-aga-enhanced-edition"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/the-hobbit-theyre-taking-hobbits-to.html"/>
-    <published>2026-11-25T11:56:20+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5661477420764578173</id>
-    <title>Robocop Arcade - Ranx is working on an Arcade-like version of Robocop for Amiga 500 {AI} [UPDATE]</title>
-    <updated>2026-11-26T12:06:34+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0cMd1xFufsgxwLNG7jkG_saw21dOSHeO_BvTo52xetkrq-XAZlpR84v5pZgEDO8e7Gql3I7te0BG5Wr-Pfha2GmHw0XdqS2L5WyQXGOrxAwTz6AcNcXtCHdyKGeE7t-VQOLgEvCXlbS2gmUBVu-9JdjZTuP3jWi29NQsSngz_4Nh4zwXr97oKKNwKcSI/w640-h432/robocop.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5661477420764578173" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;The Commodore Amiga community has just been treated to a bit of a tease, with the reveal of RoboCop Arcade, a brand-new conversion of Data East’s legendary 1988 coin-op developed by Ranx with the help of AI. While the original Amiga port of the era often left fans wanting more, this  project aims to recreate the arcade game's authentic 1:1 visuals and raw gameplay feel on the humble, unexpanded Amiga 500 OCS. Built strictly around the machine's base hardware—including a stock Motorola 68000 processor and a tight 512 KB of RAM—the game aims to have hardware scrolling, Blitter-driven sprites, and all nine action-packed stages, including the iconic target-shooting bonus ranges.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bywksqYkq_E" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bywksqYkq_E"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Fitting an arcade-accurate experience onto a standard setup does require a lot of optimization, culminating in the entire game being packed onto a single 880 KB floppy disk. Ranx managed this through aggressive resource compression, sophisticated multi-stage loading systems, and meticulous memory management, leaving a mere 1,536 bytes of free space remaining on the disk. Amiga owners can even look forward to a classic "cracktro" sequence upon booting, alongside digitized speech and sound effects that make full use of the Amiga’s four-channel Paula audio chip. As this impressive passion project continues to evolve, the developer is actively seeking community feedback to fine-tune what is shaping up to be the definitive retro tribute to an arcade classic.&lt;/p&gt;&lt;p&gt;&lt;b&gt;[UPDATE]&lt;/b&gt; A new build has been released with the following features!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;All nine stages, including the two shooting galleries.&lt;/li&gt;&lt;li&gt;Arcade graphics at 1:1 scale, displayed in 256 × 240 pixels with 32 colours.&lt;/li&gt;&lt;li&gt;Hardware scrolling and Blitter-based graphics.&lt;/li&gt;&lt;li&gt;Music adapted to Paula’s four audio channels, with sampled speech and sound effects from the arcade.&lt;/li&gt;&lt;li&gt;A cracktro-style startup menu, including a trainer.&lt;/li&gt;&lt;li&gt;One-button and two-button joystick modes, with a separate jump button in two-button mode.&lt;/li&gt;&lt;li&gt;The entire game on one 880 KB ADF disk image.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://ranx31.itch.io/robocop-arcade-amiga-500-ocs"&gt;Download/Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/robocop-arcade-ranx-is-working-on.html"/>
-    <published>2026-11-26T12:06:34+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5983982273097119648</id>
-    <title>Champions of Krynn / Death Knights of Krynn - Classic Gold Box RPG's are reversed and bug fixed for the Amiga</title>
-    <updated>2026-11-26T14:02:32+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHx0XHXfzh6OIuR0jwZNAtDE9WkldEy6K6kqXZIbu_i4QWFrvis7dSnjKvYuqBEziDxnxYqx2S2Hd8lWDiES0LK1fTv6D2FOgXFMWqTt4fDqQlRDjN-99EqZaANNLpkH3uD5BYBYTtGiX5n6VPo2ZM7Lk-0JUhPBCTAdIXXrSj51kEN6O1dgc1wd8vSdU/w610-h640/diugeons.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5983982273097119648" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Classic RPG fans running upgraded Amiga setups might have another reason to revisit Krynn this week thanks to a newly released reverse-engineered effort from developer mOoNsHaDo. Driven by a childhood love for SSI's classic Gold Box titles, mOoNsHaDo set out to make the Amiga port of Champions of Krynn play nicely with Kickstart 3.x, faster processors, and newer chipsets. Best of all, the updated executable now multitasks properly in the background alongside your regular Workbench apps, bringing a feeling of modernization to an incredible classic. &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf8R6HRBixgWD-2W2Km0L4-zAWgsWWTdO3cwNZ0rN7yRJmL7NA5m1dg3OBNF7DNNb9ScRFGDgXGgGVBKd50rKqDb_nupJNGXY_FZBECTeY6rnk2_xcFzQehJaiAVZImrMwYLWHLlMFMk_SwIMBfL1sIFYx6WSE3aLFilhGt-AtdoZlS21GA8ZD0S00ZJg/s642/6vnJmr.jpg"&gt;&lt;img border="0" data-original-height="381" data-original-width="642" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf8R6HRBixgWD-2W2Km0L4-zAWgsWWTdO3cwNZ0rN7yRJmL7NA5m1dg3OBNF7DNNb9ScRFGDgXGgGVBKd50rKqDb_nupJNGXY_FZBECTeY6rnk2_xcFzQehJaiAVZImrMwYLWHLlMFMk_SwIMBfL1sIFYx6WSE3aLFilhGt-AtdoZlS21GA8ZD0S00ZJg/w640-h380/6vnJmr.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;The update squashes several nasty bugs that previously plagued expanded machines—even when running through WHDLoad. The patch resolves a blitter race condition on faster CPUs that used to leave bitplanes half-drawn and mess up LBM image colors, alongside an IPrefs screenmode promotion fix that stops mismatched monitor views from causing severe stretching or black screen flashing. It also clears up black flashing glitches tied to missing save games and patches out-of-bounds memory reads that caused random crashes. While this is available to download right now, mOoNsHaDo is asking players to send their save files over to marranosoft@gmail.com if they encounter bugs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This folder is a from-scratch C port of the Amiga version of Champions of Krynn written by converting, with various AIs, routine by routine, from annotated 68000 assembly decompilation&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://moonshado.itch.io/championsfix"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/champions-of-krynn-classic-gold-box-rpg.html"/>
-    <published>2026-11-26T14:02:32+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-1003320420380573281</id>
     <title>Batman - 1986 isometric action-adventure game by Ocean Software gets a Commodore Plus/4 &amp; C64 port</title>
@@ -329,5 +281,53 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/deck-c-sci-fi-dungeon-crawler-for-c64.html"/>
     <published>2026-12-01T17:28:53+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4369912392785925801</id>
+    <title>Choplifter ECS/ST -  A 1982 Broderbund classic now for Atari ST/ECS Amiga</title>
+    <updated>2026-12-02T09:50:30+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6O-tT4azu8niKApu9fPQmOiryIVq0mFlAGC2cRew64bwbLYWN0YV3YYC3j-T749U4kryCQXQ66F4eGEwL7HtgUWoTbrXeggS6kXjwUNT3zR1uzDllImhQpBlRKSVwtjv2uP_E2v6y-Vp8-96kvgKAhBY38Sacvqp3Cr_L2AaogSqgwJXeg09ok-BK6LU/w1200-h630-p-k-no-nu/chop.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4369912392785925801" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;Good morning to all of our readers, here's the first game news of the day as TjLaZer has just unveiled Choplifter for the Commodore Amiga and Atari ST. This latest 2026 port brings Dan Gorlin’s iconic 1982 Broderbund rescue mission onto ECS Amiga and Atari ST systems by translating the original Atari 8-bit 6502 code directly into 68000 machine language. Because the underlying code remains faithful to the source, players can expect the exact same gameplay, difficulty, sorties, tanks, and hostage rescues that made the original release a standout hit over four decades ago.&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/hZvVuakw4iQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=hZvVuakw4iQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;While the mechanics stay true to the home computer classic, the visuals have received a arcade-inspired upgrade. TjLaZer has swapped out the original graphics for the vibrant, 32-colour artwork from Sega's coin-op version of Choplifter. From the detailed helicopter and scrambling hostages to the enemy jets, tanks, home base, and scrolling desert backdrop, the developer hopes to deliver an authentic arcade look while preserving the beloved playability of the 1982 original.&lt;/p&gt;&lt;p&gt;Although there is no AI stated, previous games have had some AI assistance so please take that on board!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://tjlazer.itch.io/choplifter-ecs-for-amiga"&gt;Source Amiga&lt;/a&gt; 2) &lt;a href="https://tjlazer.itch.io/choplifter-st"&gt;Source ST&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/choplifter-ecsst-1982-broderbund.html"/>
+    <published>2026-12-02T09:50:30+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2125273543286767751</id>
+    <title>Mighty Bomb Jack — Tecmo's NES platformer comes to the ZX Spectrum 128K via AI/Kirby2000</title>
+    <updated>2026-12-02T10:20:58+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeFw5b3DgxPmgc83lGdQ7HPkdKZ0ZrqGJEFqc6n68WuBYOsGpD9pFI5_oFIS9IFjan7ioXfHLSc-2VzcZq4Xd8SR4ahYUGmCBu3QssufyfEuilNtTiQ9SmQjmL2uwhLaESjmoGW29TzKmdaFieh8Y7xBrYq-7aNIuXRkJEENl7EBliRETqWGxiqzXOMjk/w640-h480/TRla7I.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2125273543286767751" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Developer kirby2000 has brought Tecmo’s classic NES platformer Mighty Bomb Jack to the ZX Spectrum 128K. Released as an unofficial, non-commercial conversion created with the help of AI, this port packs the entire sprawling pyramid adventure onto Sir Clive’s beloved 8-bit machine. Players once again guide Jack through 16 main rounds—spanning 255 interconnected, full-screen scrolling rooms—where they will dodge mummies, unlock treasure chests, raid royal palaces for all 24 bombs, and even uncover secret chambers, the infamous torture room, Round 17, and all four original endings.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/sXYO1UVtDTk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=sXYO1UVtDTk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator all the classic mechanics are present and accounted for, including Mighty coins, three distinct power levels, lit bombs, power balls, and enemies that transform into collectable coins, all rendered smoothly over speccy backgrounds. Rounding out the package is a full suite of AY chip music and sound effects, along with flexible control options right from the title screen supporting keyboard, Kempston, Sinclair 1, and Sinclair 2 joysticks.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ZX Spectrum port by kirby2000. Original game: Mighty Bomb Jack, Tecmo, 1986 (Famicom) / 1987 (NES). Jack and the bomb are drawn with the sprites of Elite's ZX Spectrum Bomb Jack (1986). Data packed with ZX0 by Einar Saukas, with the fast unpacker by spke. This is a free, unofficial fan project. It is not affiliated with or endorsed by the owners of Mighty Bomb Jack.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://kirby2000.itch.io/mighty-bomb-jack-zx-spectrum-128k"&gt; Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/mighty-bomb-jack-tecmos-nes-platformer.html"/>
+    <published>2026-12-02T10:20:58+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4376180868771731325</id>
+    <title>Master of Magic - An AmigaOS 68k port of a classic Microprose Strategy game by AI/Grzegorz Korycki {WIP}</title>
+    <updated>2026-12-02T10:43:43+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKKfM-c6VHD5M_WLS_xpE3_-BYXKkC2gGdI1hpsoNkX1OTRW2rHMHYJK7DASLZraPSd9FIHiN99_A3gDMR3lVGZ_xoAVj6plrnv7FqUl8qMCiA_F82GP3HbmFBAoJTQOUwyX0dlkclLs4LAFSGayWBAwxCK78bibZI-MiHCYySAOsu9x90Ywk9pV8sI6I/w640-h422/menu.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4376180868771731325" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Grzegorz Korycki—working alongside AI—has unveiled a native AmigaOS 68k port of the beloved 1994 Microprose and Simtex title Master of Magic. Built from jbalcomb’s ReMoM C source code reconstruction, this conversion runs on both AGA chipsets and 8-bit RTG screens (via CyberGraphX or Picasso96) while leaving Workbench active in the background. To get the game running, you will need Kickstart and Workbench 3.1 or higher, at least a 68020 processor with no FPU required—though a 50 MHz 68030 is recommended—alongside 8 MB of Fast RAM and 2 MB of Chip RAM on AGA, with 16 MB suggested to prevent long campaigns from running dry on memory. Depending on whether you opt for the 11 kHz or 22 kHz music packs, you will also want anywhere from 25 MB to 100 MB of free hard disk space.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/lcfQBxbjacs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=lcfQBxbjacs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Once booted up, Master of Magic drops players into the twin worlds of Arcanus and Myrror as one of 14 distinct wizards vying for total supremacy. You can mix and match schools of magic, command fantasy races ranging from elves and dwarves to orcs and dragons, and back up your armies during tactical turn-based clashes with devastating spells. Between battles, you will be busy researching arcane rituals, dabbling in alchemy, and reshaping the land itself while fending off the schemes of rival sorcerers, all in a bid to prove there can only be one true Master of Magic.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Current version is 0.8.6 and you will need your own copy of Master of Magic. The GOG version&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://github.com/angree/Amiga-68K-ReMoM"&gt;Source &lt;/a&gt; Thanks Solo for the heads up!&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/master-of-magic-amigaos-68k-port-of.html"/>
+    <published>2026-12-02T10:43:43+00:00</published>
   </entry>
 </feed>

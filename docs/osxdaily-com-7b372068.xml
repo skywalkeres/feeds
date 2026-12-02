@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-11-30T22:13:53+00:00</updated>
+  <updated>2026-12-02T14:32:18+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,166 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136326</id>
-    <title>Troubleshooting Common HomeView Problems &amp; Issues</title>
-    <updated>2026-11-18T04:04:18+00:00</updated>
-    <author>
-      <name>Jamie Cuevas</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/homeview-stand-scaled.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/homeview-stand-610x343.jpg" alt="HomeView troubleshooting common problems" class="aligncenter size-large wp-image-135995" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/10/homeview-stand-610x343.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/homeview-stand-300x169.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/homeview-stand-768x432.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/homeview-stand-1536x864.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/homeview-stand-2048x1152.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;HomeView is a very fascinating new device from Apple that has a lot of potential, as a personal device for the kitchen, bed stand, desk, or elsewhere, and not just as a hub to control your HomeKit devices and use Siri AI, but to communicate with the outside world with FaceTime and Messages, listen to music and podcasts, and much more. &lt;/p&gt;
-&lt;p&gt;While HomeView is new and some users have had trouble-free experiences with the device, that has not been everyones experience with HomeView. Some HomeView users have experienced a variety of issues and problems with the device, and so for those who are having a less than flawless interactions, this article will attempt to troubleshoot the device.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136326"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h3&gt;HomeView Siri fails to set Timers or Alarms&lt;/h3&gt;
-&lt;p&gt;One of the more frequent complaints of HomeView so far has been that Siri is failing to perform basic tasks like set timers and alarms. Sometimes Siri will say that a software update is required to perform a particular task, will claim it can not perform the task, or will just spin endlessly and fail.&lt;/p&gt;
-&lt;p&gt;One possible solution to this is a little frustrating, but it seems to work in most cases: restart both iPhone and HomeView by turning them off and on (for HomeView, you have to unplug the device because there is no power button). This seems to resync iPhone and Siri with the HomeView, and things start working as they should.&lt;/p&gt;
-&lt;h3&gt;Music or podcasts plays on iPhone instead of HomeView&lt;/h3&gt;
-&lt;p&gt;If you issue a Siri voice command to play or stop music or a podcast on HomeView, or even attempt to manually press play for a podcast or music on the HomeView itself, you may find that the iPhone that it is paired with ends up playing the podcast or music instead. This is weird and kind of irritating, as obviously if you’re interacting with HomeView you probably want to play the audio on the HomeView and not the paired iPhone.&lt;/p&gt;
-&lt;p&gt;Once again, a possible solution is to restart the paired iPhone, though some users have reported that simply toggling AirPlane mode on the iPhone works too.&lt;/p&gt;
-&lt;h3&gt;Siri on HomeView is slow, takes forever to respond, stalls, fails&lt;/h3&gt;
-&lt;p&gt;Some users have experienced unusually slow Siri response times, or outright stalls and failures of Siri.&lt;/p&gt;
-&lt;p&gt;Some users have found the solution to be turning Wi-Fi OFF and back on with the paired iPhone, then restarting iPhone, and then unplugging HomeView for 30 seconds or so and plugging it back in.&lt;/p&gt;
-&lt;h3&gt;HomeView Siri stuck on “Downloading Siri”&lt;/h3&gt;
-&lt;p&gt;Some HomeView devices get stuck on a “Downloading Siri” message,  but Siri does not seem to ever finish downloading or performing whatever task its trying to do, and Siri is unresponsive during this.&lt;/p&gt;
-&lt;p&gt;Unplug HomeView from power, restart the iPhone, then reconnect HomeView again. This should sort things out.&lt;/p&gt;
-&lt;h3&gt;HomeView refuses to pair, gets stuck during setup, stuck on  Apple logo, stuck updating software for hours, etc&lt;/h3&gt;
-&lt;p&gt;If a HomeView won’t even get setup correctly to begin with and is stuck somewhere in the early process, you might have an issue connecting the device to the internet, or it is too far from the pairing iPhone.&lt;/p&gt;
-&lt;p&gt;Make sure the device is not too from a wi-fi router or signal. Then, unplugging the device, restarting iPhone, and plugging HomeView back in again, may resolve the issue.&lt;/p&gt;
-&lt;p&gt;In more rare scenarios, the HomeView may need to be factory reset to resolve this problem. This can be done by connecting the HomeView to a Mac with the latest version of MacOS installed.&lt;/p&gt;
-&lt;h3&gt;Podcasts &amp;amp; Spotify does not display video&lt;/h3&gt;
-&lt;p&gt;Some users have found that Podcasts app and Spotify does not display video of the music, podcast, or audiobook they are listening to. &lt;/p&gt;
-&lt;p&gt;This can either be an issue with the podcast/music stream itself, a quirk of the app like Spotify thinking the HomeView is a CarPlay device, or simply because the app needs to be updated to support these features fully on the HomeView.&lt;/p&gt;
-&lt;p&gt;Be sure to keep your apps up to date, and your devices as well, presumably this will be worked out with future software updates.&lt;/p&gt;
-&lt;h3&gt;Widgets not working as expected, or not at all&lt;/h3&gt;
-&lt;p&gt;Some widgets are not yet compatible with HomeView, but will still place on the device screen as if they should work. They may show a not supported error message, appear as blank, appear unresponsive, or just not function as they should. This is the case with many third party apps like ChatGPT where the widget installs but is not functional, but it can also happen with the Photos widget, Podcasts widget, and some other widgets. &lt;/p&gt;
-&lt;p&gt;This is likely a software issue that will get resolved in future updates to HomeView OS, and to the apps in question.&lt;/p&gt;
-&lt;h3&gt;Siri AI struggles with basic commands, context, device identification, etc&lt;/h3&gt;
-&lt;p&gt;Siri AI and even regular Siri on HomeView has had trouble for some users with basic commands, context for commands (like “reply to this message with XYZ” or “turn on the living room lights”), device identification (claiming “living room lights” do not exist as a HomeKit device when they clearly do), etc.&lt;/p&gt;
-&lt;p&gt;Some users have found that disabling Siri AI on the paired iPhone can help. Other users have found that restarting the iPhone, and HomeView, can fix the issues on their HomeView. &lt;/p&gt;
-&lt;p&gt;Though not everyone is experiencing these problems, some are, and these will likely get resolved in future software updates.&lt;/p&gt;
-&lt;h3&gt;HomeView privacy issues, personal data visible to other users, other household members can see personal data, etc&lt;/h3&gt;
-&lt;p&gt;HomeView is supposed to use facial recognition and voice recognition to identify who you are and display what is on the device accordingly, and generally speaking it works impressively well. But not for everyone, or every time. Some users have found that personal data that is supposed to be unique to their user profile are being shown to multiple users, or anyone even, who uses the HomeView. This may manifest as non-identified users being able to read messages and interact with personal information on HomeView even if they are not setup to use the HomeView, or the user switching fails and specific user data persists on HomeView that allows someone else to see that persons messages, calendar, music, etc. &lt;/p&gt;
-&lt;p&gt;These problems tend to happen if the primary HomeView user is in close proximity to the device, and it fails to recognize that the user has changed.&lt;/p&gt;
-&lt;p&gt;One somewhat goofy solution is to simply remove the primary paired iPhone from any close proximity to the HomeView.&lt;/p&gt;
-&lt;p&gt;Restarting HomeView and any paired iPhone device is also a worthwhile troubleshooting step.&lt;/p&gt;
-&lt;p&gt;Also, be sure to individually add every intended household user of the HomeView to the device, so that HomeView has a Face Unlock scan and voice scan for each intended user. Some problems seem to happen when only one or two people are setup to use HomeView, but multiple other people interact with the device. &lt;/p&gt;
-&lt;h3&gt;Does Apple know about these problems with HomeView? Yes, so stay tuned&lt;/h3&gt;
-&lt;p&gt;Some users have contacted Apple Support about the problems, and have been told they are not alone in experiencing these issues, and that solutions are on the way. Some users are offered basic troubleshooting, which is basically what we covered here; reboot the iPhone, reboot the HomeView, try again.&lt;/p&gt;
-&lt;p&gt;There are enough reports on social media and forums that Apple has acknowledged some of these problems and that these issues will be resolved in future software updates. It’s important to remember the HomeView is brand new and just now getting into the homes of many people, so there will be some quirks that are worked through. Nonetheless, HomeView is already popular, and sure to be more so, and it’s reasonable to expect that software updates and fixes will be released to address these issues, and bring new features, to the new smart home device. &lt;/p&gt;
-&lt;p&gt;–&lt;/p&gt;
-&lt;p&gt;What has been your experience with HomeView? Did the tricks above help fix your issues? Did you find another solution? Share with us your own experiences with HomeView.&lt;/p&gt;
-&lt;p&gt;For me personally, HomeView has largely been trouble-free, though I do find Siri to be not the brightest. I hope that ChatGPT, Claude, Grok, and other AI support arrives soon, because I would much rather be speaking with one of those AI tools which are consistently great with answering questions and retrieving information. I don’t mind using Siri for basic household stuff like setting timers and starting and stopping music, but as mentioned here, sometimes even that fails to work as intended as Siri has played music on my iPhone several times erroneously. So that has been my experience, and overall I really like the HomeView and see a lot of potential, but we want to hear your opinions!&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/17/troubleshooting-common-homeview-problems-issues/"/>
-    <published>2026-11-18T04:04:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://osxdaily.com/?p=136333</id>
-    <title>How to Erase an External USB-C Drive on iPad or iPad</title>
-    <updated>2026-11-18T20:44:20+00:00</updated>
-    <author>
-      <name>Paul Horowitz</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/erase-usb-drive-iphone-ipad-610x391.jpg" alt="How to erase and format a USB drive on iPhone or iPad" class="aligncenter size-large wp-image-136338" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/erase-usb-drive-iphone-ipad-610x391.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/erase-usb-drive-iphone-ipad-300x192.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/erase-usb-drive-iphone-ipad-768x492.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/erase-usb-drive-iphone-ipad-1536x984.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/erase-usb-drive-iphone-ipad.jpg 1907w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;iPhone and iPad have both grown more capable over time for power users, and one of the lesser known newer features of Files app now is that it has the ability to erase and format USB drives, including USB-C flash drives, external SSDs, thumb drives, microSD cards, and any other external USB storage. This is particularly useful on newer iPhone and iPad models where they have a USB-C port, which you can &lt;a href="https://osxdaily.com/2020/05/04/how-connect-external-storage-iphone-ipad/"&gt;connect an external drive or storage directly to&lt;/a&gt; for storage access and management. &lt;/p&gt;
-&lt;p&gt;With iOS and iPadOS and the Files app, you can erase and format a connected USB drive as a variety of commonly used file system formats including ExFAT (Windows, Linux), MS-DOS (FAT32), and APFS (Apple, MacOS, iOS, iPadOS). You can also choose to encrypt the drive if you’d like, which will require a password to access and decrypt, or to make the drive case sensitive.&lt;/p&gt;
-&lt;p&gt;These are all tasks that are more commonly associated with desktop operating systems, but indeed Files app on iOS and iPadOS have these capabilities now, so let’s review how this works on iPhone, and iPad. &lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136333"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;How to Erase &amp;amp; Format a USB Drive on iPhone &amp;amp; iPad&lt;/h2&gt;
-&lt;p&gt;You’ll obviously need a USB-C external drive, flash drive, thumb drive, SSD, HDD, or similar external USB storage to use this feature, here’s how it works:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Open the ‘Files’ app on iPhone or iPad&lt;/li&gt;
-&lt;li&gt;Connect the USB drive to the iPhone or iPad&lt;/li&gt;
-&lt;li&gt;Locate the connected USB drive or flash drive that you just connected under the ‘Locations’ section&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-4-610x424.jpeg" alt="How to erase a USB drive on iPhone or iPad" class="aligncenter size-large wp-image-136334" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-4-610x424.jpeg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-4-300x208.jpeg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-4-768x534.jpeg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-4-1536x1067.jpeg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-4-2048x1423.jpeg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;li&gt;Tap and hold on the drive name, or right-click on it, and choose “Erase”&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-3-610x424.jpeg" alt="How to erase a USB drive on iPhone or iPad" class="aligncenter size-large wp-image-136335" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-3-610x424.jpeg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-3-300x208.jpeg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-3-768x534.jpeg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-3-1536x1067.jpeg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-3-2048x1423.jpeg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;li&gt;Give the USB drive a name, and choose the file system you’d like to format the drive to: ExFAT, MS-DOS FAT, APFS, and optionally if you want the drive name to be case sensitive or encrypted, then choose Erase&lt;/li&gt;
-&lt;p&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-1-610x424.jpg" alt="How to erase a USB drive on iPhone or iPad as ExFAT, MS-DOS (FAT), APFS" class="aligncenter size-large wp-image-136336" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-1-610x424.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-1-300x208.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-1-768x534.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-1-1536x1067.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-1-2048x1423.jpg 2048w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;li&gt;Confirm that you want to erase and format the drive, this will erase all data on the USB drive&lt;/li&gt;
-&lt;p&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-2-610x424.jpg" alt="How to erase and format a USB drive from iPhone or iPad with Files app" class="aligncenter size-large wp-image-136337" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-2-610x424.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-2-300x208.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-2-768x534.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-2-1536x1067.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-erase-usb-drive-ipad-iphone-files-2-2048x1423.jpg 2048w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;li&gt;Let the erase and format process complete, and in a moment your newly renamed and formatted USB drive will appear under the Locations section of Files app again&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;The process of erasing and formatting is quite fast, but be sure to read and understand the warning dialog as you confirm you wish to erase the drive: &lt;em&gt;“Data on this disk will be deleted, but may still be accessible with recovery tools. Keep the device connected until the erase completes. You can’t undo this action.”&lt;/em&gt; &lt;/p&gt;
-&lt;p&gt;In other words, while all data on the drive is removed from standard OS file system access, that does not mean the data would not be accessible via third party recovery tools or forensics. To completely irrevocably delete and erase data to prevent that, typically you need to write data over the deleted data, which happens normally as you copy other data to the disk in question. This is standard with all drive erasure processes by the way, and not unique to Files app in iOS or iPadOS. &lt;/p&gt;
-&lt;p&gt;You will need a modern version of iOS or iPadOS to have this feature available to you, anything from iOS 18+ and iPadOS 18+ should have all the capabilities in Files app as described here. If you do not have the ‘erase’ feature available on your iPhone or iPad, you will need to update the device. The screenshots shown here are with iOS and iPadOS 27.2.1, so obviously anything newer will also support these features too.&lt;/p&gt;
-&lt;p&gt;This obviously covers iOS and iPadOS, but you can perform similar tasks on the Mac &lt;a href="https://osxdaily.com/2023/01/26/how-to-format-usb-drive-mac/"&gt;with Disk Utility on MacOS&lt;/a&gt;, and Finder.&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/18/how-to-erase-an-external-usb-c-drive-on-ipad-or-ipad/"/>
-    <published>2026-11-18T20:44:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://osxdaily.com/?p=136348</id>
-    <title>HomeView 27.2.1 Update Released with Bug Fixes</title>
-    <updated>2026-11-18T22:46:49+00:00</updated>
-    <author>
-      <name>Jamie Cuevas</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-610x247.jpg" alt="HomeView software updates are available" class="size-large wp-image-136350" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-610x247.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-300x122.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-768x311.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-1536x622.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup.jpg 1910w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;Apple has released a software update for HomeView that includes multiple bug fixes, versioned as HomeView 27.2.1. The update is recommended to install now for all HomeView users, as it may resolve some of the &lt;a href="https://osxdaily.com/2026/11/17/troubleshooting-common-homeview-problems-issues/"&gt;common problems experienced with the device&lt;/a&gt; thus far, including issues with Siri requests failing, and where using a shared album on the Photos face can cause Siri to become unavailable. &lt;/p&gt;
-&lt;p&gt;You can update HomeView in the same way that you &lt;a href="https://osxdaily.com/2022/12/26/how-to-update-homepod-from-mac-with-home-app/"&gt;update HomePod&lt;/a&gt; from the Home app on Mac, iPhone, or iPad, here’s how it works:&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136348"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;How to Install HomeView 27.2.1 Update&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Open the “Home” app&lt;/li&gt;
-&lt;li&gt;Choose the (…) button in the corner&lt;/li&gt;
-&lt;li&gt;Choose “Home Settings”&lt;/li&gt;
-&lt;li&gt;Choose to Update for HomeView specifically, or Update All to update all devices with updates available to them&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-369x800.jpg" alt="How to install a HomeView update" class="aligncenter size-large wp-image-136349" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-369x800.jpg 369w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-139x300.jpg 139w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-768x1663.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-709x1536.jpg 709w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-946x2048.jpg 946w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update.jpg 960w" sizes="(max-width: 369px) 100vw, 369px"&gt;
-&lt;/p&gt;&lt;/ol&gt;
-&lt;p&gt;HomeView will download and install the update, and restart on its own.&lt;/p&gt;
-&lt;p&gt;You can also install updates directly through the HomeView itself by going to Settings &amp;gt; System &amp;gt; Software Update. &lt;/p&gt;
-&lt;p&gt;HomeView will also attempt to install updates automatically on its own, but that may happen later than you’d like, as automatic updates often occur overnight, so there’s incentive to install them manually right away.&lt;/p&gt;
-&lt;p&gt;Release notes for the HomeView 27.2.1 update are as follows, found via X as they are not yet on Apple’s website, nor are they included in the download itself:&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;This update provides important bug fixes for your HomeView, including fixes for the following issues:&lt;/p&gt;
-&lt;p&gt;– Setting up a Shared Album on the Photos face may prevent the device from downloading support for Siri, causing Siri to be unavailable&lt;/p&gt;
-&lt;p&gt;– Pairing with an iPhone or iPad running the iOS or iPadOS 27.3 beta may cause Siri requests to fail&lt;/p&gt;
-&lt;p&gt;– Connecting another home hub device may unexpectedly remove HomeView from your home&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;Whether or not you have been &lt;a href="https://osxdaily.com/2026/11/17/troubleshooting-common-homeview-problems-issues/"&gt;having issues with HomeView&lt;/a&gt;, it’s a good idea to install this update, as it’s likely to improve the experience.&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/18/homeview-27-2-1-update-released-with-bug-fixes/"/>
-    <published>2026-11-18T22:46:49+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136368</id>
     <title>Black Friday Deals: $250 Off M5 MacBook Air, AirPods Pro 3 for $179, $100 Off iPad Air, &amp; More</title>
@@ -669,5 +509,120 @@ Apple Brisbane wood panel logo (6000 x 3900 resolution)&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/11/30/3rd-beta-of-ios-27-3-macos-27-3-available-for-testing/"/>
     <published>2026-11-30T22:13:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136469</id>
+    <title>Apple.com Honors Warren Buffett</title>
+    <updated>2026-12-02T10:24:02+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/warren-buffet-apple-dot-com-memorial-scaled.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/warren-buffet-apple-dot-com-memorial-610x440.jpg" alt="Apple.com website updated with a Warren Buffet memorial" class="aligncenter size-large wp-image-136470" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/warren-buffet-apple-dot-com-memorial-610x440.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/warren-buffet-apple-dot-com-memorial-300x216.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/warren-buffet-apple-dot-com-memorial-768x554.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/warren-buffet-apple-dot-com-memorial-1536x1108.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/warren-buffet-apple-dot-com-memorial-2048x1477.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Apple has updated their website, apple.com, to honor the recently passed Warren Buffet. The text on the webpage simply says the following, with a nice quote from Buffett himself; &lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Warren Buffett&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;1930—2026&lt;/p&gt;
+&lt;p&gt;“When you help someone in any of thousands of ways, you help the world. Kindness is costless but also priceless.”&lt;/p&gt;
+&lt;p&gt;You can &lt;a href="https://www.apple.com/" target="_blank"&gt;see the Warren Buffet memorial tribute on apple.com&lt;/a&gt; right now, for an unknown duration.&lt;/p&gt;
+&lt;p&gt;Warren Buffett was a famous American investor who died on December 1, 2026, at the age of 96. He had stepped down as Chairman of Berkshire Hathaway a few months prior, in September. Buffett transformed Berkshire Hathaway from a struggling textile mill into a massive multibillion dollar conglomerate, and wrote their frequently amusing &lt;a href="https://www.berkshirehathaway.com/reports.html"&gt;annual reports&lt;/a&gt;. Buffet amassed a personal fortune estimated at nearly $160 billion, which will &lt;a href="https://apnews.com/article/warren-buffett-philanthropy-giving-pledge-4abe397f95a44cf893ec1796c3525e8e" target="_blank"&gt;now be distributed&lt;/a&gt; to various progressive foundations. &lt;/p&gt;
+&lt;p&gt;Berkshire Hathaway is a &lt;a href="https://www.investopedia.com/articles/investing/022816/top-5-positions-warren-buffetts-portfolio.asp" target="_blank"&gt;significant shareholder&lt;/a&gt; of Apple stock.&lt;/p&gt;
+&lt;p&gt;Apple rarely posts tributes on their homepage, but has in the past for Steve Jobs, Queen Elizabeth II, Martin Luther King Jr, and Robin Williams, amongst others.&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/02/apple-com-honors-warren-buffet/"/>
+    <published>2026-12-02T10:24:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136481</id>
+    <title>Deals: M4 iPad Air 11″ for $599, 13″ for $799</title>
+    <updated>2026-12-02T14:07:12+00:00</updated>
+    <author>
+      <name>OSXDaily</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;a href="https://link.amazon/B02lZUNVj" target="_blank" rel="nofollow"&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-610x515.jpg" alt="M4 iPad Air" class="aligncenter size-large wp-image-134018" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-610x515.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-300x253.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air-768x649.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/m4-ipad-air.jpg 1018w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Amazon is offering the biggest discount yet on the M4 iPad Air in both 11″ and 13″ display sizes, in various color options, taking $150 off the retail price. That brings the 11″ down to $599, and the 13″ down to $799. &lt;/p&gt;
+
+&lt;p&gt;Some of the best iPad Air accessories are also discounted deeply from Amazon:&lt;/p&gt;
+
+&lt;p&gt;The iPad Magic Keyboard is by far the best accessory for the device, as it transforms the iPad into a laptop-like experience with a great keyboard and trackpad. The Apple Pencil Pro is excellent too, and might even be more popular with those who intend to use the Pencil for handwriting, drawing, and digital art.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136481"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h3&gt;$100 Off OLED iPad Mini&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://link.amazon/B08PRFDNc" target="_blank" rel="nofollow"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-610x387.jpg" alt="iPad Mini OLED and A20 chip" class="aligncenter size-large wp-image-136158" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-610x387.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-300x190.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-768x487.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled-1536x974.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/10/ipad-mini-oled.jpg 1874w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Amazon is also offering a great deal on the redesigned OLED iPad Mini with 8.5″ display.&lt;/p&gt;
+
+&lt;h3&gt;$350 Off M5 iPad Pro 13″&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://link.amazon/B0alJioax" rel="mofollow" target="_blank"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2024/05/ipad-pro-m4-610x565.jpg" alt="iPad Pro M4" class="aligncenter size-large wp-image-129677" srcset="https://cdn.osxdaily.com/wp-content/uploads/2024/05/ipad-pro-m4-610x565.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2024/05/ipad-pro-m4-300x278.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2024/05/ipad-pro-m4-768x712.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2024/05/ipad-pro-m4.jpg 1034w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The M5 iPad Pro 13″ is also available at a great discount, along with it’s best accessories:&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;FTC: OSXDaily is an affiliate partner with Amazon, meaning if you click a link and make a purchase, we may receive a small payment which goes towards keeping the site running.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/02/deals-m4-ipad-air-11-for-599-13-for-799/"/>
+    <published>2026-12-02T14:07:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136414</id>
+    <title>duetexpertd on Mac Using High CPU &amp; Draining Battery? Here’s How to Fix It</title>
+    <updated>2026-12-02T14:32:18+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/duetexpertd-cpu-use-battery-drain-mac-610x209.jpg" alt="Fixing and troubleshooting duetexpertd using high CPU and causing significant battery drain on Mac" class="aligncenter size-large wp-image-136475" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/duetexpertd-cpu-use-battery-drain-mac-610x209.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/duetexpertd-cpu-use-battery-drain-mac-300x103.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/duetexpertd-cpu-use-battery-drain-mac-768x263.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/duetexpertd-cpu-use-battery-drain-mac.jpg 994w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;If you ever go about troubleshooting a sluggish Mac or one whose battery life is not so great, or that feels unusually warm/hot to the touch, and you wind up in &lt;a href="https://osxdaily.com/activity-monitor-for-mac/"&gt;Activity Monitor&lt;/a&gt;, you might discover a process named “duetexpertd” running aggressively on the Mac. Since duetexpertd is a legitimate system process, it’s existence alone is no concern, only when it’s misbehaving and consuming a significant amount of CPU, or leading to unusually quick battery drain on MacBook laptops, do most users start digging into the duetexpertd process.&lt;/p&gt;
+&lt;p&gt;If you have found that duetexpertd is using a lot of system resources in MacOS, this troubleshooting guide aims to help manage and resolve the problem, returning it to normal functionality and resource usage again.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136414"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;First, understand that duetexpertd is a MacOS system process, located at /usr/libexec/duetexpertd in the file system. The duetexpertd daemon apparently helps personal your system experience, including with Continuity, Handoff, Spotlight and Spotlight app predictions, Siri, and more. Sometimes duetexpertd will spike in resource usage for a short duration as part of a normal process of model training or self management, but some users have found that the process can also go errant and consistently use large amounts of CPU over a sustained period of time, dramatically reducing battery life.&lt;/p&gt;
+&lt;p&gt;Fortunately, the duetexpertd process is fairly forgiving, and like many errant processes, you can force quit or kill the process to basically no ill effect, it will simply relaunch itself, and usually it behaves more normally after you do. And that’s the gist of the troubleshooting here, since, other than making sure you have the latest versions of MacOS installed, that’s typically enough to solve any problem with duetexpertd.&lt;/p&gt;
+&lt;h2&gt;How to Force Quit duetexpertd to Force it to Relaunch&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Open “Activity Monitor” from Spotlight with Command+Spacebar&lt;/li&gt;
+&lt;li&gt;Sort by CPU, if ‘duetexpertd’ is using unusually large amounts of CPU (80%-100% or more) and you feel it is negatively impacting your Mac, click on the ‘kill’ X button to terminate the duetexpertd process&lt;/li&gt;
+&lt;li&gt;Confirm that you want to kill duetexpertd by force quitting&lt;/li&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/force-quit-duetdexpertd-mac.jpg" alt="Force Quit the duetexpertd process to force it to reload on Mac" class="aligncenter size-full wp-image-136476" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/force-quit-duetdexpertd-mac.jpg 565w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/force-quit-duetdexpertd-mac-300x248.jpg 300w" sizes="(max-width: 565px) 100vw, 565px"&gt;&lt;/p&gt;
+&lt;li&gt;duetexpertd will now relaunch automatically and should function as intended, without excess CPU usage&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;You will also want to make sure you are up to date with running the latest available versions of MacOS system software, since any theoretical bug in a system process is likely to be resolved by future system software updates.&lt;/p&gt;
+&lt;p&gt;If the &lt;a href="https://osxdaily.com/2012/03/02/force-quit-mac-apps/"&gt;force quit/kill&lt;/a&gt; approach fails, then simply restart the Mac.&lt;/p&gt;
+&lt;p&gt;If force quitting is too cumbersome or techy for you to bother with, that’s understandable, you can also &lt;a href="https://osxdaily.com/howto-restart-mac/"&gt;simply restart&lt;/a&gt; the Mac.&lt;/p&gt;
+&lt;p&gt;It’s important to remember that duetexpertd is a legitimate system process in MacOS, but there are mixed reports of it occasionally experiencing spikes in CPU usage, perhaps due to sync loops, model training, conflicting data, or some other erroneous procedure. If you discover duetexpertd consuming excessive resources, draining your Mac battery, making the computer feel hot to the touch, or just plain sluggish, you can safely force-quit the process through Activity Monitor, and that is typically sufficient to break whatever loop it is in, and resolve the problem. Just don’t attempt to delete or remove the process, since it is considered a core component of MacOS. &lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/02/duetexpertd-mac-high-cpu-battery-drain-hot-troubleshooting/"/>
+    <published>2026-12-02T14:32:18+00:00</published>
   </entry>
 </feed>
