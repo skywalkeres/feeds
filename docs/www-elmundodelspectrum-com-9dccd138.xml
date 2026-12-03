@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-01T10:45:40+00:00</updated>
+  <updated>2026-12-03T18:57:15+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,76 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709819</id>
-    <title>Go 9×9: el ZX Spectrum aprende a jugar al Go con inteligencia artificial</title>
-    <updated>2026-10-16T08:30:00+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/go-9x9-1.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;El ZX Spectrum sigue demostrando que todavía tiene mucho que decir. Su catálogo no deja de crecer con nuevos desarrollos que exploran los límites de una máquina concebida en los años 80, y &lt;strong&gt;Go 9×9&lt;/strong&gt; es uno de esos proyectos que llaman la atención tanto por su propuesta como por el desafío técnico que representa. Su autor, Yuri Emelin, conocido como &lt;strong&gt;LAWLORD&lt;/strong&gt;, ha creado un juego de Go para ZX Spectrum 48K en el que podemos enfrentarnos al ordenador. También existe una versión específica para los modelos de 128K.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El Go es un antiguo juego de estrategia originario de China en el que dos jugadores colocan piedras negras y blancas sobre las intersecciones de un tablero para conquistar territorio. Sus reglas son relativamente sencillas, pero dominarlo resulta extraordinariamente complejo. Durante décadas, el enorme número de jugadas posibles y la dificultad para evaluar las posiciones convirtieron el Go en uno de los grandes retos de la inteligencia artificial. De hecho, mientras que Deep Blue derrotó a Garri Kaspárov en ajedrez en 1997, hubo que esperar hasta 2016 para que AlphaGo venciera a Lee Sedol, uno de los mejores jugadores profesionales de Go.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Para adaptar este desafío al Spectrum, Emelin eligió un tablero de 9×9, más pequeño que el habitual de 19×19, pero que conserva la esencia del juego. Según explica el desarrollador, &lt;strong&gt;Go 9×9 sería el primer juego de Go para ZX Spectrum que permite enfrentarse a un rival controlado por el ordenador&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lo verdaderamente sorprendente está en cómo consigue hacerlo. Con un Z80 funcionando a unos 3,5 MHz y apenas 48 KB de memoria, el Spectrum no puede recurrir a las redes neuronales modernas que utilizan los programas más potentes. La solución de Emelin ha sido emplear el método de Montecarlo: el ordenador simula numerosas partidas rápidas y utiliza sus resultados para decidir qué jugada tiene más posibilidades de conducir a la victoria.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El problema es que el Spectrum solo puede realizar unas seis de estas partidas simuladas por segundo. Para mejorar sus decisiones, el autor incorporó patrones de juego extraídos de 233.000 posiciones evaluadas por una red neuronal, condensando ese conocimiento en aproximadamente mil patrones que ocupan apenas 4,4 KB. Según sus pruebas, esta mejora elevó notablemente la fuerza del programa, hasta el punto de que llegó a ganar aproximadamente la mitad de las partidas de prueba frente a GNU Go.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Para desarrollar y comprobar sus ideas, Emelin creó también una versión en C capaz de reproducir el comportamiento del Z80 y contabilizar sus ciclos de reloj. Gracias a esta herramienta, puede ejecutar las pruebas unas 16.000 veces más rápido que en el ordenador original y evaluar cada modificación en miles de partidas. El resultado es un trabajo de optimización en el que cada byte y cada ciclo cuentan.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La versión para &lt;strong&gt;ZX Spectrum 128K&lt;/strong&gt; aprovecha la memoria adicional para incorporar patrones más complejos, un árbol de variantes más amplio y una biblioteca de aperturas con 8.000 posiciones. El autor también ha seguido mejorando la edición de 48K, que ha recibido ajustes destinados a reforzar su juego sin aumentar el espacio ocupado.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;No todo ha funcionado como esperaba. Emelin cuenta que algunos intentos de mejorar el programa mediante un solucionador de problemas de vida y muerte, pequeñas redes neuronales o simulaciones especializadas terminaron empeorando sus resultados. En una máquina tan limitada, razonar mejor no siempre significa jugar mejor: si el conocimiento añadido ralentiza demasiado los cálculos, la pérdida de velocidad puede superar sus beneficios.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El proyecto tiene además una vertiente muy actual. El propio autor reconoce que ha utilizado un asistente de programación basado en inteligencia artificial, aunque subraya que cada idea fue comprobada mediante miles de partidas de prueba. Una experiencia concreta que añade un nuevo matiz al debate sobre la IA y el desarrollo de videojuegos para sistemas clásicos, un tema que ya abordamos en El Mundo del Spectrum en nuestro artículo «&lt;a href="https://www.elmundodelspectrum.com/adios-homebrew-hola-home-ia-brew/" data-type="post" data-id="197709791"&gt;Adiós Homebrew, ¿hola Home-iA-brew?&lt;/a&gt;».&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Y hay una última curiosidad. Las dos versiones de Go 9×9 pueden enfrentarse a jugadores humanos a través del servidor Online Go Server (OGS). Según explica Emelin, su profesor, Alexandre Dinerchtein, profesional de tercer dan y siete veces campeón de Europa, consideró que el programa podría haber ganado el primer campeonato mundial de Go por ordenador, celebrado en 1984. Para comprobarlo, el autor enfrentó su creación al programa NEMESIS, ganador de aquel torneo, y el resultado fue contundente: &lt;strong&gt;seis victorias para el Spectrum y ninguna para su rival&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Go 9×9 es un nuevo ejemplo de cómo el desarrollo para máquinas clásicas sigue explorando territorios inesperados. No se trata únicamente de adaptar un juego moderno a un ordenador antiguo, sino de encontrar soluciones ingeniosas para que una máquina con recursos mínimos pueda abordar un desafío que durante años puso a prueba a los sistemas más avanzados.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Puedes jugar a Go 9×9 en sus versiones de 48K y 128K desde el navegador o descargar los juegos para probarlos en emulador o en un ZX Spectrum real.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://lawlord.itch.io/go-9x9" target="_blank" rel="noreferrer noopener nofollow"&gt;&lt;strong&gt;Pulsa aquí&lt;/strong&gt; para descargar o jugar al &lt;em&gt;Go 9×9&lt;/em&gt; y &lt;em&gt;Go 9×9 128K&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/go-9x9-el-zx-spectrum-aprende-a-jugar-al-go-con-inteligencia-artificial/"/>
-    <published>2026-10-16T08:30:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709826</id>
     <title>El clásico Super Mario Land de Gameboy llega al Spectrum</title>
@@ -2129,5 +2059,89 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/anubis-el-juego-de-msx-portado-al-spectrum-que-ha-tardado-40-anos-en-terminarse/"/>
     <published>2026-12-01T10:45:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197709965</id>
+    <title>Naya Goes To Sleep: los Mojon Twins nos llevan de aventuras por el mundo de los sueños</title>
+    <updated>2026-12-03T18:57:15+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/naya-goes-to-sleep-spectrum-min.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;¡Nuevo juego de The Mojon Twins para ZX Spectrum! Y esta vez llega acompañado de una historia especialmente entrañable. Se trata de &lt;strong&gt;Naya Goes To Sleep&lt;/strong&gt;, una nueva producción para Spectrum 128K que acaba de publicar el grupo y que tiene detrás una dedicatoria muy especial.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La protagonista es Naya, una niña que se va a dormir después de que su padre le desee dulces sueños. Pero, como suele suceder en las mejores aventuras, la tranquilidad dura poco. En sus sueños aparece una enorme hormiga con muy malas intenciones que amenaza con convertir la noche en una auténtica pesadilla.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Por suerte, Naya no estará sola. Su perrita Bandi la acompañará en esta aventura y será su principal fuente de seguridad. Hay un detalle que hace que la historia sea todavía más especial: Bandi era la perrita de la familia y falleció. Wan (jfjara), responsable del juego, ha querido convertir este título en un regalo para su hija, dedicándole unas palabras preciosas en la propia página del lanzamiento.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
+
+&lt;/p&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Tres mundos de sueños y muchos peligros&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En Naya Goes To Sleep tendremos que atravesar tres mundos de sueños. Cada uno cuenta con tres fases, un jefe final y una pantalla de bonus. Nuestro objetivo en cada fase será alcanzar a Bandi antes de que se agote el tiempo.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Durante el recorrido podremos recoger chucherías que nos proporcionarán puntos y mejorarán nuestra capacidad de ataque. Al reunir 20 conseguiremos disparar dos proyectiles simultáneamente. También encontraremos relojes que añadirán 15 segundos al cronómetro y objetos que nos proporcionarán invencibilidad temporal.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Las pantallas de bonus nos propondrán un pequeño desafío: tendremos diez segundos para recoger doce chucherías. Si lo conseguimos, obtendremos una vida extra.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Comenzaremos con tres vidas, cada una con dos corazones, y podremos conseguir vidas adicionales alcanzando determinadas puntuaciones.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Una nueva producción de los Mojon Twins&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El juego mantiene la esencia de las producciones de los Mojonos, apostando por una aventura de plataformas con acción, enemigos, jefes y diferentes elementos que recoger durante nuestro recorrido. En esta ocasión el trabajo de los Mojon Twins nos recuerda a nuestro adoradísimo &lt;a href="https://www.elmundodelspectrum.com/rainbow-islands-1990-ocean/" data-type="post" data-id="21500"&gt;Rainbow Islands&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En los créditos encontramos a Wan (jfjara), responsable de la idea, el código y los gráficos; Davidian (Murciano), encargado de la música; y Na_th_an y Anjuel, que han prestado apoyo al desarrollo y los gráficos. La portada es obra de Inma Jara.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La dedicatoria personal de Wan convierte este lanzamiento en algo más que un nuevo juego para nuestro Spectrum. Es una pequeña y encantadora historia familiar transformada en una aventura de 8 bits. Cómo no vamos a querer a estos chicos.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Naya Goes To Sleep ya está disponible para ZX Spectrum 128K.&lt;/strong&gt; El archivo se distribuye en formato TAP y tiene un tamaño de 79 KB. Para conseguirlo hay que realizar una aportación mínima de 2 euros. Qué menos, amigos.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¡Una nueva alegría para todos los aficionados al Spectrum y una ocasión perfecta para apoyar el trabajo de The Mojon Twins!&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://mojontwins.itch.io/naya" target="_blank" rel="noreferrer noopener"&gt;Podéis conseguirlo aquí&lt;/a&gt;.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/naya-goes-to-sleep-los-mojon-twins-nos-llevan-de-aventuras-por-el-mundo-de-los-suenos/"/>
+    <published>2026-12-03T18:57:15+00:00</published>
   </entry>
 </feed>

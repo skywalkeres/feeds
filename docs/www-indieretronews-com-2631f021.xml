@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-02T10:43:43+00:00</updated>
+  <updated>2026-12-03T19:58:30+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,102 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1003320420380573281</id>
-    <title>Batman - 1986 isometric action-adventure game by Ocean Software gets a Commodore Plus/4 &amp; C64 port</title>
-    <updated>2026-11-26T20:25:05+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPXUjs4Bg-bFuhsbEQpnjNihI6fQ63jOzhKMEGkunemFROGl5B6JuYA6x7FyCwXcQjI2aW3ZbgrP-i28upJNyfa3_s6yMpW-1NaTJveZ_b9FbTlOphlLUMEadpnVikMMsyRoaHEolIilhpin9dS3jImgn4npURvhGMbNqCE_eISEKkc_A0YQYNPe1D068/w1200-h630-p-k-no-nu/bat.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1003320420380573281" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;We haven't featured a Commodore Plus/4 game for awhile, so to change all that here's Ocean Software's 1986 classic Batman, which has finally arrived on this system as well as the C64. Originally a massive hit on the ZX Spectrum 48k, this isometric action-adventure drops players into a 3D-styled world brought to life by programmer Jon Ritman and artist Bernie Drummond. The mission remains just as tricky as you remember: explore the depths of the Batcave to track down seven scattered parts of the Batcraft hovercraft so you can rescue Robin.&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/zK8DZIHDjBo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=zK8DZIHDjBo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Thanks to the efforts of Chronos from Absence and Murphy from Exceed bringing this caped crusader to the Plus/4 was no small feat. Because the Plus/4 sports a noticeably weaker CPU than the Spectrum, Murphy had to put the code through several rounds of heavy optimisation just to get the game running smoothly enough to be genuinely fun. For retro heads going back to the 80's, it will be fascinating to boot this up alongside Head Over Heels—which runs on the exact same engine—to see how the two versions stack up.&lt;/p&gt;&lt;div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;Released by: Absence (ACE)&lt;/li&gt;&lt;li&gt;Released by: Exceed (EXD)&lt;/li&gt;&lt;li&gt;Code by:&lt;span&gt;	&lt;/span&gt;Chronos&lt;/li&gt;&lt;li&gt;Code by:&lt;span&gt;	&lt;/span&gt;Murphy&lt;/li&gt;&lt;li&gt;Notes: AKA Batman +8 PAL/NTSC. A conversion of the ZX Spectrum classic, released for both C64 and Plus/4. The music played in the intro is Batman (short) by JCH, and the advanced frequency converter used to play it on native TED, emulates the lower notes. AI disclosure: AI assisted.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://plus4world.com/software/Batmano%20versions%20stack%20up."&gt;Source&lt;/a&gt; 2) &lt;a href="https://csdb.dk/release/?id=265766"&gt;C64 Version&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/batman-1986-isometric-action-adventure.html"/>
-    <published>2026-11-26T20:25:05+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-3962216597014418494</id>
-    <title>Wizard of Wor AGA - A classic Arcade game gets an Amiga AGA edition via AI/dlfrsilver</title>
-    <updated>2026-11-26T20:40:44+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXMLB-BQh1OFl_bR0T4PgdWYhyphenhyphenteyYjWvNVUN23AnMJ5xX2Ps3lbR7MBPzyFCHvpacOcKB7-dZn7D30YAX0zw4zkxgTT0nlkjAzaodjVW8KX8oeVpOiEXVcDJ_mqf8p8cuGk6WkhQEKdGSz12zN-WCj_aneMOm-BZOJylPq4AKm4yx0Z1RhKTjVXvY-qA/w640-h410/Clipboard_11-26-2026_01.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-3962216597014418494" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Amiga owners you might like this arcade update, as if you remember playing and hopefully enjoying the 1980's Arcade game of Wizard of Wor, which also appeared on the Atari 8-bit, Atari 2600, Atari 5200, Bally Astrocade and C64. Then you'll be pleased to know that dlfrsilver has released Wizard of Wor AGA for the Commodore Amiga. A version of the game that he says, "was not only a request by a friend, but the jingles, sfx and voices can't be in chip ram (2mb of them), so you can't have the A500 loading constantly the audio as it takes too much space".&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/iSc77LwDlHo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=iSc77LwDlHo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;This port takes advantage of your system's memory, preloading all 79 digitised speech samples straight into Fast RAM while keeping the graphics, sound effects, and Paula playback buffers in Chip RAM—meaning you won't experience any annoying disk access mid-game. You don't even need an accelerator card to run it either, as the game is built for a standard 14 MHz 68020 CPU with an AGA chipset, using 2.75 MB of memory in total (1.16 MB of Chip RAM and 1.59 MB of Fast RAM, so 4 MB of Fast RAM is recommended, though a 2 MB Chip / 2 MB Fast setup should theoretically do the trick on real hardware). Once you're in, it's pure arcade nostalgia: just hit 5 to insert a coin, press 1 or 2 to jump into the action, tap F1 if you want to tweak and save your settings, or hit ESC whenever you're ready to drop back to Workbench.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://eab.abime.net/showthread.php?t=124571"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/wizard-of-wor-aga-classic-arcade-game.html"/>
-    <published>2026-11-26T20:40:44+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4284036232688668646</id>
-    <title>Hunter - Action/Adventure classic by Activision is getting a performance boosted Amiga RTG version</title>
-    <updated>2026-11-26T21:01:40+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfiVbWqKoio7sZHZeB4xm3_m0LYOB0qPQ0WgeXN429SD_8YP5KwTETnNUtSzWXAgmSBFvQvIZzos_aGHzW7Vb1sG_G6VLhG-4w2RAwJVLTpLrVhDriAA_QVTjvBU3oZbtKnvBbPd9Ci0bEVmNGxT5D7KOwKSxy7Hacae6imA1LX74HABnfmLLYS-zM4k4/w640-h448/hunter.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4284036232688668646" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Let's go back in time, right back to 1991 when Activision released 'Hunter' for the Amiga and Atari ST. An action-adventure game that by today's view point would be classed as a Battlefield 4, Grand Theft Auto and Far Cry mix. Expansive, open worlds, a military theme, and the focus on small squads of soldiers or lone heroes. Well if you remember this fine game, then you'll be pleased to know that Marco-Both is working on a performance boosted Amiga RTG version. A version of the game you can see in this early footage that's been sent to us via X.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/o_auL1JPeBA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=o_auL1JPeBA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Tested on a Warp1260, the updated port bypasses the standard Amiga chipset entirely to run via Picasso96 on RTG graphics cards, shifting rendering duties from the blitter to the CPU and keeping program buffers in Fast-RAM for a dramatic speed increase. The overhaul makes the game fully system-friendly—allowing players to launch it directly from Workbench, save progress straight to the hard drive, and cleanly exit back to the operating system without rebooting. Visually, the 3D world now renders at a crisp 640x480 resolution with polygon anti-aliasing and expanded draw distances ("Far" and "Very Far") that scale the horizon and bring distant objects into view. Players can tweak these enhancements—including switching back to the classic 320x240 resolution, toggling an FPS counter, and adjusting object detail—via a built-in settings menu that saves preferences directly to a settings.ini file.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://x.com/Nelson68k"&gt;Source&lt;/a&gt; 2) &lt;a href="https://github.com/Marco-Both/Hunter-RTG"&gt;GitHub (Not Available Yet)&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/hunter-actionadventure-classic-by.html"/>
-    <published>2026-11-26T21:01:40+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1330828300684499618</id>
-    <title>Mirror Signal Manslaughter - A Sensible Software Grand Theft Auto mash up for the Commodore Amiga</title>
-    <updated>2026-11-26T21:27:47+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjeTOTuLfgn3zrSeZiG2Zt8q6_Sei4SFG6z1f9iv3zrg3Cifo74FBBDNSCCjcugMfeRZ63WPD81N6sWehyH-ifmXm2g8-pKVv1z-_q1Dk1k_A23abO6cqilNhzUozEyGIwxUdtTy76omLTA-fufARblskSz1OHZ6pxp87ztQI1LmC-6XeTzFcXZ-rSi6A/w640-h366/Clipboard_11-26-2026_01.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1330828300684499618" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's possibly the last Amiga news story for today and one I think you might just like! As chiptune musician and developer LukHash has unveiled Mirror Signal Manslaughter, a brand-new title for the Commodore Amiga. Designed as an affectionate nod to the legendary British studio Sensible Software, the game takes a classic Grand Theft Auto-style concept and reimagines it through a distinctly 16-bit lens.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;Interestingly, the project actually revives an abandoned concept that the Sensible Software team originally dreamed up back in 1991—several years before Rockstar’s iconic crime series ever hit the shelves. By blending that scrapped early-nineties pitch with the studio's signature style, LukHash has created a tongue-in-cheek tribute to one of the Amiga's greatest developers, offering a nostalgic slice of what might have been if the original lads had seen the idea through.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://x.com/lukhash/status/2125689459383394738"&gt;Twitter&lt;/a&gt; 2) &lt;a href="https://lukhash.com/game/MSM.adf"&gt;Download &lt;/a&gt; ( Right Click Save Link As )&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/mirror-signal-manslaughter-sensible.html"/>
-    <published>2026-11-26T21:27:47+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-3945084539320123312</id>
-    <title>Vroom - A brilliant Amiga racer from the 90's gets a performance boost via Vesuri</title>
-    <updated>2026-11-27T12:55:59+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZceOqqPbfgMMpaTjVchvM3WIv-c0TulOQr2nb5zhZafSIt0-1KBG9Ngeac14Wao2NTPfdX3pJq5s4t629SwxuoQf4YHGhtYRxAWDZLDC5LPkH7mKaQqxYU6UfnDd9ECiVkv2HdErUkYZSP0trDc5TWdblSz5f539wJ1CYVahtn21FlqZdkrTN0C3o1oc/w640-h400/vrooon.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-3945084539320123312" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Time for some great Friday news, as developer Vesuri has released a brand-new update called Vroom Enhanced. Originally programmed by Daniel Macré and published by Lankhor in 1991, Vroom quickly earned a reputation for its simple yet addictive gameplay—even prompting Amiga Computing to joke that the fast-paced racer had turned their reviewer into a "driving freak." Now, more than three decades after its debut on the Atari ST, Amiga, and MS-DOS, this beloved speedster is getting a serious boost overhaul tailored for expanded Amiga hardware.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Cp0HXklJtuw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Cp0HXklJtuw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;Real Hardware&lt;/p&gt;&lt;p&gt;When running on 68020+ machines, Vroom Enhanced unlocks its full original NTSC speed even on PAL setups, rendering at a silky-smooth 50 or 60 frames per second with interpolated movement between game steps. The update also cleans up the audio and controls, ensuring music and sound effects play at their proper tempo on PAL systems while eliminating annoying audio pops and clicks during the practice race. Players can now pick the Red Player’s port and input device directly from the splash window, and a long-standing bug where rapid mouse movements sent the control marble flying in the wrong direction has finally been squashed, with the installed icon automatically handling the new CUSTOM4, CUSTOM5, and CACHE settings.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="http://eab.abime.net/showpost.php?p=1833765&amp;amp;postcount=184"&gt;Discussion&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/vroom-brilliant-amiga-racer-from-90s.html"/>
-    <published>2026-11-27T12:55:59+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-376498360966084674</id>
-    <title>Tyrian - A legendary DOS scrolling shooter, playable in your browser!</title>
-    <updated>2026-11-27T13:13:36+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhni4SFdLDjYPpwGxYl-GxmXuMxqywwW5bC-3m43HyUNBgrZUHnpTfTI46bDYMh16wS0umOjrVP8E2Nt2iHT_ogHqsXD6OOhryF9HSeQLpC8vlWSaNY6WR2t6R_hI2Y-q8Oi_eWaMiHKALtAp1h3No34Pap_Y8ZqkdHBT4MjWWiSbHL6na6ReFC3CLBkgA/w640-h484/tyrrian.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-376498360966084674" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Shoot em ups and Shooters have never gone out of fashion, there's something to be said about blasting waves of enemies on screen, while collecting wicked power ups and listening to that thumping soundtrack. Thankfully one such developer likes to keep the retro goodness going, as OpenTyrian has made available through browser play 'Tyrian'. A legendary DOS game from Eclipse Software that was launched way back in 1995. To coincide with this news, I've got a video from the game to give you a glimpse of what this shooter is like to play.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ajaLO_vmEJg" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ajaLO_vmEJg"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Blast your way through a classic 1990s space shooter without downloading a single file, thanks to a new browser-based version of Tyrian from the OpenTyrian team. Originally created by Eclipse Software back in 1995, this legendary vertical-scrolling arcade shooter eventually became beloved freeware—and this web build comes pre-packaged with all the original freeware data so you can jump straight into the action. Set in the year 20,031, the game puts you in the cockpit as Trent Hawkins, a skilled fighter pilot hired to take down the corrupt MicroSol corporation and save the galaxy. Whether you want to dive in to finish the full story campaign, or play just a couple of levels this classic shooter is ready to play right from your browser window.&lt;/p&gt;&lt;p&gt;Links :1) &lt;a href="https://www.recompiled.games/games/tyrian?from=%2F%3Fplatform%3Dpc"&gt;Website&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/tyrian-legendary-dos-scrolling-shooter.html"/>
-    <published>2026-11-27T13:13:36+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-4482775097991433418</id>
     <title>FASTER - A super-fast and silky-smooth racing game for the Atari STE by Jonathan Thomas gets an Amiga version!</title>
@@ -185,22 +89,6 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/11/pitfall-ii-lost-caverns-activision.html"/>
     <published>2026-11-29T12:54:24+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9110491489660968371</id>
-    <title>Zezito and the Lost Stars - A rather lovely platformer is teased with a demo for the C64 by Iapetus</title>
-    <updated>2026-11-29T15:17:20+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3trVQAv297nFAIAhRlawuRmxxcYOWmxS4ZcrxYvx-TdVcIE5yo_xk6dknMBbH46qAkwIxvCRxve8BtC4gzR6kT44GVqg6rMr6nnz17yMxiKdJmtLjS_CJtsYaTrAXUdcIEsFySX0sBKlfHBbavEds3h0pmI-opeoJPYWlrChpq2CBFzrESu70_n259tw/w640-h510/game.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-9110491489660968371" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Commodore 64 owners have a charming new platformer to keep an eye on from developer Iapetus that isn't being developed with any AI assistance. Titled as Zezito and the Lost Stars, the game puts you in charge of saving the night sky after a witch named Malandra locks 99 stars away inside her castle. With Malandra out of town for the annual general witch meeting, Zezito seizes his chance to sneak in and return every last one before the darkness loses its sparkle for good.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/vBn1csbMOzA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=vBn1csbMOzA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Of course, the castle isn't completely empty, so Zezito will have to dodge the troublesome minions she left behind—namely a swarm of crazy bats and some nasty spiked snails. While the full game is slated to arrive soon, you can already jump in and help Zezito out by trying a playable demo that includes 36 of the missing stars.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://iapetus2019.itch.io/zezito-and-the-lost-stars-c64"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/zezito-and-lost-stars-rather-lovely.html"/>
-    <published>2026-11-29T15:17:20+00:00</published>
   </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-9089547047578342687</id>
@@ -329,5 +217,103 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/master-of-magic-amigaos-68k-port-of.html"/>
     <published>2026-12-02T10:43:43+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4586715154278082325</id>
+    <title>Night Porter - A CCTV horror released for the ZX Spectrum by AI/alvynmcg</title>
+    <updated>2026-12-02T19:25:01+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Fancy a bit of horror this evening on your speccy? Then come and check out Night Porter! A CCTV anomaly horror game from developer alvynmcq for the ZX Spectrum. Set in County Antrim’s historic Garron Tower—an 1850s cliffside building perched on black basalt that has served as a summer house, a hotel, and a boarding school—the game puts players on the graveyard shift with a simple directive from</content>
+    <link href="https://www.indieretronews.com/2026/12/night-porter-cctv-horror-released-for.html"/>
+    <published>2026-12-02T19:25:01+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-851867030769108064</id>
+    <title>Smiley's Quest - A classic arcade of skill and strategy for the Amstrad CPC by Home Developments</title>
+    <updated>2026-12-02T21:47:28+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiujyT0rPsJxYFXEspWg51tbzIupjo_cFSlM5ROrgvy2Eu6Y0rGa8Nql-kNCACkP6SS_AOiyt-jzdKUWFJ5Q10oqgSDPLJnJxUKCbFmT5ezts0sI2Yk-ibc7uJCUca4VRt3G70EpWFH8jJcB9KvfF6yhUJeGqtU0NpJMKj1QYIp_NKpRSiiTG-3xpOwvFo/w640-h426/smiley.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-851867030769108064" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's Smiley's Quest, a new arcade title for the Amstrad CPC from Hope Developments. The game tasks players with guiding Smiley around grid-based boards to paint dots and fill in squares—all while dodging pesky ghosts and slime lurking around every corner. While there are 50 increasingly tricky levels to conquer, alongside fruit-collecting bonus stages and handy pickups like stars and rays to keep the gameplay fresh, the game can be played either solo or via co-op with a mate to keep the entertainment going.&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bBsFzk7bT_w" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bBsFzk7bT_w"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Players can even tweak the controls to their preference by switching between Original and Continuous movement styles as they hunt for a coveted spot on the Top 10 high-score table. So, if you reckon you have the skill to colour every  last square without getting caught, it is time to fire up your Amstrad and join the quest!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Although it doesn't mention AI, there's a possibility this game was developed with some assistance especially as the itch io thumbnails were AI created!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://hope-developments.itch.io/smileys-quest-amstrad-cpc"&gt;Source &lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/smileys-quest-classic-arcade-of-skill.html"/>
+    <published>2026-12-02T21:47:28+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9110491489660968371</id>
+    <title>Zezito and the Lost Stars - A rather lovely platformer with a demo for the C64 by Iapetus</title>
+    <updated>2026-12-03T11:16:19+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3trVQAv297nFAIAhRlawuRmxxcYOWmxS4ZcrxYvx-TdVcIE5yo_xk6dknMBbH46qAkwIxvCRxve8BtC4gzR6kT44GVqg6rMr6nnz17yMxiKdJmtLjS_CJtsYaTrAXUdcIEsFySX0sBKlfHBbavEds3h0pmI-opeoJPYWlrChpq2CBFzrESu70_n259tw/w640-h510/game.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-9110491489660968371" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Commodore 64 owners have a charming new platformer to keep an eye on from developer Iapetus that isn't being developed with any AI assistance. Titled as Zezito and the Lost Stars, the game puts you in charge of saving the night sky after a witch named Malandra locks 99 stars away inside her castle. With Malandra out of town for the annual general witch meeting, Zezito seizes his chance to sneak in and return every last one before the darkness loses its sparkle for good.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/vBn1csbMOzA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=vBn1csbMOzA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Of course, the castle isn't completely empty, so Zezito will have to dodge the troublesome minions she left behind—namely a swarm of crazy bats and some nasty spiked snails. While the full game is slated to arrive soon, you can already jump in and help Zezito out by trying a playable demo that includes 36 of the missing stars.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://iapetus2019.itch.io/zezito-and-the-lost-stars-c64"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/11/zezito-and-lost-stars-rather-lovely.html"/>
+    <published>2026-12-03T11:16:19+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6269277993410344786</id>
+    <title>Boop!! - A turn-based puzzler with kittens for the Amstrad CPC by AI/John Lobo</title>
+    <updated>2026-12-03T12:40:59+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ_GD3mi7g7zFJ9VcG13q117HaJfBzcqXtSOuSjY9_oGD1PnSi3Eq9KNfqceW5_xpJCRQBWMLrdunCk4yHErQd-BhmH5GCsD7NQGSHqSGpkf0zXhxD6sy_Rzqcmai7m4uFou21pxfAvN8Gvfzv6vutg2_Bu2wiaoIPcPcEGU3mapZjtYN-QmTR9tqxHDk/w640-h422/boop.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6269277993410344786" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Welcome to Boop!!, a brand-new turn-based puzzle title for the Amstrad CPC 6128. Created by developer John Lobo, the game puts players on a compact 6×6 grid where the goal is simple on paper yet tricky in practice: drop your kittens and cats onto the board, nudge adjacent pieces out of the way, and line up three full-grown cats to claim victory. Every placement sends neighbouring felines sliding across the tiles, meaning a clever move can set up a winning row—or promote a trio of lined-up kittens into bigger, more commanding cats—while simultaneously shoving your rival's pieces off the edge.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/4Biy6xYdnBE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=4Biy6xYdnBE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Boop!! offers plenty of replay value. Those looking for a stiffer test can jump into Ascension mode, a gauntlet spanning four distinct boards and four increasingly tough opponents with a championship title on the line. Best of all, your progress carries over between wins whether you are playing directly in a web browser or running a writable DSK file on original hardware or an emulator. And if the chain-reaction board physics ever get a bit overwhelming, toggling the handy push preview—either from the main menu or by tapping H mid-match—highlights every resulting nudge and board ejection with neat dashed outlines before you commit to a move.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Graphics&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://johnlobo73.itch.io/boop"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/boop-turn-based-puzzler-with-kittens.html"/>
+    <published>2026-12-03T12:40:59+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2899580330239225647</id>
+    <title>Alien Trilogy &amp; Alien Resurrection -  A horror bonanza as PlayStation Aliens are fully modernized and recompiled for PC</title>
+    <updated>2026-12-03T13:11:23+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Horror fans are having a massive moment right now, and fans of the Xenomorph universe just got two huge reasons to dig out their old PlayStation discs or Roms. Two separate fan projects have landed for PC, bringing classic PlayStation titles Alien Trilogy and Alien Resurrection to modern Windows setups without the need for traditional emulation.&amp;nbsp;First up is Alien Trilogy: Remastered, a</content>
+    <link href="https://www.indieretronews.com/2026/12/alien-trilogy-alien-resurrection-horror.html"/>
+    <published>2026-12-03T13:11:23+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1971806615771615212</id>
+    <title>Jaguar XJ220 - A classic racing game is getting an Amiga AGA enhancement</title>
+    <updated>2026-12-03T15:54:39+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiluqR73GWyT2x1tnVfv5DUxNLHHiHXPptttVK09LSdwlii8TPYV8lOvB8fSQ5zrDytqU4rDFxPA5SxiHh1uOXJcFFHHpCbbha-uL2xI2F1W_QcZQt7sCk-JBnLuq44h8zl17dK1xFVPpbI1amsCLMGfTrsvAnwCfirS_ie1aoUPjIoB27Jqs1HNu_ml9g/w640-h512/XJ.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1971806615771615212" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Looking through X I've just found out that Mathew Smith is giving the 1992 Commodore Amiga classic Jaguar XJ220 a feature packed Amiga AGA overhaul. Built directly on top of the original game engine, this upgraded edition takes advantage of the AGA chipset to deliver much richer 24-bit colour palettes and sharper, reworked car sprites, all running at a smooth PAL 50Hz. The audio is getting some love too, using the native Paula sound chip so players can finally enjoy the music and sound effects playing simultaneously without having to choose between them.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;It is a fitting tribute to a racer that's still popular even in the Amiga scene today. Back then, reviewers raved about its polish and built-in track editor, with Amiga Action handing it a massive 98% for its intuitive handling and CU Amiga praising its weather effects, detailed visuals, and standout audio. Even The One Amiga scored it 85%, calling it an essential buy that easily beat out rivals like Lotus II to claim the crown as the best arcade-style racer on the system (wiki).&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/jaguar-xj220-classic-racing-game-is.html"/>
+    <published>2026-12-03T15:54:39+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1995844066891743658</id>
+    <title>GEOBLASTER - A rather cool Geometry Wars clone for the Amiga via AI/Boingballs</title>
+    <updated>2026-12-03T19:58:30+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">A Geometry Wars clone called GeoBlaster has appeared via AI and Boingballs. Taking clear inspiration from modern twin-stick classics, the game drops you into a reactive, physically deforming neon grid where the floor literally ripples and bends under the weight of your firepower. You will dodge relentless enemy formations, fight your way out of gravitational vortices, scoop up cores, and trigger</content>
+    <link href="https://www.indieretronews.com/2026/12/geoblaster-rather-cool-geometry-wars.html"/>
+    <published>2026-12-03T19:58:30+00:00</published>
   </entry>
 </feed>
