@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-04T07:40:00+00:00</updated>
+  <updated>2026-12-04T17:30:35+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,74 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47830</id>
-    <title>Stephen King corrige a su yo de 20 años al recuperar la novela inédita “1968”</title>
-    <updated>2026-12-02T22:57:20+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47830.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=516"&gt;Stephen King&lt;/a&gt; está revisando &lt;i&gt;1968&lt;/i&gt;, una novela que escribió cuando tenía 20 años, y parte del trabajo consiste en cuestionar las decisiones de aquel autor principiante. Así lo explicó en una entrevista del número de octubre de &lt;i&gt;Locus&lt;/i&gt;: para él, recuperar el manuscrito tiene algo de colaborar con su versión más joven.
-&lt;br /&gt;
-&lt;br /&gt;La distancia entre ambos aparece especialmente en los personajes. Al revisar determinados pasajes, King encuentra comportamientos que entonces le parecían creíbles y que ahora considera poco realistas. Esa diferencia de perspectiva es uno de los aspectos que más le divierten del proceso, en el que bromea con tener la última palabra frente a su antiguo yo.
-&lt;br /&gt;
-&lt;br /&gt;El texto original surgió en 1968, después de una ruptura sentimental. King se refugió en aquel mundo imaginario y terminó una novela extensa que acabó apartando porque no le convencía. Su valoración cambió cuando volvió a leerla y encontró posibilidades en un trabajo que había dado por perdido.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;La revisión todavía no equivale a un anuncio de publicación.&lt;/b&gt; El escritor admite que está probando qué puede hacer con el material y que quizá no llegue a editarlo. Las declaraciones tampoco detallan su argumento, por lo que aún no permiten precisar qué clase de historia contiene &lt;i&gt;1968&lt;/i&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47830"/>
-    <published>2026-12-02T22:57:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47831</id>
-    <title>“Godzilla Minus Zero” se pasa al blanco y negro: tráiler de una versión retocada plano a plano</title>
-    <updated>2026-12-02T23:04:28+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47831.jpg" /&gt;&lt;/p&gt;Toho y GKIDS han presentado el tráiler de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45765"&gt;Godzilla Minus Zero&lt;/a&gt;&lt;/i&gt; en su nueva edición en blanco y negro, titulada &lt;i&gt;Minus Color&lt;/i&gt;. El regreso de la secuela a los cines viene acompañado de un tratamiento de imagen supervisado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54190"&gt;Takashi Yamazaki&lt;/a&gt;, con el que recupera la estética monocroma de los primeros títulos de la saga.
-&lt;br /&gt;
-&lt;br /&gt;El productor &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=588472"&gt;Kazuaki Kishida&lt;/a&gt; ha explicado en declaraciones a &lt;a href="https://www.screendaily.com/news/godzilla-minus-zero-set-for-black-and-white-re-release-as-team-talk-sequel-challenges-and-rejecting-ai/5223004.article"&gt;Screen Daily&lt;/a&gt; que el equipo ha realizado &lt;b&gt;un nuevo etalonaje escena a escena y plano a plano&lt;/b&gt;. Según sostiene, el objetivo es aportar una apariencia casi documental y reforzar la sensación de que los acontecimientos podrían haber sucedido en nuestro mundo.
-&lt;br /&gt;
-&lt;br /&gt;La iniciativa continúa el camino de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44501"&gt;Godzilla Minus One&lt;/a&gt;&lt;/i&gt;, que también contó con una versión monocroma estrenada en 2024. Ahora es su continuación la que recibe esta revisión visual, con un tráiler y un cartel propios.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Un regreso a los cines con fecha de salida en Norteamérica&lt;/b&gt;La edición en blanco y negro se estrenará el &lt;b&gt;11 de diciembre en Norteamérica, Reino Unido e Irlanda&lt;/b&gt;. Para el mercado norteamericano, GKIDS también ha confirmado que las proyecciones de ambas versiones, en color y monocroma, terminarán después del 26 de diciembre.
-&lt;br /&gt;
-&lt;br /&gt;La historia transcurre en 1949, dos años después de la primera película, y retoma a la familia Shikishima cuando una nueva calamidad amenaza la recuperación de Japón. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=31989"&gt;Ryûnosuke Kamiki&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=425815"&gt;Minami Hamabe&lt;/a&gt; regresan como Koichi y Noriko.
-&lt;br /&gt;
-&lt;br /&gt;En España, donde la versión en color se estrenó el 6 de noviembre, es poco probable que vea la luz, al menos en los cines.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="fancybox img-hover-v1" href="https://images.abandomoviez.net/db/poster/db_posterss_90674.jpg" rel="gallery3" title="Godzilla minus zero"&gt;&lt;/a&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47831"/>
-    <published>2026-12-02T23:04:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47832</id>
-    <title>Un monstruo que se impone como padre: nuevo póster de “The Third Parent”</title>
-    <updated>2026-12-02T23:08:29+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47832.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=732"&gt;Crispin Glover&lt;/a&gt; pone rostro a Tommy Taffy en el nuevo póster de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=46618"&gt;The Third Parent&lt;/a&gt;&lt;/i&gt;. El cartel acerca la mirada a esta criatura de apariencia humana, con un ojo azul y una sonrisa apenas insinuada sobre un rostro que recuerda al de un muñeco. Es la presentación del intruso que convertirá la convivencia de una familia en una pesadilla.
-&lt;br /&gt;
-&lt;br /&gt;La historia arranca durante las celebraciones del 4 de julio en un barrio residencial estadounidense. Allí aparece Tommy, que se hace pasar por humano para infiltrarse en la comunidad y someter a una familia. Una vez dentro, &lt;b&gt;se atribuye la autoridad de un tercer padre y obliga a todos a obedecer sus reglas&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="fancybox img-hover-v1" href="https://images.abandomoviez.net/db/poster/db_posterss_90675.jpg" rel="gallery3" title="El tercer padre"&gt;&lt;/a&gt; 
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=59807"&gt;David Michaels&lt;/a&gt; escribe y dirige esta adaptación de los relatos de terror difundidos en Internet por Elias Witherow. Junto a Glover, el reparto está encabezado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1916"&gt;Rob Lowe&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=15057"&gt;Roselyn Sánchez&lt;/a&gt;, que interpretan al matrimonio cuya familia queda bajo el control de Tommy.
-&lt;br /&gt;
-&lt;br /&gt;Bleecker Street estrenará la película en Estados Unidos el &lt;b&gt;22 de enero de 2027&lt;/b&gt;. En España, DeAPlaneta la mantiene entre sus próximos lanzamientos en cines, todavía sin una fecha concreta anunciada.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47832"/>
-    <published>2026-12-02T23:08:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47833</id>
-    <title>Olivia Cooke cree haber encontrado a una elegida de Dios en el tráiler de “Visitation”</title>
-    <updated>2026-12-02T23:15:44+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47833.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=252227" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="252227"&gt;Olivia Cooke&lt;/a&gt; interpreta a una monja convencida de haber encontrado a una elegida de Dios en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44276" class="am-entity-link" data-tipo="pelicula" data-id="44276"&gt;Visitation&lt;/a&gt;&lt;/i&gt;, cuyo tráiler ha presentado en exclusiva &lt;a href="https://bloody-disgusting.com/news/3977194/visitation-trailer-olivia-cooke-nicolas-pesce/"&gt;Bloody Disgusting&lt;/a&gt;. Su personaje, la hermana Bernadette, toma bajo su protección a una adolescente recién llegada al convento, pero sus cuidados se convierten en &lt;b&gt;una obsesión alimentada por lo que considera una misión divina&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;La joven, interpretada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=542760" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="542760"&gt;Isla Johnston&lt;/a&gt;, acaba en Visitation después de que una mentira deliberada trastorne su vida. El centro es un convento católico apartado del mundo al que las familias envían a las hijas que han rechazado, un entorno en el que queda bajo la vigilancia de Bernadette.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/1X66GJm6ZmQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=1X66GJm6ZmQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El regreso de Nicolas Pesce al cine de terror&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La película supone el primer largometraje de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=394372" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="394372"&gt;Nicolas Pesce&lt;/a&gt; desde &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=19496" class="am-entity-link" data-tipo="pelicula" data-id="19496"&gt;La maldición&lt;/a&gt;&lt;/i&gt; (2020). El responsable de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=31971" class="am-entity-link" data-tipo="pelicula" data-id="31971"&gt;The Eyes of My Mother&lt;/a&gt;&lt;/i&gt; trabaja aquí con un guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=582436" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="582436"&gt;Helen Gaughran&lt;/a&gt; y un reparto que también incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=334" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="334"&gt;Olivia Williams&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=84232" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="84232"&gt;Alfie Allen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=26338" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="26338"&gt;Penelope Wilton&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=670" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="670"&gt;Stephen Rea&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;Lionsgate estrenará &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44276" class="am-entity-link" data-tipo="pelicula" data-id="44276"&gt;Visitation&lt;/a&gt;&lt;/i&gt; en Estados Unidos el &lt;b&gt;29 de enero de 2027&lt;/b&gt;. Por ahora, no tiene una fecha de estreno anunciada para España.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47833"/>
-    <published>2026-12-02T23:15:44+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47834</id>
     <title>Inde Navarrette se medirá con Julianne Moore y Juliette Binoche en los Spirit Awards por “Obsession”</title>
@@ -462,5 +394,121 @@
 &lt;br /&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47849"/>
     <published>2026-12-04T07:40:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47850</id>
+    <title>“La constelación del perro”, de Ridley Scott, ya está disponible en Disney+ España</title>
+    <updated>2026-12-04T12:21:58+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47850.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47939" class="am-entity-link" data-tipo="pelicula" data-id="47939"&gt;La constelación del perro&lt;/a&gt;, el thriller postapocalíptico dirigido por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38002" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="38002"&gt;Ridley Scott&lt;/a&gt;, &lt;b&gt;ya está disponible en Disney+ España desde el 3 de diciembre&lt;/b&gt;, tal y como &lt;a href="https://prensa.disney.es/noticias/la-constelacion-del-perro-%28the-dog-stars%29-el-thriller-de-ridley-scott-llega-en-exclusiva-a-disney%2B-el-3-de-diciembre" target="_blank" rel="noopener"&gt;ha anunciado Disney&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;Su incorporación permite verla incluida en la suscripción, después de su paso por los cines y de su lanzamiento en alquiler y compra digital el pasado octubre.
+
+&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una señal de radio más allá del refugio&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Basada en la novela de Peter Heller, la historia sigue a Hig, un joven piloto interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436140" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="436140"&gt;Jacob Elordi&lt;/a&gt;, que sobrevive junto a Bangley, un experto militar encarnado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=907" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="907"&gt;Josh Brolin&lt;/a&gt;. En un mundo devastado por una pandemia, ambos han construido una existencia aislada que les permite mantenerse a salvo.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bFkiiLscOZM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bFkiiLscOZM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Una misteriosa transmisión de radio altera ese equilibrio. La posibilidad de encontrar a otras personas impulsa a Hig a &lt;/p&gt;&lt;p&gt;&lt;b&gt;abandonar la seguridad de su refugio y aventurarse en lo desconocido&lt;/b&gt;, en busca de una vida que vaya más allá de sobrevivir.
+&lt;/p&gt;
+&lt;p&gt;El reparto también cuenta con &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=342784" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="342784"&gt;Margaret Qualley&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3669" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3669"&gt;Guy Pearce&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=62492" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="62492"&gt;Allison Janney&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=23846" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="23846"&gt;Benedict Wong&lt;/a&gt;. &lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47850"/>
+    <published>2026-12-04T12:21:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47851</id>
+    <title>“The Land of Nod”: su productor asegura que el último acto “parece que no debería existir”</title>
+    <updated>2026-12-04T12:24:38+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47851.jpg" class="img-responsive center-block am-content-img-noticia" alt="“The Land of Nod”: su productor asegura que el último acto “parece que no debería existir”" title="“The Land of Nod”: su productor asegura que el último acto “parece que no debería existir”" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47841" class="am-entity-link" data-tipo="pelicula" data-id="47841"&gt;The Land of Nod&lt;/a&gt;, la nueva película de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=577417" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="577417"&gt;Kyle Edward Ball&lt;/a&gt; tras &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43712" class="am-entity-link" data-tipo="pelicula" data-id="43712"&gt;Skinamarink&lt;/a&gt;, ha provocado una reacción especialmente intensa en uno de sus productores. En una entrevista con &lt;a href="https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/" target="_blank" rel="noopener"&gt;Variety&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=104368" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="104368"&gt;Josh Safdie&lt;/a&gt; ha destacado lo perturbador de su último acto, hasta el punto de afirmar que &lt;b&gt;“parece que no debería existir”&lt;/b&gt;.
+&lt;br&gt;
+&lt;br&gt;Su descripción se centra en una sensación muy concreta: ese impulso de salir corriendo de una habitación después de apagar la luz, como si algo pudiera perseguirnos desde la oscuridad. Según Safdie, Ball vuelve a explorar ese miedo infantil y lo lleva hacia una experiencia que considera singularmente inquietante.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Más presupuesto para el terror experimental de Ball&lt;/b&gt;&lt;/h3&gt;El productor también ha señalado que &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47841" class="am-entity-link" data-tipo="pelicula" data-id="47841"&gt;The Land of Nod&lt;/a&gt; dispone de &lt;b&gt;un presupuesto considerablemente mayor que el de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43712" class="am-entity-link" data-tipo="pelicula" data-id="43712"&gt;Skinamarink&lt;/a&gt;&lt;/b&gt;. A su juicio, esos recursos acompañan el cuidado formal del director, cuya nueva propuesta relaciona con el cine experimental de los años setenta de Ernie Gehr.
+&lt;br&gt;
+&lt;br&gt;Safdie sostiene además que la película replantea la manera de utilizar los sobresaltos y explora la amenaza de lo desconocido. Son las impresiones de uno de los responsables de su producción, que ha preferido hablar de sus efectos sobre el espectador sin desvelar qué ocurre en ese último tramo.
+&lt;br&gt;
+&lt;br&gt;Rodada en Canadá durante el invierno, &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47841" class="am-entity-link" data-tipo="pelicula" data-id="47841"&gt;The Land of Nod&lt;/a&gt; está escrita y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=577417" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="577417"&gt;Kyle Edward Ball&lt;/a&gt; y contará con distribución de A24.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47851"/>
+    <published>2026-12-04T12:24:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47852</id>
+    <title>Un ciberterrorista que gana seguidores: tráiler de “Pánico controlado”, con Julia Roberts</title>
+    <updated>2026-12-04T17:24:44+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47852.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    La búsqueda de un ciberterrorista se complica cuando sus ataques empiezan a ganarse el respaldo de parte de la población. Ese es el conflicto que introduce el primer tráiler publicado por Warner Bros. de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48073" class="am-entity-link" data-tipo="pelicula" data-id="48073"&gt;Pánico controlado&lt;/a&gt;, el nuevo thriller escrito y dirigido por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=190365" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="190365"&gt;Sam Esmail&lt;/a&gt;, creador de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=2686" class="am-entity-link" data-tipo="serie" data-id="2686"&gt;Mr. Robot&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;El avance comienza con un mensaje contra un sistema que mantiene a la gente endeudada y sin voz. Sus diálogos describen un ataque a la Bolsa que encuentra aprobación entre la población y plantean un problema para quienes intentan detener al responsable: &lt;/p&gt;&lt;p&gt;&lt;b&gt;su popularidad aumenta con cada nuevo golpe&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/tB0Cm2MOdi8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=tB0Cm2MOdi8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Julia Roberts y Sam Esmail, de nuevo juntos&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5793" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5793"&gt;Julia Roberts&lt;/a&gt; vuelve a trabajar con Esmail después de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41135" class="am-entity-link" data-tipo="pelicula" data-id="41135"&gt;Dejar el mundo atrás&lt;/a&gt;, el thriller que ambos realizaron para Netflix. Aquí encabeza un reparto que también cuenta con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=35824" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="35824"&gt;Elizabeth Olsen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20334" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="20334"&gt;Eddie Redmayne&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=439892" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="439892"&gt;Brian Tyree Henry&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;La presentación oficial también incluye a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6689" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6689"&gt;Ben Chaplin&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8478" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8478"&gt;Aidan Gillen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=379735" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="379735"&gt;Joe Alwyn&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=68833" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="68833"&gt;Domhnall Gleeson&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=339814" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="339814"&gt;Daisy Ridley&lt;/a&gt;. Roberts participa además como productora de la película.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48073" class="am-entity-link" data-tipo="pelicula" data-id="48073"&gt;Pánico controlado&lt;/a&gt;, cuyo título original es Panic Carefully, tiene previsto su estreno en los cines españoles el &lt;b&gt;9 de abril de 2027&lt;/b&gt;, de la mano de Warner Bros.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47852"/>
+    <published>2026-12-04T17:24:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47853</id>
+    <title>El director de “Backrooms” firma un acuerdo de 20 millones de dólares con A24</title>
+    <updated>2026-12-04T17:30:35+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47853.jpg" class="img-responsive center-block am-content-img-noticia" alt="El director de “Backrooms” firma un acuerdo de 20 millones de dólares con A24" title="El director de “Backrooms” firma un acuerdo de 20 millones de dólares con A24" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=581134" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="581134"&gt;Kane Parsons&lt;/a&gt; prolongará su relación con A24 mediante &lt;b&gt;un acuerdo de tres años para proyectos de cine y televisión&lt;/b&gt;. Según &lt;a href="https://variety.com/2026/film/global/backrooms-director-kane-parsons-signs-a24-deal-1236965563/" target="_blank" rel="noopener"&gt;Variety&lt;/a&gt;, que confirma una información adelantada por Puck, el pacto está valorado en &lt;b&gt;20 millones de dólares&lt;/b&gt; y concede al estudio prioridad para estudiar los nuevos proyectos del cineasta. A24 y los representantes de Parsons han declinado hacer comentarios.
+&lt;br&gt;
+&lt;br&gt;El acuerdo llega después de que &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48756" class="am-entity-link" data-tipo="pelicula" data-id="48756"&gt;Backrooms&lt;/a&gt; convirtiera su salto de YouTube al largometraje en un enorme éxito comercial. Realizada con un presupuesto aproximado de 10 millones de dólares, la película recaudó alrededor de &lt;b&gt;400 millones en todo el mundo&lt;/b&gt; y se convirtió en el título más taquillero de A24. Parsons tiene actualmente 21 años.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La secuela se negocia por separado&lt;/b&gt;&lt;/h3&gt;La misma información señala que el director está ultimando otro acuerdo para ponerse al frente de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49644" class="am-entity-link" data-tipo="pelicula" data-id="49644"&gt;Backrooms 2&lt;/a&gt;. Sus honorarios ascenderían a &lt;b&gt;30 millones de dólares si la cofinanciadora Chernin Entertainment da luz verde al proyecto&lt;/b&gt;, una condición que mantiene pendiente la aprobación de la película.
+&lt;br&gt;
+&lt;br&gt;El informe también menciona un largometraje original por el que Parsons podría percibir otros 20 millones de dólares si finalmente se realiza. Ambas operaciones son independientes del acuerdo de tres años con A24 y sus cantidades están vinculadas a que esos proyectos salgan adelante.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47853"/>
+    <published>2026-12-04T17:30:35+00:00</published>
   </entry>
 </feed>

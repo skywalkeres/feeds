@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-03T19:58:30+00:00</updated>
+  <updated>2026-12-04T17:56:26+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,70 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4482775097991433418</id>
-    <title>FASTER - A super-fast and silky-smooth racing game for the Atari STE by Jonathan Thomas gets an Amiga version!</title>
-    <updated>2026-11-27T13:29:36+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTVTk4ROm8mW_gZED38Zjyw-yc8v2lAsL3hq7KYTX4ZXrkQ9unjLy-gwkOS6WEYFVJqD4vz0_dwMaw0JcKENwuVhJL-00U23wcgKuEzJHK0A8Jl0Hq3Y3oz0WqZuCb6DbzW0cokcmqu-S2ztdrIO-ItdQ-xunJgayW6hhZ26nhGnC5vExxmAzY0JLNaho/w640-h436/racing.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4482775097991433418" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Glorious news Amiga owners, as we've just found out through Twitter, that Jonathan Thomas has brought over the super fast and silky smooth facing game of 'FASTER' from the &lt;a href="https://www.indieretronews.com/2024/12/faster-new-super-fast-and-silky-smooth.html"&gt;Atari STE&lt;/a&gt; over to the Commodore Amiga. As in the words of the creator about the STE version "Don't expect endless game modes, achievements, tutorials or cutscenes - this is pure, unfettered and uncomplicated 1980's-style arcade action". To coincide with this news, we've got some footage from the game so you know what to expect with the Amiga version released today.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/mmpDOq9gM8Q" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=mmpDOq9gM8Q"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Meet FASTER, a brand-new, silky-smooth 2.5D racer built from scratch for the Atari STE—and now available on the Amiga, too. By combining modern development tools and techniques with classic hardware, this game pushes these retro machines to the max. In fact, the Atari STE version took home 1st place in the Atari ST/STE games competition way back in the Silly Venture 2024 WE!&lt;/p&gt;&lt;p&gt;Here is what you can expect under the hood:&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;True 50fps speed: Blistering racing action running smoothly on an 8MHz Atari STE or Amiga.&lt;/li&gt;&lt;li&gt;Packed screens: Over 15 large, full-colour sprites rendered at once using the Blitter chip.&lt;/li&gt;&lt;li&gt;Rich visuals: More than 30 colours on screen at a time, taking full advantage of the STE's expanded palette.&lt;/li&gt;&lt;li&gt;Dynamic lighting: A full 24-hour day-to-night cycle as you race.&lt;/li&gt;&lt;li&gt;Layered audio: Simultaneous digital engine roars, sound effects, and a classic YM soundtrack playing together.&lt;/li&gt;&lt;li&gt;visceral feedback: Custom screen-shaking effects powered by the STE's hardware scrolling.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://retroracing.itch.io/faster-atari-ste"&gt;Source&lt;/a&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/faster-super-fast-and-silky-smooth.html"/>
-    <published>2026-11-27T13:29:36+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5142994437256608271</id>
-    <title>Command &amp; Conquer - Westwood's hit strategy game for the Atari ST looks rather impressive in this 1.0 release!</title>
-    <updated>2026-11-27T20:31:50+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvTjt8OlP25J65HWFkNRtzXCApoiNN1SH2jjvU_yjhY8-ov3ICupTxVhbE_mN9Y6ntkqiV-oproLI97JhZLzTQdZjcVfPPZvNTJaMagK4lrtyC5XDHA1fC-RjSfGVGyb5BtuLW1LMUFC74Mut3q-sfKGSryvJDxbRicYXJ7jP3twCQ9w43vHpEXPQd5N8/w640-h400/command.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5142994437256608271" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Well this is incredible news, as indyjo has brought the classic real-time PC strategy game Command &amp;amp; Conquer over to the Atari ST home computer. This previously announced project is a port of Westwood Studios’ legendary 1995 title, adapting the complex strategic gameplay to a 16bit machine that first debuted in the 1980's. The true marvel of this port lies in its technical adaptation. While the original MS-DOS version relied on 256-colour VGA displays, the Atari ST hardware restricts the visuals to just 16 colours. To bridge this gap, the developer has heavily focused on precision colour reduction, translating the detailed military units and terrains into a vibrant, limited-palette art style. For retro enthusiasts and fans of 16-colour pixel aesthetics, this port promises a unique way to experience a PC gaming masterpiece.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/NdO9E8OZVZU" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=NdO9E8OZVZU"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;As noted by the website, following nearly a year of development that began with initial experiments in late 2025, Command &amp;amp; Conquer has officially reached its 1.0 release on the Atari ST. The conversion pulls off a remarkable technical feat by squeezing the 256-color DOS original into a complete 16-color palette via an automated asset workflow, while cutting the memory footprint in half so it can run on 4 MB of RAM—though a 16 MHz Mega STe or better is recommended for optimal performance. In a historic first for the platform, the port also features full-motion video cutscenes running at 320x200 resolution and 15 frames per second, paired with a fully digital soundtrack, speech, and sound effects supporting DMA sound, the YM-2149 chip, or a Covox Speech Thing. The developer dedicated the milestone release to the late Thorsten Otto, crediting his foundational work on the Atari ST software development ecosystem for making the project possible.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;System Requirements : &lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Minimum: Any Atari ST-compatible computer with at least 4MB of RAM.&lt;/li&gt;&lt;li&gt;Recommended: 68020+ @ 32MHz, 4MB+ RAM, DMA sound, Blitter (e.g., Atari TT).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://indyjo.itch.io/commandconquer"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/command-conquer-westwoods-hit-strategy.html"/>
-    <published>2026-11-27T20:31:50+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8386133504131610438</id>
-    <title>Moon Patrol 64 - Arcade classic gets another version for the C64 and this time by AI/Realite-Games</title>
-    <updated>2026-11-27T21:45:08+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzp_KIK4IvuVvZXEipAPtTT3y9mvZgH1cjtnAAShK_w7jyE_b0kYTF_MoJUSGioCvB67lQIw_oYJl0TMnKWUh0Yhh39FJBeKRg5g7nkes4mRT0umexc6tNEVeVagxRwcmghbsAVATK3gTvxAgheTFXWBsF5lTywdtfQAtDpinMOx-tN4qbOUKRc0LjRWA/w640-h326/moon.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8386133504131610438" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;With the night drawing to a close, I thought I'd mention one final article with Realite's latest game called Moon Patrol 64, a fresh unofficial port of Irem's beloved 1982 arcade hit developed with the capabilities of AI. Kicking off with a slick animated Realite intro, the game puts players back behind the wheel of the iconic moon buggy, complete with animated wheels and dual forward-and-upward firing capabilities. Built to capture the authenticity of an arcade run, this version features smooth, layered scrolling landscapes backed by SID sound effects.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/oE7EHAVGJvs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=oE7EHAVGJvs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Once on the lunar surface, the challenge quickly ramps up as you race from checkpoint to checkpoint while chasing a spot on the session's high-score table—complete with classic three-initial entry. Players will need sharp reflexes to time their leaps over treacherous craters and boulders while simultaneously dodging falling bombs, rival ground vehicles, and swooping UFO formations overhead. While I haven't played it myself, I've been told by others it is a faithful, fast-paced tribute that brings the thrill of dodging alien threats on the moon straight to the C64.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://realite-games.itch.io/moon-patrol-64"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/moon-patrol-64-arcade-classic-gets.html"/>
-    <published>2026-11-27T21:45:08+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-490112629707265216</id>
-    <title>Wizonk! Plus - Creeping Me Out Hex Night creator 'Mixel' releases a new Amiga arena game!</title>
-    <updated>2026-11-28T09:51:44+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL3uyNimU-vG6YnvqdoP4zD0wbau7e7F_pcFkn0NR3DlA8HY1DdCglyuMJD3aYBgYbQaOwX8Gl01722QjknbfszoNan2tYyRs0rBVLAXNAYwtvS6KvXiCofeW3qNIA8yyu90BZyfW6N4uPRgfliRTp9MYfrsfBg3hZ383Ojs074CQjan-8j5k_D7LiOUg/w640-h480/LBNDbq.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-490112629707265216" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Mixelslab—the solo developer behind Creeping Me Out: Hex Night—has just released Wizonk! Plus. Serving as a polished and expanded edition of the earlier Wizonk! Magic Arena, this colourful arcade platformer whisks players away to the kingdom of Morikar. Usually, the realm’s top spellcasters gather at Master Korath’s Flying Fortress for a no-holds-barred battle to claim the title of Master Mage. This time around, however, Witch and Wizard show up late to the party only to find the halls deserted, the other competitors vanished, and the entire stronghold crawling with monsters.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/vbYXdkaOGVQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=vbYXdkaOGVQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To get to the bottom of the mystery, players can jump into a Story Mode built for solo play or two-player co-op. Taking clear inspiration from 16-bit classics like Bubble Bobble, Rod Land, and Fuzzball, this single-screen puzzle platformer tasks you with gathering gems to unlock doors across 35 stages packed with boss fights, hidden areas, and tricky enemies. The game leans heavily into retro charm that's a strong trademark with Mixel's Lab, with crisp, hand-pixeled visuals, upbeat chiptunes, a high score table, and the ability to save discovered secrets between play sessions.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOu3OHu1tqBJWbjqw-WW6lPWB7Q67JW7jeIfxi3zOzgLlV7gIdU9rtkjyfSdHjLFNOcIEmHYSxU2knTM7vGiPzfHYKvwWZ8LJR0nkIulX1G3P6U-bD2MbHoZX9zEGescI8-SUiT58PDgiEb1ZMRq74WqtTOovPEJmuiW6F869Ro5_WGL0kyAbEp5epEcE/s1623/y_29JL.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="1162" data-original-width="1623" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOu3OHu1tqBJWbjqw-WW6lPWB7Q67JW7jeIfxi3zOzgLlV7gIdU9rtkjyfSdHjLFNOcIEmHYSxU2knTM7vGiPzfHYKvwWZ8LJR0nkIulX1G3P6U-bD2MbHoZX9zEGescI8-SUiT58PDgiEb1ZMRq74WqtTOovPEJmuiW6F869Ro5_WGL0kyAbEp5epEcE/w640-h458/y_29JL.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;When you fancy a break from saving the realm, the four-player Magic Arena mode turns up the heat with frantic, wizard-on-wizard deathmatches. You can pick from 15 distinct characters—each packing their own special weapon—and duke it out across 25 stages using an arsenal of over 25 weapons, mid-match drops, and last-minute time boosts. Best of all, almost every rule and hazard can be toggled on or off, letting you tailor the action from pure arcade chaos to a slower, more tactical scrap, complete with tournament brackets and disk-saving for ongoing rivalries. While the original Wizonk! Magic Arena remains free on itch.io and playable online via AmigaLive, Mixelslab is focusing future updates primarily on this beefed-up Plus release.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tech Specs&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Wizonk runs on 1MB Amigas. (512kKB+512KB A500 included!) Some features are disabled or toned down for low end systems. If you have 2MB Chip and faster CPU you’ll have more, and better quality music, as well as greater graphical detail and smoother gameplay in certain situations. (particularly in VS mode, which can get very chaotic)&lt;/li&gt;&lt;li&gt;Four Player gameplay requires a parallel port joystick adapter.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Credits&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Design, Programming, Music, Art - Michael "Mixel" Dawes&lt;/li&gt;&lt;li&gt;Scorpion Engine - Earok&lt;/li&gt;&lt;li&gt;Special thanks to the tippers, testers, and the Scorpion and Mixelslab discord communities. Particularly RoarTJ, Liam, Predseda, BigD for their support!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://mixelslab.itch.io/wizonkplus"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/wizonk-plus-creeping-me-out-hex-night.html"/>
-    <published>2026-11-28T09:51:44+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-1327637632803223661</id>
     <title>Pitfall II: Lost Caverns - An Activision classic is in dev for the Amiga via AI/Anthonello Phallani</title>
@@ -330,5 +266,64 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/geoblaster-rather-cool-geometry-wars.html"/>
     <published>2026-12-03T19:58:30+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8682433448208619821</id>
+    <title>Devwill ZX - Amaweks releases a reinterpretation of a 2017 PC game for ZX Spectrum!</title>
+    <updated>2026-12-04T13:17:15+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOG8VXtTGqFjLoJUngERt9RKHHdSmvsqK9FhJCgnjW6SipNtT9IrWmIqxr0h-5swInMoYRkPExlwAyUSejxQhi3Rpy2E9NHTWVhzKEfHI3Ycjk6HE1nq6KToh7r5AaHRnh-3OXKrXRUQwuHC76N6c61cmWLINQ8IkudM6z5HGhotiGTIkqDkIrNruYbQk/w640-h492/dev.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8682433448208619821" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's some glorious Friday news, as Amaweks has launched Devwill ZX, a new reinterpretation of their 2017 PC title rebuilt specifically for the ZX Spectrum. Taking cues from the Master System edition released earlier in 2026, this Speccy port brings back the original release's moody, black-and-white visual style complete with vintage film effects. According to Amaweks, both the narrative and overall game design have matured considerably over the years, resulting in a handcrafted adventure—made with plenty of "blood and tears"—that pushes the classic hardware with crisp monochromatic graphics and old film effects with no AI assistance!&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/z_9uW-gbMGs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=z_9uW-gbMGs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;By ZX Spectrum standards, Devwill ZX is a remarkably hefty release, offering roughly 50 minutes of gameplay split across three distinct episodes. Players will battle through eight stages packed with mid-bosses, major boss encounters, and dedicated ending sequences, all backed by 14 original music tracks. While the 128K edition delivers the complete package, Amaweks has also squeezed almost the entire game onto the 48K model by trimming memory-heavy extras like the in-game soundtrack, loading screen art, and animated borders.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://amaweks.itch.io/devwill-zx"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/devwill-zx-amaweks-releases.html"/>
+    <published>2026-12-04T13:17:15+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-507796370642806033</id>
+    <title>GX Pool - The Amstrad GX4000 gets a Pool game from Orko Ready</title>
+    <updated>2026-12-04T16:10:14+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc9IQAMeNnh4vbhirY9gE57LN3Q6hol-hBT-JL_wI7uOoZrBTZUuOB-76BCpiRGYrds2VARRPW7e39hcjt4JEwYjbyO91TD8VailLZ3ydsUyZ1A2V33bjqZdQvJy0T56LWoG4oL12CaY64XS-r1nadki2OHHYwdvQMZI2awOGFzMWWi_9sMEBcd5RBXXs/w640-h450/GXPOOL.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-507796370642806033" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Well here's something you don't see every day, it's a pool/snooker game! Welcome to GX Pool, a brand-new billiards title released via itch io for the Amstrad GX4000 and CPC Plus range. Drawing heavy inspiration from the 1987 arcade classic Pocket Gal, the game brings a genuine 1980s coin-op pool experience straight to your Amstrad. Players can step up to the virtual baize, line up their angles, and pot balls using intuitive controls designed for pick-up-and-play arcade fun.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/u-9RP1Qir00" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=u-9RP1Qir00"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator, GX Pool puts the console's custom ASIC hardware to good use, utilizing hardware sprites and an extended colour palette to deliver smooth 8-bit gameplay. Beyond the cue-sports mechanics, there is plenty of incentive to clear the table as well, as beating your rivals unlocks hidden rewards, including bespoke anime-style character illustrations such as the bunny girl ( ahem ) above!&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Sounds&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://orko-ready.itch.io/gx-pool"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/gx-pool-amstrad-gx4000-gets-pool-game.html"/>
+    <published>2026-12-04T16:10:14+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6411659933644887033</id>
+    <title>Pressure Cooker - The patties sizzle in this new C64 game by brokenbytes!</title>
+    <updated>2026-12-04T16:18:13+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">The news just keeps on coming! As Brokenbytes has just served up Pressure Cooker for the Commodore 64. Imagined as a faithful 1984 conversion of Garry Kitchen’s 1983 Atari 2600 classic, the game drops players straight into a frantic burger joint where the grill is sizzling and the orders never stop coming. You have to work the line with precision, snatching flying toppings out of the air while</content>
+    <link href="https://www.indieretronews.com/2026/12/pressure-cooker-patties-sizzle-in-this.html"/>
+    <published>2026-12-04T16:18:13+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8205548303606872038</id>
+    <title>Civilization II is unofficially coming to the Commodore Amiga via AI/ghera</title>
+    <updated>2026-12-04T17:56:26+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVFBLypma-J89xJW20geTNPiJ71uAkdii39_zb9zFXuBXlwJpQVZdj5YZ4bBX46jiQcrhv7WUm3fIF9_k_Z4iIcRe6-ekEA4EQ6breiRmKP9AxjS7_d8Bx5N6T62vnyau0FqQ71w3s_4EiHAXyF9DZldgebewkQq3WrTyoZjS0hKSFufYK8FglcFJ5XMo/w1200-h630-p-k-no-nu/CIV.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8205548303606872038" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Developer ghera has just unveiled an unofficial port of Sid Meier’s Civilization II for the Commodore Amiga. Built with heavy AI assistance by the creator, who first cut his coding teeth on the platform as a kid—the project takes a clever technical route rather than rewriting the classic from scratch. Because the 1997 MacSoft/WizardWorks release includes a native 68k build, ghera's port runs the original Macintosh code directly while translating its system and Mac Toolbox calls for the Amiga. That means the core rules, map generation, and opponent AI remain 100% authentic to the original game, with players only needing their own copy of the 1997 Mac CD and a quick PC preparation script to get things running.&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/reVbNaKIRrw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=reVbNaKIRrw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Right now, the entire game is playable—complete with scenarios, the Civilopedia, and original sound effects—though the CD music and wonder videos are currently left out. While Amiga owners running RTG graphics cards will enjoy speeds matching or beating a real Mac under ShapeShifter, those on standard AGA setups (like a 68030 at 50MHz) will find the current chunky-to-planar conversion barely playable. Fortunately, ghera is already hard at work on a brand-new, native Intuition-based version inspired by the Amiga port of Colonization to give AGA users a much smoother experience. Amiga owners can grab the preview package right now via GitHub or in The Zone, with the full source code set to follow once everything is thoroughly tested.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://eab.abime.net/showthread.php?t=124679"&gt;Source &lt;/a&gt; 2) &lt;a href="https://github.com/ghera/civ2mac68k-amiga"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/civilization-ii-is-unofficially-coming.html"/>
+    <published>2026-12-04T17:56:26+00:00</published>
   </entry>
 </feed>

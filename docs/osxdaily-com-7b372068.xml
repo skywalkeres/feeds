@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-12-03T12:35:00+00:00</updated>
+  <updated>2026-12-04T16:07:47+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,50 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136375</id>
-    <title>XNULinux Runs macOS 27 on Linux, Without a Virtual Machine</title>
-    <updated>2026-11-24T09:08:24+00:00</updated>
-    <author>
-      <name>Paul Horowitz</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/macos-and-linux-uname-results-610x381.jpg" alt="MacOS and Linux uname results running side by side" class="aligncenter size-large wp-image-136378" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/macos-and-linux-uname-results-610x381.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macos-and-linux-uname-results-300x188.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macos-and-linux-uname-results-768x480.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macos-and-linux-uname-results.jpg 1280w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;XNULinux is an interesting new project that loads Apple’s XNU kernel directly into the Linux kernel as a loadable module, allowing you to have a fully operational MacOS desktop running alongside Linux on the same hardware.&lt;/p&gt;
-&lt;p&gt;For a long time, if you wanted to run MacOS in a non-traditional setting, you’d be going the virtualization route, or the Hackintosh route, which allowed certain PC builds to run a modified MacOS. But now there’s another emerging option in XNULinux, and it doesn’t rely on virtualization at all. &lt;/p&gt;
-&lt;p&gt;The XNULinux project is open source and available on Github as an experimental implementation, aimed at advanced users, where MacOS Golden Gate 27.2.1 will load a fully working desktop, including Finder, Dock, Spotlight, Safari, and the typical MacOS components and apps that make up the Mac experience. It’s not ready for general users yet, but it’s potentially aiming that direction in time.&lt;/p&gt;
-&lt;p&gt;This project is certainly worth paying attention to, and could be a compelling option for Linux users out there. If you want to give it a whirl yourself, check out the project below on Github, where you can find more technical information, system requirements, build instructions, and more:&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136375"&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;And yes, the MacOS desktop can SSH directly into the underlying Linux host, and access it through network connections. &lt;/p&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/xnulinux-dgx-spark-about-610x421.jpg" alt="XNULinux running MacOS on Linux" class="aligncenter size-large wp-image-136377" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/xnulinux-dgx-spark-about-610x421.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/xnulinux-dgx-spark-about-300x207.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/xnulinux-dgx-spark-about-768x530.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/xnulinux-dgx-spark-about-1536x1060.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/xnulinux-dgx-spark-about.jpg 1600w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;If you want to try it yourself, general requirements are:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Linux proficiency&lt;/li&gt;
-&lt;li&gt;ARM64 Linux host with pointer authentication support&lt;/li&gt;
-&lt;li&gt;Linux kernel using 4KB memory pages&lt;/li&gt;
-&lt;li&gt;16GB+ RAM&lt;/li&gt;
-&lt;li&gt;Mac with Xcode for building the MacOS system disk and GPU components&lt;/li&gt;
-&lt;li&gt;An existing MacOS 27 installation created using Apple’s installer (you can &lt;a href="https://osxdaily.com/where-download-macos-installers/"&gt;download any MacOS installer here&lt;/a&gt;)
-&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;XNULinux is currently very much a developer focused project, so it’s not yet at the point where more casual or curious users can simply install MacOS on Linux with a click or few. But you never know, as the project progresses, setup will likely get better and better, and maybe at some point installing MacOS on Ubuntu Linux will be as easy as installing any other package? &lt;/p&gt;
-&lt;p&gt;Cheers to the XNULinux github page for the screenshots provided here, as I do not have a Linux machine readily available to test this out myself.&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/24/xnulinux-runs-macos-27-on-linux-without-a-virtual-machine/"/>
-    <published>2026-11-24T09:08:24+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136381</id>
     <title>Black Friday Deals: AirPods Pro 3 for $149, Apple Watch 12 for $299, &amp; More</title>
@@ -602,5 +558,37 @@ If you’re interested in the baubles promotion and drawing yourself, you can do
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/12/03/enjoy-a-christmas-tree-baubles-wallpaper-from-apple/"/>
     <published>2026-12-03T12:35:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136451</id>
+    <title>Watch Charlie Brown Christmas Free on Apple TV (2026)</title>
+    <updated>2026-12-04T16:07:47+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/charlie-brown-christmas-2.jpg" alt="You can watch Charlie Brown Christmas on Apple TV in December 2026" class="aligncenter size-large wp-image-136452" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/charlie-brown-christmas-2.jpg 1466w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/charlie-brown-christmas-2-300x204.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/charlie-brown-christmas-2-610x415.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/charlie-brown-christmas-2-768x523.jpg 768w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;If you’re a fan of Charlie Brown, Snoopy, and Peanuts, you can tune into the classic “A Charlie Brown Christmas” for free this holiday season through Apple TV. &lt;/p&gt;
+&lt;p&gt;Specifically, &lt;em&gt;“A Charlie Brown Christmas” will be made available for free streaming during the &lt;strong&gt;weekend of December 12-13 &lt;/strong&gt;for 2026 on Apple TV&lt;/em&gt;, so mark your calendars, grab some popcorn, and get in the Christmas spirit with the 1965 classic holiday movie.&lt;/p&gt;
+&lt;p&gt;“&lt;em&gt;A Charlie Brown Christmas&lt;/em&gt;” follows the Peanuts comic strip gang as Charlie Brown feels depressed about the commercialization of Christmas. He then goes on to direct the neighborhood Christmas play, picks out an amusingly sparse Christmas tree for which he is mocked, and then as they stumble through the secularized play, Linus eventually reads Luke 2:8-14 (which &lt;a href="https://youtube.com/playlist?list=OLAK5uy_kjPptNju3lfH_ZnjQMfLjlD7Cwq6_A4UY&amp;amp;si=riQN98R8V2ysRKo-" target="_blank"&gt;is also in Handel’s Messiah, Pt. 1: No. 14&lt;/a&gt;) reciting the biblical story of the angels announcing the birth of Christ, which helps the group realize that Christmas is about love, simplicity, peace, and goodwill towards others. And then, the goofy little Charlie Brown Tree becomes a source of joy that the whole gang decorates together. It’s a touching classic movie, and the origin of the term “Charlie Brown Tree”, which you’ve undoubtedly heard used anytime someone has an unconventional Christmas tree choice. &lt;/p&gt;
+&lt;p&gt;And to be clear, Saturday December 12, and Sunday December 13, are only when “A Charlie Brown Christmas” is available for free to stream, but paid Apple TV subscribers can watch “A Charlie Brown Christmas” at any time.&lt;/p&gt;
+&lt;p&gt;This information comes directly &lt;a href="https://www.apple.com/tv-pr/news/2026/09/theres-no-place-like-apple-tv-for-the-holidays/" target="_blank"&gt;from Apple Newsroom&lt;/a&gt;, when they announced a few months ago the holiday Charlie Brown free streaming lineup and dates.&lt;/p&gt;
+&lt;p&gt;Anyone interested can tune in to Charlie Brown Christmas using the Apple TV app on any iPhone, iPad, Mac, Apple TV, Roku, Amazon Fire TV, the Apple TV website at tv.apple.com, and various other smart TV’s. Just remember it’s only free to watch December 12 and 13.&lt;/p&gt;
+&lt;p&gt;Merry Christmas! Don’t forget you can decorate your Mac for the season with &lt;a href="https://osxdaily.com/2026/11/28/macsnow-makes-it-snow-on-your-mac-desktop/"&gt;MacSnow for simple falling snow&lt;/a&gt; or &lt;a href="https://osxdaily.com/2026/11/26/griswold-adds-christmas-lights-santa-snow-more-to-the-mac-desktop/"&gt;Griswold for some Christmas lights and Santa action along with snow flurries&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/04/watch-charlie-brown-christmas-free-on-apple-tv-2026/"/>
+    <published>2026-12-04T16:07:47+00:00</published>
   </entry>
 </feed>
