@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-04T21:50:03+00:00</updated>
+  <updated>2026-12-05T07:39:18+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,101 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47838</id>
-    <title>“I Am the River” reunirá a David Jonsson y Paul Dano con un horror que regresa de Vietnam</title>
-    <updated>2026-12-03T17:00:51+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47838.jpg" class="img-responsive center-block am-content-img-noticia" alt=" “I Am the River” reunirá a David Jonsson y Paul Dano con un horror que regresa de Vietnam" title=" “I Am the River” reunirá a David Jonsson y Paul Dano con un horror que regresa de Vietnam" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=582524" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="582524"&gt;David Jonsson&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8298" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8298"&gt;Paul Dano&lt;/a&gt; protagonizarán &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53297" class="am-entity-link" data-tipo="pelicula" data-id="53297"&gt;I Am the River&lt;/a&gt;&lt;/i&gt;, una &lt;b&gt;película de terror psicológico sobre un soldado que arrastra una amenaza desde Vietnam hasta las calles de Bangkok&lt;/b&gt;. Según la exclusiva de &lt;a href="https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/"&gt;Deadline&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=988183" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="988183"&gt;Paul Minor&lt;/a&gt; dirigirá la adaptación de la novela de T. E. Grau, con el propio escritor al frente del guion.
-&lt;br&gt;
-&lt;br&gt;La historia sigue a Israel Broussard, un militar estadounidense destinado en Vietnam durante los últimos días de la guerra. Cinco años después de una operación encubierta de guerra psicológica que salió mal, intenta sobrevivir en Bangkok entre la adicción y la paranoia. Pero también lo persigue &lt;b&gt;una fuerza malévola que se llevó consigo de la selva&lt;/b&gt;, obligándolo a enfrentarse a lo ocurrido.
-&lt;br&gt;
-&lt;br&gt;Jonsson, conocido por &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=30458" class="am-entity-link" data-tipo="pelicula" data-id="30458"&gt;Alien: Romulus&lt;/a&gt;, también ejercerá como productor. En esa faceta estará acompañado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3026" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="3026"&gt;Scarlett Johansson&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=190940" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="190940"&gt;Jonathan Lia&lt;/a&gt; a través de These Pictures, entre otros responsables del proyecto. Dano llega al reparto después de interpretar a Enigma en &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=18984" class="am-entity-link" data-tipo="pelicula" data-id="18984"&gt;The Batman&lt;/a&gt;.
-&lt;br&gt;
-&lt;br&gt;Publicada en 2018, la novela dará lugar al primer largometraje de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=988183" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="988183"&gt;Paul Minor&lt;/a&gt;, cuya trayectoria incluye videoclips para artistas como Muse y Queens of the Stone Age, además de trabajos publicitarios. El anuncio no detalla qué personajes interpretarán Jonsson y Dano. &lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47838"/>
-    <published>2026-12-03T17:00:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47839</id>
-    <title>“Pánico controlado”: breve adelanto  del thriller de Julia Roberts y el creador de “Mr. Robot”</title>
-    <updated>2026-12-03T17:07:04+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47839.jpg" class="img-responsive center-block am-content-img-noticia" alt=" “Pánico controlado”: breve adelanto  del thriller de Julia Roberts y el creador de “Mr. Robot”" title=" “Pánico controlado”: breve adelanto  del thriller de Julia Roberts y el creador de “Mr. Robot”" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    Warner Bros. ha publicado un &lt;a href="https://x.com/warnerbros/status/2128521038367740033"&gt;teaser de 35 segundos&lt;/a&gt; de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48073" class="am-entity-link" data-tipo="pelicula" data-id="48073"&gt;Pánico controlado (Panic Carefully)&lt;/a&gt;, el nuevo thriller escrito y dirigido por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=190365" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="190365"&gt;Sam Esmail&lt;/a&gt;, creador de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=2686" class="am-entity-link" data-tipo="serie" data-id="2686"&gt;Mr. Robot&lt;/a&gt;. Bajo la consigna “Cuestiónalo todo”, la campaña anuncia que &lt;b&gt;el tráiler completo llegará mañana, 4 de diciembre&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;La película reúne de nuevo a Esmail con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5793" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5793"&gt;Julia Roberts&lt;/a&gt; después de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41135" class="am-entity-link" data-tipo="pelicula" data-id="41135"&gt;Dejar el mundo atrás&lt;/a&gt;. Su argumento gira alrededor de &lt;b&gt;la búsqueda de un ciberterrorista&lt;/b&gt;, aunque los detalles de la historia y de sus personajes continúan sin desvelarse.
-&lt;br&gt;
-&lt;br&gt;
-
-&lt;br&gt;
-&lt;br&gt;Junto a Roberts figuran &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=35824" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="35824"&gt;Elizabeth Olsen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20334" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="20334"&gt;Eddie Redmayne&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=439892" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="439892"&gt;Brian Tyree Henry&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6689" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6689"&gt;Ben Chaplin&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8478" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8478"&gt;Aidan Gillen&lt;/a&gt;, entre otros integrantes del reparto.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48073" class="am-entity-link" data-tipo="pelicula" data-id="48073"&gt;Pánico controlado&lt;/a&gt; tiene previsto su estreno en los cines españoles el &lt;b&gt;9 de abril de 2027&lt;/b&gt;.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47839"/>
-    <published>2026-12-03T17:07:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47840</id>
-    <title>Un barco averiado y un asesino en la orilla: segundo tráiler de “River”</title>
-    <updated>2026-12-03T17:20:16+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47840.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    Universal y Blumhouse han publicado el  segundo tráiler  de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=50055" class="am-entity-link" data-tipo="pelicula" data-id="50055"&gt;River&lt;/a&gt;, el slasher protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=96927" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="96927"&gt;Jane Levy&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=307311" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="307311"&gt;Jessica Rothe&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=592906" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="592906"&gt;Max Mattern&lt;/a&gt;. La película plantea una encerrona a cielo abierto: &lt;b&gt;una embarcación averiada, un río apartado y alguien que observa desde la orilla&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;Los tres intérpretes encarnan a unos hermanos distanciados que regresan a su localidad natal tras la muerte de su padre. Para despedirse de él, deciden esparcir sus cenizas en su rincón favorito de un río remoto. Sin embargo, la avería del barco los deja varados, sin cobertura para pedir ayuda y con la noche echándose encima.
-
-&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/KsIH4VIRoB4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=KsIH4VIRoB4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;El peligro termina tomando forma cuando una figura enmascarada comienza a perseguirlos. &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=545782" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="545782"&gt;Dane DiLiegro&lt;/a&gt; interpreta al asesino que convierte el encuentro familiar en una lucha por sobrevivir, mientras los hermanos deben enfrentarse juntos a la amenaza.
-&lt;/p&gt;
-&lt;p&gt;Escrita y dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=811051" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="811051"&gt;Joshua Giuliano&lt;/a&gt;, la película supone su debut en el largometraje y se presentó en la sección Midnight Madness del Festival de Toronto. Su estreno estadounidense está previsto para el 15 de enero de 2027, mientras que &lt;b&gt;Inopia Films la llevará a los cines españoles el &lt;a href="https://www.abandomoviez.net/noticia.php?film=47452"&gt;29 de enero&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47840"/>
-    <published>2026-12-03T17:20:16+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47841</id>
     <title>“Ichi the Killer” prepara su regreso a la animación con IA en todas las fases de producción</title>
@@ -549,5 +454,114 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47857"/>
     <published>2026-12-04T21:50:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47858</id>
+    <title>La autora de “Hijos de sangre y hueso” pide disculpas y respalda la película tras verla</title>
+    <updated>2026-12-05T07:11:29+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47858.jpg" /&gt;&lt;/p&gt;La escritora y coguionista &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=513258"&gt;Tomi Adeyemi&lt;/a&gt; ha respaldado públicamente &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=39373"&gt;Hijos de sangre y hueso&lt;/a&gt; después de asistir a una proyección con su familia. En un &lt;a href="https://www.instagram.com/p/DgiPlnfFVCo/" rel="noopener" target="_blank"&gt;mensaje publicado en Instagram&lt;/a&gt;, afirma estar orgullosa del proyecto y pide disculpas por haber restado fuerza a este momento de celebración.
+&lt;br /&gt;
+&lt;br /&gt;Adeyemi explica que pudo ver en pantalla grande la culminación de un recorrido de doce años, acompañada por sus seres queridos y por quienes han apoyado la película desde el principio. &lt;b&gt;“Estoy orgullosa del proyecto”&lt;/b&gt;, escribe, antes de agradecer al reparto, al equipo y al estudio su trabajo para llevar ese mundo al cine.
+&lt;br /&gt;
+&lt;br /&gt;También dedica unas palabras a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=101759"&gt;Gina Prince-Bythewood&lt;/a&gt;, directora y coguionista de la adaptación, con quien asegura haberse reencontrado durante esa proyección para celebrar el resultado.
+&lt;br /&gt;
+&lt;br /&gt;  &lt;b&gt;En julio había asegurado que nunca vería la película&lt;/b&gt;El mensaje supone un cambio respecto a sus declaraciones del pasado verano. Entonces, Adeyemi relató que había abandonado el rodaje llorando y describió una experiencia tan dolorosa que había asumido que jamás sería capaz de ver la adaptación.
+&lt;br /&gt;
+&lt;br /&gt;Sus disculpas actuales se refieren a haber restado fuerza al momento que ahora quiere celebrar. &lt;b&gt;El texto no entra a revisar los problemas que había denunciado durante la producción&lt;/b&gt; y centra su atención en apoyar la película terminada.
+&lt;br /&gt;
+&lt;br /&gt;Protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=558515"&gt;Thuso Mbedu&lt;/a&gt; como Zélie, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=39373"&gt;Hijos de sangre y hueso&lt;/a&gt; adapta la primera novela de la saga fantástica de Adeyemi. Paramount tiene previsto estrenarla en los cines españoles el &lt;b&gt;15 de enero de 2027&lt;/b&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47858"/>
+    <published>2026-12-05T07:11:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47859</id>
+    <title>Una historia familiar de Jessica Rothe inspira el terror de “The Woman in the Barn”</title>
+    <updated>2026-12-05T07:14:09+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47859.jpg" class="img-responsive center-block am-content-img-noticia" alt=" Una historia familiar de Jessica Rothe inspira el terror de “The Woman in the Barn”" title=" Una historia familiar de Jessica Rothe inspira el terror de “The Woman in the Barn”" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    Una historia de la familia de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=307311" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="307311"&gt;Jessica Rothe&lt;/a&gt; será el punto de partida de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53302" class="am-entity-link" data-tipo="pelicula" data-id="53302"&gt;The Woman in the Barn&lt;/a&gt;&lt;/i&gt;, una película de terror cuyo planteamiento original ha vendido a &lt;b&gt;Blumhouse Atomic&lt;/b&gt;. Según informa &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/jessica-rothe-the-woman-in-the-barn-blumhouse-atomic-fowler-1236769539/"&gt;The Hollywood Reporter&lt;/a&gt;, la protagonista de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=33499" class="am-entity-link" data-tipo="pelicula" data-id="33499"&gt;Feliz día de tu muerte&lt;/a&gt; escribirá el guion junto a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=319143" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="319143"&gt;Darcy Fowler&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;La historia seguirá a Kyla, una mujer que recibe un cuadro en herencia después de la muerte de su padre. La pintura arrastra una presencia siniestra y, tras llegar a sus manos, comienzan a producirse &lt;b&gt;apariciones aterradoras y una cadena de asesinatos&lt;/b&gt;. Por ahora no se ha detallado qué parte de esta premisa procede de la tradición familiar de Rothe.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Rothe también podría protagonizarla&lt;/b&gt;&lt;/h3&gt;Además de participar en la escritura, Rothe contempla interpretar el papel principal, aunque su incorporación al reparto todavía es una posibilidad. El proyecto se desarrolla en asociación con Closer Media y supone el primer trabajo como guionista de la actriz que consigue ponerse en marcha.
+&lt;br&gt;
+&lt;br&gt;Su compañera de escritura también está vinculada al terror: Fowler firma junto al &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=458676" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="458676"&gt;Josh Ruben&lt;/a&gt; el guion de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48380" class="am-entity-link" data-tipo="pelicula" data-id="48380"&gt;Heart Eyes 2&lt;/a&gt;, cuyo estreno estadounidense está previsto para febrero de 2028.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47859"/>
+    <published>2026-12-05T07:14:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47860</id>
+    <title>11 películas de terror y fantástico para esta semana en cines y streaming: “Crawlers”, Dario Argento y un Papá Noel a golpes</title>
+    <updated>2026-12-05T07:39:18+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47860_portada_20261205.jpg" /&gt;&lt;/p&gt;La primera semana de diciembre llega bien repartida. En los cines esperan las arañas de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=46559"&gt;Crawlers: Arácnidos&lt;/a&gt;&lt;/i&gt; y el Papá Noel expeditivo de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45309"&gt;Noche de paz 2&lt;/a&gt;&lt;/i&gt;. En casa hay un nuevo &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=40489"&gt;Dario Argento&lt;/a&gt; en Filmin, una reserva de vacaciones que sale mal en Movistar Plus+ y hasta un regreso a la pizzería de Freddy Fazbear.
+&lt;br /&gt;
+&lt;br /&gt;Hay para elegir según el plan: estrenos de cine y varias películas que acaban de entrar en plataformas con alguna rareza que merece una oportunidad.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46559"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Cines Crawlers: Arácnidos (2026)4 de diciembreEl estreno de terror de la semana en salas españolas encierra a los vecinos de un edificio con una plaga de arañas. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=46559"&gt;Crawlers: Arácnidos&lt;/a&gt;&lt;/i&gt; parte de una muerte sospechosa y convierte el inmueble en una trampa de la que nadie puede salir.
+&lt;br /&gt;
+&lt;br /&gt;La dirige &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=187596"&gt;Ángel Gómez Hernández&lt;/a&gt;, responsable de «Voces». Aquí cambia los fantasmas por una amenaza bastante más física: si eres de los que revisan el techo después de ver una película de bichos, ya sabes lo que te espera.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45309"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Cines Noche de paz 2 (2026)4 de diciembreEl Papá Noel de &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=40661"&gt;David Harbour&lt;/a&gt;&lt;/b&gt; vuelve al cine y esta vez se queda sin magia en un centro comercial tomado por criminales. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45309"&gt;Noche de paz 2&lt;/a&gt;&lt;/i&gt; recupera la mezcla de golpes, humor negro y decoración navideña de la primera entrega.
+&lt;br /&gt;
+&lt;br /&gt;También regresa &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57870"&gt;Tommy Wirkola&lt;/a&gt; como director y se incorpora &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=12359"&gt;Kristen Bell&lt;/a&gt;&lt;/b&gt; como la señora Claus. Es cine de acción fantástica con espíritu gamberro; la incluimos porque probablemente será la opción más ruidosa del fin de semana.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=70581"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER HBO Max Mother Mary (2026)4 de diciembreEn &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=70581"&gt;Mother Mary&lt;/a&gt;&lt;/i&gt;, una estrella del pop interpretada por &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21947"&gt;Anne Hathaway&lt;/a&gt;&lt;/b&gt; busca a la diseñadora que ayudó a crear su imagen antes de una gran actuación. El reencuentro con el personaje de &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=438674"&gt;Michaela Coel&lt;/a&gt;&lt;/b&gt; arrastra una historia común bastante menos luminosa que el escenario.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=181942"&gt;David Lowery&lt;/a&gt; firma una película extraña, entre el drama, la música y el terror psicológico. No va por el camino del susto fácil: interesa más por su atmósfera y por esa relación donde la admiración y el resentimiento empiezan a confundirse.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45446"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Movistar Plus+ Fin de semana salvaje (Bone Lake) (2024)5 de diciembreDos parejas llegan a la misma casa de vacaciones por un error de reserva. En lugar de marcharse, deciden compartirla. Esa es la mala idea que pone en marcha &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45446"&gt;Fin de semana salvaje&lt;/a&gt;&lt;/i&gt;, conocida también por su título original, «Bone Lake».
+&lt;br /&gt;
+&lt;br /&gt;La casa aislada y el lago parecen un plan estupendo hasta que los invitados empiezan a medir sus palabras y sus intenciones. La película juega con la desconfianza entre desconocidos antes de enseñar sus cartas más desagradables.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41180"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Filmin Dark Glasses (2022)4 de diciembreEl regreso de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=40489"&gt;Dario Argento&lt;/a&gt; al largometraje llega esta semana al catálogo de Filmin. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41180"&gt;Dark Glasses&lt;/a&gt;&lt;/i&gt; sigue a Diana, una mujer que pierde la vista tras huir de un asesino en serie y debe aprender a orientarse mientras el peligro continúa cerca.
+&lt;br /&gt;
+&lt;br /&gt;Hay crimen, persecución y los colores de un cineasta que conoce bien el &lt;i&gt;giallo&lt;/i&gt;. No hace falta venderla como una nueva «Suspiria»: resulta más interesante verla como la película que Argento decidió hacer después de una década sin dirigir.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41495"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Filmin What Josiah Saw (2021)4 de diciembreUna familia vuelve a la granja donde creció después de muchos años sin reunirse. En &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41495"&gt;What Josiah Saw&lt;/a&gt;&lt;/i&gt;, ese regreso obliga a sus miembros a mirar de frente lo que ocurrió allí y lo que cada uno prefirió callar.
+&lt;br /&gt;
+&lt;br /&gt;Es la propuesta más incómoda de la tanda de Filmin: gótico sureño, heridas familiares y un relato que se toma su tiempo para dejar entrar el horror. Conviene llegar sabiendo poco más.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=39456"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Filmin Death of a Vlogger (2019)4 de diciembreUn vídeo sobre una supuesta aparición convierte a su autor en una pequeña celebridad de internet. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=39456"&gt;Death of a Vlogger&lt;/a&gt;&lt;/i&gt; utiliza entrevistas, grabaciones y discusiones en la red para preguntarse cuánto hay de fenómeno paranormal y cuánto de espectáculo preparado para conseguir visitas.
+&lt;br /&gt;
+&lt;br /&gt;El formato de falso documental le sienta bien a la historia: aquí las dudas del público también forman parte de la película. Una incorporación curiosa para quien siga buscando variaciones del &lt;i&gt;found footage&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=36521"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Filmin Candy Corn (2019)4 de diciembreUn grupo de matones lleva demasiado lejos una de sus habituales humillaciones de Halloween. La víctima regresa y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=36521"&gt;Candy Corn&lt;/a&gt;&lt;/i&gt; se convierte en una historia de venganza con feria ambulante y gusto por el terror de serie B.
+&lt;br /&gt;
+&lt;br /&gt;No es la película más conocida de esta semana, y ahí está parte del atractivo de una lista como esta. Si apetece una sesión de monstruo, maquillaje y cuentas pendientes, Filmin también trae esa opción.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46932"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILERPrime VideoBlack Box: Vuelo 298 (2026)3 de diciembreEl vuelo 298 se estrella en circunstancias inexplicables. Las grabaciones de la cabina permiten reconstruir lo sucedido y abren el misterio sobrenatural de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=46932"&gt;Black Box: Vuelo 298&lt;/a&gt;&lt;/i&gt;, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53826"&gt;Steven Quale&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Llegó esta semana a Prime Video y ya le dedicamos &lt;a href="https://www.abandomoviez.net/noticia.php?film=47822"&gt;una noticia sobre su lanzamiento&lt;/a&gt;; aquí entra por ser una de las novedades disponibles para quien busque cine reciente.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=28048"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER SkyShowtime Scary Movie (2026)4 de diciembreLa nueva &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=28048"&gt;Scary Movie&lt;/a&gt;&lt;/i&gt; llega a SkyShowtime tras su paso por los cines. Los Wayans vuelven a poner el slasher y los éxitos recientes del género en el punto de mira de una saga que nunca se ha preocupado demasiado por el buen gusto.
+&lt;br /&gt;
+&lt;br /&gt;Es una comedia de parodia, claro, pero tiene sitio en este repaso por todo lo que toma prestado del terror. Una pausa para reírse de los mismos códigos que las otras películas de la lista utilizan para asustar.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=30593"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER Netflix Five Nights at Freddy's (2023)domingo 6 de diciembreLos animatrónicos de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30593"&gt;Five Nights at Freddy’s&lt;/a&gt;&lt;/i&gt; se incorporan a Netflix el domingo 6. La adaptación del videojuego coloca a un vigilante nocturno en una pizzería cerrada, donde las cámaras de seguridad no tardan en quedarse cortas.
+&lt;br /&gt;
+&lt;br /&gt;Es una llegada de catálogo, no un estreno cinematográfico de esta semana. Para quienes tengan pendiente la primera película o quieran volver a verla, queda como el último plan del domingo.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47860"/>
+    <published>2026-12-05T07:39:18+00:00</published>
   </entry>
 </feed>
