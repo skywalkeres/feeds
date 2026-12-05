@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-05T07:39:18+00:00</updated>
+  <updated>2026-12-05T17:53:00+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,87 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47841</id>
-    <title>“Ichi the Killer” prepara su regreso a la animación con IA en todas las fases de producción</title>
-    <updated>2026-12-03T17:34:53+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47841.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Ichi the Killer” prepara su regreso a la animación con IA en todas las fases de producción" title="“Ichi the Killer” prepara su regreso a la animación con IA en todas las fases de producción" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=18475" class="am-entity-link" data-tipo="serie" data-id="18475"&gt;Ichi the Killer&lt;/a&gt;&lt;/i&gt;, el manga de Hideo Yamamoto que &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=23030" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="23030"&gt;Takashi Miike&lt;/a&gt; llevó al cine en 2001, tendrá una nueva adaptación animada. Según informa &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/manga-classic-ichi-the-killer-new-animated-adaptation-1236768464/" target="_blank" rel="noopener"&gt;The Hollywood Reporter&lt;/a&gt;, Stars Collective y la compañía japonesa C-C Entertainment están desarrollando el proyecto con la intención de &lt;b&gt;utilizar herramientas de inteligencia artificial en todas las fases de producción&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;Las compañías partirán directamente del manga y todavía están explorando cómo trasladarlo a la animación, tanto en su planteamiento creativo como en su aspecto visual. El propio Yamamoto ha celebrado la iniciativa y se ha mostrado ilusionado ante la posibilidad de ver a sus personajes cobrar vida de nuevo mediante esta tecnología.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Ichi y Kakihara, de vuelta en Kabukicho&lt;/b&gt;&lt;/h3&gt;La historia se sitúa en el barrio tokiota de Kabukicho y sigue a Kakihara, un miembro de la yakuza que busca a su jefe desaparecido. Su investigación lo conduce hasta Ichi, un joven asesino de apariencia tímida cuya peligrosidad se dispara cuando empieza a llorar.
-&lt;br&gt;
-&lt;br&gt;La adaptación de imagen real, &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=236" class="am-entity-link" data-tipo="pelicula" data-id="236"&gt;Ichi the Killer&lt;/a&gt;, reunió a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1361" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1361"&gt;Tadanobu Asano&lt;/a&gt; como Kakihara y a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12107" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12107"&gt;Nao Omori&lt;/a&gt; como Ichi. Después llegó &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=16541" class="am-entity-link" data-tipo="pelicula" data-id="16541"&gt;Ichi the Killer: Episode 0&lt;/a&gt; (2002), una precuela animada dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=60365" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="60365"&gt;Shinji Ishidaira&lt;/a&gt; que exploraba los orígenes del protagonista.
-&lt;br&gt;
-&lt;br&gt;El nuevo proyecto continúa en desarrollo y el anuncio no concreta todavía quién lo dirigirá ni una fecha de estreno.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47841"/>
-    <published>2026-12-03T17:34:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47842</id>
-    <title>Antes de “The Dive”: “Atrapada en las profundidades” ya está gratis en Playmoviez</title>
-    <updated>2026-12-03T17:47:08+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47842.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=2312" class="am-entity-link" data-tipo="pelicula" data-id="2312"&gt;Atrapada en las profundidades&lt;/a&gt; &lt;b&gt;ya puede verse gratis en España a través de &lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-2312"&gt;Playmoviez&lt;/a&gt;&lt;/b&gt;, con acceso a su versión en castellano en Runtime. Estrenada en 2020, es la película sueca que dio origen a &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44461" class="am-entity-link" data-tipo="pelicula" data-id="44461"&gt;The Dive&lt;/a&gt;, el remake de 2023 conocido en España como &lt;i&gt;La inmersión&lt;/i&gt;.
-&lt;/p&gt;
-&lt;p&gt;La historia sigue a las hermanas Ida y Tuva durante una salida de buceo invernal en la costa noruega. Un desprendimiento deja a Tuva atrapada a treinta metros de profundidad y también bloquea el acceso al equipo de superficie. Aislada y sin posibilidad de pedir ayuda, Ida debe encontrar la manera de rescatarla &lt;/p&gt;&lt;p&gt;&lt;b&gt;antes de que se agote su suministro de oxígeno&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/SvpJg6gueo4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=SvpJg6gueo4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La original sueca de “The Dive”&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Escrita y dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=531214" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="531214"&gt;Joachim Hedén&lt;/a&gt;, la película está protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=88612" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="88612"&gt;Moa Gammel&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=241952" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="241952"&gt;Madeleine Martin&lt;/a&gt;. Su premisa combina el rescate submarino con la relación entre las hermanas, obligadas a afrontar una situación extrema en un entorno marcado por el frío y el aislamiento.
-&lt;/p&gt;
-&lt;p&gt;Tres años después, &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=351305" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="351305"&gt;Maximilian Erlenwein&lt;/a&gt; dirigió &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44461" class="am-entity-link" data-tipo="pelicula" data-id="44461"&gt;The Dive&lt;/a&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=27415" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="27415"&gt;Sophie Lowe&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=42468" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="42468"&gt;Louisa Krause&lt;/a&gt; como protagonistas y un guion firmado junto al propio Hedén.
-&lt;/p&gt;
-&lt;p&gt;Esta incorporación se suma a una oferta que reúne ya &lt;/p&gt;&lt;p&gt;&lt;b&gt;650 títulos gratuitos&lt;/b&gt; en &lt;a href="https://www.abandomoviez.net/play/"&gt;Playmoviez&lt;/a&gt;, el servicio de Abandomoviez que permite localizar cine disponible de forma gratuita y legal en diferentes plataformas.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47842"/>
-    <published>2026-12-03T17:47:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47843</id>
-    <title>“Escape de Absolom” vuelve en Blu-ray el 15 de diciembre con un nuevo máster restaurado en 4K</title>
-    <updated>2026-12-03T17:54:59+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_tnt_48_34ce97eded85113aabec0dec.jpg" /&gt;&lt;/p&gt;&lt;b&gt;«&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2692"&gt;Escape de Absolom&lt;/a&gt;» tendrá por fin una edición española en Blu-ray.&lt;/b&gt; A Contracorriente Films la pondrá a la venta el &lt;b&gt;15 de diciembre de 2026&lt;/b&gt;, con funda y caja roja. También se puede reservar ya en Amazon.
-&lt;br /&gt;
-&lt;br /&gt;La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53125"&gt;Martin Campbell&lt;/a&gt; llegó a los cines en 1994, antes de que el director se pusiera al frente de «&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=612"&gt;GoldenEye&lt;/a&gt;» y «&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=288"&gt;Casino Royale&lt;/a&gt;». No suele aparecer entre los primeros títulos que recordamos de él, aunque tiene una premisa de esas que explican por sí solas una sesión de acción noventera: una prisión que es una isla entera y un preso decidido a salir de ella.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="odyssey-3d" href="https://www.abandomoviez.net/db/pelicula.php?film=2692#caratula-3d-bluray" title="Explorar la edición de Escape de Absolom en 3D"&gt;3D&lt;b&gt;Explora la carátula en 3D&lt;/b&gt;Gira la caja y consulta la contraportada↗&lt;/a&gt;
-&lt;br /&gt;&lt;b&gt;Una fuga con sabor a ciencia ficción de los noventa&lt;/b&gt;La historia transcurre en un 2022 que, visto desde hoy, tiene su gracia. Las cárceles están en manos privadas y John Robbins, el marine interpretado por &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2209"&gt;Ray Liotta&lt;/a&gt;&lt;/b&gt;, acaba enviado a Absolom. Allí los reclusos han formado sus propios bandos y la supervivencia depende tanto de elegir aliados como de encontrar una salida.
-&lt;br /&gt;
-&lt;br /&gt;La película se toma en serio su mundo: hay poblados, jerarquías y una isla que parece funcionar con reglas propias. &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=142"&gt;Lance Henriksen&lt;/a&gt;&lt;/b&gt;, &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2550"&gt;Ernie Hudson&lt;/a&gt;&lt;/b&gt; y &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9059"&gt;Stuart Wilson&lt;/a&gt;&lt;/b&gt; completan un reparto que ayuda a vender ese choque entre grupos. Tiene la contundencia y algún exceso del cine de acción de su época; precisamente por eso puede ser un buen redescubrimiento para quienes la dejaron pasar.
-&lt;br /&gt;
-&lt;br /&gt;   
-&lt;br /&gt;&lt;b&gt;Qué trae el Blu-ray de A Contracorriente&lt;/b&gt;El disco utiliza un &lt;b&gt;nuevo máster restaurado en 4K&lt;/b&gt;, presentado en Blu-ray a &lt;b&gt;1080p y formato 2.39:1&lt;/b&gt;. Conviene distinguir las dos cosas: la restauración procede de un máster 4K, pero &lt;b&gt;esta edición no es un UHD 4K&lt;/b&gt;. El sonido llega en &lt;b&gt;DTS-HD Master Audio 5.1&lt;/b&gt; tanto en inglés como en castellano, con una pista catalana &lt;b&gt;DTS-HD Master Audio 2.0 mono&lt;/b&gt; y subtítulos en castellano y catalán.
-&lt;br /&gt;
-&lt;br /&gt;Entre los extras figuran el &lt;b&gt;tráiler&lt;/b&gt; y un &lt;b&gt;«cómo se hizo» de 29 minutos&lt;/b&gt;. La pieza reúne testimonios del reparto y del equipo técnico sobre el diseño de las distintas tribus, las escenas de acción y el rodaje en Absolom. Es el tipo de complemento que apetece encontrar al recuperar una producción de esta escala.
-&lt;br /&gt;
-&lt;br /&gt;Escape de Absolom · Blu-ray&lt;b&gt;Preventa · 15 de diciembre&lt;/b&gt;&lt;a class="odyssey-buy" href="https://www.amazon.es/dp/B0HS2FJ138?tag=abandomoviez-21"&gt;Reservar en Amazon ↗&lt;/a&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47843"/>
-    <published>2026-12-03T17:54:59+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47844</id>
     <title>Gizmo seguirá siendo una marioneta: Chris Columbus ya ha visto las pruebas de “Gremlins 3”</title>
@@ -563,5 +482,79 @@
 &lt;br /&gt;Es una llegada de catálogo, no un estreno cinematográfico de esta semana. Para quienes tengan pendiente la primera película o quieran volver a verla, queda como el último plan del domingo.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47860"/>
     <published>2026-12-05T07:39:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47861</id>
+    <title>“Prácticamente magia 2” llegará a HBO Max en España el 11 de diciembre</title>
+    <updated>2026-12-05T17:38:05+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47861.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Prácticamente magia 2” llegará a HBO Max en España el 11 de diciembre" title="“Prácticamente magia 2” llegará a HBO Max en España el 11 de diciembre" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46760" class="am-entity-link" data-tipo="pelicula" data-id="46760"&gt;Prácticamente magia 2&lt;/a&gt; llegará en exclusiva a &lt;b&gt;HBO Max en España el viernes 11 de diciembre&lt;/b&gt;. La plataforma ha confirmado la fecha en su &lt;a href="https://press-spain.max.com/post/practicamente-magia-2-se-estrena-en-exclusiva-en-hbo-max-el-11-d"&gt;comunicado oficial&lt;/a&gt;, después de su estreno en los cines españoles el pasado 11 de septiembre.
+&lt;br&gt;
+&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9723" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9723"&gt;Sandra Bullock&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=890" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="890"&gt;Nicole Kidman&lt;/a&gt; vuelven a interpretar a Sally y Gillian Owens, las hermanas que conocimos en &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=8967" class="am-entity-link" data-tipo="pelicula" data-id="8967"&gt;Prácticamente magia&lt;/a&gt; (1998). Su regreso incorpora a una nueva generación de brujas al conflicto familiar.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Las Owens vuelven a enfrentarse a su maldición&lt;/b&gt;&lt;/h3&gt;La historia reúne de nuevo a las hermanas para combatir el hechizo que lleva generaciones condicionando el amor en su familia. La magia heredada de sus antepasadas será fundamental para afrontar una amenaza que podría destruir a las Owens.
+&lt;br&gt;
+&lt;br&gt;La dirección corre a cargo de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=101514" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="101514"&gt;Susanne Bier&lt;/a&gt; y la película parte de la novela &lt;i&gt;The Book of Magic&lt;/i&gt;, de Alice Hoffman. El reparto cuenta también con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=22082" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="22082"&gt;Joey King&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=324301" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="324301"&gt;Maisie Williams&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=17347" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="17347"&gt;Lee Pace&lt;/a&gt;, además del regreso de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4081" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4081"&gt;Dianne Wiest&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=23035" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="23035"&gt;Stockard Channing&lt;/a&gt;.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47861"/>
+    <published>2026-12-05T17:38:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47862</id>
+    <title>Skydance prepara despidos para 2027 tras comprar Warner Bros. y cuestiona la cifra de 8.000 afectados</title>
+    <updated>2026-12-05T17:44:39+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47862_skydance_20261205.jpg" /&gt;&lt;/p&gt;Skydance prepara una oleada de despidos para principios de 2027 tras integrar Warner Bros., según informa &lt;a href="https://www.latimes.com/entertainment-arts/business/story/2026-12-03/skydance-prepares-for-massive-layoffs-after-warner-bros-merger"&gt;Los Angeles Times&lt;/a&gt;. Los ajustes llegarían apenas unos meses después del cierre de la adquisición, completada el pasado 6 de octubre.
+&lt;br /&gt;
+&lt;br /&gt;La estimación de &lt;b&gt;hasta 8.000 puestos de trabajo&lt;/b&gt; que ha circulado no constituye una cifra oficial. Según recoge &lt;a href="https://www.ajupress.com/view/20261204132455435"&gt;Aju Press&lt;/a&gt;, un portavoz de Skydance la considera incorrecta y asegura que la compañía no ha comunicado ningún objetivo de reducción de plantilla ni lo ha discutido con inversores.
+&lt;br /&gt;
+&lt;br /&gt;El grupo ya comenzó a ofrecer bajas voluntarias a determinados empleados menos de tres semanas después de cerrar la compra. Todavía no se ha concretado públicamente el alcance de los próximos despidos.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Un objetivo de 6.000 millones de ahorro anual&lt;/b&gt;Lo que sí ha detallado Skydance es su plan económico. En su &lt;a href="https://ir.skydance.com/static-files/fda26dd2-80e6-4b0e-bf0a-6b6ffa958197"&gt;carta a los accionistas de noviembre&lt;/a&gt;, la compañía fija como meta alcanzar &lt;b&gt;al menos 6.000 millones de dólares de ahorro anual en un plazo de tres años&lt;/b&gt;, con un 30% de ese objetivo durante el primero.
+&lt;br /&gt;
+&lt;br /&gt;Una de las principales partidas corresponde a estructura corporativa, inmuebles e instalaciones, donde pretende reducir al menos 2.200 millones de dólares. Entre las medidas previstas figuran reunir funciones administrativas duplicadas, reducir niveles de dirección y reorganizar sus oficinas, manteniendo los recintos de producción.
+&lt;br /&gt;
+&lt;br /&gt;La integración también afecta al streaming: Skydance prevé lanzar una oferta conjunta de HBO Max y Paramount+ a principios de 2027. Todo este proceso se desarrolla con una deuda bruta que, tras la adquisición y las operaciones financieras asociadas, ascendía a unos 87.000 millones de dólares.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47862"/>
+    <published>2026-12-05T17:44:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47863</id>
+    <title>Villeneuve valoró cambiar el estreno de “Dune: Parte tres” para evitar “Vengadores: Doomsday”</title>
+    <updated>2026-12-05T17:53:00+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47863.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=58228" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="58228"&gt;Denis Villeneuve&lt;/a&gt; ha admitido que valoró cambiar la fecha de estreno de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44770" class="am-entity-link" data-tipo="pelicula" data-id="44770"&gt;Dune: Parte tres&lt;/a&gt; para evitar su coincidencia con &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Vengadores: Doomsday&lt;/a&gt;. “Por supuesto, consideramos todas las opciones”, ha explicado en una entrevista con &lt;a href="https://ew.com/denis-villeneuve-considered-options-avoid-dune-3-releasing-same-day-avengers-doomsday-12328029"&gt;Entertainment Weekly&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;Finalmente, ambas películas mantienen su lanzamiento estadounidense para el &lt;/p&gt;&lt;p&gt;&lt;b&gt;18 de diciembre&lt;/b&gt;. El cineasta espera que el público acuda a las dos y que el encuentro, bautizado como “&lt;b&gt;Dunesday&lt;/b&gt;”, se convierta en una celebración del cine con buenos resultados para ambas producciones.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/WeMzOz4MXi4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=WeMzOz4MXi4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El compromiso con IMAX condicionó el calendario&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Villeneuve ya había explicado a &lt;/p&gt;&lt;p&gt;&lt;a href="https://time.com/article/2026/11/27/denis-villeneuve-dune-part-three-james-bond/"&gt;TIME&lt;/a&gt; que la fecha estaba comprometida con IMAX y que moverla resultaba imposible. Aunque reconoció su decepción por tener enfrente a una franquicia de semejante tamaño, también defendió su confianza en la película.
+&lt;/p&gt;
+&lt;p&gt;La tercera entrega de la saga tenía reservado ese día antes de que Disney retrasara la aventura de Marvel, inicialmente prevista para mayo. Según recuerda Entertainment Weekly, la producción de Warner cuenta además con una ventana exclusiva de tres semanas en IMAX en Estados Unidos.
+
+&lt;/p&gt;&lt;p&gt;En España, los estrenos estarán separados por un día: &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Vengadores: Doomsday&lt;/a&gt; llegará el &lt;b&gt;17 de diciembre&lt;/b&gt; y &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44770" class="am-entity-link" data-tipo="pelicula" data-id="44770"&gt;Dune: Parte tres&lt;/a&gt;, el &lt;b&gt;18 de diciembre&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47863"/>
+    <published>2026-12-05T17:53:00+00:00</published>
   </entry>
 </feed>
