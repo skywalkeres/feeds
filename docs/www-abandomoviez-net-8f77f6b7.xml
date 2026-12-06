@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-06T08:09:09+00:00</updated>
+  <updated>2026-12-06T15:44:49+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,65 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47850</id>
-    <title>“La constelación del perro”, de Ridley Scott, ya está disponible en Disney+ España</title>
-    <updated>2026-12-04T12:21:58+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47850.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47939" class="am-entity-link" data-tipo="pelicula" data-id="47939"&gt;La constelación del perro&lt;/a&gt;, el thriller postapocalíptico dirigido por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38002" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="38002"&gt;Ridley Scott&lt;/a&gt;, &lt;b&gt;ya está disponible en Disney+ España desde el 3 de diciembre&lt;/b&gt;, tal y como &lt;a href="https://prensa.disney.es/noticias/la-constelacion-del-perro-%28the-dog-stars%29-el-thriller-de-ridley-scott-llega-en-exclusiva-a-disney%2B-el-3-de-diciembre" target="_blank" rel="noopener"&gt;ha anunciado Disney&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;Su incorporación permite verla incluida en la suscripción, después de su paso por los cines y de su lanzamiento en alquiler y compra digital el pasado octubre.
-
-&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una señal de radio más allá del refugio&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Basada en la novela de Peter Heller, la historia sigue a Hig, un joven piloto interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436140" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="436140"&gt;Jacob Elordi&lt;/a&gt;, que sobrevive junto a Bangley, un experto militar encarnado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=907" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="907"&gt;Josh Brolin&lt;/a&gt;. En un mundo devastado por una pandemia, ambos han construido una existencia aislada que les permite mantenerse a salvo.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bFkiiLscOZM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bFkiiLscOZM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Una misteriosa transmisión de radio altera ese equilibrio. La posibilidad de encontrar a otras personas impulsa a Hig a &lt;/p&gt;&lt;p&gt;&lt;b&gt;abandonar la seguridad de su refugio y aventurarse en lo desconocido&lt;/b&gt;, en busca de una vida que vaya más allá de sobrevivir.
-&lt;/p&gt;
-&lt;p&gt;El reparto también cuenta con &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=342784" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="342784"&gt;Margaret Qualley&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3669" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3669"&gt;Guy Pearce&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=62492" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="62492"&gt;Allison Janney&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=23846" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="23846"&gt;Benedict Wong&lt;/a&gt;. &lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47850"/>
-    <published>2026-12-04T12:21:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47851</id>
-    <title>“The Land of Nod”: su productor asegura que el último acto “parece que no debería existir”</title>
-    <updated>2026-12-04T12:24:38+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47851.jpg" class="img-responsive center-block am-content-img-noticia" alt="“The Land of Nod”: su productor asegura que el último acto “parece que no debería existir”" title="“The Land of Nod”: su productor asegura que el último acto “parece que no debería existir”" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47841" class="am-entity-link" data-tipo="pelicula" data-id="47841"&gt;The Land of Nod&lt;/a&gt;, la nueva película de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=577417" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="577417"&gt;Kyle Edward Ball&lt;/a&gt; tras &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43712" class="am-entity-link" data-tipo="pelicula" data-id="43712"&gt;Skinamarink&lt;/a&gt;, ha provocado una reacción especialmente intensa en uno de sus productores. En una entrevista con &lt;a href="https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/" target="_blank" rel="noopener"&gt;Variety&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=104368" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="104368"&gt;Josh Safdie&lt;/a&gt; ha destacado lo perturbador de su último acto, hasta el punto de afirmar que &lt;b&gt;“parece que no debería existir”&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;Su descripción se centra en una sensación muy concreta: ese impulso de salir corriendo de una habitación después de apagar la luz, como si algo pudiera perseguirnos desde la oscuridad. Según Safdie, Ball vuelve a explorar ese miedo infantil y lo lleva hacia una experiencia que considera singularmente inquietante.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Más presupuesto para el terror experimental de Ball&lt;/b&gt;&lt;/h3&gt;El productor también ha señalado que &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47841" class="am-entity-link" data-tipo="pelicula" data-id="47841"&gt;The Land of Nod&lt;/a&gt; dispone de &lt;b&gt;un presupuesto considerablemente mayor que el de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43712" class="am-entity-link" data-tipo="pelicula" data-id="43712"&gt;Skinamarink&lt;/a&gt;&lt;/b&gt;. A su juicio, esos recursos acompañan el cuidado formal del director, cuya nueva propuesta relaciona con el cine experimental de los años setenta de Ernie Gehr.
-&lt;br&gt;
-&lt;br&gt;Safdie sostiene además que la película replantea la manera de utilizar los sobresaltos y explora la amenaza de lo desconocido. Son las impresiones de uno de los responsables de su producción, que ha preferido hablar de sus efectos sobre el espectador sin desvelar qué ocurre en ese último tramo.
-&lt;br&gt;
-&lt;br&gt;Rodada en Canadá durante el invierno, &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47841" class="am-entity-link" data-tipo="pelicula" data-id="47841"&gt;The Land of Nod&lt;/a&gt; está escrita y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=577417" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="577417"&gt;Kyle Edward Ball&lt;/a&gt; y contará con distribución de A24.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47851"/>
-    <published>2026-12-04T12:24:38+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47852</id>
     <title>Un ciberterrorista que gana seguidores: tráiler de “Pánico controlado”, con Julia Roberts</title>
@@ -555,5 +496,79 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47869"/>
     <published>2026-12-06T08:09:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47870</id>
+    <title>Sony se hace con “Tickle Monster” sin ver metraje de la película de terror con Emma Myers</title>
+    <updated>2026-12-06T15:38:43+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47870.jpg" class="img-responsive center-block am-content-img-noticia" alt="Sony se hace con “Tickle Monster” sin ver metraje de la película de terror con Emma Myers" title="Sony se hace con “Tickle Monster” sin ver metraje de la película de terror con Emma Myers" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;b&gt;Sony ha ganado una puja entre cinco estudios por &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53316" class="am-entity-link" data-tipo="pelicula" data-id="53316"&gt;Tickle Monster&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, una película de terror protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=544462" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="544462"&gt;Emma Myers&lt;/a&gt;, conocida por &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4348" class="am-entity-link" data-tipo="serie" data-id="4348"&gt;Miércoles&lt;/a&gt;, y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8437" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8437"&gt;Shawn Hatosy&lt;/a&gt;, al que hemos visto en &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45983" class="am-entity-link" data-tipo="pelicula" data-id="45983"&gt;Noche de bodas 2&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;Según la exclusiva de &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548/"&gt;The Hollywood Reporter&lt;/a&gt;, los compradores compitieron &lt;b&gt;sin que sus responsables les mostraran metraje&lt;/b&gt;. El guion, el potencial comercial del concepto y el equipo reunido alrededor del proyecto bastaron para impulsar las ofertas.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Del rodaje a una compra adelantada&lt;/b&gt;&lt;/h3&gt;Escrita y dirigida por los hermanos &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=113210" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="113210"&gt;Adam Cooper&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=262181" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="262181"&gt;Daniel Cooper&lt;/a&gt;, la película acaba de finalizar su rodaje en Portland. Sus responsables pretendían llevarla a festivales en 2027 para encontrar distribuidor, pero la circulación del guion adelantó la operación.
+&lt;br&gt;
+&lt;br&gt;Entre los productores figuran &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=136547" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="136547"&gt;James Harris&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=80937" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="80937"&gt;Roy Lee&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=135411" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="135411"&gt;Steven Schneider&lt;/a&gt;. El largometraje entra ahora en posproducción, con su argumento todavía bajo secreto y sin fecha de estreno anunciada.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47870"/>
+    <published>2026-12-06T15:38:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47871</id>
+    <title>Courteney Cox será una asesina en serie en “Dorothea”, la miniserie que prepara Netflix</title>
+    <updated>2026-12-06T15:44:49+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47871.jpg" class="img-responsive center-block am-content-img-noticia" alt="Courteney Cox será una asesina en serie en “Dorothea”, la miniserie que prepara Netflix" title="Courteney Cox será una asesina en serie en “Dorothea”, la miniserie que prepara Netflix" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;b&gt;Courteney Cox interpretará a la asesina en serie Dorothea Puente&lt;/b&gt; en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=18529" class="am-entity-link" data-tipo="serie" data-id="18530"&gt;Dorothea&lt;/a&gt;&lt;/i&gt;, una miniserie que Netflix está desarrollando. La actriz que da vida a Gale Weathers en  la saga &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=98" class="am-entity-link" data-tipo="pelicula" data-id="98"&gt;Scream&lt;/a&gt; también ejercerá como productora ejecutiva, según la exclusiva de &lt;a href="https://deadline.com/2026/12/courteney-cox-dorothea-puente-netflix-jenny-bicks-1237241024/"&gt;Deadline&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;La historia se ambientará en el Sacramento de los años ochenta, donde Puente regentaba una pensión y asesinaba a algunos de sus inquilinos. El relato abarcará desde sus primeros crímenes a comienzos de aquella década hasta la persecución por California que terminó con su captura en Los Ángeles en 1988.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Crímenes reales contados con humor negro&lt;/b&gt;&lt;/h3&gt;El proyecto combinará &lt;b&gt;una narración de estilo documental con humor negro&lt;/b&gt;. Se trata de una ficción protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=645" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="645"&gt;Courteney Cox&lt;/a&gt; que reconstruirá el caso, tomando como personaje central a una mujer que aprovechaba su posición como casera para atacar a personas vulnerables.
+&lt;br&gt;
+&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=121169" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="121169"&gt;Jenny Bicks&lt;/a&gt; será la showrunner y productora ejecutiva de la miniserie, que procede de Paramount Television Studios. Susan Rovner y Rachel Kaplan también participan en su desarrollo. Por ahora, no se ha anunciado fecha de estreno.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47871"/>
+    <published>2026-12-06T15:44:49+00:00</published>
   </entry>
 </feed>
