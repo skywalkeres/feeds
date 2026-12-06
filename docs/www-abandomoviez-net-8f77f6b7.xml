@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-06T15:44:49+00:00</updated>
+  <updated>2026-12-06T22:41:52+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,102 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47852</id>
-    <title>Un ciberterrorista que gana seguidores: tráiler de “Pánico controlado”, con Julia Roberts</title>
-    <updated>2026-12-04T17:24:44+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47852.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    La búsqueda de un ciberterrorista se complica cuando sus ataques empiezan a ganarse el respaldo de parte de la población. Ese es el conflicto que introduce el primer tráiler publicado por Warner Bros. de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48073" class="am-entity-link" data-tipo="pelicula" data-id="48073"&gt;Pánico controlado&lt;/a&gt;, el nuevo thriller escrito y dirigido por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=190365" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="190365"&gt;Sam Esmail&lt;/a&gt;, creador de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=2686" class="am-entity-link" data-tipo="serie" data-id="2686"&gt;Mr. Robot&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;El avance comienza con un mensaje contra un sistema que mantiene a la gente endeudada y sin voz. Sus diálogos describen un ataque a la Bolsa que encuentra aprobación entre la población y plantean un problema para quienes intentan detener al responsable: &lt;/p&gt;&lt;p&gt;&lt;b&gt;su popularidad aumenta con cada nuevo golpe&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/tB0Cm2MOdi8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=tB0Cm2MOdi8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Julia Roberts y Sam Esmail, de nuevo juntos&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5793" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5793"&gt;Julia Roberts&lt;/a&gt; vuelve a trabajar con Esmail después de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41135" class="am-entity-link" data-tipo="pelicula" data-id="41135"&gt;Dejar el mundo atrás&lt;/a&gt;, el thriller que ambos realizaron para Netflix. Aquí encabeza un reparto que también cuenta con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=35824" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="35824"&gt;Elizabeth Olsen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20334" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="20334"&gt;Eddie Redmayne&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=439892" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="439892"&gt;Brian Tyree Henry&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;La presentación oficial también incluye a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6689" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6689"&gt;Ben Chaplin&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8478" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8478"&gt;Aidan Gillen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=379735" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="379735"&gt;Joe Alwyn&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=68833" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="68833"&gt;Domhnall Gleeson&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=339814" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="339814"&gt;Daisy Ridley&lt;/a&gt;. Roberts participa además como productora de la película.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48073" class="am-entity-link" data-tipo="pelicula" data-id="48073"&gt;Pánico controlado&lt;/a&gt;, cuyo título original es Panic Carefully, tiene previsto su estreno en los cines españoles el &lt;b&gt;9 de abril de 2027&lt;/b&gt;, de la mano de Warner Bros.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47852"/>
-    <published>2026-12-04T17:24:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47853</id>
-    <title>El director de “Backrooms” firma un acuerdo de 20 millones de dólares con A24</title>
-    <updated>2026-12-04T17:30:35+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47853.jpg" class="img-responsive center-block am-content-img-noticia" alt="El director de “Backrooms” firma un acuerdo de 20 millones de dólares con A24" title="El director de “Backrooms” firma un acuerdo de 20 millones de dólares con A24" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=581134" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="581134"&gt;Kane Parsons&lt;/a&gt; prolongará su relación con A24 mediante &lt;b&gt;un acuerdo de tres años para proyectos de cine y televisión&lt;/b&gt;. Según &lt;a href="https://variety.com/2026/film/global/backrooms-director-kane-parsons-signs-a24-deal-1236965563/" target="_blank" rel="noopener"&gt;Variety&lt;/a&gt;, que confirma una información adelantada por Puck, el pacto está valorado en &lt;b&gt;20 millones de dólares&lt;/b&gt; y concede al estudio prioridad para estudiar los nuevos proyectos del cineasta. A24 y los representantes de Parsons han declinado hacer comentarios.
-&lt;br&gt;
-&lt;br&gt;El acuerdo llega después de que &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48756" class="am-entity-link" data-tipo="pelicula" data-id="48756"&gt;Backrooms&lt;/a&gt; convirtiera su salto de YouTube al largometraje en un enorme éxito comercial. Realizada con un presupuesto aproximado de 10 millones de dólares, la película recaudó alrededor de &lt;b&gt;400 millones en todo el mundo&lt;/b&gt; y se convirtió en el título más taquillero de A24. Parsons tiene actualmente 21 años.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La secuela se negocia por separado&lt;/b&gt;&lt;/h3&gt;La misma información señala que el director está ultimando otro acuerdo para ponerse al frente de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49644" class="am-entity-link" data-tipo="pelicula" data-id="49644"&gt;Backrooms 2&lt;/a&gt;. Sus honorarios ascenderían a &lt;b&gt;30 millones de dólares si la cofinanciadora Chernin Entertainment da luz verde al proyecto&lt;/b&gt;, una condición que mantiene pendiente la aprobación de la película.
-&lt;br&gt;
-&lt;br&gt;El informe también menciona un largometraje original por el que Parsons podría percibir otros 20 millones de dólares si finalmente se realiza. Ambas operaciones son independientes del acuerdo de tres años con A24 y sus cantidades están vinculadas a que esos proyectos salgan adelante.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47853"/>
-    <published>2026-12-04T17:30:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47854</id>
-    <title>Veinte años antes de “300”: Netflix prepara “Sparta” y su lucha por el trono</title>
-    <updated>2026-12-04T19:22:46+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47854.jpg" class="img-responsive center-block am-content-img-noticia" alt="Veinte años antes de “300”: Netflix prepara “Sparta” y su lucha por el trono" title="Veinte años antes de “300”: Netflix prepara “Sparta” y su lucha por el trono" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    La precuela televisiva de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=4469" class="am-entity-link" data-tipo="pelicula" data-id="4469"&gt;300&lt;/a&gt; avanza en Netflix bajo el título de &lt;i&gt;Sparta&lt;/i&gt;. Según adelanta &lt;a href="https://deadline.com/2026/12/300-prequel-series-zack-snyder-netflix-1237240767/" target="_blank" rel="noopener"&gt;Deadline&lt;/a&gt;, el proyecto prepara &lt;b&gt;una primera temporada de ocho episodios&lt;/b&gt; y prevé comenzar su producción en primavera de 2027. La plataforma ha declinado hacer comentarios sobre la información.
-&lt;br&gt;
-&lt;br&gt;La historia se situará &lt;b&gt;veinte años antes de los acontecimientos de la película&lt;/b&gt; y explorará una Esparta donde distintas familias poderosas compiten por la sucesión al trono. Las rivalidades políticas compartirán espacio con la vida cotidiana de sus habitantes, mostrando las diferencias entre las distintas clases sociales.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Snyder podría dirigir el piloto&lt;/b&gt;&lt;/h3&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=52526" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="52526"&gt;Zack Snyder&lt;/a&gt; figura entre los productores ejecutivos junto a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=133177" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="133177"&gt;Deborah Snyder&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=204126" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="204126"&gt;Bryan Cogman&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=190684" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="190684"&gt;Wesley Coller&lt;/a&gt;, entre otros. Legendary, Warner Bros. Television y Stone Quarry están detrás de la producción.
-&lt;br&gt;
-&lt;br&gt;Deadline también señala que se espera que Snyder dirija el episodio piloto y posiblemente otros capítulos, aunque &lt;b&gt;su participación como director todavía no está confirmada&lt;/b&gt;. El desarrollo de la serie se dio a conocer en 2024, cuando aún no tenía una plataforma anunciada.
-&lt;br&gt;
-&lt;br&gt;Estrenada en cines en 2007, &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=4469" class="am-entity-link" data-tipo="pelicula" data-id="4469"&gt;300&lt;/a&gt; adaptaba la novela gráfica de Frank Miller, con color de Lynn Varley. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5163" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5163"&gt;Gerard Butler&lt;/a&gt; interpretaba a Leónidas y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5200" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5200"&gt;Lena Headey&lt;/a&gt; a la reina Gorgo en aquella historia sobre la resistencia espartana en las Termópilas. 
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47854"/>
-    <published>2026-12-04T19:22:46+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47855</id>
     <title>“Noche de paz 2” arranca por debajo de la original en los pases previos norteamericanos</title>
@@ -570,5 +474,62 @@
 &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47871"/>
     <published>2026-12-06T15:44:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47872</id>
+    <title>Taquilla USA: “Amanecer en la cosecha” supera los 500 millones mundiales y suma su tercer número uno</title>
+    <updated>2026-12-06T18:58:42+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47872.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44802"&gt;Los juegos del hambre: Amanecer en la cosecha&lt;/a&gt; supera la barrera de los &lt;b&gt;500 millones de dólares de recaudación mundial&lt;/b&gt;. La precuela alcanza los 502 millones tras volver a encabezar la taquilla de Estados Unidos y Canadá durante el fin de semana del 4 al 6 de diciembre, según las estimaciones publicadas por &lt;a href="https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/"&gt;Variety&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53479"&gt;Francis Lawrence&lt;/a&gt; suma 21,7 millones en su tercer fin de semana norteamericano y eleva su acumulado en ese mercado hasta los 268 millones.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;“Noche de paz 2” arranca por debajo de la primera entrega&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45309"&gt;Noche de paz 2&lt;/a&gt; debuta en tercera posición con &lt;b&gt;7,5 millones de dólares&lt;/b&gt; en 3.025 cines. Queda así ligeramente por debajo de los ocho millones previstos en el avance y aproximadamente un 44% por debajo de los 13,4 millones con los que se estrenó &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45268"&gt;Noche de paz&lt;/a&gt; en 2022.
+&lt;br /&gt;
+&lt;br /&gt;La secuela dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57870"&gt;Tommy Wirkola&lt;/a&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=40661"&gt;David Harbour&lt;/a&gt; nuevamente como Papá Noel, suma 11,6 millones mundiales frente a un presupuesto de producción de unos 25 millones. Los espectadores encuestados por CinemaScore le conceden un B+, la misma calificación que obtuvo la original.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Fuertes caídas para los estrenos de Acción de Gracias&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=69961"&gt;Ahora los suegros son ellos&lt;/a&gt; conserva la segunda plaza con 9,1 millones, tras caer un 64%. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49408"&gt;Hechizo: Bienvenidos a Hexe&lt;/a&gt; ocupa el cuarto puesto con 7,2 millones y un descenso del 65%.
+&lt;br /&gt;
+&lt;br /&gt;El reestreno de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40013"&gt;Spider-Man: Brand New Day&lt;/a&gt; completa los cinco primeros puestos con otros cinco millones de dólares.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47872"/>
+    <published>2026-12-06T18:58:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47873</id>
+    <title>Sebastian Stan asegura que “The Batman II” ha sido el trabajo más difícil de su carrera</title>
+    <updated>2026-12-06T21:00:35+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47873.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=12169"&gt;Sebastian Stan&lt;/a&gt; ha descrito su participación en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41348"&gt;The Batman II&lt;/a&gt; como &lt;b&gt;el trabajo más difícil de su carrera&lt;/b&gt;. En una entrevista con Entertainment Weekly recogida por &lt;a href="https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/"&gt;Variety&lt;/a&gt;, el actor ha hablado de una preparación que incluye pruebas de cámara y paseos por la ciudad metido en su personaje.
+&lt;br /&gt;
+&lt;br /&gt;Stan atribuye parte de esa experiencia al enfoque de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=19452"&gt;Matt Reeves&lt;/a&gt;, cuya visión de Gotham considera especialmente cercana a la realidad. “Ha sido el trabajo más difícil que he tenido”, asegura.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Pruebas de cámara y paseos caracterizado&lt;/b&gt;Para preparar el papel, Stan ha vuelto a trabajar con Mike Marino, responsable de las prótesis que utilizó en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45441"&gt;A Different Man&lt;/a&gt;. Ambos realizaron pruebas de cámara y el actor repitió una práctica que ya había empleado en aquella película: salir a caminar por la ciudad caracterizado. Según explica, conservan imágenes de esos paseos.
+&lt;br /&gt;
+&lt;br /&gt;La secuela, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10476"&gt;Robert Pattinson&lt;/a&gt; nuevamente como Bruce Wayne, mantiene su estreno previsto para el &lt;b&gt;18 de febrero de 2028, también en España&lt;/b&gt;. Su producción contó con la incorporación de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53949"&gt;Steven Soderbergh&lt;/a&gt; para completar el rodaje mientras Reeves atendía un asunto familiar.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47873"/>
+    <published>2026-12-06T21:00:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47874</id>
+    <title>Las críticas de Skullboo: «Breeder», una oferta que huele a perro encerrado</title>
+    <updated>2026-12-06T22:41:52+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/n47874_skullboo_eb5a91f62316.jpg" /&gt;&lt;/p&gt;Saludos, mortales. Soy &lt;b&gt;Skullboo&lt;/b&gt; y hoy traigo una película pequeña que ha conseguido algo que muchas más grandes no logran: ponerme incómodo sin tirarme un cadáver a la cara cada diez minutos. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49682"&gt;Breeder&lt;/a&gt;&lt;/i&gt; ha pasado por Sitges y Fancine y todavía espera su estreno comercial en España. Cuando llegue, hacedme caso y vedla sabiendo lo menos posible. Yo os contaré lo justo; &lt;b&gt;para arruinar sorpresas ya están los tráilers&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Russell necesita dinero para seguir investigando cómo ayudar a las abejas. Patti, una criadora de caniches, se ofrece a financiarlo y lo invita a su rancho. A mí la combinación «&lt;i&gt;desconocida generosa más casa aislada&lt;/i&gt;» me habría hecho dar media vuelta. Pero Russell aún tiene piel que perder y decide aceptar.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;¿Dónde se firma para salir de aquí?&lt;/b&gt;Alex Goyette sabe exprimir sus recursos. Le basta una casa apartada y unas conversaciones cada vez más incómodas para hacerte sospechar que el trato tiene una letra pequeña escrita con muy mala intención, y ahí me tuvo bien agarrado.
+&lt;br /&gt;
+&lt;br /&gt;Gran parte del mérito es de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=413826"&gt;Dot-Marie Jones&lt;/a&gt;. Su Patti tiene algo de Annie Wilkes si hubiera cambiado las novelas de Misery por la cría de caniches. No necesita levantar la voz, mostrarse agresiva ni hacer un gesto brusco: aparece en una habitación y ya estás buscando la salida. Hasta a mí, que no tengo pulso, me pone todos los huesos en tensión.
+&lt;br /&gt;
+&lt;br /&gt;La pega llega al cerrar la historia. &lt;b&gt;El guion empieza a empujar a los personajes hacia una resolución más precipitada y exagerada que inquietante&lt;/b&gt;. Es una lástima: hasta entonces, a Patti le bastaba con aparecer en el pasillo para que yo buscara sitio debajo del sofá. Y eso que a un esqueleto le cuesta agacharse.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Veredicto de Skullboo&lt;/b&gt;&lt;i&gt;Breeder&lt;/i&gt; tiene una premisa curiosa, sabe jugar con sus pocos medios y cuenta con una villana estupenda. El final no está a la altura de la incomodidad que construye, pero salí satisfecho y con ganas de recomendarla cuando llegue a España. Antes de verla, eso sí, evitad leer demasiado sobre el argumento.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;☠️☠️☠️☆☆ — 6/10&lt;/b&gt;
+&lt;br /&gt;Y ahora voy a revisar mi correo. Me ha escrito una señora ofreciéndose a financiar mis críticas. Solo pide que pase el fin de semana en su rancho. Qué detalle.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47874"/>
+    <published>2026-12-06T22:41:52+00:00</published>
   </entry>
 </feed>
