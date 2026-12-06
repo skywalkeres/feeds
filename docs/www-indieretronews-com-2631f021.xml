@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-04T17:56:26+00:00</updated>
+  <updated>2026-12-05T23:03:51+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,38 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1327637632803223661</id>
-    <title>Pitfall II: Lost Caverns - An Activision classic is in dev for the Amiga via AI/Anthonello Phallani</title>
-    <updated>2026-11-29T12:54:24+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-h4zZyHl3UUQgS4fckwTeZKlX4y__fbdRjV922Yx-3flvJaA1cHfwywlCylJ0WmV-Fr4XMAUWNJHVProCI7ujAV9fpLbPtQ-PiatkY945KQKmKBxaxpzrbxOqpSZXXlzrvKgB9Vcwp7l_5GS45LVzPfkjO_NJ-UmlJ0IFz5TMICa4PJ5O9SvkUJBHLwU/w640-h400/pitt.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1327637632803223661" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Looking through the itch io website, we've come across Anthonello Phallani's upcoming Commodore Amiga development of Activision's retro classic of Pitfall II: Lost Caverns. Rather than adapting the standard Atari 2600 version of David Crane's iconic platformer, this unofficial port draws directly from Mike Lorenzen's expanded 1984 release from the Atari 8-bit and Atari 5200. That specific edition is prized by collectors because it unlocks a whole second adventure after the main quest, complete with an extra cavern, tougher hazards, and new enemies.&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/FU7tRzduxa4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=FU7tRzduxa4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Phallani is building the game from the ground up for OCS hardware, using the Blitter, Copper, and four-channel Paula audio chip to faithfully mirror the Atari 8-bit original's look, feel, and soundtrack. The current build already boasts core mechanics like vertical scrolling, underground exploration, balloon rides, extended jumps, animated water, checkpoints, and the classic Activision intro credits. While the main game is shaping up nicely, Phallani has noted that he is still working on implementing the bonus Adventurer's Edition cavern.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Technical Specifications&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Target: Commodore Amiga 500 / OCS&lt;/li&gt;&lt;li&gt;Processor: Motorola 68000, standard clock&lt;/li&gt;&lt;li&gt;Memory: 1 MB RAM&lt;/li&gt;&lt;li&gt;Display: 320 × 200, 16 colours&lt;/li&gt;&lt;li&gt;Graphics: Copper and Blitter assisted rendering&lt;/li&gt;&lt;li&gt;Audio: Four-channel native Paula sound&lt;/li&gt;&lt;li&gt;Controls: Joystick&lt;/li&gt;&lt;li&gt;Formats: Bootable ADF and Workbench executable&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://anthonello-phallani.itch.io/pitfall-ii-for-amiga"&gt; Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/pitfall-ii-lost-caverns-activision.html"/>
-    <published>2026-11-29T12:54:24+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9089547047578342687</id>
-    <title>Sparky Dave - An Amiga AGA Super Mario Bros by ChrisFranklyn is in development</title>
-    <updated>2026-11-29T15:37:35+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieogGvsYM6M_Yk8IN0YLXIWw__Rj3W3-RTzwv9aK5jnaCrgsj7aVec6rGEycpTv369yEA3QMaHZnSJzn9tmVaDVBpwUfNroKFwkHNBI2L6W9sSYbZwUj_gVwO2NPdGe8eIxlWzSW8HTdEyx1yz2oY658A-oZkoInchURBHtazF8I9zAy1HozUZxzB_7QQ/w640-h508/superr.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-9089547047578342687" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;A new Commodore Amiga platformer inspired by Super Mario Bros is currently in development under the name Sparky Dave. Built by developer ChrisFranklyn using AmiBlitz with the assistance of AI, the project serves as a personal redemption arc twenty-five years after his teenage struggles with AMOS and Blitz Basic. Back then, he blamed the tools when his early coding efforts stalled, only to realise decades later that he simply lacked a deep understanding of the Amiga's custom hardware. After studying tutorials and initially biting off more than he could chew with a Super Mario World attempt, he scaled back to tackle the original 8-bit Super Mario Bros formula, steadily expanding the colour palette and adding extra polish to bring this new version to life.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/8T34nJ0bnBk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=8T34nJ0bnBk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;While AI tools played a role in development which will put some people off, ChrisFranklyn is quick to separate Sparky Dave from low-effort, overnight code dumps. Rather than relying on an automated assembler translation, he spent months hands-on building the game engine from the ground up with LLM agents acting as coding assistants to keep the quality high. The one glaring exception to that manual approach is the audio, which was generated entirely by Claude after feeding it a disassembly of the original NES cartridge—a shortcut the developer admits worked far better than any of his own plans.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Development: Tiled, VS Code, AmiBlitz 3.13, Aseprite.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The pipeline: Python 3 with Pillow, with my own IFF ILBM writer, Tiled TMX reader, AmiBlitz source generator (which turns levels, palettes and sound tables into Blitz code) and Amiga .info icon writer. Shrinkler packs the programs for the floppies, amitools' xdftool builds the ADF disk images, and lha, on the Amiga side, makes the release archive.&lt;/li&gt;&lt;li&gt;Tested on Amiga Forever, FS-UAE, and the incredibly cute THEA500 Mini from Retro Games.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Resources:&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NES palettes: Emulation General wiki&lt;/li&gt;&lt;li&gt;Sprites and tiles: The Spriters Resource, NES and SNES All-Stars&lt;/li&gt;&lt;li&gt;Maps, transcribed into Tiled: NES Maps&lt;/li&gt;&lt;li&gt;Physics values and sound: an annotated SMB disassembly&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://chrisfranklyn.itch.io/sparky-dave"&gt;Source&lt;/a&gt; ( Download ) &lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/sparky-dave-amiga-aga-super-mario-bros.html"/>
-    <published>2026-11-29T15:37:35+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-6561108654255689046</id>
     <title>Green Scapes! - A charming speccy 48k game by YRISOFT</title>
@@ -330,5 +298,37 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/civilization-ii-is-unofficially-coming.html"/>
     <published>2026-12-04T17:56:26+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2368962748760069079</id>
+    <title>Hopper Robo 512 - A 1983 Sega arcade platformer, available for the Amiga 500 via AI/Peppe74</title>
+    <updated>2026-12-05T19:44:21+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizS-Fjj8-PfE8r6hprURBos8cRcMg55_3HRcqtGiM9bqIWm9hJSzblauNfvhgeof5S7h1sHGyCmO1K8rqgUDGRTYZkIW-lOakl3MdZ_RfmjhEAnV2cjp_bIK0og_SUFdkD97ZQeP8lDiCxDj6Jaynb8NZbGSk0G3cwFYf3G4IfJDNJthdmklGT05Oh-gM/w640-h628/ahh.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2368962748760069079" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;A late night news article as developer Peppe74 has recently released Hopper Robo 512, a faithful port of Sega’s quirky 1983 arcade platformer. The game drops players into the metallic boots of a nimble little robot navigating industrial stages packed with ramps, springs, moving gears, and ledges. It is all about precision platforming—leaping across hazards and dodging rival droids while constantly keeping one eye on your dwindling energy bar before time runs out.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/l6zMUcDC0qY" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=l6zMUcDC0qY"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator this port replicates the exact logic and timing of the original coin-op cabinet so it feels indistinguishable from the 1983 arcade machine. Best of all, Peppe74 engineered this OCS conversion to run smoothly on any stock Amiga 500 with just 512K of RAM—alongside the Amiga 1000 equipped with the A1050 front panel expansion having full support for both PAL and NTSC machines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://peppe74.itch.io/hopper-robo-512"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/hopper-robo-512-1983-sega-arcade.html"/>
+    <published>2026-12-05T19:44:21+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1915812509899622805</id>
+    <title>RoboCop Arcade+ - Arcade to Amiga AGA conversion of Data East’s 1998 classic!</title>
+    <updated>2026-12-05T23:03:51+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7zx2Pe9B2zflOBeXXCmJJWPf0wm84hb-zfkANwhcxZ7I5458bL8wBkh2fxC37HAvlj7OEDWcf-RwO9D79irvCGPheO7fhUgO1BUsRBX809XXvN6iBaTFDg37O48LIJkUNcTIlrHK1UwlOVCleNAsPhWwpOLvLJA9R2nskmkNHtJJQ52-hgcBFzzVc_gw/w640-h546/robocop.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1915812509899622805" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Another RoboCop version has appeared, as Ranx has made available for testing RoboCop Arcade+ AGA. Built from the ground up for a stock Commodore Amiga 1200 with 2 MB of Chip RAM, the project was born out of a desire to fix the disappointment left by Ocean’s original home port. Following up on an earlier Amiga 500 version, Ranx tapped into the A1200's 68020 processor and AGA chipset to squeeze all nine stages—including both shooting galleries—onto a single floppy disk, with an optional and much improved WHDLoad package also available for hard drive users.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/aTxGRC2F22M" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=aTxGRC2F22M"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Despite its tiny footprint, the game packs in an impressive array of technical enhancements that follow closely with the Arcade version. The visuals run at a 1:1 arcade scale in 256 × 240 resolution, utilizing hardware scrolling, Blitter-based graphics, and a 64-colour playfield backed by the AGA’s 24-bit RGB palette alongside a dedicated palette just for RoboCop. Audio hasn't been left behind either with this version, featuring original arcade speech samples, sound effects, and tunes reworked for Paula’s four sound channels, all wrapped up with a nostalgic cracktro-style startup menu complete with plasma effects, a +4 trainer, and support for both one- and two-button joysticks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;WHDLoad version 1.1&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AGA hardware, a 68020 or higher, and 2 MB of Chip RAM.&lt;/li&gt;&lt;li&gt;4 MB of Fast RAM minimum; 8 MB recommended.&lt;/li&gt;&lt;li&gt;WHDLoad installed on your system.&lt;/li&gt;&lt;li&gt;Kickstart / Workbench 3.1 is the tested reference setup.&lt;/li&gt;&lt;li&gt;WHDLoad version 1.2 : Now loads stages faster : 40–46% shorter loading times in the measured cases&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Extra Notes&lt;/b&gt; : One EAB user stated that the frame rate crawled to around 5–7 FPS whenever the screen gets crowded, even though the original arcade version suffered from slowdowns too! Still, as the developer is working on it, there's hope for further optimizations down the line.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://ranx31.itch.io/robocop-arcade-amiga-1200-aga"&gt;Source &lt;/a&gt; - Thanks AmigaFrance for the heads up!&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/robocop-arcade-arcade-conversion-of.html"/>
+    <published>2026-12-05T23:03:51+00:00</published>
   </entry>
 </feed>
