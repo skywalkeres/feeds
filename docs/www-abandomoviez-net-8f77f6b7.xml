@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-06T22:41:52+00:00</updated>
+  <updated>2026-12-07T15:31:17+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,88 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47855</id>
-    <title>“Noche de paz 2” arranca por debajo de la original en los pases previos norteamericanos</title>
-    <updated>2026-12-04T19:28:18+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47855.jpg" class="img-responsive center-block am-content-img-noticia" alt=" “Noche de paz 2” arranca por debajo de la original en los pases previos norteamericanos" title=" “Noche de paz 2” arranca por debajo de la original en los pases previos norteamericanos" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45309" class="am-entity-link" data-tipo="pelicula" data-id="45309"&gt;Noche de paz 2&lt;/a&gt; ha recaudado &lt;b&gt;950.000 dólares en los pases previos del jueves en Norteamérica&lt;/b&gt;, según informa &lt;a href="https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/" target="_blank" rel="noopener"&gt;Deadline&lt;/a&gt;. La secuela protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=40661" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="40661"&gt;David Harbour&lt;/a&gt; comienza por debajo de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45268" class="am-entity-link" data-tipo="pelicula" data-id="45268"&gt;Noche de paz&lt;/a&gt;, que consiguió 1,1 millones en sus sesiones anticipadas de 2022.
-&lt;br&gt;
-&lt;br&gt;Los preestrenos arrancaron a las 14:00 en unas 2.700 salas. Este primer resultado corresponde a esas sesiones, mientras que la recaudación del fin de semana todavía está por determinar.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Las previsiones apuntan a un estreno de entre 9 y 10 millones&lt;/b&gt;&lt;/h3&gt;El informe sitúa las expectativas para el debut norteamericano de la secuela entre &lt;b&gt;9 y 10 millones de dólares&lt;/b&gt;. Como referencia, la primera entrega abrió con 13,4 millones en ese mismo mercado.
-&lt;br&gt;
-&lt;br&gt;La favorita para conservar el número uno es &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44802" class="am-entity-link" data-tipo="pelicula" data-id="44802"&gt;Los juegos del hambre: Amanecer en la cosecha&lt;/a&gt;, para la que se estima un tercer fin de semana de unos 20 millones. La película añadió 2,96 millones durante el jueves y eleva su acumulado norteamericano a &lt;b&gt;246,1 millones de dólares&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;En España, &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45309" class="am-entity-link" data-tipo="pelicula" data-id="45309"&gt;Noche de paz 2&lt;/a&gt; se estrena hoy, 4 de diciembre. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=57870" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="57870"&gt;Tommy Wirkola&lt;/a&gt; vuelve a dirigir a Harbour como Santa Claus, acompañado esta vez por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12359" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12359"&gt;Kristen Bell&lt;/a&gt; como la señora Claus y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1508" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1508"&gt;Jared Harris&lt;/a&gt; como el principal villano.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47855"/>
-    <published>2026-12-04T19:28:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47856</id>
-    <title>ABC desarrolla una serie basada en “Premonition: 7 días”, el thriller de Sandra Bullock</title>
-    <updated>2026-12-04T19:42:51+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47856.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    ABC está desarrollando una adaptación televisiva de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=5062" class="am-entity-link" data-tipo="pelicula" data-id="5062"&gt;Premonition: 7 días&lt;/a&gt;, el thriller sobrenatural protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9723" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9723"&gt;Sandra Bullock&lt;/a&gt; en 2007. Según una exclusiva de &lt;a href="https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/" target="_blank" rel="noopener"&gt;Deadline&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/noticia.php?film=47856" class="am-entity-link am-entity-missing" data-tipo="persona" data-rol="guionista" data-nombre="Elizabeth Klaviter" data-id="0"&gt;Elizabeth Klaviter&lt;/a&gt; escribirá y producirá ejecutivamente el proyecto, que mantiene el título original de &lt;i&gt;Premonition&lt;/i&gt;.
-&lt;/p&gt;
-&lt;p&gt;La nueva versión trasladará su misterio al terreno policial. Su protagonista será &lt;/p&gt;&lt;p&gt;&lt;b&gt;una agente escéptica de una pequeña localidad que investiga crímenes extraños y violentos&lt;/b&gt;. La aparición de patrones imposibles la obligará a enfrentarse a una tragedia familiar y a secretos enterrados, en un pueblo donde la propia realidad podría estar cambiando.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/kkZki6e_rWo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=kkZki6e_rWo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;De los días desordenados a la investigación criminal&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;En la película original, dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=55064" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="55064"&gt;Mennan Yapo&lt;/a&gt;, Bullock interpretaba a una mujer que recibía la noticia de la muerte de su marido y después volvía a encontrarlo vivo. Los días que rodeaban la tragedia transcurrían en un orden aparentemente aleatorio, planteando la posibilidad de cambiar un futuro que ya había experimentado.
-&lt;/p&gt;
-&lt;p&gt;Klaviter llega al proyecto después de haber sido responsable de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=3943" class="am-entity-link" data-tipo="serie" data-id="3943"&gt;Clarice&lt;/a&gt;. La producción contará también con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=131488" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="131488"&gt;Ashok Amritraj&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=587483" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="587483"&gt;Priya Amritraj&lt;/a&gt; como productores ejecutivos a través de Hyde Park Entertainment, compañía que produjo el largometraje original, mientras que 20th Television será el estudio.
-&lt;/p&gt;
-&lt;p&gt;Por ahora, la adaptación se encuentra en desarrollo, sin reparto ni fecha de estreno anunciados. &lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47856"/>
-    <published>2026-12-04T19:42:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47857</id>
-    <title>Miles frente a su otro yo: teaser y póster de “Spider-Man: Beyond the Spider-Verse”</title>
-    <updated>2026-12-04T21:50:03+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47857.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44481" class="am-entity-link" data-tipo="pelicula" data-id="44481"&gt;Spider-Man: Beyond the Spider-Verse&lt;/a&gt; ya tiene &lt;b&gt;un primer teaser y un póster oficial&lt;/b&gt;, publicados en la &lt;a href="https://www.marvel.com/articles/movies/spider-man-beyond-the-spider-verse-teaser-trailer-poster" target="_blank" rel="noopener"&gt;web de Marvel&lt;/a&gt;. La nueva entrega cerrará la trilogía animada de Miles Morales con su protagonista atrapado en un universo donde existe otra versión de sí mismo que se ha convertido en Prowler.
-&lt;/p&gt;
-&lt;p&gt;Según la sinopsis oficial, Miles sigue perseguido por la organización de Miguel O’Hara y duda de si puede confiar en sus antiguos aliados. Con &lt;/p&gt;&lt;p&gt;&lt;b&gt;la vida de su padre en peligro&lt;/b&gt;, deberá encontrar el camino de vuelta a casa e intentar cambiar un futuro que se niega a aceptar como inevitable.
-&lt;/p&gt;
-&lt;p&gt;El vídeo difundido online es un adelanto de 27 segundos. Por su parte, &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/" target="_blank" rel="noopener"&gt;The Hollywood Reporter&lt;/a&gt; recoge la presentación de un tráiler más largo durante la CCXP de São Paulo.
-&lt;/p&gt;
-   &lt;p&gt;  &lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/oA5oL-KAglA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=oA5oL-KAglA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Las dos caras de Miles Morales&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;El primer cartel coloca a Spider-Man y Prowler en orientaciones opuestas, con los trajes rojo y negro y negro y violeta identificando a cada versión del personaje.
-
-&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=384567" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="384567"&gt;Bob Persichetti&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=557086" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="557086"&gt;Justin K. Thompson&lt;/a&gt; dirigen la película, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=321218" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="321218"&gt;Shameik Moore&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38954" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="38954"&gt;Hailee Steinfeld&lt;/a&gt; recuperando las voces de Miles y Gwen en la versión original. Su estreno en los cines españoles está previsto para el &lt;b&gt;18 de junio de 2027&lt;/b&gt;.
-&lt;/p&gt;
-&lt;img src="https://images.abandomoviez.net/db/poster/db_posterss_90696.jpg" alt="Primer póster oficial de Spider-Man: Beyond the Spider-Verse" class="img-responsive" loading="lazy"&gt;
-&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47857"/>
-    <published>2026-12-04T21:50:03+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47858</id>
     <title>La autora de “Hijos de sangre y hueso” pide disculpas y respalda la película tras verla</title>
@@ -531,5 +449,75 @@
 &lt;br /&gt;Y ahora voy a revisar mi correo. Me ha escrito una señora ofreciéndose a financiar mis críticas. Solo pide que pase el fin de semana en su rancho. Qué detalle.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47874"/>
     <published>2026-12-06T22:41:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47875</id>
+    <title>David Corenswet quiere seguir siendo Superman tras el relevo en DC Studios</title>
+    <updated>2026-12-07T08:54:57+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47875.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=409306"&gt;David Corenswet&lt;/a&gt; está dispuesto a seguir interpretando a Superman tras los cambios en la dirección de DC Studios. Durante un coloquio organizado por &lt;a href="https://www.vanityfair.com/story/mr-irrelevant-jonathan-levine-david-corenswet-isabel-may-michael-shannon-screening-room"&gt;Vanity Fair&lt;/a&gt; en Nueva York, el actor explicó que su continuidad dependerá de que los responsables del estudio, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=11002"&gt;James Gunn&lt;/a&gt; y el público quieran seguir contando con él.
+&lt;br /&gt;
+&lt;br /&gt;“&lt;b&gt;Aceptaré la llamada con humildad y responsabilidad&lt;/b&gt;”, aseguró. Corenswet también describió como un honor representar al personaje y reconoció que suele ser el último en enterarse de las conversaciones que rodean su futuro.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Gunn mantiene su trabajo en la próxima película de Superman&lt;/b&gt;El relevo en DC Studios situó a Jeremy Latcham al frente de la división, sucediendo a Gunn y Peter Safran. Gunn conserva su participación creativa en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48830"&gt;El hombre del mañana&lt;/a&gt;, la secuela que ha escrito y dirigido tras &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=32274"&gt;Superman&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La película terminó su rodaje el pasado agosto y mantiene su estreno previsto para el &lt;b&gt;9 de julio de 2027, también en España&lt;/b&gt;. Corenswet volverá a encarnar a Clark Kent, acompañado nuevamente por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=321428"&gt;Rachel Brosnahan&lt;/a&gt; como Lois Lane y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=24803"&gt;Nicholas Hoult&lt;/a&gt; como Lex Luthor. Sus declaraciones expresan su disposición a continuar más adelante, sin concretar nuevos proyectos.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47875"/>
+    <published>2026-12-07T08:54:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47876</id>
+    <title>Tráiler completo en español de “Spider-Man: Beyond the Spider-Verse”, el final de la trilogía de Miles Morales</title>
+    <updated>2026-12-07T10:29:24+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47876.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44481" class="am-entity-link" data-tipo="pelicula" data-id="44481"&gt;Spider-Man: Beyond the Spider-Verse&lt;/a&gt; ya tiene &lt;b&gt;tráiler completo en español&lt;/b&gt;. Sony Pictures España ha publicado un avance de dos minutos y 44 segundos que amplía el breve teaser difundido la semana pasada y prepara el cierre de la trilogía animada de Miles Morales.
+&lt;/p&gt;
+&lt;p&gt;La historia retoma el conflicto de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=39321" class="am-entity-link" data-tipo="pelicula" data-id="39321"&gt;Spider-Man: Cruzando el multiverso&lt;/a&gt;, con Miles atrapado en una realidad donde otra versión de sí mismo se ha convertido en Prowler. Perseguido por la Sociedad Arácnida de Miguel O’Hara y con dudas sobre sus antiguos aliados, deberá regresar a su universo para intentar salvar la vida de su padre.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/pvaN4JAY9lk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=pvaN4JAY9lk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El cierre de la historia llegará en junio&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=384567" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="384567"&gt;Bob Persichetti&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=557086" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="557086"&gt;Justin K. Thompson&lt;/a&gt; dirigen esta última entrega, con guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=58251" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="58251"&gt;Phil Lord&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=14248" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="14248"&gt;Christopher Miller&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=108602" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="108602"&gt;Dave Callaham&lt;/a&gt;. Su estreno en los cines españoles está previsto para el &lt;b&gt;18 de junio de 2027&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;En la versión original regresan &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=321218" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="321218"&gt;Shameik Moore&lt;/a&gt; como Miles, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38954" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="38954"&gt;Hailee Steinfeld&lt;/a&gt; como Gwen Stacy y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=26912" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="26912"&gt;Oscar Isaac&lt;/a&gt; como Miguel O’Hara.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47876"/>
+    <published>2026-12-07T10:29:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47877</id>
+    <title>La productora de “Scream 8” sitúa el inicio del rodaje en marzo de 2027</title>
+    <updated>2026-12-07T15:31:17+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47877.jpg" class="img-responsive center-block am-content-img-noticia" alt="La productora de “Scream 8” sitúa el inicio del rodaje en marzo de 2027" title="La productora de “Scream 8” sitúa el inicio del rodaje en marzo de 2027" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44571" class="am-entity-link" data-tipo="pelicula" data-id="44571"&gt;Scream 8&lt;/a&gt; tiene previsto &lt;b&gt;comenzar su rodaje en marzo de 2027&lt;/b&gt;. Así lo ha adelantado la productora &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=130119" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="130119"&gt;Marianne Maddalena&lt;/a&gt; durante un encuentro celebrado el 5 de diciembre en el Culver Theater, según recoge &lt;a href="https://www.dreadcentral.com/news/599772/scream-8-filming-march-2027/"&gt;Dread Central&lt;/a&gt; a partir de una grabación compartida en redes.
+&lt;br&gt;
+&lt;br&gt;La actualización concreta el calendario de una secuela que ya apareció en el listado de Production Weekly del pasado octubre. Aquella inclusión permitía seguir los preparativos del proyecto, pero todavía no aportaba una ventana para el inicio de la filmación.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Sidney Prescott vuelve con nuevas guionistas&lt;/b&gt;&lt;/h3&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=650" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="650"&gt;Neve Campbell&lt;/a&gt; ya había confirmado su regreso como Sidney Prescott, por lo que la octava entrega volverá a contar con la protagonista original de la saga. Spyglass desarrolla la película con un guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=668010" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="668010"&gt;Lilla Zuckerman&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=113199" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="113199"&gt;Nora Zuckerman&lt;/a&gt;, aunque los detalles del argumento permanecen bajo secreto.
+&lt;br&gt;
+&lt;br&gt;La principal incógnita creativa sigue siendo quién se pondrá detrás de las cámaras. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=53720" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="53720"&gt;Kevin Williamson&lt;/a&gt;, responsable de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44112" class="am-entity-link" data-tipo="pelicula" data-id="44112"&gt;Scream 7&lt;/a&gt;, no repetirá como director, según recuerda el medio. Su entrega superó los 200 millones de dólares en todo el mundo y se convirtió en la más taquillera de la franquicia.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47877"/>
+    <published>2026-12-07T15:31:17+00:00</published>
   </entry>
 </feed>
