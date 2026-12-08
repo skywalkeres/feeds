@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-07T22:48:54+00:00</updated>
+  <updated>2026-12-08T13:00:06+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,118 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47863</id>
-    <title>Villeneuve valoró cambiar el estreno de “Dune: Parte tres” para evitar “Vengadores: Doomsday”</title>
-    <updated>2026-12-05T17:53:00+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47863.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=58228" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="58228"&gt;Denis Villeneuve&lt;/a&gt; ha admitido que valoró cambiar la fecha de estreno de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44770" class="am-entity-link" data-tipo="pelicula" data-id="44770"&gt;Dune: Parte tres&lt;/a&gt; para evitar su coincidencia con &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Vengadores: Doomsday&lt;/a&gt;. “Por supuesto, consideramos todas las opciones”, ha explicado en una entrevista con &lt;a href="https://ew.com/denis-villeneuve-considered-options-avoid-dune-3-releasing-same-day-avengers-doomsday-12328029"&gt;Entertainment Weekly&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;Finalmente, ambas películas mantienen su lanzamiento estadounidense para el &lt;/p&gt;&lt;p&gt;&lt;b&gt;18 de diciembre&lt;/b&gt;. El cineasta espera que el público acuda a las dos y que el encuentro, bautizado como “&lt;b&gt;Dunesday&lt;/b&gt;”, se convierta en una celebración del cine con buenos resultados para ambas producciones.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/WeMzOz4MXi4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=WeMzOz4MXi4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El compromiso con IMAX condicionó el calendario&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Villeneuve ya había explicado a &lt;/p&gt;&lt;p&gt;&lt;a href="https://time.com/article/2026/11/27/denis-villeneuve-dune-part-three-james-bond/"&gt;TIME&lt;/a&gt; que la fecha estaba comprometida con IMAX y que moverla resultaba imposible. Aunque reconoció su decepción por tener enfrente a una franquicia de semejante tamaño, también defendió su confianza en la película.
-&lt;/p&gt;
-&lt;p&gt;La tercera entrega de la saga tenía reservado ese día antes de que Disney retrasara la aventura de Marvel, inicialmente prevista para mayo. Según recuerda Entertainment Weekly, la producción de Warner cuenta además con una ventana exclusiva de tres semanas en IMAX en Estados Unidos.
-
-&lt;/p&gt;&lt;p&gt;En España, los estrenos estarán separados por un día: &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Vengadores: Doomsday&lt;/a&gt; llegará el &lt;b&gt;17 de diciembre&lt;/b&gt; y &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44770" class="am-entity-link" data-tipo="pelicula" data-id="44770"&gt;Dune: Parte tres&lt;/a&gt;, el &lt;b&gt;18 de diciembre&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47863"/>
-    <published>2026-12-05T17:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47864</id>
-    <title>Las críticas de Skullboo: «Fin de semana salvaje», una escapada romántica que acaba salpicando</title>
-    <updated>2026-12-05T22:38:38+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47864.jpg" /&gt;&lt;/p&gt;Saludos, mortales. Soy &lt;b&gt;Skullboo&lt;/b&gt; y hoy he encontrado una de esas películas que aparecen en el catálogo sin hacer ruido. La pones esperando poco y resulta que te entretiene, sin ser ni de lejos una joya oculta. Pero durante hora y media me tuvo pendiente de una casa de vacaciones en la que nadie debería haber aceptado quedarse.
-&lt;br /&gt;
-&lt;br /&gt;En &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45446"&gt;Fin de semana salvaje&lt;/a&gt;&lt;/i&gt;, dos parejas reservan por error el mismo alojamiento junto a un lago y deciden compartirlo... yo habría pedido un reembolso. Ellos prefieren quedarse, sonreír a los desconocidos y fingir que no pasa nada mientras la incomodidad crece por todas partes...
-&lt;br /&gt;
-&lt;br /&gt;Maddie Hasson en Fin de semana salvaje &lt;b&gt;Cuatro huéspedes y ninguna conversación honesta&lt;/b&gt;Lo mejor llega cuando la amenaza todavía cabe en una mirada. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=462075"&gt;Mercedes Bryce Morgan&lt;/a&gt; aprovecha los celos, los secretos y esas pequeñas mentiras que una pareja se cuenta para sobrevivir a una cena. En general es fácil predecir qué es lo que está pasando, sin embargo la película funciona y aporta un punto de erotismo buscando incomodar, a mí, todo lo contrario...
-&lt;br /&gt;
-&lt;br /&gt;Y entonces llega el último tramo, como si alguien hubiera gritado «¡más salvaje!» en el rodaje y todos le hubieran hecho demasiado caso. La sangre, contenida durante casi toda la película, sale a cubos, y los personajes empiezan a tomar decisiones cada cual más ridícula. El giro tiene un aire casi tarantiniano, aunque parece venir de otra película. Si te subes al carro, hasta lo disfrutas; a esas alturas, ya veíamos venir que el fin de semana no acabaría con una reseña de cinco estrellas para la casa.
-&lt;br /&gt;
-&lt;br /&gt;  &lt;b&gt;Veredicto de Skullboo&lt;/b&gt;&lt;i&gt;Fin de semana salvaje&lt;/i&gt; no reinventa nada y su desenlace se pasa de frenada. Pero mezcla con bastante oficio la tensión entre parejas y la supervivencia, tiene un toque erótico bien aprovechado y se deja ver con gusto. La descubrí casi sin querer y salí contento de haberle dado al play. Dentro de un mes quizá solo recuerde que había un lago. Hoy puedo decir que el viaje mereció la pena.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;☠️☠️☠️☆☆ — 6/10&lt;/b&gt;
-&lt;br /&gt;Y ahora voy a reservar mis próximas vacaciones. Buscaré una casa con buenas vistas, cancelación gratuita y una cláusula que prohíba compartirla con otra pareja.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47864"/>
-    <published>2026-12-05T22:38:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47865</id>
-    <title>Soldier Boy y Stormfront, bajo investigación en “Vought Rising”: nuevo tráiler y fecha de estreno</title>
-    <updated>2026-12-05T23:36:39+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47865.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    Los primeros años de Vought esconden un misterio criminal que tendrá a Soldier Boy y Stormfront en el punto de mira. &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6264" class="am-entity-link" data-tipo="serie" data-id="6264"&gt;Vought Rising&lt;/a&gt;, la precuela de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=2912" class="am-entity-link" data-tipo="serie" data-id="2912"&gt;The Boys&lt;/a&gt;, ha presentado un nuevo tráiler y anuncia su estreno en Prime Video para el &lt;b&gt;3 de marzo de 2027&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;La plataforma ha desvelado la fecha durante la CCXP de Brasil, según recoge &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.tvline.com/2337001/vought-rising-release-date-trailer-the-boys-spin-off-prime-video/"&gt;TVLine&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8187" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8187"&gt;Jensen Ackles&lt;/a&gt; recupera a Soldier Boy y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=239925" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="239925"&gt;Aya Cash&lt;/a&gt; vuelve como Clara Vought, el personaje que los seguidores de la serie original conocen como Stormfront.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/7QY-hp5q72k" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=7QY-hp5q72k"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un misterio criminal en los orígenes de Vought&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La historia retrocede hasta los años 50 y sigue a un grupo de humanos que investiga a ambos personajes pese a encontrarse en clara desventaja frente a sus poderes. La premisa combina los primeros movimientos de la corporación con asesinatos, las maniobras de Clara y las actividades de Soldier Boy, manteniendo el Compuesto V como parte fundamental de este universo.
-
-&lt;/p&gt;&lt;p&gt;El reparto incluye también a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=329188" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="329188"&gt;Mason Dye&lt;/a&gt; como Bombsight, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=512794" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="512794"&gt;Will Hochman&lt;/a&gt; como Torpedo y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=528249" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="528249"&gt;Elizabeth Posey&lt;/a&gt; como Private Angel. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=212608" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="212608"&gt;Paul Grellong&lt;/a&gt;, productor ejecutivo de la serie original, ejerce de showrunner, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=61463" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="61463"&gt;Eric Kripke&lt;/a&gt; también implicado en la producción ejecutiva. &lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47865"/>
-    <published>2026-12-05T23:36:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47866</id>
-    <title>“Hail to the Deadites”, el documental sobre los fans de “Evil Dead”, ya está en Prime Video</title>
-    <updated>2026-12-06T07:41:16+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47866.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41039" class="am-entity-link" data-tipo="pelicula" data-id="41039"&gt;Hail to the Deadites&lt;/a&gt; &lt;b&gt;ya está disponible en Prime Video en España, incluido con la suscripción&lt;/b&gt;. El documental se adentra en el fenómeno de seguidores que nació alrededor de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=3" class="am-entity-link" data-tipo="pelicula" data-id="3"&gt;Posesión infernal&lt;/a&gt;, la película de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1247" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="1247"&gt;Sam Raimi&lt;/a&gt; estrenada en 1981.
-&lt;/p&gt;
-&lt;p&gt;Dirigido por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=170699" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="170699"&gt;Steve Villeneuve&lt;/a&gt;, reúne entrevistas con actores, miembros del equipo, coleccionistas y aficionados para explorar cómo la franquicia ha mantenido su popularidad a lo largo de los años. Su interés está en la comunidad que ha crecido alrededor de estas películas y en el vínculo de sus seguidores con ese universo de posesiones, sangre y humor negro.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/9iFaKSdzcV4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=9iFaKSdzcV4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Bruce Campbell y otros rostros de la saga&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Entre los participantes figuran &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=27" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="27"&gt;Bruce Campbell&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=32" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="32"&gt;Ellen Sandweiss&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=34" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="34"&gt;Ted Raimi&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=26" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="26"&gt;Betsy Baker&lt;/a&gt;. Sus testimonios acompañan a los de los aficionados en este acercamiento a la huella de Evil Dead en la cultura popular.
-&lt;/p&gt;
-&lt;p&gt;La &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.primevideo.com/-/es/detail/0H52DE3YACJB1BLPJS774PUZ17?tr=es"&gt;versión disponible en Prime Video&lt;/a&gt; cuenta con &lt;b&gt;audio en español de España e inglés, además de subtítulos en castellano&lt;/b&gt;. &lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47866"/>
-    <published>2026-12-06T07:41:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47867</id>
-    <title>Avance Taquilla USA: “Noche de paz 2” apunta a un debut un 40% inferior al de la original</title>
-    <updated>2026-12-06T07:51:59+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47867.jpg" class="img-responsive center-block am-content-img-noticia" alt="Avance Taquilla USA: “Noche de paz 2” apunta a un debut un 40% inferior al de la original" title="Avance Taquilla USA: “Noche de paz 2” apunta a un debut un 40% inferior al de la original" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    La secuela de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45309" class="am-entity-link" data-tipo="pelicula" data-id="45309"&gt;Noche de paz&lt;/a&gt;  apunta a un estreno de &lt;b&gt;8 millones de dólares en Estados Unidos y Canadá&lt;/b&gt;, después de recaudar 3,05 millones durante  el viernes 4 de diciembre en 3.025 cines.  De cumplirse esa estimación, la secuela quedaría aproximadamente un &lt;b&gt;40% por debajo de los 13,4 millones&lt;/b&gt; con los que debutó &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45268" class="am-entity-link" data-tipo="pelicula" data-id="45268"&gt;Noche de paz&lt;/a&gt; en 2022. También rebajaría el rango de entre 9 y 10 millones que se manejaba tras sus pases previos del jueves.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=57870" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="57870"&gt;Tommy Wirkola&lt;/a&gt; vuelve a dirigir a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=40661" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="40661"&gt;David Harbour&lt;/a&gt; como Santa Claus, acompañado esta vez por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12359" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12359"&gt;Kristen Bell&lt;/a&gt; en el papel de la señora Claus. La película también llegó a los cines españoles el pasado 4 de diciembre.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;“Los juegos del hambre” apunta a conservar el número uno&lt;/b&gt;&lt;/h3&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44802" class="am-entity-link" data-tipo="pelicula" data-id="44802"&gt;Los juegos del hambre: Amanecer en la cosecha&lt;/a&gt; mantiene la ventaja tras sumar &lt;b&gt;6,42 millones de dólares el viernes&lt;/b&gt; en 3.592 cines norteamericanos. La previsión sitúa su tercer fin de semana en unos 22 millones.
-&lt;br&gt;
-&lt;br&gt;Ese resultado elevaría su acumulado en Estados Unidos y Canadá hasta aproximadamente &lt;b&gt;268,1 millones de dólares&lt;/b&gt; al terminar el domingo y permitiría a la precuela encadenar un tercer fin de semana en lo más alto de la clasificación.
-&lt;br&gt;
-&lt;br&gt;¡En unas horas, los datos definitivos!
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47867"/>
-    <published>2026-12-06T07:51:59+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47868</id>
     <title>“Clayface” llega hoy al mercado digital con más de dos horas de extras en Apple TV</title>
@@ -467,5 +355,161 @@
 &lt;br /&gt;Las cajas metálicas y las ediciones de coleccionista concentran muchas compras durante las primeras semanas. Pero Fraile también señaló otro sostén del negocio: &lt;b&gt;las ediciones estándar suelen vender más unidades a lo largo de toda la vida comercial de una película&lt;/b&gt;. La continuidad del formato también depende de ese comprador que quiere llevarse el título a casa sin pagar una edición especial.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47882"/>
     <published>2026-12-07T22:48:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47883</id>
+    <title>“Venom” busca en la animación la libertad que no tenía en acción real</title>
+    <updated>2026-12-08T07:48:18+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47883.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Venom” busca en la animación la libertad que no tenía en acción real" title="“Venom” busca en la animación la libertad que no tenía en acción real" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    La película animada de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53322" class="am-entity-link" data-tipo="pelicula" data-id="53322"&gt;Venom&lt;/a&gt;&lt;/i&gt; quiere aprovechar las posibilidades que abre el cambio de formato para el simbionte. Su productor, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=134639" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="134639"&gt;Matt Tolmach&lt;/a&gt;, ha confirmado en una &lt;a href="https://www.polygon.com/venom-animated-movie-update-matt-tolmach/"&gt;entrevista con Polygon&lt;/a&gt; que siguen trabajando en el proyecto y ha explicado qué le entusiasma de esta nueva etapa: &lt;b&gt;“La animación te da libertad para hacer cosas que la acción real no permite”&lt;/b&gt;.
+&lt;br&gt;
+&lt;br&gt;Tolmach destaca especialmente las posibilidades físicas del personaje y de su mundo. Sus comentarios apuntan a una película que pueda sacar partido de la naturaleza cambiante de Venom, aunque todavía no ha concretado la historia ni mostrado cómo se traducirá esa libertad en pantalla.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El Spider-Verso como referencia creativa&lt;/b&gt;&lt;/h3&gt;El productor considera las películas del Spider-Verso, iniciadas con &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=32760" class="am-entity-link" data-tipo="pelicula" data-id="32760"&gt;Spider-Man: Un nuevo universo&lt;/a&gt;, el listón al que aspira. Su intención es encontrar una propuesta diferente para Venom, con una ambición creativa comparable, y contar una historia provocadora capaz de llegar a un público amplio.
+&lt;br&gt;
+&lt;br&gt;La dirección corre a cargo de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=229733" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="229733"&gt;Zach Lipovsky&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=184689" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="184689"&gt;Adam B. Stein&lt;/a&gt;, responsables de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=17917" class="am-entity-link" data-tipo="pelicula" data-id="17917"&gt;Destino Final: Lazos de Sangre&lt;/a&gt;. El salto del personaje a la animación ya se había anunciado en febrero; esta actualización aporta la visión de Tolmach sobre el enfoque que buscan.
+&lt;br&gt;
+&lt;br&gt;Aunque anteriormente circularon informaciones sobre una posible calificación R, &lt;b&gt;sus nuevas declaraciones no confirman la clasificación por edades&lt;/b&gt;. La película tampoco tiene todavía fecha de estreno anunciada.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47883"/>
+    <published>2026-12-08T07:48:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47884</id>
+    <title>Ryan Murphy ya trabaja en la segunda temporada de “The Shards”, todavía sin renovación oficial</title>
+    <updated>2026-12-08T07:48:36+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47884.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=60405" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="60405"&gt;Ryan Murphy&lt;/a&gt; ya está trabajando en los guiones de una posible segunda temporada de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6418" class="am-entity-link" data-tipo="serie" data-id="6418"&gt;The Shards&lt;/a&gt;. El creador lo ha explicado en una &lt;a href="https://variety.com/2026/tv/news/glee-reboot-start-filming-spring-ryan-murphy-olivia-rodrigo-1236967998/"&gt;entrevista con Variety&lt;/a&gt;, aunque &lt;b&gt;FX todavía no ha anunciado su renovación&lt;/b&gt; y el propio Murphy reconoce que siguen buscando cómo continuar la serie.
+&lt;/p&gt;
+&lt;p&gt;“Estamos trabajando en una sala de guionistas. Estamos trabajando en guiones”, ha señalado. Murphy sitúa el rumbo creativo y la organización de los calendarios entre las cuestiones que deben resolver antes de avanzar, y asegura que quiere tener clara la propuesta antes de sacar adelante nuevos episodios.
+
+&lt;/p&gt;&lt;p&gt;Las declaraciones aportan una novedad para quienes quedaron pendientes del final de la primera temporada, emitido en septiembre: &lt;/p&gt;&lt;p&gt;&lt;b&gt;hay trabajo de escritura en marcha&lt;/b&gt;, aunque todavía no existe un calendario de rodaje o estreno anunciado para la continuación.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;    &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Zpm9HUOrZIc" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Zpm9HUOrZIc"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un asesino en serie en el Los Ángeles de 1981&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Basada en la novela &lt;/p&gt;&lt;p&gt;&lt;i&gt;Los destrozos&lt;/i&gt;, de Bret Easton Ellis, &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6418" class="am-entity-link" data-tipo="serie" data-id="6418"&gt;The Shards&lt;/a&gt; mezcla thriller psicológico y drama adolescente alrededor de un grupo de estudiantes privilegiados. La llegada del misterioso Robert Mallory a su instituto coincide con una oleada de asesinatos que amenaza con deshacer su mundo de fiestas, excesos y aparente seguridad.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=533955" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="533955"&gt;Igby Rigney&lt;/a&gt; interpreta a Bret y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=679134" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="679134"&gt;Homer Gere&lt;/a&gt; encarna a Mallory, acompañados por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=559507" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="559507"&gt;Kaia Gerber&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=679136" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="679136"&gt;Hayes Warner&lt;/a&gt;. La primera temporada comenzó a estrenarse en Disney+ en España el pasado 6 de agosto.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47884"/>
+    <published>2026-12-08T07:48:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47885</id>
+    <title>“Skullboo Arcade” abre su acceso anticipado: ¡ya podéis jugar gratis al videojuego de abandomoviez!</title>
+    <updated>2026-12-08T11:05:14+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47885.jpg" /&gt;&lt;/p&gt;Se acabó mirar desde la butaca: ahora os toca entrar en acción. “Skullboo Arcade”, el videojuego de abandomoviez, abre su &lt;b&gt;acceso anticipado gratuito para que nuestra comunidad&lt;/b&gt; pueda probarlo antes de su lanzamiento definitivo.
+&lt;br /&gt;
+&lt;br /&gt;Skullboo cambia las críticas de cine por la guadaña en una aventura que mezcla terror, humor y homenajes a las recreativas de toda la vida. Zombis, fantasmas y otros invitados poco recomendables le esperan en un recorrido en el que las cosas no dejan de complicarse.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Una aventura que cambia de juego sobre la marcha&lt;/b&gt;“Skullboo Arcade” combina plataformas, peleas, caza de fantasmas y combates de naves, además de sorpresas inspiradas en clásicos del arcade. Todo ello acompañado de voces, música y escenas con estética de 16 bits, con el sentido del humor de nuestro protagonista como hilo conductor.
+&lt;br /&gt;
+&lt;br /&gt;No queremos destriparos demasiado: parte de la gracia está en descubrir qué os espera después de cada fase.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Un pase anticipado para la comunidad&lt;/b&gt;El juego está en la recta final de desarrollo, pero esta todavía no es la versión definitiva. Quedan ajustes de dificultad, detalles visuales y posibles errores que pueden aparecer según el dispositivo.
+&lt;br /&gt;
+&lt;br /&gt;Por eso queremos contar con vosotros. Si encontráis un fallo, dejadnos un comentario indicando en qué fase ocurre, qué estabais haciendo y en qué dispositivo jugáis. Una captura también puede ayudarnos a localizarlo.
+&lt;br /&gt;
+&lt;br /&gt;Podéis descargarlo para Windows, Mac con Apple Silicon, Mac con procesador Intel y Android. En móvil dispone de controles táctiles; en ordenador podéis consultar y modificar las teclas desde las opciones.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Antes de instalar: los avisos que pueden aparecer&lt;/b&gt;Estas compilaciones anticipadas se distribuyen directamente, fuera de las tiendas oficiales. La versión de Windows todavía no tiene una firma de editor reconocida, la de Mac no está notarizada por Apple y la de Android se ofrece como APK de prueba. Por ello, vuestros dispositivos pueden mostrar advertencias al abrirlas o instalarlas.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Windows&lt;/b&gt;: puede aparecer el mensaje «Windows protegió su PC». Si habéis descargado el archivo desde los enlaces de esta noticia y decidís continuar, el aviso puede ofrecer «Más información» → «Ejecutar de todas formas». Descomprimid primero el ZIP completo y abrid “Skullboo Arcade.exe” dentro de la carpeta.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Mac&lt;/b&gt;: puede aparecer un aviso de desarrollador no identificado o de aplicación no verificada por Apple. Tras intentar abrirla, podéis consultar Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente, si esa opción está disponible. Elegid la descarga correspondiente al procesador de vuestro equipo.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Android&lt;/b&gt;: al instalar el APK fuera de Google Play, el teléfono puede pedir permiso para instalar aplicaciones desde el navegador o gestor de archivos utilizado. Play Protect también puede solicitar una comprobación o mostrar una advertencia.
+&lt;br /&gt;
+&lt;br /&gt;Estos avisos no se deben simplemente a que el juego esté en desarrollo, sino a cómo están firmadas y distribuidas estas versiones. No es necesario desactivar el antivirus ni Play Protect. Si aparece una detección concreta de amenaza o un bloqueo distinto, no lo ignoréis: comunicádnoslo para revisarlo.
+&lt;br /&gt;
+&lt;br /&gt;Consigue tu pase anticipado&lt;p style="color: #d9cfdf; margin: 0 0 20px; line-height: 1.6;"&gt;Descarga gratis Skullboo Arcade y elige tu plataforma. Versión en desarrollo: todavía estamos afinando la experiencia.&lt;/p&gt;&lt;a href="https://drive.google.com/file/d/1mW__jUWkJ2ymvKG6zaC5JwooimiBmFQs/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Windows&lt;/strong&gt;PC · 64 bits · ZIPDescargar gratis ↓&lt;/a&gt;&lt;a href="https://drive.google.com/file/d/1J90c2dQuwBQZXWmPfDlZqCdLdLgOftWs/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Mac Apple Silicon&lt;/strong&gt;M1, M2, M3 y posteriores · DMGDescargar gratis ↓&lt;/a&gt;&lt;a href="https://drive.google.com/file/d/1bBMU5JsPChxgNDQAj2Z0tszWOWwTALYQ/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Mac Intel&lt;/strong&gt;Procesador Intel · 64 bits · DMGDescargar gratis ↓&lt;/a&gt;&lt;a href="https://drive.google.com/file/d/1KEe9He0MArbx05zWYsO9urTCvQxaf_xT/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Android&lt;/strong&gt;Móvil o tableta · APKDescargar gratis ↓&lt;/a&gt;&lt;p style="font-size: 13px; line-height: 1.6; color: #c5b9ce; margin: 18px 0 0;"&gt;Descargas alojadas en Google Drive. Consulta los avisos de instalación de esta noticia antes de abrir el juego. En Mac, comprueba el procesador en  → Acerca de este Mac.&lt;/p&gt;
+&lt;br /&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47885"/>
+    <published>2026-12-08T11:05:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47886</id>
+    <title>Drácula y Mavis se mudan a California: “Motel Transilvania” ya tiene fecha en Netflix</title>
+    <updated>2026-12-08T12:55:05+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47886.jpg" class="img-responsive center-block am-content-img-noticia" alt=" Drácula y Mavis se mudan a California: “Motel Transilvania” ya tiene fecha en Netflix" title=" Drácula y Mavis se mudan a California: “Motel Transilvania” ya tiene fecha en Netflix" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=10490" class="am-entity-link" data-tipo="serie" data-id="10490"&gt;Motel Transilvania&lt;/a&gt; se estrenará en Netflix el &lt;b&gt;20 de abril de 2027&lt;/b&gt;. La plataforma ha confirmado la fecha y publicado la primera imagen de esta nueva serie del universo de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=8308" class="am-entity-link" data-tipo="pelicula" data-id="8308"&gt;Hotel Transilvania&lt;/a&gt;, en la que Drac y Mavis buscarán empezar de nuevo en California, según su &lt;a href="https://about.netflix.com/en/news/netflix-families-new-films-series-games-experiences"&gt;anuncio oficial&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;Una racha de mala suerte obligará a la familia a hacer las maletas rumbo a Sunny Springs, una pequeña localidad del desierto. Allí encontrarán una oportunidad en un motel de estética retro y luces de neón que &lt;b&gt;aceptará tanto huéspedes humanos como monstruos&lt;/b&gt;. La nueva etapa también traerá reencuentros con viejos conocidos y más complicaciones familiares.
+&lt;br&gt;
+&lt;br&gt;La imagen muestra a Drac protegiéndose del sol con un paraguas de silueta de murciélago, mientras la familia y su equipaje atraviesan por el aire un paisaje desértico.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una nueva serie para la familia de Drácula&lt;/b&gt;&lt;/h3&gt;Sony Pictures Animation produce esta comedia animada, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=347969" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="347969"&gt;Brandon Sawyer&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=883625" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="883625"&gt;Brian Morante&lt;/a&gt; como responsables creativos y productores ejecutivos. El proyecto se anunció inicialmente en 2024 y ahora concreta su llegada a la plataforma.
+&lt;br&gt;
+&lt;br&gt;Netflix todavía no ha anunciado el reparto de voces, por lo que queda pendiente saber quiénes interpretarán a los personajes en esta nueva aventura. 
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47886"/>
+    <published>2026-12-08T12:55:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47887</id>
+    <title>Las críticas de Skullboo: «Hungry», un hipopótamo nuevo para la película de siempre</title>
+    <updated>2026-12-08T13:00:06+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47887.jpg" /&gt;&lt;/p&gt;Saludos, mortales. Soy &lt;b&gt;Skullboo&lt;/b&gt; y hoy vengo a agradecerle algo a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47883"&gt;Hungry&lt;/a&gt;&lt;/i&gt;: &lt;b&gt;ha dejado descansar a los tiburones, las serpientes y los cocodrilos&lt;/b&gt;. La amenaza es un hipopótamo, un animal al que solemos imaginar flotando tan tranquilo hasta que abre la boca y te recuerda que tus planes para el día han terminado. Solo por elegirlo, la película ya me tenía interesado.
+&lt;br /&gt;
+&lt;br /&gt;Además, está hecha con oficio. Hay producción, el pantano luce bien y los efectos del animal, aunque dejan ver el CGI en algún momento, están por encima de lo que acostumbra a ofrecer este tipo de cine. &lt;b&gt;El problema es que han conseguido un hipopótamo bastante convincente para meterlo en una película que podría protagonizar cualquier otro bicho.&lt;/b&gt;
+&lt;br /&gt;
+&lt;br /&gt;Unas chicas de vacaciones se apuntan a una excursión para ver caimanes, el paseo se tuerce y empieza el repertorio de siempre. Cambiad al hipopótamo por una anaconda y no habría que reescribir casi nada. Ni una situación que sorprenda, ni una idea que aproveche de verdad lo peculiar de esta amenaza. Han cambiado al monstruo del cartel y han dejado el guion donde estaba.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Todos a bordo del menú&lt;/b&gt;Los personajes tampoco ayudan. Cada uno llega con su etiqueta bien visible, por si el espectador tiene dificultades para reconocer al egoísta, al valiente o al que tomará la peor decisión posible. Las interpretaciones cumplen, pero nadie consigue que me preocupe demasiado por su suerte. Llega un punto en que el hipopótamo es el único al que apetece animar. Y eso que es herbívoro.
+&lt;br /&gt;
+&lt;br /&gt;La película reserva parte de sus cartas para el final, pero se le ven desde la otra orilla del pantano. Tampoco hay suficiente tensión durante la espera: aparecen salpicaduras, alguien mira al agua con cara de «aquí pasa algo» y yo miro el reloj con cara de «eso ya lo sabía». Cuando por fin toca resolverlo, &lt;b&gt;todo sigue el camino que llevábamos adivinando desde la excursión&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Veredicto de Skullboo&lt;/b&gt;&lt;i&gt;Hungry&lt;/i&gt; se deja ver y tiene más recursos que muchas películas de animales asesinos. Por eso mismo fastidia más que los desaproveche. Con un hipopótamo bien resuelto y un pantano a su disposición, tenía margen para inquietar, sorprender o, al menos, hacerme temer por alguien que no fuera el presupuesto de efectos. Se conforma con repetir una película que ya hemos visto veinte veces, ahora con orejas redondas.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;☠️☠️☆☆☆ — 4/10&lt;/b&gt;
+&lt;br /&gt;Si me disculpáis, voy a poner un documental de hipopótamos. Sospecho que allí toman decisiones menos previsibles.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47887"/>
+    <published>2026-12-08T13:00:06+00:00</published>
   </entry>
 </feed>
