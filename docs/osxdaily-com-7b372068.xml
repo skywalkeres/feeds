@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-12-07T14:48:29+00:00</updated>
+  <updated>2026-12-08T03:14:16+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,53 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136401</id>
-    <title>Black Friday Deals: $400 Off M5 MacBook Air! AirPods Pro 3 for $149!</title>
-    <updated>2026-11-27T00:43:51+00:00</updated>
-    <author>
-      <name>OSXDaily</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://cdn.osxdaily.com/wp-content/uploads/2026/06/amazon-apple-deals.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;a href="https://amzn.to/3TrUZVC" rel="nofollow" target="_blank"&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-610x359.jpg" alt="MacBook Air in midnight" class="aligncenter size-large wp-image-123638" srcset="https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-610x359.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-300x177.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-768x452.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight-1536x904.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2022/09/macbook-air-midnight.jpg 1570w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon is offering a whopper discount of up to $400 off select M5 MacBook Air models, and $300 off others. The $400 off deal is available on the top-end model with 24GB RAM and 1TB SSD in multiple color options, for both the 13″ and 15″ display sizes. If you’ve been looking at the MacBook Air, this is an unusually good deal.&lt;/p&gt;
-&lt;h3&gt;Up to $400 Off M5 MacBook Air 15″&lt;/h3&gt;
-
-&lt;h3&gt;Up to $400 Off M5 MacBook Air 13″ &lt;/h3&gt;
-
-&lt;h3&gt;MacBook Neo from $599&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://amzn.to/4uDSFIn" target="_blank" rel="nofollow"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-610x457.jpg" alt="MacBook Neo in Citrus color" class="aligncenter size-large wp-image-134032" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-610x457.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-300x225.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus-768x575.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/03/macbook-neo-citrus.jpg 1514w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;MacBook Neo is discounted $100 off the retail price for both the 256GB model and the 512GB with Touch ID model, a rare discount on what is already the most affordable Mac laptop. &lt;/p&gt;
-
-&lt;h3&gt;$100 Off Apple Watch 12&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://amzn.to/4ARqWYs" target="_blank" rel="nofollow"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2024/09/apple-watch-series-10-lineup-610x227.jpg" alt="Apple Watch" class="aligncenter size-large wp-image-130668" srcset="https://cdn.osxdaily.com/wp-content/uploads/2024/09/apple-watch-series-10-lineup-610x227.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2024/09/apple-watch-series-10-lineup-300x112.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2024/09/apple-watch-series-10-lineup-768x286.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2024/09/apple-watch-series-10-lineup-1536x572.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2024/09/apple-watch-series-10-lineup.jpg 1686w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The Apple Watch Series 12 is deep discounted on Amazon in select color and band combinations, taking $100 off:&lt;/p&gt;
-
-&lt;h3&gt;AirPods Pro 3 from $149&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://amzn.to/4aiWHyO" target="_blank" rel="nofollow"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2025/12/airpods-pro-3-610x462.jpg" alt="AirPods Pro 3" class="aligncenter size-large wp-image-133745"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon is offering $100 off on AirPods Pro 3 and AirPods Max:&lt;/p&gt;
-
-&lt;h3&gt;AirTags 2 4-pack for $80&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://amzn.to/3SisrgH" rel="nofollow noopener" target="_blank"&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-610x328.jpg" alt="AirTags" class="aligncenter size-large wp-image-124228" srcset="https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-610x328.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-300x161.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-768x413.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags-1536x826.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2022/11/airtags.jpg 1844w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;A 4-pack of AirTags 2 is avialable at $80. AirTags are &lt;a href="https://osxdaily.com/2024/11/21/7-helpful-uses-of-airtags-from-pets-to-packages/"&gt;useful multi-purpose trackers&lt;/a&gt; that rely on the Find My network to keep track of items.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;FTC: OSXDaily is an affiliate partner with Amazon, meaning if you click a link and make a purchase, we may receive a small payment which goes towards keeping the site running.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/26/black-friday-deals-400-off-m5-macbook-air-airpods-pro-3-for-149/"/>
-    <published>2026-11-27T00:43:51+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136211</id>
     <title>MacSnow Makes It Snow on Your Mac Desktop</title>
@@ -602,5 +555,37 @@ If you’re interested in the baubles promotion and drawing yourself, you can do
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/12/07/wintersnow-is-a-beautiful-falling-snow-screen-saver-for-mac/"/>
     <published>2026-12-07T14:48:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136540</id>
+    <title>Release Candidate of iOS 27.3 &amp; MacOS 27.3 Available for Testing</title>
+    <updated>2026-12-08T03:14:16+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-610x262.jpg" alt="new iOS 27.3 and MacOS 27.3 RC betas are out" class="aligncenter size-large wp-image-135173" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-610x262.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-300x129.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-768x330.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas-1536x659.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.jpg 1584w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Apple has issued a Release Candidate build of iOS 27.3, iPadOS 27.3, and MacOS 27.3 Golden Gate, to users who are enrolled in the beta testing programs of Apple system software.  A Release Candidate (RC) build typically marks the end of a beta testing cycle, absent any last minute bugs or issues, and usually indicates a public final release is coming soon.&lt;/p&gt;
+&lt;p&gt;iOS 27.3, iPadOS 27.3, and MacOS 27.3 Golden Gate, are set to include a variety of new features and capabilities. This includes things like Face Unlock fro iPhone Duo, new Standby Mode features for iPhone Duo, Reachability for iPhone, a vertical tab option for Safari, automatic dark mode feature in Safari, China will gain Apple Intelligence support, MacOS gains new disk access options intended for AI agents, and more. There will also be miscellaneous bug fixes and security patches included with the updates.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136540"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;For iPhone and iPad users enrolled in the beta testing programs, you can find iOS 27.3 or iPadOS 27.3 RC available in Settings &amp;gt; General &amp;gt; Software Update&lt;/p&gt;
+&lt;p&gt;For Mac users who are enrolled in the beta program,  MacOS 27.3 RC is available in System Settings &amp;gt; General &amp;gt; Software Update.&lt;/p&gt;
+&lt;p&gt;Assuming no issues are found with these RC builds, we could see final public releases sometime during this week or next. Apple has previously said that iOS 27.3, iPadOS 27.3, and MacOS 27.3 will be released in December.&lt;/p&gt;
+&lt;p&gt;The most recently available stable versions of system software are currently &lt;a href="https://osxdaily.com/2026/11/09/ios-27-2-1-update-released-for-iphone-ipad-with-bug-fixes/"&gt;iOS 27.2.1, iPadOS 27.2.1&lt;/a&gt;, and &lt;a href="https://osxdaily.com/2026/11/09/macos-golden-gate-27-2-1-update-with-security-patches-bug-fixes-released/"&gt;MacOS 27.2.1 Golden Gate&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/07/release-candidate-of-ios-27-3-macos-27-3-available-for-testing/"/>
+    <published>2026-12-08T03:14:16+00:00</published>
   </entry>
 </feed>
