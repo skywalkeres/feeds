@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://stephenking.com.ar/feed/</id>
   <title>INSOMNIA (texto completo)</title>
-  <updated>2026-11-19T11:57:36+00:00</updated>
+  <updated>2026-12-08T21:04:52+00:00</updated>
   <author>
     <name>INSOMNIA</name>
   </author>
@@ -10,63 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/stephenking-com-ar-448590a4.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://stephenking.com.ar/feed/</subtitle>
-  <entry>
-    <id>https://stephenking.com.ar/?p=34010</id>
-    <title>‘The Jaunt’: edición limitada</title>
-    <updated>2026-10-31T10:52:40+00:00</updated>
-    <author>
-      <name>INSOMNIA</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-00.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content"&gt;
-			
-&lt;p class="wp-block-paragraph"&gt;La editorial independiente Conversation Tree Press, especializada en ediciones de lujo, acaba de anunciar la próxima llegada de un título de Stephen King a su colección ‘Short Form’, en la que publican textos breves.&lt;/p&gt;
-
-
-
-&lt;p&gt;&lt;span id="more-34010"&gt;&lt;/span&gt;
-
-
-
-&lt;/p&gt;&lt;p class="wp-block-paragraph"&gt;Se trata del cuento &lt;em&gt;The Jaunt (La expedición)&lt;/em&gt;, publicado originalmente en 1981 en la revista &lt;em&gt;The Twilight Zone&lt;/em&gt;, antes de ser incluido en la colección de 1985 &lt;em&gt;Skeleton Crew.&lt;/em&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Solo habrá 750 ejemplares disponibles, a un precio de USD 135 más gastos de envío. Los pedidos se enviarán de inmediato, ya que los libros están en stock. Esta edición está ilustrada por Grace Aldrich.&lt;/p&gt;
-
-
-
-&lt;figure data-wp-context='{"galleryId":"6aeb2b46dbda3"}' data-wp-interactive="core/gallery" class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex"&gt;
-&lt;figure data-wp-context='{"imageId":"6aeb2b46e7fa7"}' data-wp-interactive="core/image" data-wp-key="6aeb2b46e7fa7" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img fetchpriority="high" decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-id="34012" src="https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-01-946x1024.jpg" alt="" class="wp-image-34012" srcset="https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-01-946x1024.jpg 946w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-01-277x300.jpg 277w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-01-768x831.jpg 768w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-01.jpg 1024w" sizes="(max-width: 946px) 100vw, 946px"&gt;&lt;button class="lightbox-trigger" type="button" aria-haspopup="dialog" data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel" data-wp-init="callbacks.initTriggerButton" data-wp-on--click="actions.showLightbox" data-wp-style--right="state.thisImage.buttonRight" data-wp-style--top="state.thisImage.buttonTop"&gt;
-			&lt;svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12"&gt;
-				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z"&gt;&lt;/path&gt;
-			&lt;/svg&gt;
-		&lt;/button&gt;&lt;/figure&gt;
-
-
-
-&lt;figure data-wp-context='{"imageId":"6aeb2b46e961f"}' data-wp-interactive="core/image" data-wp-key="6aeb2b46e961f" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-id="34013" src="https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-02-1024x683.jpg" alt="" class="wp-image-34013" srcset="https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-02-1024x683.jpg 1024w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-02-300x200.jpg 300w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-02-768x512.jpg 768w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-02-1536x1024.jpg 1536w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-02.jpg 2048w" sizes="(max-width: 1024px) 100vw, 1024px"&gt;&lt;button class="lightbox-trigger" type="button" aria-haspopup="dialog" data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel" data-wp-init="callbacks.initTriggerButton" data-wp-on--click="actions.showLightbox" data-wp-style--right="state.thisImage.buttonRight" data-wp-style--top="state.thisImage.buttonTop"&gt;
-			&lt;svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12"&gt;
-				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z"&gt;&lt;/path&gt;
-			&lt;/svg&gt;
-		&lt;/button&gt;&lt;/figure&gt;
-
-
-
-&lt;figure data-wp-context='{"imageId":"6aeb2b46ea6fe"}' data-wp-interactive="core/image" data-wp-key="6aeb2b46ea6fe" class="wp-block-image size-large wp-lightbox-container"&gt;&lt;img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-id="34014" src="https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-03-1024x683.jpg" alt="" class="wp-image-34014" srcset="https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-03-1024x683.jpg 1024w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-03-300x200.jpg 300w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-03-768x512.jpg 768w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-03-1536x1024.jpg 1536w, https://stephenking.com.ar/wp-content/uploads/2026/10/The-Jaunt-special-03.jpg 2048w" sizes="(max-width: 1024px) 100vw, 1024px"&gt;&lt;button class="lightbox-trigger" type="button" aria-haspopup="dialog" data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel" data-wp-init="callbacks.initTriggerButton" data-wp-on--click="actions.showLightbox" data-wp-style--right="state.thisImage.buttonRight" data-wp-style--top="state.thisImage.buttonTop"&gt;
-			&lt;svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 12 12"&gt;
-				&lt;path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z"&gt;&lt;/path&gt;
-			&lt;/svg&gt;
-		&lt;/button&gt;&lt;/figure&gt;
-&lt;/figure&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Relacionado&lt;/em&gt;&lt;/h3&gt;
-		&lt;/div&gt;
-
-		&lt;/div&gt;</content>
-    <link href="https://stephenking.com.ar/2026/10/31/the-jaunt-edicion-limitada/"/>
-    <published>2026-10-31T10:52:40+00:00</published>
-  </entry>
   <entry>
     <id>https://stephenking.com.ar/?p=34019</id>
     <title>‘Welcome to Derry’ ha estrenado un episodio especial</title>
@@ -491,5 +434,32 @@
 		&lt;/div&gt;</content>
     <link href="https://stephenking.com.ar/2026/11/19/ediciones-especiales-de-la-trilogia-the-talisman/"/>
     <published>2026-11-19T11:57:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://stephenking.com.ar/?p=34102</id>
+    <title>Después de medianoche</title>
+    <updated>2026-12-08T21:04:52+00:00</updated>
+    <author>
+      <name>INSOMNIA</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://stephenking.com.ar/wp-content/uploads/2026/12/2026-Despes-de-medianoche.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content"&gt;
+			
+&lt;p class="wp-block-paragraph"&gt;La editorial Espasa publicó en noviembre&lt;em&gt; Después de medianoche&lt;/em&gt;, versión en castellano de &lt;em&gt;After Midnight&lt;/em&gt;, una antología de relatos de suspenso y terror psicológico de Daphne du Maurier, con prólogo de Stephen King. El libro tiene más de 600 páginas y encuadernación en tapa dura.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;span id="more-34102"&gt;&lt;/span&gt;
+
+
+
+&lt;/p&gt;&lt;p class="wp-block-paragraph"&gt;Más de treinta años después de su muerte, Daphne du Maurier sigue fascinando a lectores y escritores por igual gracias a su inconfundible mezcla de suspense, atmósferas inquietantes y profundidad psicológica. Esta obra reúne trece de sus relatos más hipnóticos, incluidos clásicos como &lt;em&gt;«Los pájaros»&lt;/em&gt; y &lt;em&gt;«No mires ahora».&lt;/em&gt;&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Relacionado&lt;/em&gt;&lt;/h3&gt;
+		&lt;/div&gt;
+
+		&lt;/div&gt;</content>
+    <link href="https://stephenking.com.ar/2026/12/08/despues-de-medianoche/"/>
+    <published>2026-12-08T21:04:52+00:00</published>
   </entry>
 </feed>

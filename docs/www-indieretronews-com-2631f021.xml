@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-08T15:56:43+00:00</updated>
+  <updated>2026-12-08T16:31:24+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,22 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2125273543286767751</id>
-    <title>Mighty Bomb Jack — Tecmo's NES platformer comes to the ZX Spectrum 128K via AI/Kirby2000</title>
-    <updated>2026-12-02T10:20:58+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeFw5b3DgxPmgc83lGdQ7HPkdKZ0ZrqGJEFqc6n68WuBYOsGpD9pFI5_oFIS9IFjan7ioXfHLSc-2VzcZq4Xd8SR4ahYUGmCBu3QssufyfEuilNtTiQ9SmQjmL2uwhLaESjmoGW29TzKmdaFieh8Y7xBrYq-7aNIuXRkJEENl7EBliRETqWGxiqzXOMjk/w640-h480/TRla7I.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2125273543286767751" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Developer kirby2000 has brought Tecmo’s classic NES platformer Mighty Bomb Jack to the ZX Spectrum 128K. Released as an unofficial, non-commercial conversion created with the help of AI, this port packs the entire sprawling pyramid adventure onto Sir Clive’s beloved 8-bit machine. Players once again guide Jack through 16 main rounds—spanning 255 interconnected, full-screen scrolling rooms—where they will dodge mummies, unlock treasure chests, raid royal palaces for all 24 bombs, and even uncover secret chambers, the infamous torture room, Round 17, and all four original endings.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/sXYO1UVtDTk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=sXYO1UVtDTk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator all the classic mechanics are present and accounted for, including Mighty coins, three distinct power levels, lit bombs, power balls, and enemies that transform into collectable coins, all rendered smoothly over speccy backgrounds. Rounding out the package is a full suite of AY chip music and sound effects, along with flexible control options right from the title screen supporting keyboard, Kempston, Sinclair 1, and Sinclair 2 joysticks.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ZX Spectrum port by kirby2000. Original game: Mighty Bomb Jack, Tecmo, 1986 (Famicom) / 1987 (NES). Jack and the bomb are drawn with the sprites of Elite's ZX Spectrum Bomb Jack (1986). Data packed with ZX0 by Einar Saukas, with the fast unpacker by spke. This is a free, unofficial fan project. It is not affiliated with or endorsed by the owners of Mighty Bomb Jack.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://kirby2000.itch.io/mighty-bomb-jack-zx-spectrum-128k"&gt; Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/mighty-bomb-jack-tecmos-nes-platformer.html"/>
-    <published>2026-12-02T10:20:58+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-4376180868771731325</id>
     <title>Master of Magic - An AmigaOS 68k port of a classic Microprose Strategy game by AI/Grzegorz Korycki {WIP}</title>
@@ -330,5 +314,21 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/alex-kidd-in-miracle-world-40-year.html"/>
     <published>2026-12-08T15:56:43+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1403134007184539728</id>
+    <title>Victor Loomes - A rather rare Amiga adventure game gets an English translation!</title>
+    <updated>2026-12-08T16:31:24+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAxZH4HSV8E_2myiLlM_-fqpO29fcAev6qGrixA4LDsRcyCLPAkBevaeyUfwVv0C3NHdACtOztp_v-4ShJgwr9BSfCIvmF2FNGvzzRlVH_woYndmlRWCgKGjKks4TXDq8YsK1MsQgQTVh0t4PT5p193h-Rn7jECdO-cjzDwOCzdhViS6hHiBXEnq9ZAOc/w640-h384/Clipboard_12-08-2026_01.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1403134007184539728" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;It has been some time since we've seen any translations on the site, so here's rickyderocher’s English translation of Victor Loomes. Originally distributed only in German as a promotional giveaway by the building society LBS, this unusual point-and-click adventure is finally accessible to English-speaking players. The game kicks off in the 1920s, casting you as a private eye on a mission to rescue the lovely Rachel from the clutches of a crime boss named Wild Bill. Just when you think you have the case figured out, though, the plot takes a sharp sci-fi turn—you stumble across a time machine and get catapulted straight into the future.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSkc2SLkifnVj7J4xZ_xNsBGY0uPiyjoMp-3Z4Ug7WkpnpMhckzf-4brxiZxCFtE_hO6Dj9vs7kjEf896PtcL1HdN06dhW7foGYBI4XZtK-3NWPsY_DbZgix_iz1RgO3h82yL-R2tdabWs6tKdo3zmaunc2duJ8RJQlcHdVbDvuvjvSiDv0OhZT-CfkwI/s1920/pal+VS.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="1080" data-original-width="1920" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSkc2SLkifnVj7J4xZ_xNsBGY0uPiyjoMp-3Z4Ug7WkpnpMhckzf-4brxiZxCFtE_hO6Dj9vs7kjEf896PtcL1HdN06dhW7foGYBI4XZtK-3NWPsY_DbZgix_iz1RgO3h82yL-R2tdabWs6tKdo3zmaunc2duJ8RJQlcHdVbDvuvjvSiDv0OhZT-CfkwI/w640-h360/pal+VS.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrKwJutrx3JfnKqKtkwWfqTmI3C0JZ__zdOZkJLvG6G5HEPJYph-_24R4LErNdh2aSiJAdHijj3xndiiUZgV7xspV9yaifstXLo-uF3HxrzPK0wKKXaV-Ja8lWdkL2JiDnMXYW3ZfaxGEGaDU6I75d9Q0We-hGH8JbjZHxtkkhH0TaTpL8Nc7y7zwnmgE/s1920/vwyL7D.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="1080" data-original-width="1920" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrKwJutrx3JfnKqKtkwWfqTmI3C0JZ__zdOZkJLvG6G5HEPJYph-_24R4LErNdh2aSiJAdHijj3xndiiUZgV7xspV9yaifstXLo-uF3HxrzPK0wKKXaV-Ja8lWdkL2JiDnMXYW3ZfaxGEGaDU6I75d9Q0We-hGH8JbjZHxtkkhH0TaTpL8Nc7y7zwnmgE/w640-h360/vwyL7D.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Despite its origins as corporate promo material, Victor Loomes packs a surprisingly impressive story that blends classic noir detective work with time-travelling hijinks. If you're ready to jump in and give it a spin on your Amiga setup however, getting started is a breeze! Just move your cursor up to the top-right corner of the screen and hit the "INFO" button, which gives you detailed instructions on the controls and how to install Victor Loomes to your hard drive.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://rickyderocher.itch.io/victor-loomes-english-translation-amiga"&gt;Source &lt;/a&gt; - Thanks AmigaGuru for the heads up!&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/victor-loomes-rather-rare-amiga.html"/>
+    <published>2026-12-08T16:31:24+00:00</published>
   </entry>
 </feed>
