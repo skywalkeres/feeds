@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-12-08T03:14:16+00:00</updated>
+  <updated>2026-12-09T11:40:10+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,51 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136211</id>
-    <title>MacSnow Makes It Snow on Your Mac Desktop</title>
-    <updated>2026-11-28T16:18:31+00:00</updated>
-    <author>
-      <name>Paul Horowitz</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-610x423.jpg" alt="MacSnow lets you adjust falling snow speed and size of snowflakes" class="aligncenter size-large wp-image-136389" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-610x423.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-300x208.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-768x532.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-1536x1064.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/adjusting-snowflake-size-macsnow-2048x1419.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;Want to add a little seasonal wintery atmosphere to your Mac? Grab MacSnow, a lightweight free MacOS app that adds a fun snowfall effect, bringing animated falling snowflakes to your Mac desktop. It’s tiny with virtually no impact on CPU or battery, so you can leave it running in the background while you work, browser the web, or just to enjoy a wintery scene on your Mac. &lt;/p&gt;
-&lt;p&gt;MacSnow is simple, with a few basics settings controls that you can use to customize your snowfall experience, adjusting the speed of the snowfall, or the sizes of snow flakes. And if you prefer, you can have the snowfall fall over all of your windows, or just behind your foreground window (which is my personal preference, and it actually kind of makes it easier to identify the foreground window on your Mac). And that’s it, it’s a simple app with a simple task; snow falling on your desktop!&lt;/p&gt;
-&lt;p&gt;If you have ever used Xsnow on Linux/BSD/Unix, or wsnow on Windows, MacSnow is very much in that tradition; just a simple snowfall app for your desktop to decorate for the holiday season. So yea, it’s kind of like an wsnow or xsnow for Mac.&lt;/p&gt;
-
-&lt;p&gt;The app is free an open source, so if you feel like poking around or modifying it you can do so. &lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136211"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;How to Open MacSnow &amp;amp; Bring Snowfall to Your Mac Desktop&lt;/h2&gt;
-&lt;p&gt;MacSnow is not from a registered developer, so you will need to bypass Gatekeeper to open the app successfully. Generally speaking you don’t want to do this with apps you don’t trust, but since this is an open source project and a pretty simple app that doesn’t do anything except draw snow on the screen, it’s not the craziest thing in the world. Here’s how to get around the Gatekeeper check warning:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;a href="https://github.com/rblackthorne/MacSnow/releases" target="_blank"&gt;Download MacSnow&lt;/a&gt; app and extract the zip archive, then move MacSnow.app to the /Applications folder&lt;/li&gt;
-&lt;li&gt;Open MacSnow, where you will probably see a warning because it is from an unidentified developer and therefore can’t be malware checked&lt;/li&gt;
-&lt;li&gt;Now go to  Apple menu &amp;gt; System Settings &amp;gt; Security &amp;amp; Privacy&amp;gt; and scroll all the way down to where you see “MacSnow.app was blocked to protect your Mac” and choose “Open Anyway”, and then verify you wish to open MacSnow&lt;/li&gt;
-&lt;li&gt;MacSnow will open, and you can adjust snow flake size and speed, and toggle whether you want the snow to fall behind the foreground app window or not&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-610x432.jpg" alt="MacSnow shows falling snow on the Mac display" class="aligncenter size-large wp-image-136390" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-610x432.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-300x213.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-768x544.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-1536x1088.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/small-snowflakes-macsnow-2048x1451.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;I find the larger flakes to look more visually appealing, but the smaller flakes to be easier to work with. Experiment with the settings yourself to find the snowfall look that you prefer, and then you can just let it run in the background or close the control panel window. Snow will continue to fall on your desktop as it runs in the background on your Mac. &lt;/p&gt;
-&lt;p&gt;MacSnow is a simple free desktop app in the tradition of oldschool shareware, and designed to do one thing: make your Mac feel a little more like winter, and to that end, it does the job just fine.&lt;/p&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-610x420.jpeg" alt="MacSnow brings snow fall to your Mac desktop" class="aligncenter size-large wp-image-136392" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-610x420.jpeg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-300x207.jpeg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow-768x529.jpeg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/macsnow.jpeg 1363w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;Cheers to the developer &lt;a href="https://x.com/ryanblackthorne" target="_blank"&gt;@ryanblackthorne on X&lt;/a&gt; for the heads up about this neat little app!&lt;/p&gt;
-&lt;p&gt;And yes we have covered similar apps before, including ones that are much more full featured, including &lt;a href="https://osxdaily.com/2026/11/26/griswold-adds-christmas-lights-santa-snow-more-to-the-mac-desktop/"&gt;all the Christmas bells-and-whistles of Griswold&lt;/a&gt;, a slightly simpler &lt;a href="https://osxdaily.com/2025/12/10/falling-snow-xmas-lights-on-mac/"&gt;Christmas lights of Snowy&lt;/a&gt; or just a simple &lt;a href="https://osxdaily.com/2023/12/17/get-a-twinkling-lit-christmas-tree-on-your-mac-desktop/"&gt;Christmas tree countdown&lt;/a&gt; on your Mac, you can do that too. Tis the season!&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/28/macsnow-makes-it-snow-on-your-mac-desktop/"/>
-    <published>2026-11-28T16:18:31+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136436</id>
     <title>Cyber Monday Deals: $300 Off 16″ PROLED MacBook Pro, $100 Off AirPods Pro 3, $100 Off iPad Air, &amp; More</title>
@@ -587,5 +542,48 @@ If you’re interested in the baubles promotion and drawing yourself, you can do
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/12/07/release-candidate-of-ios-27-3-macos-27-3-available-for-testing/"/>
     <published>2026-12-08T03:14:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136415</id>
+    <title>How to Reveal Spotlight Items in Finder on MacOS 27 (3 Ways to Show Spotlight Results in Finder)</title>
+    <updated>2026-12-09T11:40:10+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/spotlight-search-opening-items-in-finder-macos-siri-ai-610x408.jpg" alt="Spotlight search on Mac now offers several ways to open a search result in Finder " class="aligncenter size-large wp-image-136416" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/spotlight-search-opening-items-in-finder-macos-siri-ai-610x408.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/spotlight-search-opening-items-in-finder-macos-siri-ai-300x201.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/spotlight-search-opening-items-in-finder-macos-siri-ai-768x514.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/spotlight-search-opening-items-in-finder-macos-siri-ai.jpg 1264w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Spotlight is the powerful search tool that is built into MacOS, but as Spotlight has expanded beyond file system searches and gained new functionality, there have been some changes to longstanding features and functionality as well. One of those changes is the behavior of searching for a file or app in Spotlight to quickly open the containing folder in Finder,  which &lt;a href="https://osxdaily.com/2010/06/10/hold-down-command-key-to-open-containing-folder-in-spotlight/"&gt;traditionally was done by holding down the Command key&lt;/a&gt; as you select a search result in Spotlight to then click on it or command+Return to open the file in Finder immediately, but, as you may have noticed, that no longer works in modern MacOS versions. &lt;/p&gt;
+&lt;p&gt;Now with MacOS 27 and Siri AI though, if you hold down the Command key in Spotlight and hit return, the Spotlight search will instead “Ask Siri”, which sends the query to Siri AI and then typically spins for a while, and 2-8 seconds later Spotlight eventually gives you some regurgitated AI web description of your search term. This change in longstanding behavior has confused some Mac users, myself included, who were accustomed to the prior behavior for revealing Spotlight items in Finder.&lt;/p&gt;
+&lt;p&gt;So, &lt;strong&gt;how do you reveal Spotlight search result items in Finder, and how do you open the Spotlight search item in its containing folder in Finder, in modern MacOS versions&lt;/strong&gt; like MacOS 27 Golden Gate and beyond? You still can do that, but how you do so, and the behavior, is a bit different. &lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136415"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h2&gt;How to Show Spotlight Result Item Containing Folder in Finder on Mac&lt;/h2&gt;
+&lt;p&gt;With modern MacOS versions with Siri AI, here’s how to show an items containing folder of a search result in Finder:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Open Spotlight on Mac as usual with Command+Spacebar or your method of choice&lt;/li&gt;
+&lt;li&gt;Enter your search for a file, application, or item you know to be in Finder&lt;/li&gt;
+&lt;li&gt;With the file, app, document, or item selected, press &lt;strong&gt;Command+Shift+Return&lt;/strong&gt; to open the containing folder in Finder, or hit &lt;strong&gt;Command+R&lt;/strong&gt; with the item selected to reveal the selected item in Finder&lt;/li&gt;
+&lt;li&gt;Another alternative is to right-click on the search item and choose “Show in Finder” to open the containing folder of the search result in Finder&lt;/li&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/show-in-finder-mac-right-click-spotlight-search-610x597.jpg" alt="Show in Finder to reveal containing folder of search items in Spotlight" class="aligncenter size-large wp-image-136417" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/show-in-finder-mac-right-click-spotlight-search-610x597.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/show-in-finder-mac-right-click-spotlight-search-300x294.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/show-in-finder-mac-right-click-spotlight-search-768x752.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/show-in-finder-mac-right-click-spotlight-search.jpg 1264w" sizes="(max-width: 610px) 100vw, 610px"&gt;
+&lt;/p&gt;&lt;/ol&gt;
+&lt;p&gt;It’s that easy, but because it’s slightly different you will need to commit the change to memory.&lt;/p&gt;
+&lt;p&gt;Now there are two keyboard based options, and they both work the same: Command+R, which has been around for a long time, or add a Shift key modifier to Command as Command+Shift+Return. And, the right-click “Show in Finder” option performs the same task. That provides three different ways to show the item in its containing folder of Finder.&lt;/p&gt;
+&lt;p&gt;Note: If you just search for an item and then hit Command+R or Command+Shift+Return right away, as was commonly done for years on Mac by many users, it will not necessarily open the top search result in Finder because Spotlight now adds so much other search clutter including ancient browser history to search results. It would be nice to be able to always prioritize local files and apps with Spotlight, but that is not a feature we have yet, and in MacOS 27 there’s seemingly no way to turn off the web browser and browser search history clutter in Spotlight either.&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://osxdaily.com/2010/01/05/open-finder-windows-from-spotlight-with-commandr/"&gt;Command+R approach has been around for a long time&lt;/a&gt; in MacOS going way back to early Mac OS X versions, but the Shift key modifier to &lt;a href="https://osxdaily.com/2010/06/10/hold-down-command-key-to-open-containing-folder-in-spotlight/"&gt;Command+Return&lt;/a&gt; is a recent change that requires the user to remember Shift+Command+Return instead.&lt;/p&gt;
+&lt;p&gt;If you have another approach, or any thoughts about how these changes to Spotlight impact your workflow, share with us in the comments!&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/09/how-reveal-spotlight-items-finder-macos-siriai/"/>
+    <published>2026-12-09T11:40:10+00:00</published>
   </entry>
 </feed>

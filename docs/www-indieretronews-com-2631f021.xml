@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-08T16:31:24+00:00</updated>
+  <updated>2026-12-09T11:37:32+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,70 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4376180868771731325</id>
-    <title>Master of Magic - An AmigaOS 68k port of a classic Microprose Strategy game by AI/Grzegorz Korycki {WIP}</title>
-    <updated>2026-12-02T10:43:43+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKKfM-c6VHD5M_WLS_xpE3_-BYXKkC2gGdI1hpsoNkX1OTRW2rHMHYJK7DASLZraPSd9FIHiN99_A3gDMR3lVGZ_xoAVj6plrnv7FqUl8qMCiA_F82GP3HbmFBAoJTQOUwyX0dlkclLs4LAFSGayWBAwxCK78bibZI-MiHCYySAOsu9x90Ywk9pV8sI6I/w640-h422/menu.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4376180868771731325" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Grzegorz Korycki—working alongside AI—has unveiled a native AmigaOS 68k port of the beloved 1994 Microprose and Simtex title Master of Magic. Built from jbalcomb’s ReMoM C source code reconstruction, this conversion runs on both AGA chipsets and 8-bit RTG screens (via CyberGraphX or Picasso96) while leaving Workbench active in the background. To get the game running, you will need Kickstart and Workbench 3.1 or higher, at least a 68020 processor with no FPU required—though a 50 MHz 68030 is recommended—alongside 8 MB of Fast RAM and 2 MB of Chip RAM on AGA, with 16 MB suggested to prevent long campaigns from running dry on memory. Depending on whether you opt for the 11 kHz or 22 kHz music packs, you will also want anywhere from 25 MB to 100 MB of free hard disk space.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/lcfQBxbjacs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=lcfQBxbjacs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Once booted up, Master of Magic drops players into the twin worlds of Arcanus and Myrror as one of 14 distinct wizards vying for total supremacy. You can mix and match schools of magic, command fantasy races ranging from elves and dwarves to orcs and dragons, and back up your armies during tactical turn-based clashes with devastating spells. Between battles, you will be busy researching arcane rituals, dabbling in alchemy, and reshaping the land itself while fending off the schemes of rival sorcerers, all in a bid to prove there can only be one true Master of Magic.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Current version is 0.8.6 and you will need your own copy of Master of Magic. The GOG version&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://github.com/angree/Amiga-68K-ReMoM"&gt;Source &lt;/a&gt; Thanks Solo for the heads up!&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/master-of-magic-amigaos-68k-port-of.html"/>
-    <published>2026-12-02T10:43:43+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4586715154278082325</id>
-    <title>Night Porter - A CCTV horror released for the ZX Spectrum by AI/alvynmcg</title>
-    <updated>2026-12-02T19:25:01+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtG_x6DdNqEzKTma6Bek0jwD7ri731mHLOPCPdgEqcNxrq2sCIi6ld_FJxmohRPqKcYQjwAij_Eav4dSEoyrf-vKT39kxTEyDzsKL3bjF_3U2zKuS7nQCwUYE8Qn9VDGRqMLemIEuZ_oIo-vGL6r2flsJvdA0FagemXtIzaFjKihtoX23AWQGz2CZMKBQ/w640-h480/garron.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4586715154278082325" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Fancy a bit of horror this evening on your speccy? Then come and check out Night Porter! A CCTV anomaly horror game from developer alvynmcq for the ZX Spectrum. Set in County Antrim’s historic Garron Tower—an 1850s cliffside building perched on black basalt that has served as a summer house, a hotel, and a boarding school—the game puts players on the graveyard shift with a simple directive from the day staff: report anything that changes, and do it fast! Across five increasingly difficult nights, you'll flick between eight security cameras watching over real locations like the chapel, study hall, grand staircase, and the cannons overlooking the sea. It’s up to you to memorise how each room should look and flag seven different types of anomalies—from moved chairs and strange wall writing to dead feeds and uninvited figures—before whatever lurks beneath the building's true history finally wakes up.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/f3gH287pu94" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=f3gH287pu94"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Alongside the core observation gameplay and a threat in the tower corridor that creeps closer every time you check on it, Night Porter weaves a deeper mystery through nightly logbook entries, dawn shift reports, and a hidden true ending. Better still, you won't even have to worry about losing all your progress to a missed anomaly, as the game includes a handy password system to let you pick up from any night! So yes, if you like a bit of horror on your ZX Spectrum, even if it was developed via AI then it might be worth visiting the link below.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Graphics, Sounds&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://alvynmcq.itch.io/night-porter"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/night-porter-cctv-horror-released-for.html"/>
-    <published>2026-12-02T19:25:01+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-851867030769108064</id>
-    <title>Smiley's Quest - A classic arcade of skill and strategy for the Amstrad CPC by Home Developments</title>
-    <updated>2026-12-02T21:47:28+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiujyT0rPsJxYFXEspWg51tbzIupjo_cFSlM5ROrgvy2Eu6Y0rGa8Nql-kNCACkP6SS_AOiyt-jzdKUWFJ5Q10oqgSDPLJnJxUKCbFmT5ezts0sI2Yk-ibc7uJCUca4VRt3G70EpWFH8jJcB9KvfF6yhUJeGqtU0NpJMKj1QYIp_NKpRSiiTG-3xpOwvFo/w640-h426/smiley.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-851867030769108064" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's Smiley's Quest, a new arcade title for the Amstrad CPC from Hope Developments. The game tasks players with guiding Smiley around grid-based boards to paint dots and fill in squares—all while dodging pesky ghosts and slime lurking around every corner. While there are 50 increasingly tricky levels to conquer, alongside fruit-collecting bonus stages and handy pickups like stars and rays to keep the gameplay fresh, the game can be played either solo or via co-op with a mate to keep the entertainment going.&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bBsFzk7bT_w" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bBsFzk7bT_w"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Players can even tweak the controls to their preference by switching between Original and Continuous movement styles as they hunt for a coveted spot on the Top 10 high-score table. So, if you reckon you have the skill to colour every  last square without getting caught, it is time to fire up your Amstrad and join the quest!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Although it doesn't mention AI, there's a possibility this game was developed with some assistance especially as the itch io thumbnails were AI created!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://hope-developments.itch.io/smileys-quest-amstrad-cpc"&gt;Source &lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/smileys-quest-classic-arcade-of-skill.html"/>
-    <published>2026-12-02T21:47:28+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9110491489660968371</id>
-    <title>Zezito and the Lost Stars - A rather lovely platformer with a demo for the C64 by Iapetus</title>
-    <updated>2026-12-03T11:16:19+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3trVQAv297nFAIAhRlawuRmxxcYOWmxS4ZcrxYvx-TdVcIE5yo_xk6dknMBbH46qAkwIxvCRxve8BtC4gzR6kT44GVqg6rMr6nnz17yMxiKdJmtLjS_CJtsYaTrAXUdcIEsFySX0sBKlfHBbavEds3h0pmI-opeoJPYWlrChpq2CBFzrESu70_n259tw/w640-h510/game.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-9110491489660968371" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Commodore 64 owners have a charming new platformer to keep an eye on from developer Iapetus that isn't being developed with any AI assistance. Titled as Zezito and the Lost Stars, the game puts you in charge of saving the night sky after a witch named Malandra locks 99 stars away inside her castle. With Malandra out of town for the annual general witch meeting, Zezito seizes his chance to sneak in and return every last one before the darkness loses its sparkle for good.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/vBn1csbMOzA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=vBn1csbMOzA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Of course, the castle isn't completely empty, so Zezito will have to dodge the troublesome minions she left behind—namely a swarm of crazy bats and some nasty spiked snails. While the full game is slated to arrive soon, you can already jump in and help Zezito out by trying a playable demo that includes 36 of the missing stars.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://iapetus2019.itch.io/zezito-and-the-lost-stars-c64"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/zezito-and-lost-stars-rather-lovely.html"/>
-    <published>2026-12-03T11:16:19+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-6269277993410344786</id>
     <title>Boop!! - A turn-based puzzler with kittens for the Amstrad CPC by AI/John Lobo</title>
@@ -330,5 +266,54 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/victor-loomes-rather-rare-amiga.html"/>
     <published>2026-12-08T16:31:24+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5012679548735655885</id>
+    <title>Mappy - A new arcade classic conversion for the Commodore 64, with NO REU requirements!</title>
+    <updated>2026-12-09T10:27:50+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">RoboCop Arcade+ wasn't the only classic to see a news update on IndieRetroNews, as team brokenbytes has officially released a new Commodore 64 port of Namco’s beloved 1983 hit, Mappy. Available to players as both a tape and a cartridge image, you'll be interested to know that the game is playable for both PAL and NTSC systems with NO REU requirements. Something that put people off with the REU</content>
+    <link href="https://www.indieretronews.com/2026/12/mappy-new-arcade-classic-conversion-for.html"/>
+    <published>2026-12-09T10:27:50+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1759188038794599702</id>
+    <title>Rygar - Tecmo's 1986 arcade game comes to the Sega Megadrive via AI/rygarxclaude</title>
+    <updated>2026-12-09T11:09:38+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Tecmo’s 1986 coin-op classic Rygar has received a new port for the Sega Mega Drive and Genesis, built by developer rygarxclaude with coding assistance from AI, and created in C using the SGDK framework. The developer ran the original arcade ROM through a custom Z80 CPU simulator to accurately measure enemy speeds, item drops, stone contents, and scoring logic. It even adopts the Mega Drive's</content>
+    <link href="https://www.indieretronews.com/2026/12/rygar-tecmos-1986-arcade-game-comes-to.html"/>
+    <published>2026-12-09T11:09:38+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6114484215510359600</id>
+    <title>Chip 'n Dale Rescue Rangers 2 - Capcom's NES classic unofficially arrives on the Sega Mega Drive</title>
+    <updated>2026-12-09T11:27:04+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDcA8FuxuDqFB3H6aPKoNLQqyNQ56xoBLbb_IlQ-CxOUuCt_8GAYlP4vAnGoyajSNdf9TqR242P6roqADx6FgsNDjOJZ0mzvMyZJ1vSAT1YS9uyE3czR7VA1DxEUR3K9HdVQ7Qn_xAPCfSYqQdbh0YR8vmk97cZMbPLk1fxQY_C1cIeiK_lpCXNqJ_JME/w640-h560/Aq+Vmq.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6114484215510359600" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Capcom’s beloved NES cartoon platformer Chip 'n Dale Rescue Rangers 2 has made an unofficial hop over to the Sega Mega Drive thanks to a brand-new port from developer old_pirate and AI assistance. While the creator actually put together an earlier version of the game for the 16-bit console years ago, this new release is built from the ground up as a complete, highly accurate conversion of the 8-bit classic. According to the developer, the game really hits its stride in two-player co-op—while going it alone is still a blast, teaming up with a friend unlocks the full chaos and excitement the original was known for.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZ1Fl_GD4GS8PuAfs4uyOqu3JwD9Zyct8Z6IcKiKdXH5rOJQB6w785gSkbuNpukQFNU9AykjO0YB1l-8g3L6Tk5xoansjkWs7nPY2RALLBe6iCQIoaOKxQrgRc4Ohog32hrv3D-DyTXI-Cr5jYqVQMfe-gd41eWfjsEq9wolr3Z4r2duJFCnMUDldhfvo/s256/gv1DEt.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="224" data-original-width="256" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZ1Fl_GD4GS8PuAfs4uyOqu3JwD9Zyct8Z6IcKiKdXH5rOJQB6w785gSkbuNpukQFNU9AykjO0YB1l-8g3L6Tk5xoansjkWs7nPY2RALLBe6iCQIoaOKxQrgRc4Ohog32hrv3D-DyTXI-Cr5jYqVQMfe-gd41eWfjsEq9wolr3Z4r2duJFCnMUDldhfvo/w640-h560/gv1DEt.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNKxxDt7L9Wwzaew1iYImYKoWZGcoHu_pu_PAKjpwXK6SOPF-mScmY3iQo7wP2iZK108BLEZyYfakJd6Dzp4GjDB9UwlSgGFAfwYvqf3eYO0voPp_ki4ohdDZEZIh937ErZfzdT-MREjlVUGOnpiJNIkDd1kFbijYpvtMN62OLlxqky9X8m0BEeifFEso/s256/Gg7Wpg.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="224" data-original-width="256" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNKxxDt7L9Wwzaew1iYImYKoWZGcoHu_pu_PAKjpwXK6SOPF-mScmY3iQo7wP2iZK108BLEZyYfakJd6Dzp4GjDB9UwlSgGFAfwYvqf3eYO0voPp_ki4ohdDZEZIh937ErZfzdT-MREjlVUGOnpiJNIkDd1kFbijYpvtMN62OLlxqky9X8m0BEeifFEso/w640-h560/Gg7Wpg.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;To sweeten the deal for Mega Drive players, this version packs in several welcome quality-of-life upgrades not found in the original cartridge. A new options menu lets you remap the controls to suit your setup, while an added cheat menu allows you to toggle invincibility, infinite lives, and infinite continues, tweak your starting lives and health, or jump straight to any level. Calling the release a collaborative effort, old_pirate is actively encouraging retrogamers to test the port and share bug reports or feedback to help polish it into the definitive version of the game.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This is not the same version as the semi-faithful Russian port of Chip 'n Dale Rescue Rangers 2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://old-pirate.itch.io/chip-n-dale-rescue-rangers-2-smd"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/chip-n-dale-rescue-rangers-2-capcom-nes.html"/>
+    <published>2026-12-09T11:27:04+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8678157429223547926</id>
+    <title>Trojan - 1986 Arcade Beat em up is still coming soon to the Amiga(AGA)!</title>
+    <updated>2026-12-09T11:37:32+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Possibly the best news for this morning and one I really think is going to get those jaws dropping *AGAIN* throughout the Amiga community, as trawling the EAB forums, we have found out that the Arcade version of Trojan by Capcom, is still coming to the Commodore Amiga as an AGA port by skyzoo73. A game that can be seen in this latest footage showing some of the levels, the enemies and that all</content>
+    <link href="https://www.indieretronews.com/2024/01/trojan-1986-arcade-beat-em-up-is-still.html"/>
+    <published>2026-12-09T11:37:32+00:00</published>
   </entry>
 </feed>
