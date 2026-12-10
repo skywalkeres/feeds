@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-09T20:48:15+00:00</updated>
+  <updated>2026-12-10T15:13:54+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,70 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1995844066891743658</id>
-    <title>GEOBLASTER - A rather cool Geometry Wars clone for the Amiga via AI/Boingballs</title>
-    <updated>2026-12-03T19:58:30+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbS_c976_gOWGy8RMDaqUbOdDv7lEiWY60v2CJ9lBUMzKQxgUO0BtFxkyiZjoB_l0JiWvUrkvqmvFl_pOH6XkVNUMhaIasw0cJuEHfhaMPXWN6agqGeSlRvWpx0RPWJhHm1NEEr1sK1BbRjNg0nqw_U_CoIXJDhyV3UWgijPZDDfgJzQ13Tw2YtoOKDHI/w640-h214/GEO.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1995844066891743658" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;A Geometry Wars clone called GeoBlaster has appeared via AI and Boingballs. Taking clear inspiration from modern twin-stick classics, the game drops you into a reactive, physically deforming neon grid where the floor literally ripples and bends under the weight of your firepower. You will dodge relentless enemy formations, fight your way out of gravitational vortices, scoop up cores, and trigger massive pulses to clear the screen. Once you survive past wave eight, the game kicks into an intense "OverDrive" mode, pushing your reflexes to the limit against varied enemy types and a final boss.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Jz3dwW0hQ4c" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Jz3dwW0hQ4c"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator, GeoBlaster runs natively on Amiga hardware without needing an RTG card or a PiStorm, though it does require at least an ECS chipset, a 68020 processor, and Kickstart 3.0 or higher. Furthermore, players can even customise the visuals to suit their setup, choosing between standard low-res, high-res interlaced, full PAL, or a crisp 704×544 overscan mode, while controls cover everything from single or twin joysticks to CD32 pads and mouse/keyboard combos. Since this is a 1.0 Release Candidate—and has so far only been tested on a 68060-equipped A1200, a 68030 CD32, and a PiStorm A600—the developer is actively asking the community to jump in and report any bugs they find along the way.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Hardware requirements&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Minimum: 68020 Amiga, AmigaOS 3.0 or later.&lt;/li&gt;&lt;li&gt;Recommended: 68030 or faster with Fast RAM.&lt;/li&gt;&lt;li&gt;Physically playtested on a Commodore CD32 with a TF330 accelerator and A1200 with 68060.&lt;/li&gt;&lt;li&gt;Scalable graphical settings for different hardware configurations.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://boingball.itch.io/geoblaster"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/geoblaster-rather-cool-geometry-wars.html"/>
-    <published>2026-12-03T19:58:30+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8682433448208619821</id>
-    <title>Devwill ZX - Amaweks releases a reinterpretation of a 2017 PC game for ZX Spectrum!</title>
-    <updated>2026-12-04T13:17:15+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOG8VXtTGqFjLoJUngERt9RKHHdSmvsqK9FhJCgnjW6SipNtT9IrWmIqxr0h-5swInMoYRkPExlwAyUSejxQhi3Rpy2E9NHTWVhzKEfHI3Ycjk6HE1nq6KToh7r5AaHRnh-3OXKrXRUQwuHC76N6c61cmWLINQ8IkudM6z5HGhotiGTIkqDkIrNruYbQk/w640-h492/dev.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8682433448208619821" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's some glorious Friday news, as Amaweks has launched Devwill ZX, a new reinterpretation of their 2017 PC title rebuilt specifically for the ZX Spectrum. Taking cues from the Master System edition released earlier in 2026, this Speccy port brings back the original release's moody, black-and-white visual style complete with vintage film effects. According to Amaweks, both the narrative and overall game design have matured considerably over the years, resulting in a handcrafted adventure—made with plenty of "blood and tears"—that pushes the classic hardware with crisp monochromatic graphics and old film effects with no AI assistance!&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/z_9uW-gbMGs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=z_9uW-gbMGs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;By ZX Spectrum standards, Devwill ZX is a remarkably hefty release, offering roughly 50 minutes of gameplay split across three distinct episodes. Players will battle through eight stages packed with mid-bosses, major boss encounters, and dedicated ending sequences, all backed by 14 original music tracks. While the 128K edition delivers the complete package, Amaweks has also squeezed almost the entire game onto the 48K model by trimming memory-heavy extras like the in-game soundtrack, loading screen art, and animated borders.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://amaweks.itch.io/devwill-zx"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/devwill-zx-amaweks-releases.html"/>
-    <published>2026-12-04T13:17:15+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-507796370642806033</id>
-    <title>GX Pool - The Amstrad GX4000 gets a Pool game from Orko Ready</title>
-    <updated>2026-12-04T16:10:14+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc9IQAMeNnh4vbhirY9gE57LN3Q6hol-hBT-JL_wI7uOoZrBTZUuOB-76BCpiRGYrds2VARRPW7e39hcjt4JEwYjbyO91TD8VailLZ3ydsUyZ1A2V33bjqZdQvJy0T56LWoG4oL12CaY64XS-r1nadki2OHHYwdvQMZI2awOGFzMWWi_9sMEBcd5RBXXs/w640-h450/GXPOOL.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-507796370642806033" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Well here's something you don't see every day, it's a pool/snooker game! Welcome to GX Pool, a brand-new billiards title released via itch io for the Amstrad GX4000 and CPC Plus range. Drawing heavy inspiration from the 1987 arcade classic Pocket Gal, the game brings a genuine 1980s coin-op pool experience straight to your Amstrad. Players can step up to the virtual baize, line up their angles, and pot balls using intuitive controls designed for pick-up-and-play arcade fun.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/u-9RP1Qir00" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=u-9RP1Qir00"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator, GX Pool puts the console's custom ASIC hardware to good use, utilizing hardware sprites and an extended colour palette to deliver smooth 8-bit gameplay. Beyond the cue-sports mechanics, there is plenty of incentive to clear the table as well, as beating your rivals unlocks hidden rewards, including bespoke anime-style character illustrations such as the bunny girl ( ahem ) above!&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Sounds&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://orko-ready.itch.io/gx-pool"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/gx-pool-amstrad-gx4000-gets-pool-game.html"/>
-    <published>2026-12-04T16:10:14+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6411659933644887033</id>
-    <title>Pressure Cooker - The patties sizzle in this new C64 game by brokenbytes!</title>
-    <updated>2026-12-04T16:18:13+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmD50i2fFGjOSJuar8Dos3fmVuAxYzhyphenhyphenCadTE8wKD2c6BcsF1xuFvU_fOABAdqC5otlupleBF8bJcWo0cN3QQMA9sLPLSvCNRtF4O6nF7JVguuQ2Nm9P1GSJY03Wi0tVmGJmuvglweHtngBWvORp596g7nkgCc6H5O3D9ZdV0fo5RrX4kC-6rW8r5Qukc/w640-h360/pressure.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6411659933644887033" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;The news just keeps on coming! As Brokenbytes has just served up Pressure Cooker for the Commodore 64. Imagined as a faithful 1984 conversion of Garry Kitchen’s 1983 Atari 2600 classic, the game drops players straight into a frantic burger joint where the grill is sizzling and the orders never stop coming. You have to work the line with precision, snatching flying toppings out of the air while bouncing away the unwanted extras before they clutter up the conveyor belt. Once you stack a burger to match the ticket and cap it off with a top bun, you’ll need to rush it downstairs and toss it down the right chute—because any slip-ups in the kitchen will cost you valuable performance points.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/iZKIoTjMrig" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=iZKIoTjMrig"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Beyond the fast-paced gameplay, brokenbytes has packed this single-player release with plenty of period-accurate polish for both PAL and NTSC machines as well. The presentation shines right from the boot-up with a brand-new full-screen loading illustration, crisp bitmap artwork, and lively animations across the dispensers, belts, and oven. To match the chaos on screen, the game features a custom SID soundtrack and punchy sound effects, alongside handy options to tweak your music settings, game variations, and starting levels too.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Credits&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code – Antonio Savona&lt;/li&gt;&lt;li&gt;Graphics – Steven Day&lt;/li&gt;&lt;li&gt;Music and sound – Saul Cross&lt;/li&gt;&lt;li&gt;An unofficial Commodore 64 conversion of the Atari 2600 game designed by Garry Kitchen and published by Activision in 1983.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://brokenbytes.itch.io/pressure-cooker"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/pressure-cooker-patties-sizzle-in-this.html"/>
-    <published>2026-12-04T16:18:13+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-8205548303606872038</id>
     <title>Civilization II is unofficially coming to the Commodore Amiga via AI/ghera</title>
@@ -330,5 +266,64 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/bosconian500-namcos-1981-multi.html"/>
     <published>2026-12-09T20:48:15+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9103464497558109719</id>
+    <title>Dungeon Myths: The Sewers of Stonehaven - An in-dev real-time, first-person dungeon crawler RPG for the Amiga and PC!</title>
+    <updated>2026-12-10T11:55:47+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibNoUofoTBhckDqLsMZd2XMWpT_f9pfnRJRtrivd2alDiNeiZaVQ6Z8W5JeX1ev7JYTPZW28cu4Hfen-nVFOdbu2k_vv_gUcF2IoezKsBd47jNQ4KPxZPyqQhIsFunzSV_LvtQRYUNANaqKM5MvcGZ7RPdWrzh2BUxb32V2k9jaESXU1ykQZ2d-wqv3e0/w1200-h630-p-k-no-nu/dungeob.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-9103464497558109719" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Fans of classic dungeon crawlers might like this news update, as Axel of Fancy Factory has announced Dungeon Myths: The Sewers of Stonehaven, an in-development, first-person dungeon crawler created for the Commodore Amiga and PC. The game channels the spirit of early-1990s Westwood classics while carving out its own distinct identity. Instead of managing a traditional party of adventurers, you step into the boots of a lone hero named Cael. Following his father Aldren Korv's deathbed confession, Cael descends beneath the mountain into the treacherous sewers of Stonehaven to recover 25 missing pages from his father's old diary and uncover the truth behind a haunting military expedition.&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/-b2pIzrNpus" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=-b2pIzrNpus"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Rather than relying on turn-based menus or tactical pauses, Dungeon Myths throws you straight in with real-time combat where monsters attack without waiting for you to catch your breath. Your survival across its five distinct dungeons—stretching from sunlit guard rooms down into the ominous Catacombs of the Fallen—depends entirely on your wits, reflexes, and the weapons, armour, and magic rings you loot along the way. Navigating through classic 90-degree grid turns with an optional automap, you will solve multi-stage puzzles involving pressure plates, levers, hidden switches, and illusion walls, all brought to life through 100% human-made pixel art and an exclusive soundtrack composed by Fabian Del Priore.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9SRLW5pA_gk3uHv-aNgs4waiTvx7sEl1FWJ_vrXhiGhlu0HAhWdZrbFgvihDr202oRP1AerhiixF84NL12htOdw738CN8wCpAxPND2B_MeelgdEbrMdS0FXVJtc0kjj05bunOV9gTsqym1nonpyGcwCK9QGBktXNuZCcKMG-pjNh88bdx59GhOf3d5K4/s1360/Bp0VCd.png"&gt;&lt;img border="0" data-original-height="1080" data-original-width="1360" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9SRLW5pA_gk3uHv-aNgs4waiTvx7sEl1FWJ_vrXhiGhlu0HAhWdZrbFgvihDr202oRP1AerhiixF84NL12htOdw738CN8wCpAxPND2B_MeelgdEbrMdS0FXVJtc0kjj05bunOV9gTsqym1nonpyGcwCK9QGBktXNuZCcKMG-pjNh88bdx59GhOf3d5K4/w640-h508/Bp0VCd.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Remarkably, the project has been a labour of love since 2013, originally starting out as a mobile title before being completely rebuilt in 2026 to honour the look and feel of vintage Amiga role-playing games. Axel has made it clear that the Amiga release is the true original, with PC and console ports planned for later down the line, and has also been refreshingly transparent about keeping all art, music, and story entirely human-crafted using the Scorpion Engine while only using AI tools occasionally to tidy up final code and store translations. Designed to run from a hard drive via WHDLoad on any Amiga equipped with 4 MB of RAM—including the A500+, A600, and the 128-colour AGA A1200—this atmospheric dungeon crawler might be worth keeping an eye on as developments progress.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;b&gt;System Requirements - AGA (Amiga 1200)&lt;/b&gt;&lt;/p&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;PAL-compatible display&lt;/li&gt;&lt;li&gt;Amiga 1200 / Amiga 4000 with at least 2 MB Fast RAM&lt;/li&gt;&lt;li&gt;hard drive (WHDLoad)&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;System Requirements - CD32&lt;/b&gt;&lt;/p&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;PAL-compatible display&lt;/li&gt;&lt;li&gt;modded with (e.g.) SX32 or better&lt;/li&gt;&lt;li&gt;2 MB Fast Ram&lt;/li&gt;&lt;li&gt;hard drive (for save games)&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;System Requirements - OCS/ECS (Amiga 500 / 600)&lt;/b&gt;&lt;/p&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;PAL-compatible display&lt;/li&gt;&lt;li&gt;Amiga 500+ / 600 with at least 2 MB Chip RAM + 2 MB Fast RAM&lt;/li&gt;&lt;li&gt;hard drive (WHDLoad)&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://fancyfactory.itch.io/dungeon-myths-the-sewers-of-stonehaven"&gt;Source &lt;/a&gt; ( PC in dev too )&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/dungeon-myths-sewers-of-stonehaven-in.html"/>
+    <published>2026-12-10T11:55:47+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5743322911081596055</id>
+    <title>Sunset Riders - Konami's 1991 arcade game Sunset Riders is in dev for Amiga 1200 by CodyJarrett using AI</title>
+    <updated>2026-12-10T14:25:12+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTa4KwQ52I87IsoBSEOYhyphenhypheneeQJhzcLgImUC6sETWBgsBOTNKUinyFwjv-yq5KEtBcZbuVNQf_8FsjIfRqO9xs7Q5b7FjYRo2EXo2ysV8_zweHh-de9SiwEJl4uihNiKa7Kkw4pURPTFAP6BWCz7LqFpvJIPvbpZgfiTDx830_RnUlqUj531t7bBSsXF8k/w640-h461/sunset.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5743322911081596055" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Konami’s classic 1991 arcade run-and-gun shooter Sunset Riders is coming over to the Commodore Amiga 1200 by CodyJarrett, who utilized AI to help translate the original 68000 arcade code instruction-by-instruction into native 68020 assembly. Built around the two-player US arcade cabinet, the port will hopefully replicate the full experience—including all eight stages, bosses, bonus rounds, attract mode, and the arcade's service menu—while verifying game logic frame-by-frame against MAME to guarantee authentic enemy behaviour and timing. In terms of the Audio, this is being handled through the original arcade sound effects alongside four-channel ProTracker music modules recreated from the original soundtrack, and players can jump into simultaneous co-op using any of the four characters via keyboard or joystick.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/pK6ygOLUQ4E" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=pK6ygOLUQ4E"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;Music isn't working properly in video&lt;/p&gt;&lt;p&gt;To keep the action as smooth as possible on a 14 MHz A1200 with 2 MB Chip RAM, 4 MB Fast RAM, and Kickstart 3.0+, the custom AGA display engine adapts dynamically to the on-screen chaos while maintaining the arcade's 59 Hz logic speed. Four stages render in the full 256-colour arcade palette, whereas the four busiest, fastest-moving levels switch to a dual-playfield mode—splitting 15 colours for sprites and foreground elements against 15-colour background bands—to hit between 19 and 29 fps instead of bogging down, with players able to toggle between display modes mid-game using F7. While the port supports a six-disk floppy setup, installing it to a hard drive is recommended to bypass the minute-long stage loading times. &lt;/p&gt;&lt;p&gt;&lt;b&gt;Known limits&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The frame rates above ( better on faster systems )&lt;/li&gt;&lt;li&gt;The title, the story, the demo and the ending run at 50 steps a second instead of the arcade's 59, so that they scroll evenly on a PAL screen: 16% slower than the arcade. Play itself runs at the arcade's speed&lt;/li&gt;&lt;li&gt;Fewer colours than the arcade on the two horse stages, the train and the canyon (see The display)&lt;/li&gt;&lt;li&gt;The music is four channels, so some of the arcade's twelve voices are left out; two of the four are lent to the sound effects while they play&lt;/li&gt;&lt;li&gt;From floppy: a game from start to finish means four disk changes after the town, the title and demo have only a few of their sounds, a rare sprite piece can be missing, and service-menu settings are only saved if disk 1 is in a drive and write-enabled when you quit&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://eab.abime.net/showthread.php?t=124790"&gt;Source &amp;amp; Test Download &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/sunset-riders-konamis-1991-arcade-game.html"/>
+    <published>2026-12-10T14:25:12+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5040862831921632514</id>
+    <title>Dynamite Dux - A 1988 chaotic cartoon like brawler gets an unofficial AI Sega Mega Drive port by ShinobiZ</title>
+    <updated>2026-12-10T14:52:05+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw23qKtDZjp6u-i6kWnChjN7UckmfzdAxD-azCHHju9Rw0Jgv7JtewecLYMHemFqxOnclqvOVdIv3Dz0FzPIT1fj_tyPiKyF_M0GfuoOdfiBZnE4HtBkHqArwMUtxOBldFNymjgkUSOOwfg_PPSx0ikeBPT_5dEkx2zUHUKthL2j0NuSfu9SHttKzUnc8/w640-h508/dyanite.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5040862831921632514" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;ShinobiZ with the help of AI, has brought Sega’s classic arcade brawler Dynamite Dux to the Sega Mega Drive and Genesis, letting players step into the boots of Bin and Pin as they set out to rescue Lucy from the wicked Achacha. Supporting both solo play and two-player co-op, the port packs in all six arcade stages, the bonus game, the cloud tunnel, and both endings, all hopefully running at decent frame rates on both PAL and NTSC consoles from a single cartridge. Players can punch, throw, and blast their way through the adventure while enjoying built-in battery saves that keep their high scores and settings intact.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ZmjKFucSFy4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ZmjKFucSFy4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sadly due to copyright issues and not being a fully packed game, the release is strictly for private use and does not include any original game files. Instead, players must legally own the original game and supply their own ROMs, which can be patched using the shareable SRB recipes and the ShinobiZ ROM Builder tool. The developer goes on to say that any PlayStation 3 packages or Windows executables rebuilt from those original files are strictly for personal enjoyment and cannot be shared, uploaded, sold, or distributed in any form.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Mega Drive shows fewer colours and has fewer FM channels than the arcade board, so some shades and instruments differ slightly. Very busy two-player scenes can drop display frames, while the game speed stays exact. The PAL and NTSC versions have been compared step by step with the arcade logic and played to both endings in emulators. Original arcade game by SEGA (1988). Unofficial Mega Drive / Genesis adaptation by ShinobiZ, with the help of Claude.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://shinobiz72.itch.io/ddux"&gt; Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/dynamite-dux-chaotic-cartoon-like.html"/>
+    <published>2026-12-10T14:52:05+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2441034721250969842</id>
+    <title>OpenD2K - Westwood Studios classic 'Dune 2000' is rebuilt and modernized! ( Requested news feature )</title>
+    <updated>2026-12-10T15:13:54+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">A beloved 1990s real-time strategy classic has been resurrected for modern systems with the release of OpenD2K. Originally developed by Intelligent Games and published by Westwood Studios back in 1998, Dune 2000—a partial remake of Dune II loosely inspired by Frank Herbert's iconic universe—has been rebuilt from the ground up. Rather than relying on emulators or compatibility layers, OpenD2K runs</content>
+    <link href="https://www.indieretronews.com/2026/12/opend2k-westwood-studios-classic-dune.html"/>
+    <published>2026-12-10T15:13:54+00:00</published>
   </entry>
 </feed>

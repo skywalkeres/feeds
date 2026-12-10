@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-09T20:15:29+00:00</updated>
+  <updated>2026-12-10T17:13:57+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,221 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47886</id>
-    <title>Drácula y Mavis se mudan a California: “Motel Transilvania” ya tiene fecha en Netflix</title>
-    <updated>2026-12-08T12:55:05+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47886.jpg" class="img-responsive center-block am-content-img-noticia" alt=" Drácula y Mavis se mudan a California: “Motel Transilvania” ya tiene fecha en Netflix" title=" Drácula y Mavis se mudan a California: “Motel Transilvania” ya tiene fecha en Netflix" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=10490" class="am-entity-link" data-tipo="serie" data-id="10490"&gt;Motel Transilvania&lt;/a&gt; se estrenará en Netflix el &lt;b&gt;20 de abril de 2027&lt;/b&gt;. La plataforma ha confirmado la fecha y publicado la primera imagen de esta nueva serie del universo de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=8308" class="am-entity-link" data-tipo="pelicula" data-id="8308"&gt;Hotel Transilvania&lt;/a&gt;, en la que Drac y Mavis buscarán empezar de nuevo en California, según su &lt;a href="https://about.netflix.com/en/news/netflix-families-new-films-series-games-experiences"&gt;anuncio oficial&lt;/a&gt;.
-&lt;br&gt;
-&lt;br&gt;Una racha de mala suerte obligará a la familia a hacer las maletas rumbo a Sunny Springs, una pequeña localidad del desierto. Allí encontrarán una oportunidad en un motel de estética retro y luces de neón que &lt;b&gt;aceptará tanto huéspedes humanos como monstruos&lt;/b&gt;. La nueva etapa también traerá reencuentros con viejos conocidos y más complicaciones familiares.
-&lt;br&gt;
-&lt;br&gt;La imagen muestra a Drac protegiéndose del sol con un paraguas de silueta de murciélago, mientras la familia y su equipaje atraviesan por el aire un paisaje desértico.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una nueva serie para la familia de Drácula&lt;/b&gt;&lt;/h3&gt;Sony Pictures Animation produce esta comedia animada, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=347969" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="347969"&gt;Brandon Sawyer&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=883625" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="883625"&gt;Brian Morante&lt;/a&gt; como responsables creativos y productores ejecutivos. El proyecto se anunció inicialmente en 2024 y ahora concreta su llegada a la plataforma.
-&lt;br&gt;
-&lt;br&gt;Netflix todavía no ha anunciado el reparto de voces, por lo que queda pendiente saber quiénes interpretarán a los personajes en esta nueva aventura. 
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47886"/>
-    <published>2026-12-08T12:55:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47887</id>
-    <title>Las críticas de Skullboo: «Hungry», un hipopótamo nuevo para la película de siempre</title>
-    <updated>2026-12-08T13:00:06+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47887.jpg" /&gt;&lt;/p&gt;Saludos, mortales. Soy &lt;b&gt;Skullboo&lt;/b&gt; y hoy vengo a agradecerle algo a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47883"&gt;Hungry&lt;/a&gt;&lt;/i&gt;: &lt;b&gt;ha dejado descansar a los tiburones, las serpientes y los cocodrilos&lt;/b&gt;. La amenaza es un hipopótamo, un animal al que solemos imaginar flotando tan tranquilo hasta que abre la boca y te recuerda que tus planes para el día han terminado. Solo por elegirlo, la película ya me tenía interesado.
-&lt;br /&gt;
-&lt;br /&gt;Además, está hecha con oficio. Hay producción, el pantano luce bien y los efectos del animal, aunque dejan ver el CGI en algún momento, están por encima de lo que acostumbra a ofrecer este tipo de cine. &lt;b&gt;El problema es que han conseguido un hipopótamo bastante convincente para meterlo en una película que podría protagonizar cualquier otro bicho.&lt;/b&gt;
-&lt;br /&gt;
-&lt;br /&gt;Unas chicas de vacaciones se apuntan a una excursión para ver caimanes, el paseo se tuerce y empieza el repertorio de siempre. Cambiad al hipopótamo por una anaconda y no habría que reescribir casi nada. Ni una situación que sorprenda, ni una idea que aproveche de verdad lo peculiar de esta amenaza. Han cambiado al monstruo del cartel y han dejado el guion donde estaba.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Todos a bordo del menú&lt;/b&gt;Los personajes tampoco ayudan. Cada uno llega con su etiqueta bien visible, por si el espectador tiene dificultades para reconocer al egoísta, al valiente o al que tomará la peor decisión posible. Las interpretaciones cumplen, pero nadie consigue que me preocupe demasiado por su suerte. Llega un punto en que el hipopótamo es el único al que apetece animar. Y eso que es herbívoro.
-&lt;br /&gt;
-&lt;br /&gt;La película reserva parte de sus cartas para el final, pero se le ven desde la otra orilla del pantano. Tampoco hay suficiente tensión durante la espera: aparecen salpicaduras, alguien mira al agua con cara de «aquí pasa algo» y yo miro el reloj con cara de «eso ya lo sabía». Cuando por fin toca resolverlo, &lt;b&gt;todo sigue el camino que llevábamos adivinando desde la excursión&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Veredicto de Skullboo&lt;/b&gt;&lt;i&gt;Hungry&lt;/i&gt; se deja ver y tiene más recursos que muchas películas de animales asesinos. Por eso mismo fastidia más que los desaproveche. Con un hipopótamo bien resuelto y un pantano a su disposición, tenía margen para inquietar, sorprender o, al menos, hacerme temer por alguien que no fuera el presupuesto de efectos. Se conforma con repetir una película que ya hemos visto veinte veces, ahora con orejas redondas.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;☠️☠️☆☆☆ — 4/10&lt;/b&gt;
-&lt;br /&gt;Si me disculpáis, voy a poner un documental de hipopótamos. Sospecho que allí toman decisiones menos previsibles.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47887"/>
-    <published>2026-12-08T13:00:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47888</id>
-    <title>El agente Stone busca trabajo en “Sonic 4”: Nick Offerman le hace la entrevista</title>
-    <updated>2026-12-08T16:08:58+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47888.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    El agente Stone intenta encontrar un nuevo empleo en el adelanto de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44829" class="am-entity-link" data-tipo="pelicula" data-id="44829"&gt;Sonic 4: La película&lt;/a&gt;. El personaje de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=320124" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="320124"&gt;Lee Majdoub&lt;/a&gt; se sienta frente a un orientador laboral interpretado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=80681" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="80681"&gt;Nick Offerman&lt;/a&gt;, que debe valorar las posibilidades profesionales del ayudante de Robotnik.
-&lt;/p&gt;
-&lt;p&gt; Paramount ha  publicado esta escena promocional  para anunciar que &lt;/p&gt;&lt;p&gt;&lt;b&gt;el tráiler llegará mañana, 9 de diciembre&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/nhTSJebefIs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=nhTSJebefIs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Amy Rose se incorpora a la aventura&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=57930" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="57930"&gt;Jeff Fowler&lt;/a&gt; vuelve a dirigir esta cuarta entrega, que contará con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12359" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12359"&gt;Kristen Bell&lt;/a&gt; como voz de Amy Rose en su versión original. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=77107" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="77107"&gt;Ben Schwartz&lt;/a&gt; regresa como Sonic y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7234" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="7234"&gt;Jim Carrey&lt;/a&gt; recupera el papel del doctor Robotnik, cuyo retorno ya se había anunciado en el anterior teaser.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44829" class="am-entity-link" data-tipo="pelicula" data-id="44829"&gt;Sonic 4: La película&lt;/a&gt; tiene previsto su estreno en los cines de España para el &lt;b&gt;19 de marzo de 2027&lt;/b&gt;. &lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47888"/>
-    <published>2026-12-08T16:08:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47889</id>
-    <title>Muere Frank Miller a los 69 años, creador de los cómics “Sin City” y “300”</title>
-    <updated>2026-12-08T17:10:04+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47889.jpg" /&gt;&lt;/p&gt;El guionista, dibujante y cineasta &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=8917"&gt;Frank Miller&lt;/a&gt;, creador de los cómics &lt;i&gt;Sin City&lt;/i&gt; y &lt;i&gt;300&lt;/i&gt;, ha fallecido a los &lt;b&gt;69 años&lt;/b&gt;. Su familia ha comunicado a través de su &lt;a href="https://x.com/FrankMillerInk/status/2130333294428336236"&gt;cuenta oficial&lt;/a&gt; que murió el pasado &lt;b&gt;domingo 6 de diciembre en Nueva York&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Su obra dejó una marca profunda en el cómic estadounidense, desde la reinvención de personajes como Batman y Daredevil hasta la creación de universos propios que acabarían llegando a la gran pantalla. Miller también se implicó directamente en ese salto, escribiendo guiones y poniéndose detrás de las cámaras.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;De las viñetas de Sin City a la gran pantalla&lt;/b&gt;Su vínculo con el cine incluyó los guiones de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=386"&gt;RoboCop 2&lt;/a&gt; (1990) y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=388"&gt;RoboCop 3&lt;/a&gt; (1993), antes de trasladar su propio trabajo a la pantalla con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=3364"&gt;Sin City&lt;/a&gt; (2005), que codirigió junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=42324"&gt;Robert Rodriguez&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Otra de sus obras más conocidas inspiró &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=4469"&gt;300&lt;/a&gt;, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52526"&gt;Zack Snyder&lt;/a&gt; y estrenada comercialmente en 2007. Miller dirigió después &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=7740"&gt;The Spirit&lt;/a&gt; (2008) y volvió a compartir la dirección con Rodriguez en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=6763"&gt;Sin City 2: Una dama por la que matar&lt;/a&gt; (2014).
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;El autor que redefinió a Batman&lt;/b&gt;En 1986, Miller firmó &lt;i&gt;Batman: El regreso del Caballero Oscuro&lt;/i&gt;, con Klaus Janson y Lynn Varley, una historia que recuperaba a un Bruce Wayne envejecido y retirado. Su influencia ha seguido presente durante décadas: este mismo año, &lt;a href="https://www.dc.com/blog/2026-02-17/dc-celebrates-the-40th-anniversary-of-the-dark-knight-returns"&gt;DC celebró su 40.º aniversario&lt;/a&gt; con nuevas ediciones y homenajes a sus creadores.
-&lt;br /&gt;
-&lt;br /&gt;Un año después escribió &lt;i&gt;Batman: Año uno&lt;/i&gt;, dibujado por David Mazzucchelli, otra pieza fundamental en la evolución del personaje. En Marvel también dejó una etapa decisiva en el cómic de &lt;i&gt;Daredevil&lt;/i&gt; y creó a Elektra.
-&lt;br /&gt;
-&lt;br /&gt;Miller continuó trabajando hasta sus últimos meses. En julio de 2026 publicó sus memorias, &lt;i&gt;Push the Wall&lt;/i&gt;, y preparaba una nueva historia de &lt;i&gt;Sin City&lt;/i&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47889"/>
-    <published>2026-12-08T17:10:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47890</id>
-    <title>“Harry Potter y la piedra filosofal” presenta su tráiler final antes del estreno en Navidad</title>
-    <updated>2026-12-08T17:17:12+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47890.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    HBO ha publicado el &lt;b&gt;tráiler final de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4925" class="am-entity-link" data-tipo="serie" data-id="4925"&gt;Harry Potter y la piedra filosofal&lt;/a&gt;&lt;/b&gt;, la nueva adaptación televisiva de la saga de J. K. Rowling. El avance, de casi tres minutos, llega cuando quedan poco más de dos semanas para el estreno de la primera temporada en HBO Max, según el &lt;a href="https://press-spain.max.com/post/hbo-desvela-el-trailer-oficial-de-harry-potter-y-la-piedra-filos"&gt;anuncio de la plataforma&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;La historia vuelve al comienzo: Harry crece con sus tíos convencido de que no tiene nada de especial, hasta que una carta de admisión en Hogwarts cambia su vida. Su llegada al colegio abre una etapa de descubrimientos y nuevas amistades, mientras una amenaza ligada a su pasado comienza a hacerse presente.
-
-&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673314" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673314"&gt;Dominic McLaughlin&lt;/a&gt; interpreta a Harry, acompañado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673313" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673313"&gt;Arabella Stanton&lt;/a&gt; como Hermione y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673315" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673315"&gt;Alastair Stout&lt;/a&gt; como Ron. Entre los profesores de Hogwarts encontramos a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4437" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4437"&gt;John Lithgow&lt;/a&gt; como Dumbledore y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2938" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2938"&gt;Nick Frost&lt;/a&gt; como Hagrid.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/5wUzpKCAD6k" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=5wUzpKCAD6k"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Dos episodios de estreno el día de Navidad&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Los dos primeros capítulos estarán disponibles el &lt;/p&gt;&lt;p&gt;&lt;b&gt;25 de diciembre a las 9:00 de la mañana, hora peninsular española&lt;/b&gt;. Los seis restantes llegarán semanalmente los lunes a las 2:00 de la madrugada, desde el 4 de enero hasta el 8 de febrero de 2027.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436496" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="436496"&gt;Francesca Gardiner&lt;/a&gt; firma el guion y participa en la producción ejecutiva de la serie, mientras &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100953" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100953"&gt;Mark Mylod&lt;/a&gt; dirige varios episodios y también ejerce como productor ejecutivo.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47890"/>
-    <published>2026-12-08T17:17:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47891</id>
-    <title>“Godzilla y Kong: Supernova”: una amenaza cósmica infecta a Kong en el primer avance</title>
-    <updated>2026-12-08T20:11:49+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47891.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    Warner Bros. y Legendary han publicado el primer tráiler en castellano de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44805" class="am-entity-link" data-tipo="pelicula" data-id="44805"&gt;Godzilla y Kong: Supernova&lt;/a&gt;. La nueva entrega del MonsterVerse, dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=461007" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="461007"&gt;Grant Sputore&lt;/a&gt;, llevará a los titanes a enfrentarse a &lt;b&gt;una amenaza procedente del espacio&lt;/b&gt; y se estrenará en los cines españoles el &lt;b&gt;26 de marzo de 2027&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;La historia comienza con la caída de varios meteoritos cristalinos sobre la Tierra. Jesse, una recién llegada a Monarch interpretada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=251414" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="251414"&gt;Kaitlyn Dever&lt;/a&gt;, descubre que esos impactos anuncian un peligro mucho mayor. Para hacerle frente, deberá convencer a sus superiores y a Trapper, el veterinario al que vuelve a dar vida &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20042" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="20042"&gt;Dan Stevens&lt;/a&gt;, de que colaboren con Godzilla y Kong.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/jlVb6UqpzVo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=jlVb6UqpzVo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La infección de Kong cambia la batalla&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La sinopsis oficial adelanta el principal giro de esta nueva aventura: &lt;/p&gt;&lt;p&gt;&lt;b&gt;Kong será infectado por un enemigo cuyo objetivo es destruir a Godzilla&lt;/b&gt;. Esa situación pondrá a prueba las alianzas entre humanos y titanes, mientras Godzilla intenta impedir que la amenaza acabe con el planeta.
-&lt;/p&gt;
-&lt;p&gt;Los cristales y el origen cósmico del peligro vuelven a poner sobre la mesa el nombre de SpaceGodzilla. &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.firstshowing.net/2026/space-godzilla-arrives-in-first-look-godzilla-x-kong-supernova-trailer/" target="_blank" rel="noopener"&gt;FirstShowing lo identifica como el adversario del avance&lt;/a&gt;, aunque la sinopsis difundida por Warner todavía evita nombrar al enemigo.
-&lt;/p&gt;
-&lt;p&gt;Con guion de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=108602" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="108602"&gt;Dave Callaham&lt;/a&gt;, la película también cuenta en su reparto con &lt;a href="https://www.abandomoviez.net/noticia.php?film=47891" class="am-entity-link am-entity-missing" data-tipo="persona" data-rol="actor" data-nombre="Jack O’Connell" data-id="0"&gt;Jack O’Connell&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=898" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="898"&gt;Sam Neill&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9465" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9465"&gt;Matthew Modine&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6283" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6283"&gt;Delroy Lindo&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=212626" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="212626"&gt;Alycia Debnam-Carey&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47891"/>
-    <published>2026-12-08T20:11:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47892</id>
-    <title>Nicolas Cage y Bill Skarsgård se declaran la guerra en el tráiler de “Los señores de la guerra”</title>
-    <updated>2026-12-08T20:16:30+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47892.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    El traficante Yuri Orlov tiene un problema que no se resuelve vendiendo más armas: su propio hijo quiere quedarse con el negocio. Vertical ha publicado el &lt;b&gt;tráiler completo&lt;/b&gt; de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44855" class="am-entity-link" data-tipo="pelicula" data-id="44855"&gt;Los señores de la guerra&lt;/a&gt; (Lords of War), la continuación de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=7505" class="am-entity-link" data-tipo="pelicula" data-id="7505"&gt;El señor de la guerra&lt;/a&gt;, que recupera a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5850" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5850"&gt;Nicolas Cage&lt;/a&gt; y lo enfrenta a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=27299" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="27299"&gt;Bill Skarsgård&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;El nuevo vídeo llega después de los dos teasers difundidos en noviembre y desarrolla esa rivalidad en el contexto de los conflictos estadounidenses en Oriente Medio. El negocio de Yuri encuentra así una nueva competencia: alguien que pretende controlar tanto las armas como a quienes las disparan.
-
-&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Bk4i7i-HsVk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Bk4i7i-HsVk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un hijo dispuesto a superar a Yuri Orlov&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;“Yo tengo un ejército. Tú tienes armas”, resume Anton en el avance. El personaje de Skarsgård está formando una fuerza privada de mercenarios y no busca corregir los errores de su padre: &lt;/p&gt;&lt;p&gt;&lt;b&gt;quiere superarlo y destruir su legado&lt;/b&gt;. El descubrimiento de ese parentesco desemboca en una lucha por el poder entre dos hombres con ambiciones incompatibles.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=53272" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="53272"&gt;Andrew Niccol&lt;/a&gt;, responsable de la película de 2005, vuelve a encargarse de la dirección y el guion. El reparto también incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=322496" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="322496"&gt;Laura Harrier&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100574" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="100574"&gt;Sylvia Hoeks&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=490654" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="490654"&gt;Greg Tarzan Davis&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://diamondfilms.es/site/estrenos" target="_blank" rel="noopener"&gt;Diamond Films anuncia su estreno en España para el 16 de abril de 2027&lt;/a&gt;, con el título Los señores de la guerra. En Estados Unidos llegará antes, el 22 de enero, distribuida por Vertical.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47892"/>
-    <published>2026-12-08T20:16:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47893</id>
-    <title>El director de “The Cycle” llevará al cine “99 Nights in the Forest”, con Sam Raimi como productor</title>
-    <updated>2026-12-08T20:17:49+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47893.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=56749"&gt;Jordan Downey&lt;/a&gt;, responsable de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47016"&gt;The Cycle&lt;/a&gt;, dirigirá &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=50125"&gt;99 Nights in the Forest&lt;/a&gt; para 20th Century Studios. Según ha adelantado &lt;a href="https://deadline.com/2026/12/jordan-downey-directing-99-nights-in-the-forest-1237244176/" rel="noopener" target="_blank"&gt;Deadline en exclusiva&lt;/a&gt;, el acuerdo se ha cerrado rápidamente y el cineasta &lt;b&gt;ya se encuentra en Nueva Zelanda preparando la película&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Su incorporación cubre el puesto que seguía pendiente cuando se anunció la adaptación en septiembre. El proyecto cuenta con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1247"&gt;Sam Raimi&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=96508"&gt;Rob Tapert&lt;/a&gt; como productores a través de Ghost House Pictures, mientras que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=386879"&gt;Josh Cooley&lt;/a&gt; ha escrito el guion.
-&lt;br /&gt;
-&lt;br /&gt;Imagen de The Cycle  &lt;b&gt;Rescatar a cuatro niños y sobrevivir al bosque&lt;/b&gt;El material de partida es el videojuego de supervivencia desarrollado por Grandma’s Favourite Games dentro de Roblox. Los jugadores deben &lt;b&gt;resistir durante 99 noches en un bosque encantado mientras buscan a cuatro niños desaparecidos&lt;/b&gt;, enfrentándose a ciervos hostiles y otras criaturas. Varios de sus creadores participarán también como productores ejecutivos de la adaptación.
-&lt;br /&gt;
-&lt;br /&gt;Downey llega al proyecto después de explorar el terror y la fantasía medieval en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=37976"&gt;El guerrero de la venganza&lt;/a&gt; (The Head Hunter), centrada en un guerrero que persigue al monstruo que mató a su hija. Su trabajo más reciente estrenado es &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47016"&gt;The Cycle&lt;/a&gt;, el thriller protagonizado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=29669"&gt;Deborah Ann Woll&lt;/a&gt; que arranca con el hallazgo del cadáver del padre de una antropóloga forense.
-&lt;br /&gt;
-&lt;br /&gt;La información sobre el fichaje todavía no concreta el reparto ni el calendario de estreno de la película.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47893"/>
-    <published>2026-12-08T20:17:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47894</id>
-    <title>La próxima película de Jordan Peele girará en torno a tres mujeres veinteañeras</title>
-    <updated>2026-12-08T22:07:45+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47894.jpg" class="img-responsive center-block am-content-img-noticia" alt="La próxima película de Jordan Peele girará en torno a tres mujeres veinteañeras" title="La próxima película de Jordan Peele girará en torno a tres mujeres veinteañeras" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;b&gt;Tres mujeres veinteañeras protagonizarán la próxima película de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=224674" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="224674"&gt;Jordan Peele&lt;/a&gt;&lt;/b&gt;. Es el primer detalle sobre la historia que adelanta &lt;a href="https://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/" target="_blank" rel="noopener"&gt;Deadline en exclusiva&lt;/a&gt;, cuyo informe sitúa el inicio del rodaje en el verano de 2027. Según sus fuentes, Universal ha dado luz verde al proyecto, aunque el estudio ha declinado comentar la información.
-&lt;br&gt;
-&lt;br&gt;La película todavía no tiene título anunciado ni actrices vinculadas a esos papeles. Peele volverá a encargarse del guion y la dirección, además de producir a través de Monkeypaw Productions.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Tres años desarrollando el guion&lt;/b&gt;&lt;/h3&gt;El cineasta lleva aproximadamente tres años trabajando en el libreto. En las últimas semanas ha comenzado a contactar con profesionales para formar el equipo técnico y, siempre según Deadline, el visto bueno al proyecto llegó después de Acción de Gracias.
-&lt;br&gt;
-&lt;br&gt;Será su cuarto largometraje como director, después de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=31793" class="am-entity-link" data-tipo="pelicula" data-id="31793"&gt;Déjame salir&lt;/a&gt; (2017), &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=36639" class="am-entity-link" data-tipo="pelicula" data-id="36639"&gt;Nosotros&lt;/a&gt; (2019) y &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=42064" class="am-entity-link" data-tipo="pelicula" data-id="42064"&gt;¡Nop!&lt;/a&gt; (2022). Si se cumple el calendario de rodaje, su regreso detrás de las cámaras llegará alrededor de cinco años después del estreno de esta última, el intervalo más largo entre sus películas hasta ahora.
-&lt;br&gt;
-&lt;br&gt;Por el momento, &lt;b&gt;no se ha comunicado una fecha de estreno&lt;/b&gt; ni se han revelado más detalles del argumento.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47894"/>
-    <published>2026-12-08T22:07:45+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47895</id>
     <title>Los directores de “Deadstream” toman el relevo de Kevin Williamson en “Scream 8”</title>
@@ -436,5 +221,200 @@
 &lt;br /&gt;En 2026, la asistencia se sitúa por ahora en &lt;b&gt;19,5 millones de espectadores&lt;/b&gt;. El récord de ingresos ya está conseguido, mientras que la cifra de entradas continúa por debajo de la de 2014 y todavía quedan más de tres semanas para cerrar el año.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47905"/>
     <published>2026-12-09T20:15:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47906</id>
+    <title>“Blowback” busca mezclar la acción de “Terminator” con la paranoia de los ultracuerpos</title>
+    <updated>2026-12-10T06:04:19+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47906.jpg" /&gt;&lt;/p&gt;La acción implacable de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=728"&gt;Terminator&lt;/a&gt; y la paranoia de &lt;i&gt;Invasion of the Body Snatchers&lt;/i&gt; son las referencias con las que se presenta &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=53327"&gt;Blowback&lt;/a&gt;&lt;/i&gt;, un nuevo proyecto de ciencia ficción y acción. Según una &lt;a href="https://deadline.com/2026/12/the-arena-entertainment-360-blowback-adam-mason-simon-boyes-1237245887/"&gt;exclusiva de Deadline&lt;/a&gt;, &lt;b&gt;The Arena ha adquirido los derechos del guion original&lt;/b&gt;, escrito por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54690"&gt;Adam Mason&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54691"&gt;Simon Boyes&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La compañía también financiará la película y participará en su producción junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=137621"&gt;Guymon Casady&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=277241"&gt;Geoff Shaevitz&lt;/a&gt;, de Entertainment 360.
+&lt;br /&gt;
+&lt;br /&gt;Por ahora, &lt;b&gt;la historia se mantiene en secreto&lt;/b&gt;. Las dos influencias apuntan a una combinación de persecución y desconfianza, pero el anuncio no concreta cómo se trasladarán esos ingredientes al argumento.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Los guionistas de “Play Dead” e “Inmune”&lt;/b&gt;Mason y Boyes ya compartieron la escritura de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=43960"&gt;Play Dead&lt;/a&gt; (2022), el thriller de morgue dirigido por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52837"&gt;Patrick Lussier&lt;/a&gt;, y de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40838"&gt;Inmune&lt;/a&gt; (2020), la película sobre una pandemia que dirigió el propio Mason y produjo &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53321"&gt;Michael Bay&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La adquisición de &lt;i&gt;Blowback&lt;/i&gt; todavía no viene acompañada de un director anunciado, nombres para el reparto o un calendario de rodaje y estreno.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47906"/>
+    <published>2026-12-10T06:04:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47907</id>
+    <title>“Dr. Rictus” abre consulta en Prime Video: el slasher noventero protagonizado por Larry Drake</title>
+    <updated>2026-12-10T06:20:42+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47907.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=1852" class="am-entity-link" data-tipo="pelicula" data-id="1852"&gt;Dr. Rictus&lt;/a&gt; (1992) ya está disponible en &lt;a href="https://www.primevideo.com/detail/0SE50I9RZK46ETTO9G32HPFZDR/"&gt;Prime Video España&lt;/a&gt;, &lt;b&gt;incluida con la suscripción&lt;/b&gt;. Dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=53444" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="53444"&gt;Manny Coto&lt;/a&gt;, esta mezcla de slasher y humor negro tiene como protagonista a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1988" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1988"&gt;Larry Drake&lt;/a&gt;, convertido en un asesino que entiende la medicina de una manera bastante peligrosa.
+&lt;/p&gt;
+&lt;p&gt;La historia sigue a Evan Rendell, que escapa de un hospital psiquiátrico y regresa al pueblo donde murió su padre, un médico con un oscuro pasado. Obsesionado con continuar su legado, comienza una cadena de asesinatos y fija su atención en Jennifer, una joven con problemas cardíacos interpretada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6728" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6728"&gt;Holly Marie Combs&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/0QzF8zqe1sM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=0QzF8zqe1sM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Del villano de “Darkman” al doctor Rendell&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Drake llegó a este personaje después de interpretar al criminal Robert G. Durant en &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=416" class="am-entity-link" data-tipo="pelicula" data-id="416"&gt;Darkman&lt;/a&gt; (1990), de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1247" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="1247"&gt;Sam Raimi&lt;/a&gt;. Aquí vuelve a encarnar una amenaza, esta vez bajo la apariencia de un médico y dentro de una propuesta que combina asesinatos y humor macabro.
+&lt;/p&gt;
+&lt;p&gt;Por su parte, Combs protagonizó la película seis años antes del estreno de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=16" class="am-entity-link" data-tipo="serie" data-id="16"&gt;Embrujadas&lt;/a&gt;, donde interpretaría a Piper Halliwell. El reparto también incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=69993" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="69993"&gt;Cliff DeYoung&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6727" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6727"&gt;Glenn Quinn&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;La versión disponible en Prime Video  cuenta con audio en castellano e inglés, además de subtítulos en castellano. &lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47907"/>
+    <published>2026-12-10T06:20:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47908</id>
+    <title>“Power Rangers” encabeza las 92 novedades de Playmoviez, que ya supera las 700 películas gratis</title>
+    <updated>2026-12-10T06:39:09+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47908.jpg" /&gt;&lt;/p&gt;Hemos añadido &lt;b&gt;92 nuevas películas a &lt;a href="https://www.abandomoviez.net/play/"&gt;Playmoviez&lt;/a&gt;&lt;/b&gt; y ya superamos las &lt;b&gt;700 propuestas para ver gratis y de forma legal en España&lt;/b&gt;. Esta ampliación reúne aventuras de ciencia ficción, thrillers y dramas, con opciones para cambiar de registro entre una sesión y otra.
+&lt;br /&gt;
+&lt;br /&gt;De esta tanda destacamos cuatro incorporaciones: &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=29175"&gt;Power Rangers&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=21917"&gt;Espías desde el cielo&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=6837"&gt;La pianista&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2450"&gt;2046&lt;/a&gt;. Cuatro películas muy distintas que ya podéis encontrar en nuestro catálogo, con acceso a sus opciones de visionado gratuito.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Power Rangers (2017)&lt;/b&gt;La versión cinematográfica dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=293163"&gt;Dean Israelite&lt;/a&gt; reúne a cinco adolescentes que adquieren poderes extraordinarios y deben aprender a actuar como un equipo para proteger el mundo. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=5856"&gt;Elizabeth Banks&lt;/a&gt; interpreta a Rita Repulsa, mientras que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=13576"&gt;Bryan Cranston&lt;/a&gt; da vida a Zordon.
+&lt;br /&gt;
+&lt;br /&gt;Es el título que encabeza esta selección por su combinación de superhéroes, extraterrestres y aventura, y cuenta con un &lt;b&gt;6,28 sobre 10 de los usuarios de Abandomoviez&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-29175"&gt;Ver Power Rangers gratis desde Playmoviez&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Espías desde el cielo (2015)&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7222"&gt;Helen Mirren&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3010"&gt;Alan Rickman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21683"&gt;Aaron Paul&lt;/a&gt; protagonizan este thriller de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=40845"&gt;Gavin Hood&lt;/a&gt; sobre una operación militar con drones. La posibilidad de detener un atentado se convierte en un dilema cuando una niña entra en la zona que quedaría afectada por el ataque.
+&lt;br /&gt;
+&lt;br /&gt;Las decisiones pasan por militares, políticos y asesores legales mientras el tiempo se agota. Con un &lt;b&gt;7,39 sobre 10&lt;/b&gt;, es la mejor valorada por nuestros usuarios entre estas cuatro destacadas. &lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-21917"&gt;Ver Espías desde el cielo gratis desde Playmoviez&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt; La pianista (2001)  &lt;b&gt;La pianista (2001)&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=18684"&gt;Isabelle Huppert&lt;/a&gt; interpreta a Erika Kohut, una profesora del conservatorio de Viena que vive bajo la influencia asfixiante de su madre. La relación con un alumno introduce otro conflicto en una vida marcada por la represión, el deseo y la dependencia.
+&lt;br /&gt;
+&lt;br /&gt;La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53782"&gt;Michael Haneke&lt;/a&gt; consiguió el &lt;a href="https://www.festival-cannes.com/en/f/la-pianiste/"&gt;Gran Premio de Cannes y los premios de interpretación para Huppert y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2689"&gt;Benoît Magimel&lt;/a&gt;&lt;/a&gt;. En Abandomoviez tiene un &lt;b&gt;7,20 sobre 10&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-6837"&gt;Ver La pianista gratis desde Playmoviez&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;2046 (2004)&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=145564"&gt;Wong Kar-wai&lt;/a&gt; sigue a un escritor de ciencia ficción cuya vida sentimental permanece marcada por un amor perdido. Las mujeres que conoce y sus recuerdos alimentan una historia que cruza el drama romántico con elementos futuristas.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=605055"&gt;Tony Leung Chiu-wai&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=6979"&gt;Zhang Ziyi&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=11202"&gt;Gong Li&lt;/a&gt; forman parte de su reparto. Esta incorporación cuenta con un &lt;b&gt;6,82 sobre 10&lt;/b&gt; de nuestros usuarios y completa el repaso con una propuesta centrada en la memoria, la soledad y las relaciones amorosas. &lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-2450"&gt;Ver 2046 gratis desde Playmoviez&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt; 2046</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47908"/>
+    <published>2026-12-10T06:39:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47909</id>
+    <title>Sony pone fecha a los últimos pedidos de juegos en disco: ¿afecta al Blu-ray de cine?</title>
+    <updated>2026-12-10T15:36:33+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47909.jpg" /&gt;&lt;/p&gt;Sony ha fijado el &lt;b&gt;1 de diciembre de 2027 como fecha límite para encargar discos de nuevos juegos de PlayStation&lt;/b&gt;, según el comunicado a editores consultado por &lt;a href="https://www.gamefile.news/p/playstation-disc-deadline-2027"&gt;Game File&lt;/a&gt;. Para quienes coleccionan películas, la distinción es importante: &lt;b&gt;ese calendario se refiere a videojuegos y no anuncia el fin de las ediciones de cine en Blu-ray o UHD 4K&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La novedad concreta los plazos del cambio anunciado en julio. Los juegos cuyos discos se encarguen a tiempo podrán publicarse después de enero de 2028 y seguirán permitiéndose nuevos pedidos de títulos que cumplan las condiciones establecidas. Por tanto, tampoco supondrá la desaparición inmediata de todos los juegos físicos de las tiendas.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;El Blu-ray de películas no tiene esa fecha de caducidad&lt;/b&gt;Sony Interactive Entertainment toma decisiones sobre la distribución de juegos de PlayStation, mientras que la fabricación de soportes para entretenimiento doméstico también forma parte del negocio de Sony DADC. Esta última &lt;a href="https://www.sonydadc.com/productsandservices/manufacturing"&gt;continúa ofreciendo oficialmente servicios de fabricación de DVD, Blu-ray y Ultra HD Blu-ray&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Son actividades relacionadas, pero el cierre de pedidos para nuevos videojuegos no equivale a cancelar la producción de películas. Tampoco establece una fecha para que las distribuidoras de cine dejen de lanzar sus novedades o recuperar títulos de catálogo en disco.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;La conexión con el cine está en las fábricas y los lectores&lt;/b&gt;El cambio sí tiene una dimensión industrial que interesa a los aficionados al formato físico. En julio, la radiotelevisión austriaca &lt;a href="https://salzburg.orf.at/stories/3360879/"&gt;ORF documentó la reconversión de la planta de Sony DADC en Thalgau&lt;/a&gt;, con unos 30 millones de euros invertidos en tecnología para fabricar microlentes y planes para formar a trabajadores procedentes de la producción de discos.
+&lt;br /&gt;
+&lt;br /&gt;Ese movimiento muestra cómo está cambiando el negocio que sostiene los soportes ópticos. Sin embargo, no permite dar por anunciados recortes concretos en las ediciones cinematográficas ni atribuirles futuras subidas de precio.
+&lt;br /&gt;
+&lt;br /&gt;Para quienes utilizan su consola como reproductor, hay además un dato práctico: &lt;a href="https://www.playstation.com/es-es/support/hardware/play-video-music-discs-usb-drives/"&gt;PlayStation mantiene la compatibilidad de PS5 con lector con películas en Blu-ray, UHD Blu-ray y DVD&lt;/a&gt;. El nuevo plazo para encargar juegos tampoco anuncia la retirada de esa función.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47909"/>
+    <published>2026-12-10T15:36:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47910</id>
+    <title>“Licántropo” recibe sus primeras reacciones: elogios a su crudeza y críticas a su oscuridad</title>
+    <updated>2026-12-10T16:11:16+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47910.jpg" /&gt;&lt;/p&gt;El hombre lobo de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt; ya ha pasado ante sus primeros espectadores y las impresiones publicadas en redes describen una experiencia especialmente brutal. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;, cuyo título original es Werwulf, recibe elogios por su crudeza y sus interpretaciones, junto a reservas sobre lo agotadora que puede resultar su propuesta.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://x.com/DCrowsNest/status/2130894094389940657"&gt;David Crow, editor de Den of Geek&lt;/a&gt;, la considera la película más repulsiva, cruel y “metal” del director, y aclara que lo dice como un elogio. También la interpreta como un &lt;b&gt;complemento masculino de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=22205"&gt;La bruja&lt;/a&gt;&lt;/b&gt;, conectado con los pactos monstruosos con el diablo.
+&lt;br /&gt;
+&lt;br /&gt;La &lt;a href="https://www.joblo.com/early-reactions-werwulf/"&gt;reacción del propio JoBlo&lt;/a&gt; destaca la entrega de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16830"&gt;Aaron Taylor-Johnson&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=349598"&gt;Lily-Rose Depp&lt;/a&gt;, además de las imágenes perturbadoras y la contundencia del relato. Sin embargo, también señala que la acumulación de momentos horrendos hace que sus aproximadamente dos horas pesen sobre quien la contempla.
+&lt;br /&gt;
+&lt;br /&gt; &lt;b&gt;También hay reservas sobre su propuesta visual&lt;/b&gt;&lt;a href="https://x.com/akstanwyck/status/2130913757815779528"&gt;Anne Thompson, de IndieWire&lt;/a&gt;, se muestra bastante menos convencida. Tras recordar que le gustó &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=33417"&gt;Nosferatu&lt;/a&gt;, cuestiona la legibilidad de la fotografía en blanco y negro de esta nueva película y comenta que una escena le recordó involuntariamente a un sketch de Monty Python.
+&lt;br /&gt;
+&lt;br /&gt;Son primeras impresiones, con valoraciones diferentes sobre una propuesta que vuelve a situar el horror en un mundo marcado por la superstición. La historia transcurre en la Inglaterra medieval, donde una criatura comienza a sembrar el miedo entre sus habitantes.
+&lt;br /&gt;
+&lt;br /&gt;Eggers firma el guion junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=111295"&gt;Sjón&lt;/a&gt; y reúne también a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=849"&gt;Willem Dafoe&lt;/a&gt; en el reparto. Según confirma &lt;a href="https://www.universalpictures.es/micro/licantropo"&gt;Universal Pictures España&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt; llegará a nuestros cines el &lt;b&gt;8 de enero de 2027&lt;/b&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47910"/>
+    <published>2026-12-10T16:11:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47911</id>
+    <title>“Trampa mortal” estrena edición en Blu-ray con sus dos doblajes en castellano</title>
+    <updated>2026-12-10T16:30:42+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47911.jpg" /&gt;&lt;/p&gt;Hoy, &lt;b&gt;10 de diciembre&lt;/b&gt;, llegan cuatro ediciones de Resen para quienes siguen haciendo sitio al cine en sus estanterías. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=444"&gt;Trampa mortal&lt;/a&gt; encabeza una tanda que también incluye &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1196"&gt;La bendición&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2806"&gt;Juego asesino&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1959"&gt;Mi amigo Mac&lt;/a&gt;, todas ellas en &lt;b&gt;Blu-ray y caja Amaray&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Trampa mortal: dos doblajes y una entrevista con Tobe Hooper&lt;/b&gt;El hotel de Judd vuelve a recibir huéspedes. La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1249"&gt;Tobe Hooper&lt;/a&gt;, protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2267"&gt;Neville Brand&lt;/a&gt;, sitúa el horror junto a un pantano donde un voraz caimán sirve para hacer desaparecer a los clientes del establecimiento.
+&lt;br /&gt;
+&lt;br /&gt;Esta &lt;a href="https://www.abandomoviez.net/formato-fisico/edicion/c864736f88391f25-trampa-mortal-eaten-alive-nueva-edicion-blu-ray-amaray/"&gt;nueva edición de Trampa mortal&lt;/a&gt; incluye &lt;b&gt;el doblaje de cine y el redoblaje de vídeo en castellano&lt;/b&gt;, además de la pista inglesa en DTS-HD 2.0. Como extras incorpora un tráiler y una entrevista con Hooper, ambos en versión original subtitulada.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-news-amazon-buy" href="https://www.amazon.es/dp/B0HPPH8FW7?tag=abandomoviez-21" rel="sponsored noopener noreferrer" target="_blank"&gt;Comprar&lt;/a&gt;&lt;a class="am-news-edition-3d" href="https://www.abandomoviez.net/formato-fisico/edicion/c864736f88391f25-trampa-mortal-eaten-alive-nueva-edicion-blu-ray-amaray/"&gt;Carátula 3D&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;La bendición: terror sobrenatural con Kim Basinger&lt;/b&gt;La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52497"&gt;Chuck Russell&lt;/a&gt;, estrenada en 2000, reúne a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4820"&gt;Kim Basinger&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1660"&gt;Jimmy Smits&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2049"&gt;Rufus Sewell&lt;/a&gt; en una historia de sectas, señales religiosas y una niña amenazada por fuerzas satánicas.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/formato-fisico/edicion/7b93d0bdbd7caf4e-la-bendicion-blu-ray-amaray/"&gt;Su edición en Blu-ray&lt;/a&gt; ofrece audio en castellano Dolby Digital 5.1 y añade tráilers, una featurette de nueve minutos, un making of de catorce minutos y un comentario de texto.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-news-amazon-buy" href="https://www.amazon.es/dp/B0HPP9NBXZ?tag=abandomoviez-21" rel="sponsored noopener noreferrer" target="_blank"&gt;Comprar&lt;/a&gt;&lt;a class="am-news-edition-3d" href="https://www.abandomoviez.net/formato-fisico/edicion/7b93d0bdbd7caf4e-la-bendicion-blu-ray-amaray/"&gt;Carátula 3D&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Juego asesino: Keanu Reeves frente a James Spader&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=387"&gt;Keanu Reeves&lt;/a&gt; interpreta al asesino que obliga a un antiguo agente del FBI, encarnado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3134"&gt;James Spader&lt;/a&gt;, a retomar su persecución. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53966"&gt;Joe Charbanic&lt;/a&gt; dirige este thriller de 2000, cuyo reparto también cuenta con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9351"&gt;Marisa Tomei&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La &lt;a href="https://www.abandomoviez.net/formato-fisico/edicion/56e81f7f0f23f93b-juego-asesino-the-watcher-blu-ray-amaray/"&gt;edición de Juego asesino&lt;/a&gt; incluye castellano en Dolby Digital 2.0, inglés en DTS-HD 2.0 y un tráiler como contenido adicional.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-news-amazon-buy" href="https://www.amazon.es/dp/B0HPP8VH7X?tag=abandomoviez-21" rel="sponsored noopener noreferrer" target="_blank"&gt;Comprar&lt;/a&gt;&lt;a class="am-news-edition-3d" href="https://www.abandomoviez.net/formato-fisico/edicion/56e81f7f0f23f93b-juego-asesino-the-watcher-blu-ray-amaray/"&gt;Carátula 3D&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Mi amigo Mac también llega hoy&lt;/b&gt;Se suma a los lanzamientos la aventura familiar de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53355"&gt;Stewart Raffill&lt;/a&gt; que ya recordamos en &lt;a href="https://www.abandomoviez.net/reportaje.php?id_reportaje=7773&amp;amp;pag=1"&gt;nuestro reportaje sobre Mi amigo Mac&lt;/a&gt;. Su &lt;a href="https://www.abandomoviez.net/formato-fisico/edicion/3295d9e80b14c39a-mi-amigo-mac-master-4k-blu-ray-amaray/"&gt;nuevo Blu-ray, anunciado a partir de un máster 4K&lt;/a&gt;, incorpora audio en castellano 2.0 y 5.1, pista inglesa DTS-HD 2.0 y el tráiler.
+&lt;br /&gt;
+&lt;br /&gt;Podéis consultar estas ediciones y el resto de novedades y próximos lanzamientos en nuestra &lt;a href="https://www.abandomoviez.net/formato-fisico/"&gt;&lt;b&gt;sección de formato físico&lt;/b&gt;&lt;/a&gt;, con fichas de Blu-ray, UHD 4K y DVD, sus características y contenidos adicionales.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-news-amazon-buy" href="https://www.amazon.es/dp/B0HPP9K234?tag=abandomoviez-21" rel="sponsored noopener noreferrer" target="_blank"&gt;Comprar&lt;/a&gt;&lt;a class="am-news-edition-3d" href="https://www.abandomoviez.net/formato-fisico/edicion/3295d9e80b14c39a-mi-amigo-mac-master-4k-blu-ray-amaray/"&gt;Carátula 3D&lt;/a&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47911"/>
+    <published>2026-12-10T16:30:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47912</id>
+    <title>Primer teaser de “The Land of Nod”, el nuevo terror del director de “Skinamarink”</title>
+    <updated>2026-12-10T16:41:52+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47912.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://a24films.com/films/the-land-of-nod"&gt;A24&lt;/a&gt; ha publicado el &lt;b&gt;primer teaser de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=47841" class="am-entity-link" data-tipo="pelicula" data-id="47841"&gt;The Land of Nod&lt;/a&gt;&lt;/b&gt;, la nueva película escrita y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=577417" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="577417"&gt;Kyle Edward Ball&lt;/a&gt; tras &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43712" class="am-entity-link" data-tipo="pelicula" data-id="43712"&gt;Skinamarink&lt;/a&gt;. El avance, de poco más de un minuto, combina nieve, interiores casi a oscuras y una advertencia: &lt;b&gt;“No lo mires directamente”&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;La historia transcurre en el invierno de 1967, cuando los habitantes de una remota localidad ártica comienzan a experimentar los mismos terrores nocturnos. En ese rincón del norte de Canadá, una extraña tormenta de nieve coincide con la aparición de una presencia indescriptible, mientras las llamadas de auxilio quedan sin respuesta.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/h5yNXyg_wU4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h5yNXyg_wU4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una parada en Sundance antes de llegar a los cines&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La película se presentará en la sección Midnight del &lt;/p&gt;&lt;p&gt;&lt;a href="https://festival.sundance.org/program/film/6b12d930975e3c9588d994ce"&gt;Festival de Sundance de 2027&lt;/a&gt;, que se celebrará del 21 al 31 de enero en Boulder, Colorado. Su programación sitúa este segundo largometraje de Ball en los 94 minutos.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=270206" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="270206"&gt;Clare Coulter&lt;/a&gt; encabeza un reparto que también incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=666931" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="666931"&gt;Huxley Fisher&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=532083" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="532083"&gt;Pamela Matthews&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=456433" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="456433"&gt;Aviva Mongillo&lt;/a&gt;. A24 mantiene anunciado su estreno en cines para &lt;b&gt;2027&lt;/b&gt;, todavía sin concretar una fecha.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47912"/>
+    <published>2026-12-10T16:41:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47913</id>
+    <title>Primer tráiler en español de “Cómo entrenar a tu dragón 2”, con Cate Blanchett como Valka</title>
+    <updated>2026-12-10T17:02:22+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47913.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.universalpictures.es/micro/entrenador-de-dragones-2" target="_blank" rel="noopener"&gt;Universal Pictures&lt;/a&gt; ha publicado el &lt;b&gt;primer tráiler en castellano&lt;/b&gt; de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=50044" class="am-entity-link" data-tipo="pelicula" data-id="50044"&gt;Cómo entrenar a tu dragón 2&lt;/a&gt;, la nueva entrega en acción real escrita y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=58503" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="58503"&gt;Dean DeBlois&lt;/a&gt;. La película llegará a los cines españoles el &lt;b&gt;11 de junio de 2027&lt;/b&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=540631" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="540631"&gt;Mason Thames&lt;/a&gt; nuevamente como Hipo y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8198" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8198"&gt;Cate Blanchett&lt;/a&gt; interpretando a su madre, Valka.
+&lt;/p&gt;
+&lt;p&gt;La historia transcurre dos años después de que vikingos y dragones aprendieran a convivir. Estoico quiere preparar a su hijo para dirigir Berk, pero Hipo prefiere explorar el mundo junto a Desdentao. Sus viajes los conducirán hasta un santuario de dragones y una guerrera que cambiará lo que creía saber sobre su familia.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/6WPlN_DBrIM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=6WPlN_DBrIM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Cate Blanchett recupera a Valka en acción real&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Blanchett retoma el personaje al que prestó su voz en &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=14534" class="am-entity-link" data-tipo="pelicula" data-id="14534"&gt;Cómo entrenar a tu dragón 2&lt;/a&gt; (2014). Su reencuentro con Hipo coincidirá con la aparición de un señor de la guerra interpretado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30506" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30506"&gt;Ólafur Darri Ólafsson&lt;/a&gt;, cuyo ejército amenaza la convivencia entre humanos y dragones.
+&lt;/p&gt;
+&lt;p&gt;También regresan &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=477940" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="477940"&gt;Nico Parker&lt;/a&gt; como Astrid, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5163" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5163"&gt;Gerard Butler&lt;/a&gt; como Estoico y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2938" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2938"&gt;Nick Frost&lt;/a&gt; como Bocón. Entre las incorporaciones figura &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=394222" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="394222"&gt;Phil Dunster&lt;/a&gt;, que dará vida a Eret.
+&lt;/p&gt;
+&lt;p&gt;DeBlois continúa así la adaptación de la saga animada tras &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44788" class="am-entity-link" data-tipo="pelicula" data-id="44788"&gt;Cómo entrenar a tu dragón&lt;/a&gt; (2025), que superó los &lt;b&gt;636 millones de dólares de recaudación mundial&lt;/b&gt;, según los datos facilitados por Universal.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47913"/>
+    <published>2026-12-10T17:02:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47914</id>
+    <title>“El caballero de los Siete Reinos” estrena teaser y fecha su temporada 2 para el 22 de febrero en España</title>
+    <updated>2026-12-10T17:13:57+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47914.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;b&gt;Dunk y Egg regresarán el 22 de febrero de 2027 a HBO Max en España&lt;/b&gt;. La plataforma ha confirmado la fecha con el lanzamiento del primer teaser oficial en castellano de la segunda temporada de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6036" class="am-entity-link" data-tipo="serie" data-id="6036"&gt;El caballero de los Siete Reinos&lt;/a&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=646535" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="646535"&gt;Peter Claffey&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=584729" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="584729"&gt;Dexter Sol Ansell&lt;/a&gt; nuevamente como el caballero errante y su joven escudero.
+&lt;/p&gt;
+&lt;p&gt;El avance sitúa a los protagonistas después de un año de viaje por Dorne y recupera sus distintas formas de entender la aventura: mientras Dunk recuerda lo agotadora e ingrata que puede resultar la vida de un caballero, Egg propone campañas y asedios. Su compañero le devuelve una advertencia: “Si sigues buscando problemas, los encontrarás”.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/49q6gYqexLs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=49q6gYqexLs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una disputa por el agua en un Poniente castigado por la sequía&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La nueva temporada adaptará &lt;/p&gt;&lt;p&gt;&lt;i&gt;La espada leal&lt;/i&gt;, el segundo relato de George R. R. Martin sobre estos personajes. Como recoge &lt;a href="https://www.theweek.in/news/entertainment/2026/12/10/a-knight-of-the-seven-kingdoms-season-2-release-date.html" target="_blank" rel="noopener"&gt;The Week&lt;/a&gt;, Dunk entrará al servicio de un señor empobrecido y acabará involucrado en un enfrentamiento por las tierras y el agua con una poderosa vecina.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=233" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="233"&gt;Peter Mullan&lt;/a&gt; interpretará a Ser Eustace Osgrey, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=86914" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="86914"&gt;Lucy Boynton&lt;/a&gt; será Lady Rohanne Webber y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=348043" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="348043"&gt;Babou Ceesay&lt;/a&gt; encarnará a Ser Bennis. La entrega contará con &lt;b&gt;seis episodios&lt;/b&gt;, según el anuncio de HBO recogido por &lt;a href="https://www.thewrap.com/culture-lifestyle/culture/a-knight-of-the-seven-kingdoms-season-2-trailer-premiere-date/" target="_blank" rel="noopener"&gt;TheWrap&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;Creada por Martin e Ira Parker, que continúa como showrunner, la serie transcurre aproximadamente un siglo antes de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=1175" class="am-entity-link" data-tipo="serie" data-id="1175"&gt;Juego de tronos&lt;/a&gt;, cuando los Targaryen todavía ocupan el Trono de Hierro.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47914"/>
+    <published>2026-12-10T17:13:57+00:00</published>
   </entry>
 </feed>
