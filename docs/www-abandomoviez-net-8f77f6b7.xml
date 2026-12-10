@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-09T10:54:14+00:00</updated>
+  <updated>2026-12-09T20:15:29+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,212 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47878</id>
-    <title>David Harbour se une a los falsos cazafantasmas del director de “Obsession”</title>
-    <updated>2026-12-07T21:03:42+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47878.jpg" class="img-responsive center-block am-content-img-noticia" alt=" David Harbour se une a los falsos cazafantasmas del director de “Obsession”" title=" David Harbour se une a los falsos cazafantasmas del director de “Obsession”" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=40661" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="40661"&gt;David Harbour&lt;/a&gt; se incorpora a &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49194" class="am-entity-link" data-tipo="pelicula" data-id="49194"&gt;Anything But Ghosts&lt;/a&gt;, la comedia de terror que prepara &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=584067" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="584067"&gt;Curry Barker&lt;/a&gt; después de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48920" class="am-entity-link" data-tipo="pelicula" data-id="48920"&gt;Obsession&lt;/a&gt;. Según adelanta en exclusiva &lt;a href="https://deadline.com/2026/12/curry-barker-next-movie-anything-but-ghosts-david-harbour-1237242783/"&gt;Deadline&lt;/a&gt;, el actor ha cerrado su participación, aunque &lt;b&gt;su personaje permanece bajo secreto&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;El fichaje llega durante las tomas adicionales de una película cuyo rodaje principal ya había terminado. Harbour es la segunda incorporación destacada en esta fase, después de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=649" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="649"&gt;Matthew Lillard&lt;/a&gt;, cuya participación se anunció en noviembre.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Fingir fantasmas hasta encontrarse con los auténticos&lt;/b&gt;&lt;/h3&gt;La historia sigue a dos aspirantes a investigadores paranormales que se dedican a fabricar fenómenos sobrenaturales para conseguir fama. Sus engaños dejan de servirles cuando terminan enfrentándose a fantasmas reales y una situación que se les escapa por completo de las manos.
-&lt;br&gt;
-&lt;br&gt;Barker dirige y comparte la escritura del guion con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=600209" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="600209"&gt;Cooper Tomlinson&lt;/a&gt;, con quien también protagoniza la película. El reparto incluye además a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=21683" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="21683"&gt;Aaron Paul&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=917" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="917"&gt;Bryce Dallas Howard&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=458408" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="458408"&gt;Violet McGraw&lt;/a&gt;.
-&lt;br&gt;
-&lt;br&gt;El proyecto vuelve a reunir a Focus Features, Blumhouse Atomic, Spooky Pictures y Divide/Conquer tras el éxito de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48920" class="am-entity-link" data-tipo="pelicula" data-id="48920"&gt;Obsession&lt;/a&gt;, que ha superado los 500 millones de dólares de recaudación mundial. Universal se encargará de su distribución internacional, con &lt;b&gt;estreno en los cines españoles previsto para el 7 de mayo de 2027&lt;/b&gt;, coincidiendo con Estados Unidos.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47878"/>
-    <published>2026-12-07T21:03:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47879</id>
-    <title>Homer y Bart parodian a los Vengadores en el primer teaser de “Los Simpson contra el futuro”</title>
-    <updated>2026-12-07T21:10:04+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47879.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    20th Century Studios ha presentado el &lt;b&gt;primer teaser en español de &lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=61211" class="am-entity-link" data-tipo="indie" data-id="61211"&gt;Los Simpson contra el futuro: La película&lt;/a&gt;&lt;/b&gt;. El regreso de la familia de Springfield al cine se anuncia con una parodia de Marvel que convierte a Homer en el Capitán América y a Bart en Thor, con sus correspondientes uniformes y una batalla que acaba sometida a las habituales torpezas del patriarca.
-&lt;/p&gt;
-&lt;p&gt;El avance también confirma el título definitivo de una producción que hasta ahora conocíamos como &lt;/p&gt;&lt;p&gt;&lt;i&gt;La nueva película de los Simpson&lt;/i&gt;. Su estreno en las salas españolas está previsto para el &lt;b&gt;3 de septiembre de 2027&lt;/b&gt;, coincidiendo con Estados Unidos.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/jlgIt2JG5wQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=jlgIt2JG5wQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Los Simpson se enfrentarán a sus versiones del futuro&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La aventura cinematográfica llevará a la familia a enfrentarse con sus propios yoes del futuro, según recoge &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.elseptimoarte.net/noticias/actualidad/los-simpson-vuelven-a-los-cines--teaser-trailer-de-the-simpsons-vs-the-future-the-movie-54413.html"&gt;El Séptimo Arte&lt;/a&gt; a partir de la información de 20th Century Studios. La dirección corre a cargo de &lt;a href="https://www.abandomoviez.net/noticia.php?film=47879" class="am-entity-link am-entity-missing" data-tipo="persona" data-rol="director" data-nombre="Rob Oliver" data-id="0"&gt;Rob Oliver&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=61966" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="61966"&gt;Mike B. Anderson&lt;/a&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=17431" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="17431"&gt;Matt Groening&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100634" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="100634"&gt;James L. Brooks&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=113933" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="113933"&gt;Matt Selman&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=142828" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="142828"&gt;Richard Sakai&lt;/a&gt; en la producción.
-&lt;/p&gt;
-&lt;p&gt;Será el segundo largometraje protagonizado por los personajes, dos décadas después de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=654" class="am-entity-link" data-tipo="indie" data-id="654"&gt;Los Simpson: La película&lt;/a&gt;, estrenada en 2007 y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59223" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="59223"&gt;David Silverman&lt;/a&gt;. La nueva entrega también tendrá exhibición en IMAX y otros formatos premium.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47879"/>
-    <published>2026-12-07T21:10:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47880</id>
-    <title>Tras “Together”, Dave Franco y Alison Brie vuelven al terror con “Resolution”</title>
-    <updated>2026-12-07T21:15:20+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47880.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=25967"&gt;Dave Franco&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21186"&gt;Alison Brie&lt;/a&gt; volverán a compartir una película de terror después de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45367"&gt;Together&lt;/a&gt;. Ambos encabezarán junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=307311"&gt;Jessica Rothe&lt;/a&gt; el reparto de &lt;i&gt;Resolution&lt;/i&gt;, un nuevo proyecto de Universal Pictures y Blumhouse Atomic anunciado en exclusiva por &lt;a href="https://deadline.com/2026/12/dave-franco-alison-brie-jessica-rothe-resolution-movie-1237242878/"&gt;Deadline&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=103622"&gt;Christopher Landon&lt;/a&gt; dirigirá la película a partir de un guion propio, recuperando así su colaboración con Rothe después de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=33499"&gt;Feliz día de tu muerte&lt;/a&gt;. Aquella propuesta combinaba el slasher con un bucle temporal que obligaba a su protagonista a revivir el día de su asesinato.
-&lt;br /&gt;
-&lt;br /&gt;En esta ocasión, &lt;b&gt;el argumento permanece bajo secreto&lt;/b&gt;. Deadline apunta a una historia relacionada con los propósitos de Año Nuevo, aunque el propio medio advierte de que ese detalle todavía no está confirmado. Tampoco se han revelado los personajes que interpretarán sus tres protagonistas.
-&lt;br /&gt;
-&lt;br /&gt;Franco participará además como productor, acompañado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=134781"&gt;Jason Blum&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=80937"&gt;Roy Lee&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=135411"&gt;Steven Schneider&lt;/a&gt;, entre otros. El estreno en cines estadounidenses está previsto para el &lt;b&gt;28 de enero de 2028&lt;/b&gt;; por ahora no se ha comunicado una fecha para España.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47880"/>
-    <published>2026-12-07T21:15:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47881</id>
-    <title>Una madre recupera a su bebé, pero su marido cree que no es su hijo: tráiler de “Imposters”</title>
-    <updated>2026-12-07T21:22:09+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47881.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    El nuevo tráiler de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48155" class="am-entity-link" data-tipo="pelicula" data-id="48155"&gt;Imposters&lt;/a&gt; convierte el regreso de un bebé desaparecido en el origen de una inquietante sospecha: &lt;b&gt;¿y si el niño que ha vuelto a casa no fuera realmente el suyo?&lt;/b&gt; &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=307311" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="307311"&gt;Jessica Rothe&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=17765" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="17765"&gt;Charlie Barnett&lt;/a&gt; encabezan esta película de terror psicológico escrita y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=140775" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="140775"&gt;Caleb Phillips&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;La historia sigue a Marie y Paul, cuya vida se desmorona cuando su bebé desaparece misteriosamente. Tras descubrir una cueva en el bosque, Marie regresa con un niño en brazos, pero Paul comienza a desconfiar de su identidad. El reparto incluye también a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=24201" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="24201"&gt;Yul Vazquez&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=231076" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="231076"&gt;Bates Wilder&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/u4rtsjS6yUo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=u4rtsjS6yUo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Del circuito de festivales al estreno comercial&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Después de su presentación en SXSW y su paso por otros festivales, la película prepara su lanzamiento estadounidense con Brainstorm Media. Según recoge &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.joblo.com/imposters-trailer/"&gt;JoBlo&lt;/a&gt;, llegará a salas seleccionadas el &lt;b&gt;22 de enero de 2027&lt;/b&gt; y estará disponible bajo demanda desde el día 26 del mismo mes.
-&lt;/p&gt;
-&lt;p&gt;Para España, A Contracorriente Films adquirió los derechos dentro de los acuerdos internacionales cerrados por Blue Finch Films, tal como recoge la &lt;/p&gt;&lt;p&gt;&lt;a href="https://brainstormmedia.com/news/jessica-rothe-sxsw-sci-fi-thriller-imposters-sells-to-brainstorm-media-for-u-s-racks-up-international-deals-ahead-of-afm-exclusive"&gt;información de Variety reproducida por Brainstorm Media&lt;/a&gt;. La producción corre a cargo de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=674607" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="674607"&gt;Thomas Bond&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=483833" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="483833"&gt;Sara Seligman&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=383247" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="383247"&gt;Joe Bandelli&lt;/a&gt;. &lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47881"/>
-    <published>2026-12-07T21:22:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47882</id>
-    <title>“La odisea” también triunfa en disco mientras el Blu-ray 4K gana terreno</title>
-    <updated>2026-12-07T22:48:54+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47882.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48124"&gt;La odisea&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=42285"&gt;Christopher Nolan&lt;/a&gt;, también está encontrando público en las estanterías. La película &lt;b&gt;debutó número uno en ventas de DVD y Blu-ray en Estados Unidos&lt;/b&gt; durante la semana terminada el 21 de noviembre, según la clasificación de Circana VideoScan que publica &lt;a href="https://www.degonline.org/portfolio_page/top-blu-ray-dvd-sellers/"&gt;DEG&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;En Reino Unido, su recorrido añade continuidad a ese estreno: &lt;b&gt;encadena tres semanas en el primer puesto de ventas de películas en disco&lt;/b&gt;. Así lo recoge la &lt;a href="https://www.officialcharts.com/charts/film-on-video-chart/20261206/15/"&gt;lista de Official Charts correspondiente al 6 de diciembre&lt;/a&gt;, elaborada con las compras de DVD, Blu-ray y otros formatos físicos.
-&lt;br /&gt;
-&lt;br /&gt;Estos resultados ofrecen un ejemplo concreto de la vigencia de comprar una película para conservarla. En plena era de las suscripciones, hay espectadores que siguen reservando un espacio en casa para sus títulos favoritos. Y ese interés empieza a recuperar espacio también en algunas tiendas.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Best Buy vuelve a vender discos y el 4K aumenta sus ingresos&lt;/b&gt;El lanzamiento de la película de Nolan marcó el regreso de los Blu-ray 4K a las estanterías de Best Buy. Según la información de &lt;a href="https://www.degonline.org/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves-media-play-news/"&gt;Media Play News recogida por DEG&lt;/a&gt;, su consejero delegado, Jason Bonfig, confirmó que la cadena vuelve a ofrecer novedades en este formato en la mayoría de sus establecimientos, una decisión que vinculó al creciente interés de los coleccionistas.
-&lt;br /&gt;
-&lt;br /&gt;Los datos estadounidenses ayudan a entender esa apuesta. Según el &lt;a href="https://www.degonline.org/wp-content/uploads/2026/11/f1_DEG3Q2026covernotegrid.pdf"&gt;informe de DEG sobre los nueve primeros meses de 2026&lt;/a&gt;, &lt;b&gt;el gasto de los consumidores en películas y series en 4K UHD creció un 6,4%&lt;/b&gt; respecto al mismo periodo de 2025. Ese avance ya se había producido antes del lanzamiento en disco de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48124"&gt;La odisea&lt;/a&gt;, ocurrido en noviembre.
-&lt;br /&gt;
-&lt;br /&gt;El conjunto del mercado físico estadounidense retrocedió un 6,4% durante esos nueve meses. Dentro de ese mercado más pequeño, el 4K está consiguiendo aumentar sus ingresos: una oportunidad comercial para las distribuidoras que siguen cuidando sus ediciones.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;En España, el Blu-ray mantiene su peso y el 4K gana cuota&lt;/b&gt;La evolución española también apunta hacia una mayor presencia de la alta definición. En una &lt;a href="https://docpastor.com/entrevista-a-matias-fraile-director-de-divisa-films/"&gt;entrevista publicada por Doc Pastor el 16 de noviembre&lt;/a&gt;, Matías Fraile, director de Divisa Films, explicó que el UHD continúa ganando cuota, principalmente a costa del DVD, mientras el Blu-ray se mantiene relativamente estable, alrededor del 50% del mercado físico.
-&lt;br /&gt;
-&lt;br /&gt;Las cajas metálicas y las ediciones de coleccionista concentran muchas compras durante las primeras semanas. Pero Fraile también señaló otro sostén del negocio: &lt;b&gt;las ediciones estándar suelen vender más unidades a lo largo de toda la vida comercial de una película&lt;/b&gt;. La continuidad del formato también depende de ese comprador que quiere llevarse el título a casa sin pagar una edición especial.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47882"/>
-    <published>2026-12-07T22:48:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47883</id>
-    <title>“Venom” busca en la animación la libertad que no tenía en acción real</title>
-    <updated>2026-12-08T07:48:18+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47883.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Venom” busca en la animación la libertad que no tenía en acción real" title="“Venom” busca en la animación la libertad que no tenía en acción real" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    La película animada de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53322" class="am-entity-link" data-tipo="pelicula" data-id="53322"&gt;Venom&lt;/a&gt;&lt;/i&gt; quiere aprovechar las posibilidades que abre el cambio de formato para el simbionte. Su productor, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=134639" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="134639"&gt;Matt Tolmach&lt;/a&gt;, ha confirmado en una &lt;a href="https://www.polygon.com/venom-animated-movie-update-matt-tolmach/"&gt;entrevista con Polygon&lt;/a&gt; que siguen trabajando en el proyecto y ha explicado qué le entusiasma de esta nueva etapa: &lt;b&gt;“La animación te da libertad para hacer cosas que la acción real no permite”&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;Tolmach destaca especialmente las posibilidades físicas del personaje y de su mundo. Sus comentarios apuntan a una película que pueda sacar partido de la naturaleza cambiante de Venom, aunque todavía no ha concretado la historia ni mostrado cómo se traducirá esa libertad en pantalla.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El Spider-Verso como referencia creativa&lt;/b&gt;&lt;/h3&gt;El productor considera las películas del Spider-Verso, iniciadas con &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=32760" class="am-entity-link" data-tipo="pelicula" data-id="32760"&gt;Spider-Man: Un nuevo universo&lt;/a&gt;, el listón al que aspira. Su intención es encontrar una propuesta diferente para Venom, con una ambición creativa comparable, y contar una historia provocadora capaz de llegar a un público amplio.
-&lt;br&gt;
-&lt;br&gt;La dirección corre a cargo de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=229733" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="229733"&gt;Zach Lipovsky&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=184689" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="184689"&gt;Adam B. Stein&lt;/a&gt;, responsables de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=17917" class="am-entity-link" data-tipo="pelicula" data-id="17917"&gt;Destino Final: Lazos de Sangre&lt;/a&gt;. El salto del personaje a la animación ya se había anunciado en febrero; esta actualización aporta la visión de Tolmach sobre el enfoque que buscan.
-&lt;br&gt;
-&lt;br&gt;Aunque anteriormente circularon informaciones sobre una posible calificación R, &lt;b&gt;sus nuevas declaraciones no confirman la clasificación por edades&lt;/b&gt;. La película tampoco tiene todavía fecha de estreno anunciada.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47883"/>
-    <published>2026-12-08T07:48:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47884</id>
-    <title>Ryan Murphy ya trabaja en la segunda temporada de “The Shards”, todavía sin renovación oficial</title>
-    <updated>2026-12-08T07:48:36+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47884.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=60405" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="60405"&gt;Ryan Murphy&lt;/a&gt; ya está trabajando en los guiones de una posible segunda temporada de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6418" class="am-entity-link" data-tipo="serie" data-id="6418"&gt;The Shards&lt;/a&gt;. El creador lo ha explicado en una &lt;a href="https://variety.com/2026/tv/news/glee-reboot-start-filming-spring-ryan-murphy-olivia-rodrigo-1236967998/"&gt;entrevista con Variety&lt;/a&gt;, aunque &lt;b&gt;FX todavía no ha anunciado su renovación&lt;/b&gt; y el propio Murphy reconoce que siguen buscando cómo continuar la serie.
-&lt;/p&gt;
-&lt;p&gt;“Estamos trabajando en una sala de guionistas. Estamos trabajando en guiones”, ha señalado. Murphy sitúa el rumbo creativo y la organización de los calendarios entre las cuestiones que deben resolver antes de avanzar, y asegura que quiere tener clara la propuesta antes de sacar adelante nuevos episodios.
-
-&lt;/p&gt;&lt;p&gt;Las declaraciones aportan una novedad para quienes quedaron pendientes del final de la primera temporada, emitido en septiembre: &lt;/p&gt;&lt;p&gt;&lt;b&gt;hay trabajo de escritura en marcha&lt;/b&gt;, aunque todavía no existe un calendario de rodaje o estreno anunciado para la continuación.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;    &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Zpm9HUOrZIc" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Zpm9HUOrZIc"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un asesino en serie en el Los Ángeles de 1981&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Basada en la novela &lt;/p&gt;&lt;p&gt;&lt;i&gt;Los destrozos&lt;/i&gt;, de Bret Easton Ellis, &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6418" class="am-entity-link" data-tipo="serie" data-id="6418"&gt;The Shards&lt;/a&gt; mezcla thriller psicológico y drama adolescente alrededor de un grupo de estudiantes privilegiados. La llegada del misterioso Robert Mallory a su instituto coincide con una oleada de asesinatos que amenaza con deshacer su mundo de fiestas, excesos y aparente seguridad.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=533955" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="533955"&gt;Igby Rigney&lt;/a&gt; interpreta a Bret y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=679134" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="679134"&gt;Homer Gere&lt;/a&gt; encarna a Mallory, acompañados por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=559507" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="559507"&gt;Kaia Gerber&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=679136" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="679136"&gt;Hayes Warner&lt;/a&gt;. La primera temporada comenzó a estrenarse en Disney+ en España el pasado 6 de agosto.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47884"/>
-    <published>2026-12-08T07:48:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47885</id>
-    <title>“Skullboo Arcade” abre su acceso anticipado: ¡ya podéis jugar gratis al videojuego de abandomoviez!</title>
-    <updated>2026-12-08T11:05:14+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47885.jpg" /&gt;&lt;/p&gt;Se acabó mirar desde la butaca: ahora os toca entrar en acción. “Skullboo Arcade”, el videojuego de abandomoviez, abre su &lt;b&gt;acceso anticipado gratuito para que nuestra comunidad&lt;/b&gt; pueda probarlo antes de su lanzamiento definitivo.
-&lt;br /&gt;
-&lt;br /&gt;Skullboo cambia las críticas de cine por la guadaña en una aventura que mezcla terror, humor y homenajes a las recreativas de toda la vida. Zombis, fantasmas y otros invitados poco recomendables le esperan en un recorrido en el que las cosas no dejan de complicarse.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Una aventura que cambia de juego sobre la marcha&lt;/b&gt;“Skullboo Arcade” combina plataformas, peleas, caza de fantasmas y combates de naves, además de sorpresas inspiradas en clásicos del arcade. Todo ello acompañado de voces, música y escenas con estética de 16 bits, con el sentido del humor de nuestro protagonista como hilo conductor.
-&lt;br /&gt;
-&lt;br /&gt;No queremos destriparos demasiado: parte de la gracia está en descubrir qué os espera después de cada fase.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Un pase anticipado para la comunidad&lt;/b&gt;El juego está en la recta final de desarrollo, pero esta todavía no es la versión definitiva. Quedan ajustes de dificultad, detalles visuales y posibles errores que pueden aparecer según el dispositivo.
-&lt;br /&gt;
-&lt;br /&gt;Por eso queremos contar con vosotros. Si encontráis un fallo, dejadnos un comentario indicando en qué fase ocurre, qué estabais haciendo y en qué dispositivo jugáis. Una captura también puede ayudarnos a localizarlo.
-&lt;br /&gt;
-&lt;br /&gt;Podéis descargarlo para Windows, Mac con Apple Silicon, Mac con procesador Intel y Android. En móvil dispone de controles táctiles; en ordenador podéis consultar y modificar las teclas desde las opciones.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Antes de instalar: los avisos que pueden aparecer&lt;/b&gt;Estas compilaciones anticipadas se distribuyen directamente, fuera de las tiendas oficiales. La versión de Windows todavía no tiene una firma de editor reconocida, la de Mac no está notarizada por Apple y la de Android se ofrece como APK de prueba. Por ello, vuestros dispositivos pueden mostrar advertencias al abrirlas o instalarlas.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Windows&lt;/b&gt;: puede aparecer el mensaje «Windows protegió su PC». Si habéis descargado el archivo desde los enlaces de esta noticia y decidís continuar, el aviso puede ofrecer «Más información» → «Ejecutar de todas formas». Descomprimid primero el ZIP completo y abrid “Skullboo Arcade.exe” dentro de la carpeta.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Mac&lt;/b&gt;: puede aparecer un aviso de desarrollador no identificado o de aplicación no verificada por Apple. Tras intentar abrirla, podéis consultar Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente, si esa opción está disponible. Elegid la descarga correspondiente al procesador de vuestro equipo.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Android&lt;/b&gt;: al instalar el APK fuera de Google Play, el teléfono puede pedir permiso para instalar aplicaciones desde el navegador o gestor de archivos utilizado. Play Protect también puede solicitar una comprobación o mostrar una advertencia.
-&lt;br /&gt;
-&lt;br /&gt;Estos avisos no se deben simplemente a que el juego esté en desarrollo, sino a cómo están firmadas y distribuidas estas versiones. No es necesario desactivar el antivirus ni Play Protect. Si aparece una detección concreta de amenaza o un bloqueo distinto, no lo ignoréis: comunicádnoslo para revisarlo.
-&lt;br /&gt;
-&lt;br /&gt;Consigue tu pase anticipado&lt;p style="color: #d9cfdf; margin: 0 0 20px; line-height: 1.6;"&gt;Descarga gratis Skullboo Arcade y elige tu plataforma. Versión en desarrollo: todavía estamos afinando la experiencia.&lt;/p&gt;&lt;a href="https://drive.google.com/file/d/1mW__jUWkJ2ymvKG6zaC5JwooimiBmFQs/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Windows&lt;/strong&gt;PC · 64 bits · ZIPDescargar gratis ↓&lt;/a&gt;&lt;a href="https://drive.google.com/file/d/1J90c2dQuwBQZXWmPfDlZqCdLdLgOftWs/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Mac Apple Silicon&lt;/strong&gt;M1, M2, M3 y posteriores · DMGDescargar gratis ↓&lt;/a&gt;&lt;a href="https://drive.google.com/file/d/1bBMU5JsPChxgNDQAj2Z0tszWOWwTALYQ/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Mac Intel&lt;/strong&gt;Procesador Intel · 64 bits · DMGDescargar gratis ↓&lt;/a&gt;&lt;a href="https://drive.google.com/file/d/1KEe9He0MArbx05zWYsO9urTCvQxaf_xT/view?usp=sharing" rel="noopener noreferrer" style="display: block; padding: 18px; border-radius: 12px; background: #2c2236; border: 1px solid #695077; color: #fff; text-decoration: none;" target="_blank"&gt;&lt;strong style="display: block; font-size: 20px; margin-top: 12px;"&gt;Android&lt;/strong&gt;Móvil o tableta · APKDescargar gratis ↓&lt;/a&gt;&lt;p style="font-size: 13px; line-height: 1.6; color: #c5b9ce; margin: 18px 0 0;"&gt;Descargas alojadas en Google Drive. Consulta los avisos de instalación de esta noticia antes de abrir el juego. En Mac, comprueba el procesador en  → Acerca de este Mac.&lt;/p&gt;
-&lt;br /&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47885"/>
-    <published>2026-12-08T11:05:14+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47886</id>
     <title>Drácula y Mavis se mudan a California: “Motel Transilvania” ya tiene fecha en Netflix</title>
@@ -486,5 +280,161 @@
 &lt;br /&gt;El objetivo es impulsar su conservación para las generaciones futuras, con la participación de los estudios, archivos y cineastas que custodian los mejores materiales disponibles de cada película.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47897"/>
     <published>2026-12-09T10:54:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47898</id>
+    <title>Nuevo tráiler de “Slayground”, el thriller de Jeremy Saulnier ambientado en Halloween</title>
+    <updated>2026-12-09T15:08:52+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47898.jpg" /&gt;&lt;/p&gt;A24 ha publicado un &lt;b&gt;nuevo tráiler de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48965"&gt;Slayground&lt;/a&gt;&lt;/b&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=339216"&gt;Cory Michael Smith&lt;/a&gt; como un trabajador de un pasaje del terror que despierta rodeado de los cadáveres de sus compañeros. No recuerda qué ha sucedido durante la noche y pronto se convierte en el objetivo de una búsqueda policial por todo el estado.
+&lt;br /&gt;
+&lt;br /&gt;Su personaje, “Metal Mike” Graves, emprende una carrera para reconstruir lo ocurrido antes de ser atrapado. La incógnita que mueve esta persecución es si las respuestas le permitirán demostrar su inocencia o terminarán señalándolo como responsable de la matanza.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Una persecución criminal entre los decorados de Halloween&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=55564"&gt;Jeremy Saulnier&lt;/a&gt;, responsable de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=29601"&gt;Green Room&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=42077"&gt;Rebel Ridge&lt;/a&gt;, escribe y dirige la película. En una &lt;a href="https://www.esquire.com/entertainment/movies/a74632322/slayground-movie/" rel="noopener" target="_blank"&gt;entrevista con Esquire&lt;/a&gt;, explica que ha querido combinar su afición por Halloween y el maquillaje práctico con una historia de crimen y supervivencia apoyada en la investigación.
+&lt;br /&gt;
+&lt;br /&gt;Para prepararla, el cineasta estudió tanto el funcionamiento de las atracciones de terror como los procedimientos policiales, reuniendo sus pesquisas en un documento de 75 páginas. Ese trabajo sirve de base a un thriller de fugitivos protagonizado por un hombre corriente obligado a escapar mientras intenta averiguar qué ha hecho.
+&lt;br /&gt;
+&lt;br /&gt;El reparto incluye a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=518154"&gt;Chase Sui Wonders&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=557284"&gt;Sophie Wilde&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10992"&gt;Imogen Poots&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21719"&gt;James Badge Dale&lt;/a&gt;, entre otros. La música corre a cargo de Trent Reznor y Atticus Ross.
+&lt;br /&gt;
+&lt;br /&gt;Elastica estrenará &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48965"&gt;Slayground&lt;/a&gt; en España el &lt;b&gt;19 de febrero de 2027&lt;/b&gt;, después de su lanzamiento estadounidense del 29 de enero.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47898"/>
+    <published>2026-12-09T15:08:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47899</id>
+    <title>Robotnik quiere reescribir la historia en el tráiler en español de “Sonic 4: La película”</title>
+    <updated>2026-12-09T15:12:57+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47899.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    El doctor Robotnik está vivo y tiene un nuevo objetivo: &lt;b&gt;reescribir la historia para conquistar el mundo&lt;/b&gt;. Paramount ha publicado el  tráiler oficial en español  de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44829" class="am-entity-link" data-tipo="pelicula" data-id="44829"&gt;Sonic 4: La película&lt;/a&gt;, que recupera a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7234" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="7234"&gt;Jim Carrey&lt;/a&gt; como el científico y lleva al erizo azul a una aventura marcada por los viajes en el tiempo.
+&lt;/p&gt;
+&lt;p&gt;Según la sinopsis difundida por la distribuidora, la advertencia llega de Amy, una misteriosa eriza armada con un martillo que irrumpe cuando Green Hills parece haber recuperado la tranquilidad. Sonic, sus amigos y Shadow tendrán que detener los planes de Robotnik mientras se enfrentan a &lt;/p&gt;&lt;p&gt;&lt;b&gt;Metal Sonic, su nueva creación robótica&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/P7Owe_upbhU" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=P7Owe_upbhU"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Jeff Fowler vuelve al frente de la saga&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=57930" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="57930"&gt;Jeff Fowler&lt;/a&gt; dirige esta cuarta entrega, que incorpora a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12359" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12359"&gt;Kristen Bell&lt;/a&gt; como voz de Amy en la versión original en inglés. En ese reparto vocal también regresan &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=77107" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="77107"&gt;Ben Schwartz&lt;/a&gt; como Sonic, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9661" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9661"&gt;Idris Elba&lt;/a&gt; como Knuckles y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=387" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="387"&gt;Keanu Reeves&lt;/a&gt; como Shadow.
+&lt;/p&gt;
+&lt;p&gt;Junto a Carrey, el reparto de imagen real cuenta con &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5198" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5198"&gt;James Marsden&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=65561" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="65561"&gt;Tika Sumpter&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=320124" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="320124"&gt;Lee Majdoub&lt;/a&gt;, cuyo agente Stone protagonizó el adelanto promocional publicado ayer.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44829" class="am-entity-link" data-tipo="pelicula" data-id="44829"&gt;Sonic 4: La película&lt;/a&gt; tiene previsto su estreno en los cines españoles para el &lt;b&gt;19 de marzo de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47899"/>
+    <published>2026-12-09T15:12:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47900</id>
+    <title>Anunciado un videojuego oficial de “Twin Peaks” para PC y consolas</title>
+    <updated>2026-12-09T19:16:08+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47900.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Dale Cooper tendrá que recomponer sus recuerdos desde el interior de la Logia Negra en &lt;i&gt;Twin Peaks: The Game&lt;/i&gt;, un nuevo videojuego oficial basado en &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4" class="am-entity-link" data-tipo="serie" data-id="4"&gt;Twin Peaks&lt;/a&gt;. La aventura se sitúa &lt;b&gt;entre el final de la segunda temporada y el regreso televisivo de 2017&lt;/b&gt;, con el agente intentando reconstruir lo que les ha sucedido tanto a él como a Laura Palmer.
+&lt;/p&gt;
+&lt;p&gt;El proyecto se ha presentado durante Day of the Devs. Según recoge &lt;/p&gt;&lt;p&gt;&lt;a href="https://gameinformer.com/2026/12/09/twin-peaks-the-game-is-in-development-with-assistance-from-david-lynchs-estate"&gt;Game Informer&lt;/a&gt;, el desarrollo corre a cargo de Observer Interactive, con la participación de PM Studios, Paramount Games Studio y los herederos de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=42289" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="42289"&gt;David Lynch&lt;/a&gt;, cocreador de la serie junto a Mark Frost.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/X5FcGQs0U6Q" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=X5FcGQs0U6Q"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Investigar el pueblo y adentrarse en sus pesadillas&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La propuesta combina investigación detectivesca y survival horror: habrá que examinar escenarios, reunir pruebas, interrogar a los personajes y elaborar teorías. Como detalla &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"&gt;VGC&lt;/a&gt;, alternará la exploración con perspectiva isométrica y secciones de investigación en primera persona, con una estética inspirada en los videojuegos de los noventa.
+&lt;/p&gt;
+&lt;p&gt;Entre los lugares que se podrán visitar figuran el Double R Diner y la gasolinera de Big Ed. La exploración también conducirá a las llamadas Red Rooms, secuencias dentro de la Logia Negra que cambiarán de aspecto y plantearán obstáculos, puzles o enfrentamientos con presencias ocultas en las sombras.
+
+&lt;/p&gt;&lt;p&gt;&lt;i&gt;Twin Peaks: The Game&lt;/i&gt; está anunciado para &lt;b&gt;PC, PlayStation 5, Xbox Series X|S y Nintendo Switch 2&lt;/b&gt;. Por ahora no tiene fecha ni ventana de lanzamiento confirmada.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47900"/>
+    <published>2026-12-09T19:16:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47901</id>
+    <title>“The Walking Dead: Daryl Dixon” estrenará su temporada final el 21 de febrero de 2027 en Estados Unidos</title>
+    <updated>2026-12-09T19:17:58+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47901.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    La temporada final de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4953" class="am-entity-link" data-tipo="serie" data-id="4953"&gt;The Walking Dead: Daryl Dixon&lt;/a&gt; comenzará el &lt;b&gt;21 de febrero de 2027 en AMC y AMC+ en Estados Unidos&lt;/b&gt;. La cadena ha concretado la fecha mediante un &lt;a href="https://www.amc.com/blogs/the-epic-final-season-of-the-walking-dead-daryl-dixon-debuts-sunday-february-21-on-amc-and-amc--1076564"&gt;anuncio oficial&lt;/a&gt; acompañado de un nuevo teaser de esta cuarta entrega.
+&lt;/p&gt;
+&lt;p&gt;El avance vuelve sobre la idea del hogar, los años de lucha y la posibilidad de que todavía exista un propósito para Daryl y Carol, interpretados por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=909" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="909"&gt;Norman Reedus&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=372020" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="372020"&gt;Melissa McBride&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/r0zzaQlSofs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=r0zzaQlSofs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;España será el escenario del cierre&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La sinopsis oficial sitúa a los protagonistas atravesando las tierras devastadas de España, aferrados a la esperanza y el uno al otro mientras aumenta la incertidumbre sobre su futuro. Esta temporada pondrá fin a la serie centrada en su recorrido por Europa.
+
+&lt;/p&gt;&lt;p&gt;El reparto incluye a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1660" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1660"&gt;Jimmy Smits&lt;/a&gt;, que interpreta al capitán Alejandro Perkins, un médico y antiguo oficial de la Marina estadounidense. También participan &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=672094" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="672094"&gt;Romain Levi&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=932" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="932"&gt;Eduardo Noriega&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8810" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8810"&gt;Óscar Jaenada&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=808230" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="808230"&gt;Candela Saitta&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30139" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30139"&gt;Hugo Arbués&lt;/a&gt;, con David Zabel al frente como showrunner.
+&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;El anuncio de AMC no detalla todavía el calendario de estreno en España.&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47901"/>
+    <published>2026-12-09T19:17:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47902</id>
+    <title>Todo un pueblo sufre los mismos terrores nocturnos: nuevo cartel de “The Land of Nod”</title>
+    <updated>2026-12-09T19:20:34+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47902.jpg" /&gt;&lt;/p&gt;En el invierno de 1967, los habitantes de una remota localidad ártica empiezan a experimentar &lt;b&gt;los mismos terrores nocturnos sin ninguna explicación&lt;/b&gt;. Esa es la premisa de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47841"&gt;The Land of Nod&lt;/a&gt;, la nueva película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=577417"&gt;Kyle Edward Ball&lt;/a&gt; tras &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=43712"&gt;Skinamarink&lt;/a&gt;, que presenta cartel antes de su estreno mundial en Sundance.
+&lt;br /&gt;
+&lt;br /&gt;La historia transcurre en el norte de Canadá, donde una extraña tormenta de nieve coincide con la manifestación de una presencia indescriptible. Las llamadas de auxilio quedan sin respuesta y los límites entre el paisaje helado y las pesadillas comienzan a desdibujarse.
+&lt;br /&gt;
+&lt;br /&gt;El cartel publicado por &lt;a href="https://a24films.com/films/the-land-of-nod"&gt;A24&lt;/a&gt; muestra un pequeño grupo de casas perdido entre la nieve y la oscuridad. Sobre esa imagen plantea una pregunta: &lt;b&gt;“¿Qué ocurrió en Bedoven?”&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Póster oficial de The Land of Nod &lt;b&gt;Estreno mundial en la sección Midnight&lt;/b&gt;&lt;a href="https://festival.sundance.org/program/film/6b12d930975e3c9588d994ce"&gt;Sundance ha incluido la película en Midnight&lt;/a&gt;, su sección dedicada al terror, los thrillers y las propuestas que desbordan los géneros. El festival celebrará su próxima edición del 21 al 31 de enero de 2027 en Boulder, Colorado.
+&lt;br /&gt;
+&lt;br /&gt;Ball firma el guion y la dirección de este largometraje de 94 minutos, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=270206"&gt;Clare Coulter&lt;/a&gt; al frente del reparto. Entre sus productores figuran &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=104368"&gt;Josh Safdie&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=83235"&gt;Ronald Bronstein&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=273837"&gt;Eli Bush&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;A24 anuncia su llegada a los cines en 2027, todavía sin una fecha concreta.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47902"/>
+    <published>2026-12-09T19:20:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47903</id>
+    <title>“La loca historia de las galaxias: La nueva” presenta su tráiler en español con Rick Moranis</title>
+    <updated>2026-12-09T19:49:52+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47903.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4033" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4033"&gt;Rick Moranis&lt;/a&gt; recupera a Casco Oscuro en el &lt;a href="https://www.youtube.com/watch?v=J8yIUORiAYw"&gt;tráiler oficial en español&lt;/a&gt; de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=24316" class="am-entity-link" data-tipo="pelicula" data-id="24316"&gt;La loca historia de las galaxias: La nueva&lt;/a&gt;. Su resurrección sirve para lanzar una de las bromas centrales de esta secuela: &lt;b&gt;la obsesión de Hollywood por recuperar el pasado y devolver a la pantalla a los mismos personajes&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;El avance reparte guiños a las sagas &lt;/p&gt;&lt;p&gt;&lt;i&gt;Star Wars&lt;/i&gt;, &lt;i&gt;Dune&lt;/i&gt; y &lt;i&gt;Avatar&lt;/i&gt;, entre profecías solemnes, comentarios sobre ganar premios y un villano cuya explicación para estar de vuelta resulta deliberadamente escasa.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/i5a42eN9A1k" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=i5a42eN9A1k"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Hasta la Suerte exige una suscripción prémium&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La historia transcurre cuarenta años después de la primera película. Con Lone Starr escondido y Vespa convertida en reina, la misión de encontrar a los antiguos héroes recae en el príncipe Starburst y la consejera Destiny, interpretados por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436184" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="436184"&gt;Lewis Pullman&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20570" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="20570"&gt;Keke Palmer&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;La sinopsis también participa en la parodia: &lt;/p&gt;&lt;p&gt;&lt;b&gt;la Suerte solo está disponible para suscriptores prémium&lt;/b&gt;, los personajes deben preparar varios spin-offs y el relevo generacional consiste en pasar el testigo, recuperarlo y volver a entregarlo.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=404855" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="404855"&gt;Josh Greenbaum&lt;/a&gt; dirige la película, con guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=70567" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="70567"&gt;Josh Gad&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=113147" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="113147"&gt;Dan Hernandez&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=113146" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="113146"&gt;Benji Samit&lt;/a&gt;. Junto a Moranis regresan &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=14604" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="14604"&gt;Mel Brooks&lt;/a&gt; como Yogurt, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2633" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2633"&gt;Bill Pullman&lt;/a&gt; como Lone Starr y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1597" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1597"&gt;Daphne Zuniga&lt;/a&gt; como Vespa.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=24316" class="am-entity-link" data-tipo="pelicula" data-id="24316"&gt;La loca historia de las galaxias: La nueva&lt;/a&gt; llegará a los cines españoles el &lt;b&gt;23 de abril de 2027&lt;/b&gt;, el año en que &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=5006" class="am-entity-link" data-tipo="pelicula" data-id="5006"&gt;La loca historia de las galaxias&lt;/a&gt; cumplirá cuatro décadas. &lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47903"/>
+    <published>2026-12-09T19:49:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47904</id>
+    <title>“Neuromante” presenta un nuevo teaser antes de su estreno en Apple TV el 22 de enero</title>
+    <updated>2026-12-09T20:01:53+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47904.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Apple TV ha publicado “Vitals”, un nuevo teaser de menos de cuarenta segundos de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=5581" class="am-entity-link" data-tipo="serie" data-id="5581"&gt;Neuromante&lt;/a&gt;, la adaptación de la novela de William Gibson. Su historia reúne a &lt;b&gt;un hacker y una asesina en un golpe contra una poderosa dinastía empresarial&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=320470" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="320470"&gt;Callum Turner&lt;/a&gt; interpreta a Case, un especialista en robar información en el ciberespacio cuya vida ha conocido tiempos mejores. Su compañera es Molly, encarnada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=552890" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="552890"&gt;Briana Middleton&lt;/a&gt;, con quien se verá arrastrado a una trama de espionaje digital y crímenes de alto riesgo.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/jH0_d4i72WQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=jH0_d4i72WQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Diez episodios para adaptar el clásico cyberpunk&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Publicada en 1984, la novela ganó los premios Hugo, Nebula y Philip K. Dick. Su autor participa también como productor ejecutivo de esta versión televisiva, creada por Graham Roland y &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=380594" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="380594"&gt;J.D. Dillard&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;Roland ejerce como showrunner y Dillard dirige los tres primeros capítulos. El reparto incluye además a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=11537" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="11537"&gt;Mark Strong&lt;/a&gt; como Armitage y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7909" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="7909"&gt;Peter Sarsgaard&lt;/a&gt; como John Ashpool.
+&lt;/p&gt;
+&lt;p&gt;Según el &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.apple.com/tv-pr/news/2026/07/apple-tvs-highly-anticipated-cyberpunk-series-neuromancer-hacks-into-san-diego-comic-con-with-first-ever-teaser/"&gt;calendario anunciado por Apple&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=5581" class="am-entity-link" data-tipo="serie" data-id="5581"&gt;Neuromante&lt;/a&gt; llegará el &lt;b&gt;22 de enero de 2027 con sus dos primeros episodios&lt;/b&gt;. Los ocho restantes se estrenarán semanalmente, cada viernes, hasta el 19 de marzo.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47904"/>
+    <published>2026-12-09T20:01:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47905</id>
+    <title>“La bola negra” impulsa el récord del cine español: 133 millones de euros en taquilla</title>
+    <updated>2026-12-09T20:15:29+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47905.jpg" /&gt;&lt;/p&gt;El cine español ya ha superado su mejor recaudación anual en las salas del país. Las producciones nacionales acumulan &lt;b&gt;133 millones de euros en 2026&lt;/b&gt;, según los datos de Rentrak Spain confirmados a &lt;a href="https://efe.com/cultura/2026-12-09/record-historico-recaudacion-cines-espana-bola-negra/"&gt;EFE&lt;/a&gt;, y dejan atrás la marca que permanecía vigente desde 2014.
+&lt;br /&gt;
+&lt;br /&gt;Buena parte de ese impulso tiene nombre propio: &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=76839"&gt;La bola negra&lt;/a&gt;. La película dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=228404"&gt;Javier Calvo&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=234929"&gt;Javier Ambrossi&lt;/a&gt; alcanza los &lt;b&gt;41,5 millones de euros y supera los seis millones de espectadores&lt;/b&gt;. Su aportación equivale aproximadamente al 31 % del total: casi uno de cada tres euros recaudados por películas españolas este año procede de este título.
+&lt;br /&gt;
+&lt;br /&gt;El otro gran reclamo nacional ha sido &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=45654"&gt;Torrente presidente&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=831"&gt;Santiago Segura&lt;/a&gt;, que reúne 3,7 millones de espectadores y ocupa la segunda posición entre las películas españolas más vistas de 2026.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Más ingresos que en 2014, con diciembre por completar&lt;/b&gt;La referencia anterior estaba en los &lt;b&gt;131,8 millones de euros&lt;/b&gt; que el cine español consiguió en 2014, según el &lt;a href="https://www.cultura.gob.es/actualidad/2015/06/20150611-cine.html"&gt;balance oficial del ICAA&lt;/a&gt;. Aquel ejercicio terminó con 22,4 millones de entradas vendidas para producciones nacionales.
+&lt;br /&gt;
+&lt;br /&gt;En 2026, la asistencia se sitúa por ahora en &lt;b&gt;19,5 millones de espectadores&lt;/b&gt;. El récord de ingresos ya está conseguido, mientras que la cifra de entradas continúa por debajo de la de 2014 y todavía quedan más de tres semanas para cerrar el año.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47905"/>
+    <published>2026-12-09T20:15:29+00:00</published>
   </entry>
 </feed>

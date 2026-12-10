@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-03T18:57:15+00:00</updated>
+  <updated>2026-12-09T17:34:43+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,58 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709826</id>
-    <title>El clásico Super Mario Land de Gameboy llega al Spectrum</title>
-    <updated>2026-10-19T10:59:58+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/rsz_super_mario_land_zx_gameboy.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Uno de los grandes clásicos de Game Boy da el salto a nuestro querido ZX Spectrum. &lt;em&gt;&lt;strong&gt;Super Mario Land ZX&lt;/strong&gt;&lt;/em&gt; es una conversión del mítico juego de Nintendo de 1989, desarrollada por kirby2000, que acaba de publicarse en forma de beta pública y que permite disfrutar de la aventura completa en los modelos de Spectrum de 128K.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Esta adaptación incluye los doce niveles repartidos entre los cuatro mundos del original, por lo que no se limita a reproducir las fases de plataformas más conocidas. También están presentes las etapas de acción en las que Mario pilota un submarino o un avión, uno de los elementos más característicos de esta primera aventura portátil del fontanero.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El trabajo realizado no se queda ahí. La conversión incorpora los dieciocho temas musicales adaptados al chip AY del Spectrum y permite completar el juego en una única carga desde cinta. También se puede utilizar el teclado o un joystick Sinclair, ofreciendo distintas opciones para controlar a Mario.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La versión publicada incluye archivos TAP para los modelos de 128K, DSK para el Spectrum +3 y SNA para utilizar en emuladores. Eso sí, estamos ante una beta que todavía tiene aspectos por pulir: el autor advierte de algunas caídas en la tasa de imágenes por segundo en las escenas más exigentes y señala que, por el momento, las pruebas se han realizado en emuladores. Por ello, agradece especialmente los comentarios de quienes puedan probar el juego en un Spectrum real.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Es increíble lo que se parece al juego original. Gameboy y Spectrum compartieron limitaciones técnicas y puede ser un filón trasladar un catálogo tan amplio y de tanta calidad a nuestros Spectrums. Desconocemos las implicaciones legales y también si se ha usado IA para esta labor.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;Super Mario Land ZX&lt;/em&gt; es un proyecto de aficionado, gratuito y sin carácter comercial, que recupera una aventura muy especial para quienes disfrutaron de la primera etapa de Mario en las consolas portátiles. Habrá que seguir su evolución para comprobar hasta dónde puede llegar esta conversión.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Si quieres probarlo en tu propio Spectrum o en un emulador, puedes descargarlo desde la &lt;a href="https://kirby2000.itch.io/super-mario-land-zx" target="_blank" rel="noreferrer noopener nofollow"&gt;página del proyecto en itch.io&lt;/a&gt;.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/el-clasico-super-mario-land-de-gameboy-llega-al-spectrum/"/>
-    <published>2026-10-19T10:59:58+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709829</id>
     <title>Preservación y conversiones de Spectrum y otras plataformas clásicas</title>
@@ -2143,5 +2091,61 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/naya-goes-to-sleep-los-mojon-twins-nos-llevan-de-aventuras-por-el-mundo-de-los-suenos/"/>
     <published>2026-12-03T18:57:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197709971</id>
+    <title>Teki-Teki!, un nuevo juego de puzles para ZX Spectrum de Iron Chip</title>
+    <updated>2026-12-09T17:34:43+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/teki-spectrum.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;Iron Chip co. vuelve a ampliar el catálogo de nuestro querido ZX Spectrum con Teki-Teki!, un nuevo juego de puzles de corte clásico al más puro estilo Dr. Mario y Puyo Puyo que llega con una premisa bastante peculiar y algunos giros inesperados. El título ya está disponible para descargar y cuenta con versiones para Spectrum 48K y 128K.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La aventura nos lleva hasta la fábrica Blandi Blub (de qué me suena el nombre 🤔), donde una terrible tormenta se desata precisamente el día en que nuestro protagonista se encuentra solo de guardia. Entre relámpagos y truenos comienzan a aparecer unos misteriosos haces de luz de un extraño color extraterrestre que atraviesan el techo de la fábrica y agrietan los depósitos de slime. Una situación de lo más disparatada que sirve como punto de partida para este nuevo desafío.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Uno de los aspectos más interesantes de Teki-Teki! está en su propio proceso de desarrollo. Su creador reconoce que el proyecto ha sido posible gracias a la asistencia de inteligencia artificial, incorporando estas nuevas herramientas al desarrollo pero con una parte artesana que se nota.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El juego se distribuye en dos versiones: ZX Spectrum 48K y 128K. Esta última incorpora música, con auténticos temazos, ofreciendo una experiencia algo más completa.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://ironchip.estudioraraavis.com/#teki-teki" target="_blank" rel="noreferrer noopener"&gt;Descagar Teki-Teki! para Spectrum&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Pero Teki-Teki! no es la única sorpresa que encontramos en la web de Iron Chip co. También está disponible Married with Children (Matrimonio con Hijos), un pequeño minijuego arcade de diez niveles inspirado en la popular serie de televisión. En esta ocasión tendremos que ayudar a Al Bundy a recoger el agua de las goteras para evitar que terminen en la basura tanto su querido sofá como el televisor favorito de Peg.&lt;/p&gt;
+
+
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Su autor presenta este otro proyecto como una prueba técnica realizada con inteligencia artificial, sin otra pretensión que aprender y experimentar con estas herramientas, además de rendir un pequeño homenaje a la conocida sitcom. También cuenta con versiones para 48K y 128K, y traducciones al castellano, inglés y portugués.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://ironchip.estudioraraavis.com/#married" target="_blank" rel="noreferrer noopener"&gt;Descargar Matrimonio con Hijos para Spectrum&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Dos propuestas diferentes que demuestran que el ZX Spectrum sigue siendo un terreno perfecto para experimentar, crear y, sobre todo, seguir disfrutando de nuevos juegos.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/teki-teki-un-nuevo-juego-de-puzles-para-zx-spectrum-de-iron-chip/"/>
+    <published>2026-12-09T17:34:43+00:00</published>
   </entry>
 </feed>
