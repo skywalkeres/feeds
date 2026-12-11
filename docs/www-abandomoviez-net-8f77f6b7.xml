@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-10T17:13:57+00:00</updated>
+  <updated>2026-12-11T10:10:14+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,121 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47895</id>
-    <title>Los directores de “Deadstream” toman el relevo de Kevin Williamson en “Scream 8”</title>
-    <updated>2026-12-09T07:40:14+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47895.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44571"&gt;Scream 8&lt;/a&gt; ya tiene directores: &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=487830"&gt;Vanessa Winter&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=574324"&gt;Joseph Winter&lt;/a&gt;, responsables de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=43514"&gt;Deadstream&lt;/a&gt;, tomarán el relevo de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53720"&gt;Kevin Williamson&lt;/a&gt; tras &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44112"&gt;Scream 7&lt;/a&gt;. Así lo ha adelantado &lt;a href="https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/" rel="noopener" target="_blank"&gt;Variety en exclusiva&lt;/a&gt;, que también confirma el &lt;b&gt;regreso de Isabel May como Tatum&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=487483"&gt;Isabel May&lt;/a&gt; volverá a interpretar a la hija de Sidney Prescott, personaje al que dará vida nuevamente &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=650"&gt;Neve Campbell&lt;/a&gt;. La actriz protagonista de la saga ya había anunciado su participación el pasado noviembre, por lo que la octava entrega mantendrá a madre e hija entre sus personajes.
-&lt;br /&gt;
-&lt;br /&gt;También regresa &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=211065"&gt;Guy Busick&lt;/a&gt;, vinculado a las últimas entregas de la franquicia. El guionista trabajará sobre el borrador escrito previamente por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=668010"&gt;Lilla Zuckerman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=113199"&gt;Nora Zuckerman&lt;/a&gt;, a partir de los personajes creados por Williamson.
-&lt;br /&gt;
-&lt;br /&gt;Imagen de Deadstream     &lt;b&gt;Del terror en directo a la saga de Ghostface&lt;/b&gt;Los Winter debutaron en el largometraje con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=43514"&gt;Deadstream&lt;/a&gt;, una mezcla de terror y comedia sobre un creador de contenido que intenta recuperar seguidores retransmitiendo una noche en una casa encantada. Aquella propuesta utilizaba el formato de las emisiones en directo para convertir su búsqueda de audiencia en una lucha por sobrevivir.
-&lt;br /&gt;
-&lt;br /&gt;Williamson ha respaldado públicamente la elección de sus sucesores, destacando su nuevo enfoque sobre la franquicia: “La película está en buenas manos con ellos y estoy deseando ver hacia dónde la llevan”.
-&lt;br /&gt;
-&lt;br /&gt;La productora &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=130119"&gt;Marianne Maddalena&lt;/a&gt; había situado el &lt;a href="https://www.abandomoviez.net/noticia.php?film=47877"&gt;inicio del rodaje en marzo de 2027&lt;/a&gt;. Los detalles del argumento de esta nueva entrega siguen sin desvelarse.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47895"/>
-    <published>2026-12-09T07:40:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47896</id>
-    <title>Gollum sabe demasiado: Elijah Wood explica la búsqueda que centra “La caza de Gollum”</title>
-    <updated>2026-12-09T10:08:52+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47896.jpg" /&gt;&lt;/p&gt;Encontrar a Gollum antes de que la información que posee sobre Bilbo y la Comarca caiga en malas manos será el motor de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44883"&gt;El señor de los anillos: La caza de Gollum&lt;/a&gt;. Así lo ha explicado &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2758"&gt;Elijah Wood&lt;/a&gt; durante su participación en la convención CCXP de São Paulo, donde compartió nuevos detalles sobre la película dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3995"&gt;Andy Serkis&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;En las declaraciones recogidas por &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457/" rel="noopener" target="_blank"&gt;The Hollywood Reporter&lt;/a&gt;, Wood describe la historia como &lt;b&gt;“una exploración más profunda de la mente de Gollum”&lt;/b&gt;. La persecución de la criatura estará vinculada al peligro que supone lo que sabe, mientras la película desarrolla su perspectiva dentro de la Tierra Media.
-&lt;br /&gt;
-&lt;br /&gt;El actor también considera especialmente apropiado que Serkis dirija una historia centrada en el personaje que él mismo interpreta. Según explicó, el proyecto ha reunido de nuevo a numerosos profesionales que participaron en la trilogía original.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Wood rodó su regreso como Frodo en julio&lt;/b&gt;Su vuelta a Frodo Bolsón ya se ha materializado delante de las cámaras. Wood contó que estuvo en Nueva Zelanda durante las dos primeras semanas de filmación, el pasado julio, y que volver a ponerse los pies del hobbit formó parte de ese reencuentro con el personaje y con antiguos compañeros.
-&lt;br /&gt;
-&lt;br /&gt;La producción principal terminó en noviembre. Serkis compagina la dirección con su regreso como Gollum, mientras que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3065"&gt;Ian McKellen&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=17347"&gt;Lee Pace&lt;/a&gt; recuperan sus papeles de Gandalf y Thranduil.
-&lt;br /&gt;
-&lt;br /&gt;El estreno en los cines españoles está previsto para el &lt;b&gt;17 de diciembre de 2027&lt;/b&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47896"/>
-    <published>2026-12-09T10:08:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47897</id>
-    <title>“El proyecto de la bruja de Blair”, “Batman” y “Eduardo Manostijeras” entran en el Registro Nacional de Cine de EE. UU.</title>
-    <updated>2026-12-09T10:54:14+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47897.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=164"&gt;El proyecto de la bruja de Blair&lt;/a&gt; forma parte de las &lt;b&gt;25 películas seleccionadas este año para el National Film Registry&lt;/b&gt;, el Registro Nacional de Cine de la Biblioteca del Congreso de Estados Unidos. La incorporación reconoce el lugar de la película de 1999 en la historia del cine, dentro de una selección que también incluye dos títulos de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=45120"&gt;Tim Burton&lt;/a&gt;: &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2022"&gt;Batman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1043"&gt;Eduardo Manostijeras&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;En las notas de la selección que reproduce &lt;a href="https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/" rel="noopener" target="_blank"&gt;Deadline&lt;/a&gt;, la institución destaca cómo la película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52581"&gt;Daniel Myrick&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52580"&gt;Eduardo Sánchez&lt;/a&gt; ayudó a popularizar el found footage. Su campaña en Internet, construida con documentos y testimonios ficticios, reforzaba la apariencia de que aquellas grabaciones pertenecían a una desaparición real.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Tim Burton entra por partida doble&lt;/b&gt;La selección reúne &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2022"&gt;Batman&lt;/a&gt; (1989) y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1043"&gt;Eduardo Manostijeras&lt;/a&gt; (1990), dos películas consecutivas de Burton. Las notas resaltan la visión gótica de Gotham en la primera y la combinación de cuento de hadas y horror clásico que da forma a la segunda.
-&lt;br /&gt;
-&lt;br /&gt;El fantástico también está representado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1765"&gt;Jasón y los argonautas&lt;/a&gt; (1963), con los efectos de animación de Ray Harryhausen, y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=10556"&gt;Los Vengadores&lt;/a&gt; (2012). Esta última es la película más reciente de una tanda que abarca más de un siglo de cine.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Qué supone entrar en el registro&lt;/b&gt;Como explica la &lt;a href="https://www.loc.gov/programs/national-film-preservation-board/film-registry/frequently-asked-questions/" rel="noopener" target="_blank"&gt;Biblioteca del Congreso&lt;/a&gt;, el criterio es la importancia cultural, histórica o estética de las obras y su relevancia duradera para la cultura estadounidense.
-&lt;br /&gt;
-&lt;br /&gt;El objetivo es impulsar su conservación para las generaciones futuras, con la participación de los estudios, archivos y cineastas que custodian los mejores materiales disponibles de cada película.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47897"/>
-    <published>2026-12-09T10:54:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47898</id>
-    <title>Nuevo tráiler de “Slayground”, el thriller de Jeremy Saulnier ambientado en Halloween</title>
-    <updated>2026-12-09T15:08:52+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47898.jpg" /&gt;&lt;/p&gt;A24 ha publicado un &lt;b&gt;nuevo tráiler de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48965"&gt;Slayground&lt;/a&gt;&lt;/b&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=339216"&gt;Cory Michael Smith&lt;/a&gt; como un trabajador de un pasaje del terror que despierta rodeado de los cadáveres de sus compañeros. No recuerda qué ha sucedido durante la noche y pronto se convierte en el objetivo de una búsqueda policial por todo el estado.
-&lt;br /&gt;
-&lt;br /&gt;Su personaje, “Metal Mike” Graves, emprende una carrera para reconstruir lo ocurrido antes de ser atrapado. La incógnita que mueve esta persecución es si las respuestas le permitirán demostrar su inocencia o terminarán señalándolo como responsable de la matanza.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Una persecución criminal entre los decorados de Halloween&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=55564"&gt;Jeremy Saulnier&lt;/a&gt;, responsable de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=29601"&gt;Green Room&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=42077"&gt;Rebel Ridge&lt;/a&gt;, escribe y dirige la película. En una &lt;a href="https://www.esquire.com/entertainment/movies/a74632322/slayground-movie/" rel="noopener" target="_blank"&gt;entrevista con Esquire&lt;/a&gt;, explica que ha querido combinar su afición por Halloween y el maquillaje práctico con una historia de crimen y supervivencia apoyada en la investigación.
-&lt;br /&gt;
-&lt;br /&gt;Para prepararla, el cineasta estudió tanto el funcionamiento de las atracciones de terror como los procedimientos policiales, reuniendo sus pesquisas en un documento de 75 páginas. Ese trabajo sirve de base a un thriller de fugitivos protagonizado por un hombre corriente obligado a escapar mientras intenta averiguar qué ha hecho.
-&lt;br /&gt;
-&lt;br /&gt;El reparto incluye a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=518154"&gt;Chase Sui Wonders&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=557284"&gt;Sophie Wilde&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10992"&gt;Imogen Poots&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21719"&gt;James Badge Dale&lt;/a&gt;, entre otros. La música corre a cargo de Trent Reznor y Atticus Ross.
-&lt;br /&gt;
-&lt;br /&gt;Elastica estrenará &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48965"&gt;Slayground&lt;/a&gt; en España el &lt;b&gt;19 de febrero de 2027&lt;/b&gt;, después de su lanzamiento estadounidense del 29 de enero.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47898"/>
-    <published>2026-12-09T15:08:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47899</id>
-    <title>Robotnik quiere reescribir la historia en el tráiler en español de “Sonic 4: La película”</title>
-    <updated>2026-12-09T15:12:57+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47899.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    El doctor Robotnik está vivo y tiene un nuevo objetivo: &lt;b&gt;reescribir la historia para conquistar el mundo&lt;/b&gt;. Paramount ha publicado el  tráiler oficial en español  de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44829" class="am-entity-link" data-tipo="pelicula" data-id="44829"&gt;Sonic 4: La película&lt;/a&gt;, que recupera a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7234" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="7234"&gt;Jim Carrey&lt;/a&gt; como el científico y lleva al erizo azul a una aventura marcada por los viajes en el tiempo.
-&lt;/p&gt;
-&lt;p&gt;Según la sinopsis difundida por la distribuidora, la advertencia llega de Amy, una misteriosa eriza armada con un martillo que irrumpe cuando Green Hills parece haber recuperado la tranquilidad. Sonic, sus amigos y Shadow tendrán que detener los planes de Robotnik mientras se enfrentan a &lt;/p&gt;&lt;p&gt;&lt;b&gt;Metal Sonic, su nueva creación robótica&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/P7Owe_upbhU" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=P7Owe_upbhU"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Jeff Fowler vuelve al frente de la saga&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=57930" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="57930"&gt;Jeff Fowler&lt;/a&gt; dirige esta cuarta entrega, que incorpora a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12359" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12359"&gt;Kristen Bell&lt;/a&gt; como voz de Amy en la versión original en inglés. En ese reparto vocal también regresan &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=77107" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="77107"&gt;Ben Schwartz&lt;/a&gt; como Sonic, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9661" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9661"&gt;Idris Elba&lt;/a&gt; como Knuckles y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=387" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="387"&gt;Keanu Reeves&lt;/a&gt; como Shadow.
-&lt;/p&gt;
-&lt;p&gt;Junto a Carrey, el reparto de imagen real cuenta con &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5198" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5198"&gt;James Marsden&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=65561" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="65561"&gt;Tika Sumpter&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=320124" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="320124"&gt;Lee Majdoub&lt;/a&gt;, cuyo agente Stone protagonizó el adelanto promocional publicado ayer.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44829" class="am-entity-link" data-tipo="pelicula" data-id="44829"&gt;Sonic 4: La película&lt;/a&gt; tiene previsto su estreno en los cines españoles para el &lt;b&gt;19 de marzo de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47899"/>
-    <published>2026-12-09T15:12:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47900</id>
-    <title>Anunciado un videojuego oficial de “Twin Peaks” para PC y consolas</title>
-    <updated>2026-12-09T19:16:08+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47900.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    Dale Cooper tendrá que recomponer sus recuerdos desde el interior de la Logia Negra en &lt;i&gt;Twin Peaks: The Game&lt;/i&gt;, un nuevo videojuego oficial basado en &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4" class="am-entity-link" data-tipo="serie" data-id="4"&gt;Twin Peaks&lt;/a&gt;. La aventura se sitúa &lt;b&gt;entre el final de la segunda temporada y el regreso televisivo de 2017&lt;/b&gt;, con el agente intentando reconstruir lo que les ha sucedido tanto a él como a Laura Palmer.
-&lt;/p&gt;
-&lt;p&gt;El proyecto se ha presentado durante Day of the Devs. Según recoge &lt;/p&gt;&lt;p&gt;&lt;a href="https://gameinformer.com/2026/12/09/twin-peaks-the-game-is-in-development-with-assistance-from-david-lynchs-estate"&gt;Game Informer&lt;/a&gt;, el desarrollo corre a cargo de Observer Interactive, con la participación de PM Studios, Paramount Games Studio y los herederos de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=42289" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="42289"&gt;David Lynch&lt;/a&gt;, cocreador de la serie junto a Mark Frost.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/X5FcGQs0U6Q" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=X5FcGQs0U6Q"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Investigar el pueblo y adentrarse en sus pesadillas&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La propuesta combina investigación detectivesca y survival horror: habrá que examinar escenarios, reunir pruebas, interrogar a los personajes y elaborar teorías. Como detalla &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"&gt;VGC&lt;/a&gt;, alternará la exploración con perspectiva isométrica y secciones de investigación en primera persona, con una estética inspirada en los videojuegos de los noventa.
-&lt;/p&gt;
-&lt;p&gt;Entre los lugares que se podrán visitar figuran el Double R Diner y la gasolinera de Big Ed. La exploración también conducirá a las llamadas Red Rooms, secuencias dentro de la Logia Negra que cambiarán de aspecto y plantearán obstáculos, puzles o enfrentamientos con presencias ocultas en las sombras.
-
-&lt;/p&gt;&lt;p&gt;&lt;i&gt;Twin Peaks: The Game&lt;/i&gt; está anunciado para &lt;b&gt;PC, PlayStation 5, Xbox Series X|S y Nintendo Switch 2&lt;/b&gt;. Por ahora no tiene fecha ni ventana de lanzamiento confirmada.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47900"/>
-    <published>2026-12-09T19:16:08+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47901</id>
     <title>“The Walking Dead: Daryl Dixon” estrenará su temporada final el 21 de febrero de 2027 en Estados Unidos</title>
@@ -416,5 +301,153 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47914"/>
     <published>2026-12-10T17:13:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47915</id>
+    <title>El creador de “Vikingos” regresa a Noruega con “Hacha sangrienta”: nuevo tráiler en español</title>
+    <updated>2026-12-10T21:53:26+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47915.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    El creador de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=1908" class="am-entity-link" data-tipo="serie" data-id="1908"&gt;Vikingos&lt;/a&gt;, Michael Hirst, vuelve a las disputas dinásticas del mundo nórdico con &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6722" class="am-entity-link" data-tipo="serie" data-id="6722"&gt;Hacha sangrienta&lt;/a&gt;. Prime Video España  ha publicado el &lt;b&gt;nuevo tráiler en castellano&lt;/b&gt; de esta serie, desarrollada junto a su hijo Horatio Hirst, que se estrenará el &lt;b&gt;20 de enero de 2027&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;Ambientada en la Noruega del siglo X, la historia sigue el ascenso de Erik Hacha Sangrienta, interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=605035" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="605035"&gt;Xavier Molyneux&lt;/a&gt;, y su esposa Gunnhild, conocida como la Madre de Reyes, a la que da vida &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=372159" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="372159"&gt;Jessica Madsen&lt;/a&gt;. Ambos intentarán conquistar el trono en un territorio donde las alianzas cambian y los monarcas vecinos también tienen sus propios intereses.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/8NbNwWaagTM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=8NbNwWaagTM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;El avance presenta la enfermedad del rey Harald como el detonante de una lucha por la sucesión. Erik tendrá que enfrentarse a rivales dentro de su propia familia, incluido su hermano Haakon, interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=339883" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="339883"&gt;Levi Miller&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=21406" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="21406"&gt;Jesper Christensen&lt;/a&gt; encarna a Harald, mientras que &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=34739" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="34739"&gt;Rod Hallett&lt;/a&gt; interpreta al rey inglés Athelstan.
+&lt;/p&gt;
+&lt;p&gt;Michael y Horatio Hirst ejercen como guionistas, showrunners y productores ejecutivos de la serie, producida por MGM Television. Según confirma &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aboutamazon.com/news/entertainment/bloodaxe-vikings-prime-video" target="_blank" rel="noopener"&gt;Amazon&lt;/a&gt;, los &lt;b&gt;ocho episodios de la primera temporada estarán disponibles desde el día del estreno&lt;/b&gt;. Además, la segunda entrega ya ha terminado su rodaje en Irlanda.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47915"/>
+    <published>2026-12-10T21:53:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47916</id>
+    <title>Las críticas de Skullboo: “Buddy”, el programa infantil del que saldrías corriendo</title>
+    <updated>2026-12-10T22:53:56+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47916.jpg" /&gt;&lt;/p&gt;Saludos, mortales. Soy &lt;b&gt;Skullboo&lt;/b&gt; y nunca me he fiado de las mascotas infantiles que sonríen durante demasiado tiempo. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49298"&gt;Buddy&lt;/a&gt;&lt;/i&gt; me ha dado la razón: detrás de sus canciones pegadizas, sus decorados de colores y su unicornio naranja hay un lugar donde conviene hacer exactamente lo que te dicen.
+&lt;br /&gt;
+&lt;br /&gt;La película &lt;b&gt;recrea con mucho cariño esos programas infantiles de los noventa&lt;/b&gt; que te enseñaban a compartir, a cantar y a obedecer a un señor metido en un disfraz. Todo parece familiar hasta que esa alegría obligatoria empieza a dar mal rollo. Buddy sigue hablando como si nada ocurriera, y &lt;b&gt;eso resulta bastante más inquietante que verlo enseñar los dientes&lt;/b&gt;. Aunque dientes, sangre y otras cosas menos educativas también hay.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Sonríe para la cámara. Es una orden&lt;/b&gt;Lo que más me ha gustado es que &lt;b&gt;la película se atreve a ser rara sin pedir perdón por ello&lt;/b&gt;. Mezcla humor absurdo, terror y violencia en un mundo que parece construido con retales de nuestra infancia y alguna pesadilla que preferiríamos no recordar. Sobre el papel podía ser un chiste agotado a los veinte minutos; en pantalla tiene imaginación y suficiente mala uva para seguir sorprendiendo.
+&lt;br /&gt;
+&lt;br /&gt;Por momentos me recordó a unos &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/p-775-el-delirante-mundo-de-los-feebles"&gt;Feebles&lt;/a&gt;&lt;/i&gt; de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1215"&gt;Peter Jackson&lt;/a&gt; pasados por la televisión infantil de este siglo: criaturas adorables, colores chillones y la creciente sospecha de que ninguno de ellos debería estar cerca de un niño. Y, contra todo pronóstico, la mezcla funciona. Me divertí mucho entrando en ese universo y viendo hasta dónde estaba dispuesto a llevarlo &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=613291"&gt;Casper Kelly&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La pega está en el cierre. &lt;b&gt;La película abre tantas puertas que luego no sabe muy bien cuáles cerrar.&lt;/b&gt; Su final deja demasiado a la interpretación y tiene algo de inconcluso; yo habría agradecido una resolución con más fuerza después de un viaje tan imaginativo. No arruina lo anterior, pero sí impide que termine de ser redonda.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Veredicto de Skullboo&lt;/b&gt;&lt;i&gt;Buddy&lt;/i&gt; es extraña, divertida y bastante más original de lo que parecía prometer la idea de «&lt;i&gt;una mascota infantil asesina&lt;/i&gt;». No todas sus ocurrencias encajan ni consigue rematar el cuento, pero qué gusto da encontrar una película con un mundo propio y ganas de jugar con él. 
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;☠️☠️☠️☠️☆ — 7/10&lt;/b&gt;Yo he disfrutado la visita. Eso sí, como vuelva a sonar la canción de bienvenida, salgo corriendo...</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47916"/>
+    <published>2026-12-10T22:53:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47917</id>
+    <title>El Jinete sin Cabeza volverá en 2028 con Sydney Sweeney: “Hollow” ya tiene fecha de estreno</title>
+    <updated>2026-12-11T07:13:31+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47917.jpg" class="img-responsive center-block am-content-img-noticia" alt="El Jinete sin Cabeza volverá en 2028 con Sydney Sweeney: “Hollow” ya tiene fecha de estreno" title="El Jinete sin Cabeza volverá en 2028 con Sydney Sweeney: “Hollow” ya tiene fecha de estreno" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    Sony ha fijado el &lt;b&gt;11 de febrero de 2028&lt;/b&gt; como fecha de estreno en los cines estadounidenses de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44795" class="am-entity-link" data-tipo="pelicula" data-id="44795"&gt;Hollow&lt;/a&gt;, la reinterpretación de la leyenda de Sleepy Hollow protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=238082" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="238082"&gt;Sydney Sweeney&lt;/a&gt;. El anuncio, recogido por &lt;a href="https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246/" target="_blank" rel="noopener"&gt;Deadline&lt;/a&gt;, sitúa el regreso del Jinete sin Cabeza en el fin de semana previo a San Valentín.
+&lt;br&gt;
+&lt;br&gt;La película estará escrita y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=377300" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="377300"&gt;Lindsey Anderson Beer&lt;/a&gt;, que adaptará su propia novela de debut. Su propuesta combina &lt;b&gt;atmósfera gótica, intriga psicológica y elementos de thriller erótico&lt;/b&gt;, con una historia construida alrededor de Katrina Van Tassel, el personaje que interpretará Sweeney.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Katrina, en el centro del misterio sobrenatural&lt;/b&gt;&lt;/h3&gt;La nueva versión dará protagonismo a Katrina dentro de un peligroso triángulo amoroso con Brom Bones e Ichabod Crane. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=536001" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="536001"&gt;Belmont Cameli&lt;/a&gt; interpretará a Brom, mientras que &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=379575" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="379575"&gt;Nicholas Galitzine&lt;/a&gt; encarnará a Ichabod, según detalla &lt;a href="https://bloody-disgusting.com/movie/3978125/hollow-reimagining-sets-2028-release/" target="_blank" rel="noopener"&gt;Bloody Disgusting&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;El relato de Washington Irving ya dio origen a &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=181" class="am-entity-link" data-tipo="pelicula" data-id="181"&gt;Sleepy Hollow&lt;/a&gt; (1999), dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=45120" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="45120"&gt;Tim Burton&lt;/a&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=60" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="60"&gt;Johnny Depp&lt;/a&gt; como Ichabod y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1094" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1094"&gt;Christina Ricci&lt;/a&gt; como Katrina. En esta ocasión, el punto de partida será la reinvención literaria de Beer y su mirada sobre el personaje femenino.
+&lt;br&gt;
+&lt;br&gt;Sweeney también participará como productora a través de Honey Trap, junto a LuckyChap y Lab Brew, la compañía de Beer. 
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47917"/>
+    <published>2026-12-11T07:13:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47918</id>
+    <title>“Resident Evil”, de Zach Cregger, gana el premio a mejor adaptación en The Game Awards 2026</title>
+    <updated>2026-12-11T07:22:18+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47918.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=40265" class="am-entity-link" data-tipo="pelicula" data-id="40265"&gt;Resident Evil&lt;/a&gt;, dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=68683" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="68683"&gt;Zach Cregger&lt;/a&gt;, ha ganado el &lt;b&gt;premio a la mejor adaptación en The Game Awards 2026&lt;/b&gt;. El largometraje figura como vencedor en el &lt;a href="https://thegameawards.com/winners/best-adaptation" target="_blank" rel="noopener"&gt;palmarés oficial&lt;/a&gt; de la categoría, que reconoce el traslado de los videojuegos a otros medios de entretenimiento.
+&lt;/p&gt;
+&lt;p&gt;El premio se suma al recorrido comercial de esta nueva versión cinematográfica del universo de Capcom. La película ya ha superado los &lt;/p&gt;&lt;p&gt;&lt;b&gt;400 millones de dólares de recaudación mundial&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;   &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/dU-Sp8vAeLE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=dU-Sp8vAeLE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una historia original dentro del universo de Capcom&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Protagonizada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=35162" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="35162"&gt;Austin Abrams&lt;/a&gt;, la película sigue a Bryan, un mensajero médico que acepta entregar un paquete urgente en un hospital y acaba atrapado en medio de un brote. Su misión se transforma en una lucha por sobrevivir entre criaturas mutadas y peligros que desbordan cualquier preparación.
+&lt;/p&gt;
+&lt;p&gt;Cregger construyó la adaptación alrededor de personajes nuevos y una trama independiente. Como &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/noticia.php?film=47521" target="_blank" rel="noopener"&gt;explicó en noviembre al hablar de su relación con la franquicia&lt;/a&gt;, su intención era trasladar al cine las sensaciones de supervivencia, vulnerabilidad y peligro que asociaba a los videojuegos. &lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47918"/>
+    <published>2026-12-11T07:22:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47919</id>
+    <title>“Oddity” encabeza cinco películas de terror y suspense que acaban de llegar a Prime Video</title>
+    <updated>2026-12-11T07:52:23+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_tnt_50_312e53dc801c46be064021f6.jpg" /&gt;&lt;/p&gt;Prime Video vuelve a mover el catálogo y esta vez hay cinco películas para quienes disfrutan del suspense con distintas dosis de oscuridad. La más llamativa es &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45395"&gt;Oddity&lt;/a&gt;, una de esas historias que consiguen que un simple objeto en una habitación dé más miedo que una colección entera de sustos.
+&lt;br /&gt;
+&lt;br /&gt;La acompañan un robo que acaba en encerrona, una investigación en el Londres victoriano, una maternidad cada vez más inquietante y un clásico del thriller erótico. Aquí va la selección para elegir película sin perder media noche navegando por el menú.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45395"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER01Oddity (2024)La hermana gemela de una mujer asesinada llega a la casa donde ocurrió el crimen para averiguar qué pasó. Es ciega, tiene una relación bastante particular con los objetos y trae consigo un maniquí de madera que nadie querría tener sentado a su mesa. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45395"&gt;Oddity&lt;/a&gt; no necesita mucho más para poner nervioso al personal.
+&lt;br /&gt;
+&lt;br /&gt;Damian McCarthy juega con los espacios vacíos y con lo que creemos haber visto al fondo del plano. Es una película pequeña y muy bien medida: cuando llega el susto, suele llevar un buen rato preparándolo. Si hay que escoger una sola de estas cinco, empezaríamos por esta.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=39364"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER024x4 (2019)Un ladrón entra en un todoterreno para desvalijarlo y descubre que no puede salir. El dueño ha preparado el vehículo como una trampa y puede controlarlo a distancia. En &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=39364"&gt;4x4&lt;/a&gt;, la puerta cerrada es solo el comienzo: el calor, la falta de agua y la incertidumbre van haciendo el resto.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=103362"&gt;Mariano Cohn&lt;/a&gt; exprime una idea sencilla sin alejarse demasiado del habitáculo. &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=323829"&gt;Peter Lanzani&lt;/a&gt;&lt;/b&gt; sostiene buena parte de la película prácticamente solo, mientras la historia se vuelve más incómoda cuando empieza a preguntarse quién merece realmente nuestra simpatía.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=26996"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER03Los misteriosos asesinatos de Limehouse (2016)En el Londres de finales del siglo XIX, una serie de crímenes brutales tiene a la ciudad pendiente de un asesino al que llaman el Golem. Un inspector sigue las pistas mientras un caso aparentemente distinto, el de una mujer acusada de matar a su marido, empieza a cruzarse con la investigación.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=26996"&gt;Los misteriosos asesinatos de Limehouse&lt;/a&gt; adapta la novela de Peter Ackroyd y tiene a &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2112"&gt;Bill Nighy&lt;/a&gt;&lt;/b&gt; en el papel del detective Kildare, con &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=252227"&gt;Olivia Cooke&lt;/a&gt;&lt;/b&gt; como Lizzie Cree. Si os gustan los callejones con niebla, las sospechas que cambian de dirección y los crímenes de época, aquí hay material.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48418"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER04
+&lt;br /&gt;Mother's Baby (La semilla, 2025)Julia acaba de tener un hijo después de un parto complicado. Debería estar empezando una nueva etapa, pero no consigue reconocer al bebé como suyo y cada gesto de quienes la rodean aumenta sus sospechas. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48418"&gt;Mother's Baby (La semilla)&lt;/a&gt; se instala en esa duda sin dar respuestas fáciles desde el principio.
+&lt;br /&gt;
+&lt;br /&gt;La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=659494"&gt;Johanna Moder&lt;/a&gt; mezcla el miedo a que algo le haya pasado al niño con otro bastante más cotidiano: que nadie crea a Julia. Es la propuesta de la lista para quien prefiera salir de la sesión discutiendo qué ha visto exactamente.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=2802"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER05
+&lt;br /&gt;Instinto básico (1992)Un asesinato coloca a la escritora Catherine Tramell en el centro de la investigación. El detective Nick Curran se acerca a ella convencido de que puede descubrir la verdad, aunque pronto queda claro que mantener las distancias no es precisamente su fuerte. Así arranca &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2802"&gt;Instinto básico&lt;/a&gt;, que sigue funcionando mucho más allá de la escena que todo el mundo recuerda.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=40816"&gt;Paul Verhoeven&lt;/a&gt; convierte la atracción y la sospecha en un juego bastante venenoso. &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2402"&gt;Sharon Stone&lt;/a&gt;&lt;/b&gt; domina la pantalla y &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1470"&gt;Michael Douglas&lt;/a&gt;&lt;/b&gt; hace de un policía que cree controlar la situación hasta que deja de hacerlo. Una buena ocasión para verla de nuevo, o para descubrir por qué dio tanto que hablar.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47919"/>
+    <published>2026-12-11T07:52:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47920</id>
+    <title>“Fallout” presenta el primer teaser de su temporada 3 y anuncia su regreso para verano de 2027</title>
+    <updated>2026-12-11T10:10:14+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47920.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Prime Video ha presentado el &lt;b&gt;primer teaser de la tercera temporada de &lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4000" class="am-entity-link" data-tipo="serie" data-id="4000"&gt;Fallout&lt;/a&gt;&lt;/b&gt; durante The Game Awards. El avance sitúa el regreso de la adaptación de los videojuegos de Bethesda en &lt;b&gt;verano de 2027&lt;/b&gt;, según recoge &lt;a href="https://www.joblo.com/fallout-season-3-trailer/" target="_blank" rel="noopener"&gt;JoBlo&lt;/a&gt;, aunque todavía no concreta el día del estreno.
+&lt;/p&gt;
+&lt;p&gt;El clip, de unos 45 segundos y ya publicado por Prime Video España, incluye una advertencia: “Ya no eres lo más aterrador que hay por aquí”. Entre sus imágenes deja ver parte de un enorme robot junto a una estructura metálica, anticipando una nueva amenaza para los habitantes del Yermo.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/fnmZEeTRDBM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=fnmZEeTRDBM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Aaron Paul y otros nuevos rostros se suman al Yermo&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La temporada contará con las incorporaciones ya anunciadas de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=21683" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="21683"&gt;Aaron Paul&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=14803" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="14803"&gt;Emily Mortimer&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=325557" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="325557"&gt;Manny Jacinto&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=463759" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="463759"&gt;Thomasin McKenzie&lt;/a&gt;. La &lt;a href="https://www.aboutamazon.com/news/entertainment/fallout-season-2-season-3-prime-video" target="_blank" rel="noopener"&gt;información oficial de Amazon&lt;/a&gt; confirma sus fichajes, aunque mantiene en reserva sus personajes.
+&lt;/p&gt;
+&lt;p&gt;Regresan &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=33180" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="33180"&gt;Ella Purnell&lt;/a&gt; como Lucy MacLean, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=29683" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="29683"&gt;Walton Goggins&lt;/a&gt; como Cooper Howard, el Necrófago, y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=401496" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="401496"&gt;Aaron Moten&lt;/a&gt; como Maximus. También continúan &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=874" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="874"&gt;Kyle MacLachlan&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38956" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="38956"&gt;Moisés Arias&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=540731" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="540731"&gt;Frances Turner&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;Geneva Robertson-Dworet y Graham Wagner siguen al frente como creadores y showrunners de la serie, producida por Amazon MGM Studios y Kilter Films en colaboración con Bethesda Game Studios y Bethesda Softworks.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47920"/>
+    <published>2026-12-11T10:10:14+00:00</published>
   </entry>
 </feed>
