@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-11T11:55:24+00:00</updated>
+  <updated>2026-12-12T08:28:00+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,144 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709834</id>
-    <title>MANIAC MANSION llega al ZX Spectrum</title>
-    <updated>2026-10-25T12:21:13+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/Maniac-Mansion-Spectrum-escritorio.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;En completa primicia tenemos el placer de anunciar el lanzamiento del mítico juego &lt;strong&gt;Maniac Mansion&lt;/strong&gt; para ZX Spectrum 128 Kb. Sí, como lo oís. El clásico juego de Lucasfilm Games lanzado entre otras plataformas en Commodore 64 y PC, llega hoy mismo al Spectrum en una conversión asombrosa.&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img decoding="async" src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/maniac-mansion-spectrum-bernard-1024x721.png" alt="Maniac Mansion Spectrum" class="wp-image-197709838" srcset="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/maniac-mansion-spectrum-bernard-1024x721.png 1024w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/maniac-mansion-spectrum-bernard-300x211.png 300w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/maniac-mansion-spectrum-bernard-768x541.png 768w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/maniac-mansion-spectrum-bernard.png 1071w" sizes="(max-width: 1024px) 100vw, 1024px"&gt;&lt;figcaption class="wp-element-caption"&gt;Un sueño hecho realidad para muchos&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Parecía imposible que un Spectrum pudiera algún día correr un juego tan grande y complejo pero &lt;strong&gt;Outsoftware&lt;/strong&gt;, &lt;a href="https://www.elmundodelspectrum.com/preservacion-y-conversiones-de-spectrum-y-otras-plataformas-clasicas/"&gt;de la que os hablamos hace unos días&lt;/a&gt;, con ayuda de la IA ha hecho realidad un sueño casi imposible.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Reconocemos nuestra influencia en este hito. Tras probar Blake’s 7, una aventura point and clic, le propusimos a Simone si este reto, el de convertir Maniac Mansion al Spectrum, sería posible. Y vaya si lo era. En tiempo record aquí tenéis &lt;a href="https://outsoftware.it/giochi/maniac-mansion-sinclair-zx-spectrum-128k/" target="_blank" rel="noreferrer noopener"&gt;el enlace de descarga&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El juego invita a ser mejorado en futuras versiones. Inevitablemente hay tiempos de carga algo largos, el sonido de los grillos es molesto, los personajes quizá podrían tener algún tipo de máscara para evitar el contorno irregular, etc. pero hay que reconocer que es un prodigio técnico. ¿Alguien se hubiera podido imaginar hace unos años que cargaríamos el Maniac Mansion en un Spectrum?&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;¿Quieres verlo en acción? Dale al PLAY:&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El juego se ofrece en interfaz DISCIPLE / +D. Sabemos que muchos de vosotros nunca habéis cargado un juego de esta manera. Pues bien, tenéis que poner en el emulador un modelo 128 Kb de Spectrum y desde su BASIC poner RUN. Para insertar el disco (archivo .mgt de la descarga) hay que seguir un procedimiento concreto. Os vamos a resumir más o menos como sería en varios de los emuladores más conocidos:&lt;/p&gt;
-
-
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar Maniac Mansion en Fuse&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔥 Selecciona el modelo &lt;strong&gt;ZX Spectrum 128K&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔌 Activa la interfaz de disco &lt;strong&gt;+D&lt;/strong&gt; en las opciones de periféricos.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Inserta el archivo &lt;code&gt;.mgt&lt;/code&gt; en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe &lt;code&gt;RUN&lt;/code&gt; y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar Maniac Mansion en ZEsarUX&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔥 Selecciona el modelo &lt;strong&gt;ZX Spectrum 128K&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔌 Activa la emulación de la interfaz de disco &lt;strong&gt;MGT / +D&lt;/strong&gt;, si está disponible en tu versión.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Inserta el archivo &lt;code&gt;.mgt&lt;/code&gt; en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe &lt;code&gt;RUN&lt;/code&gt; y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar Maniac Mansion en Retro Virtual Machine&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔥 Selecciona el modelo &lt;strong&gt;ZX Spectrum 128K&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔌 Activa la interfaz de disco &lt;strong&gt;DISCiPLE o +D&lt;/strong&gt;, si está disponible en tu versión.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Inserta el archivo &lt;code&gt;.mgt&lt;/code&gt; en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe &lt;code&gt;RUN&lt;/code&gt; y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar Maniac Mansion en Spectaculator&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔥 Selecciona &lt;strong&gt;Tools → Options → Hardware&lt;/strong&gt; y activa la interfaz &lt;strong&gt;MGT/Datel Plus D Disk Interface&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Abre &lt;strong&gt;View → Disk Drives&lt;/strong&gt; y carga el archivo &lt;code&gt;.mgt&lt;/code&gt; en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe &lt;code&gt;RUN&lt;/code&gt; y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Importante:&lt;/strong&gt; deja el disco insertado durante toda la partida, ya que el juego necesita cargar datos a medida que avanzas.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://outsoftware.it/es/juegos/maniac-mansion-sinclair-zx-spectrum-128k/" target="_blank" rel="noreferrer noopener"&gt;Descargar Maniac Mansion para Spectrum&lt;/a&gt;&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/maniac-mansion-llega-al-zx-spectrum/"/>
-    <published>2026-10-25T12:21:13+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709845</id>
     <title>Rompelatas y el secreto de las gemas, nueva aventura para Spectrum 128K</title>
@@ -1997,5 +1859,85 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/operation-iron-fist-fisica-e-ingenio-para-spectrum/"/>
     <published>2026-12-11T11:55:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197709992</id>
+    <title>Prehistorik 2 llegará al ZX Spectrum más de 30 años después</title>
+    <updated>2026-12-12T08:28:00+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/prehistorik2.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;Hay juegos que, por la época en la que aparecieron, nunca llegaron a tener su correspondiente versión para ZX Spectrum. Afortunadamente, la escena actual se está encargando de saldar algunas de esas cuentas pendientes. El último en sumarse a esta lista es nada menos que &lt;strong&gt;Prehistorik 2&lt;/strong&gt;, el clásico de Titus publicado en 1993 para PC y Amstrad CPC.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Su responsable es &lt;strong&gt;Dmytro Arkhypenko&lt;/strong&gt;, un nombre que seguramente os sonará porque hace un par de meses os hablamos de su sorprendente &lt;a href="https://www.elmundodelspectrum.com/flashback-podria-llegar-al-zx-spectrum/" data-type="post" data-id="197709738"&gt;conversión de Flashback al ZX Spectrum&lt;/a&gt;. Si aquella propuesta nos parecía ambiciosa, atención a lo que nos trae ahora.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Prehistorik 2 es uno de esos plataformas que muchos recordamos con especial cariño. Un cavernícola armado con una enorme porra, multitud de enemigos, alimentos que recoger, secretos por descubrir y unos gráficos cargados de personalidad. La versión de Amstrad CPC fue especialmente meritoria y demostró lo que todavía podía ofrecer aquel ordenador en pleno año 1993.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Lo mejor de las versiones de PC y Amstrad&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Lo interesante de esta conversión para Spectrum 128K es que combina elementos de las dos versiones originales.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Arkhypenko ha trasladado la lógica del juego de Amstrad CPC, respetando el comportamiento del protagonista, los enemigos, los objetos y los diferentes mecanismos de los escenarios. Sin embargo, para el apartado gráfico ha utilizado como base los sprites y decorados de la versión VGA de PC, adaptándolos a las particularidades gráficas de nuestro querido ordenador.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El primer nivel reúne en un único mapa continuo las diferentes secciones de la versión de Amstrad, incluida la cueva de bonus. Todo ello con scroll tanto horizontal como vertical. La música y los efectos sonoros proceden también de la versión de CPC y han sido adaptados al AY del Spectrum.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
+
+&lt;/p&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Ya podéis probarlo&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Por el momento estamos ante una versión en desarrollo que permite jugar al primer nivel. Todavía quedan algunos detalles gráficos y pequeñas cuestiones por resolver, pero resulta realmente interesante comprobar hasta dónde ha llegado el proyecto.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Su autor ha habilitado una página desde la que podemos jugar directamente en el navegador, sin necesidad de instalar nada. También podemos descargar el archivo SNA para disfrutarlo en nuestro emulador favorito de Spectrum 128K.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Resulta curioso que dos ordenadores históricamente enfrentados como el Amstrad y el Spectrum acaben compartiendo, más de tres décadas después, uno de los títulos más emblemáticos de la última etapa comercial del CPC.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Entre Flashback y Prehistorik 2, está claro que vamos a tener que seguir muy de cerca los trabajos de Dmytro Arkhypenko.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¡Quién nos iba a decir en 1993 que acabaríamos jugando a Prehistorik 2 en nuestros Spectrum!&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://chvjak.github.io/Prehistoric2-zxspectrum/" rel="noopener"&gt;Puedes descargarlo o jugarlo online aquí&lt;/a&gt;.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/prehistorik-2-llegara-al-zx-spectrum-mas-de-30-anos-despues/"/>
+    <published>2026-12-12T08:28:00+00:00</published>
   </entry>
 </feed>
