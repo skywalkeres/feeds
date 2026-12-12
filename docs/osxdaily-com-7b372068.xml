@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-12-11T02:00:54+00:00</updated>
+  <updated>2026-12-11T15:09:16+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,36 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136440</id>
-    <title>Cyber Monday Deals: $15 Amazon Credit with Purchase of $100+ Apple Gift Card</title>
-    <updated>2026-11-30T14:30:20+00:00</updated>
-    <author>
-      <name>OSXDaily</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;a href="https://link.amazon/B0gjKGSqd" target="_blank" rel="nofollow"&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-gift-card-610x387.jpg" alt="" class="aligncenter size-large wp-image-136441" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-gift-card-610x387.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-gift-card-300x190.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-gift-card-768x487.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/apple-gift-card.jpg 1500w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon is offering free $15 of Amazon Credit with the purchase of $100 (or more) Apple Gift Card. If you were thinking of getting someone, or yourself, an Apple Gift Card anyway, this is a particularly fantastic deal since you get an Amazon credit as well. &lt;/p&gt;
-&lt;p&gt;To get the Amazon credit, add the Apple gift card to your cart as usual, then Go to Cart, and you the Amazon credit should be automatically applied at checkout. The Apple Gift cards are for e-delivery by email. &lt;/p&gt;
-
-&lt;p&gt;Don’t miss &lt;a href="https://osxdaily.com/2026/11/29/cyber-monday-deals-300-off-16-proled-macbook-pro-100-off-airpods-pro-3-100-off-ipad-air-more/"&gt;many other great Cyber Monday Deals from Amazon here&lt;/a&gt; while you’re shopping.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;FTC: OSXDaily is an affiliate partner with Amazon, meaning if you click a link and make a purchase, we may receive a small payment which goes towards keeping the site running.&lt;/em&gt;&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/11/30/cyber-monday-deals-15-amazon-credit-with-purchase-of-100-apple-gift-card/"/>
-    <published>2026-11-30T14:30:20+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136446</id>
     <title>3rd Beta of iOS 27.3 &amp; MacOS 27.3 Available for Testing</title>
@@ -594,5 +564,62 @@ This update brings enhancements to Siri AI, along with other features and bug fi
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/12/10/homeview-27-3-update-released-with-3rd-party-ai-support-new-features-bug-fixes/"/>
     <published>2026-12-11T02:00:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136445</id>
+    <title>7 Apps to Decorate Your Mac for Christmas &amp; the Holiday Season</title>
+    <updated>2026-12-11T15:09:16+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/decorate-mac-christmas-610x418.jpg" alt="Decorate your Mac for Christmas" class="aligncenter size-large wp-image-136547" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/decorate-mac-christmas-610x418.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/decorate-mac-christmas-300x205.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/decorate-mac-christmas-768x526.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/decorate-mac-christmas-1536x1052.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/decorate-mac-christmas-2048x1403.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Want to decorate your Mac for the holiday season? Here’s a list of some of the fun free apps out there you can use to customize your Mac for the holiday season. From snow falling on your desktop, to Christmas lights strung along the screen, to sweaters that wrap around each Mac window, desktop Christmas trees, a lovely falling snow screen saver, and many beautiful and thematic wallpaper options, check these out and have fun:&lt;/p&gt;
+&lt;h3&gt;Falling Snow on the Desktop&lt;/h3&gt;
+&lt;p&gt;Whether you want a full blown blizzard or just some gentle falling snow, there are multiple great options for MacOS:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://chonkbase.net/griswold/" target="_blank"&gt;Griswold&lt;/a&gt; – falling snow that accumulates on screen, has interactive physics, and many more features and surprises&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/rblackthorne/MacSnow/releases" target="_blank"&gt;MacSnow&lt;/a&gt; – simple falling snow focus only, with adjustments for size of snowflakes and fall speed&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://apps.apple.com/us/app/snowy/id6755752326" target="_blank"&gt;Snowy&lt;/a&gt; – snowflakes that gather on windows that you can build a snowman with, plus Xmas lights&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Christmas Lights&lt;/h3&gt;
+&lt;p&gt;Virtual Christmas lights really can set the holiday mood, here are two free options:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://chonkbase.net/griswold/" target="_blank"&gt;Griswold&lt;/a&gt; – highly customizable Christmas lights hanging from the menu bar&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://snowymac.app/" target="_blank"&gt;Snowy&lt;/a&gt; – Christmas lights from the menu bar or around the screen&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Window Sweaters &amp;amp; Christmas Trees&lt;/h3&gt;
+&lt;p&gt;If you want to make your Mac look very unique, try Window Sweaters. And if you like the idea of a virtual Christmas tree on your screen, that’s available too:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/saragordic/window-sweaters" target="_blank"&gt;Window Sweaters&lt;/a&gt; – just as it sounds, places festive knitted sweaters around your windows as a border, a fun customization&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://xmastreeapp.com/"&gt;XmasTreeApp&lt;/a&gt; – is a Christmas tree on your Mac, another fun one&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/09/window-sweaters-mac-window-style-fun-1-610x521.jpg" alt="Window Sweaters customization options 2" class="aligncenter size-large wp-image-135740" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/09/window-sweaters-mac-window-style-fun-1-610x521.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/09/window-sweaters-mac-window-style-fun-1-300x256.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/09/window-sweaters-mac-window-style-fun-1-768x656.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/09/window-sweaters-mac-window-style-fun-1-1536x1312.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/09/window-sweaters-mac-window-style-fun-1.jpg 1936w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;h3&gt;Winter Snowflake Screen Saver&lt;/h3&gt;
+&lt;p&gt;What better way to decorate your unattended Mac than a lovely falling snow screen saver? &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/rblackthorne/WinterSnow-Screen-Saver/releases" target="_blank"&gt;WinterSnow&lt;/a&gt; – a beautiful falling snow screen saver for Mac&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/wintersnow-snowflake-mac-screen-saver-610x381.jpg" alt="WinterSnow is a falling snowflake screen saver for Mac" class="aligncenter size-large wp-image-136548" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/wintersnow-snowflake-mac-screen-saver-610x381.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/wintersnow-snowflake-mac-screen-saver-300x188.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/wintersnow-snowflake-mac-screen-saver-768x480.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/wintersnow-snowflake-mac-screen-saver-1536x960.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/wintersnow-snowflake-mac-screen-saver-2048x1280.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;h3&gt;Holiday &amp;amp; Christmas Wallpapers&lt;/h3&gt;
+&lt;p&gt;Wallpapers aren’t apps, but having a nice seasonal wallpaper is a great way to put your Mac into the festive spirit, and Unsplash is perhaps the best free high-resolution image site on the web, with endless great photos that can be used for wallpapers:&lt;/p&gt;
+
+&lt;p&gt;If you’re a regular reader here you might have recognized a few of these apps, so perhaps your Mac is already decorated in the holiday spirit. Are we missing any fun apps for the season? Share them with us in the comments!&lt;/p&gt;
+&lt;p&gt;Seasons Greetings, Happy Holidays, and Merry Christmas!&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/11/7-apps-to-decorate-your-mac-for-christmas-the-holiday-season/"/>
+    <published>2026-12-11T15:09:16+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-09T17:34:43+00:00</updated>
+  <updated>2026-12-11T11:55:24+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,218 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709829</id>
-    <title>Preservación y conversiones de Spectrum y otras plataformas clásicas</title>
-    <updated>2026-10-21T17:27:00+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/outsoftware.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;En el universo de los ordenadores domésticos de los años 80 y 90 hay nombres que resuenan con fuerza por su constancia, su rigor y su amor genuino por el hardware y el software de la época. Uno de ellos es &lt;strong&gt;Outsoftware &lt;/strong&gt;(también ligado históricamente a Outsoft y Squonk), un proyecto italiano con una trayectoria que se remonta a 1985 y que hoy, en 2026, sigue más vivo que nunca.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Su web, que estrena reciente traducción a español: &lt;a href="https://outsoftware.it/es/" target="_blank" rel="noreferrer noopener"&gt;(https://outsoftware.it/es/)&lt;/a&gt;, es una puerta de entrada perfecta para explorar su trabajo: preservación digital, conversiones y ports a múltiples máquinas clásicas, y una nueva fase creativa asistida por herramientas modernas como ChatGPT y Codex.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lo que más nos interesa a los spectrumeros —y con razón— son sus conversiones y ports a ZX Spectrum y sistemas relacionados. Pero hay mucho más: un archivo histórico impresionante, miles de volcados de soportes originales y una colección creciente de juegos nuevos o adaptados para Sinclair QL, SAM Coupé, Timex 2068, Spectrum 128K/+3, Einstein 256, MSX, Amstrad CPC, Atari ST/Falcon y más.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Orígenes: de la escena Spectrum de 1985 a la actualidad&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Outsoftware nace en la escena ZX Spectrum en 1985, explorando juegos, conversiones multicarga y los sistemas de disco MGT DISCiPLE y +D. La actividad se amplía al Atari ST en 1987 y al PC en 1992. Desde muy pronto se centra en recopilar, adaptar, desproteger y comprimir software para que funcione cómodamente desde disco.El archivo histórico documenta esta labor con detalle:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Serie Outsoft 1987–1993: 154 disquetes con recopilaciones de Spectrum 48K/128K, conversiones a disco y multicargas (las multicargas atribuidas a Squonk).&lt;/li&gt;
-
-
-
-&lt;li&gt;Colección “Old Outsoft” con títulos antiguos seleccionados y muy comprimidos.&lt;/li&gt;
-
-
-
-&lt;li&gt;Disco de utilidades (Art Studio, Tasword 3, etc.).&lt;/li&gt;
-
-
-
-&lt;li&gt;Primeras transferencias a emuladores: 18 contenedores T64 de septiembre de 1995 con software de Commodore 64.&lt;/li&gt;
-
-
-
-&lt;li&gt;Continuación moderna: recopilaciones +3 de Outsoft (2018–2022), MGT Outsoft 2025 (homebrew y clásicos) y la colección MGT Squonk 2023–2026 (89 imágenes), base de posteriores adaptaciones a SAM Coupé y Timex.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En total, cientos de archivos históricos disponibles para descarga, con fichas, directorios originales y capturas tomadas directamente de los discos.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Preservación digital: miles de soportes recuperados&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Desde 1993 Outsoftware realiza transferencias a emuladores. En 2016 arranca una etapa especialmente intensa dedicada a los Microdrive del Sinclair QL (OutSoft se ocupa de los volcados; MaxRaf del archivo, catalogación y listas). La herramienta µDump 2, desarrollada por Daniele Terdina a partir de una idea de ambos, mejora la calidad de las capturas. El trabajo se amplía a muchos otros sistemas y a disquetes, incluyendo capturas de flujo con Greaseweazle.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Las cifras actuales de la sección de preservación digital son impresionantes:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Más de 5.643 fichas de catálogo y 5.911 archivos descargables.&lt;/li&gt;
-
-
-
-&lt;li&gt;Sinclair QL: ~1.743 volcados.&lt;/li&gt;
-
-
-
-&lt;li&gt;SAM Coupé: ~1.409.&lt;/li&gt;
-
-
-
-&lt;li&gt;ZX Spectrum: 769.&lt;/li&gt;
-
-
-
-&lt;li&gt;Spectrum +3: 391.&lt;/li&gt;
-
-
-
-&lt;li&gt;Amstrad CPC, Atari ST, C64, ZX81, Atari 8-bit, Apple II, Macintosh Classic, Amiga, TRS-80… y más.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Cada ficha documenta el programa y el soporte conservado. Hay también un vínculo con The Spectrum Box, el proyecto de MaxRaf dedicado al homebrew de ZX Spectrum.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Conversiones y nuevas creaciones: 63 ediciones y más de 300 adaptaciones&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El catálogo de juegos reúne 63 ediciones para 9 ordenadores clásicos y 302 adaptaciones (muchas de ellas conversiones de Spectrum a otras máquinas o viceversa). Destacan especialmente:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Sinclair QL: Manic Miner, Jet Set Willy, Atic Atac, Boulder Dash, Prince of Persia, Rick Dangerous, Maniac Mansion, The Great Escape, Exolon, H.E.R.O., Skool Daze, Back to Skool, Everyone’s a Wally, Contact Sam Cruise, Dig Dug, Tetris, Time Bandit, Defender of the Crown y muchos más (formatos MDV e IMG).&lt;/li&gt;
-
-
-
-&lt;li&gt;SAM Coupé (modo 4 o 3): Arkanoid, Boulder Dash, Donkey Kong, Jetpac, Maniac Mansion, Skool Daze, The Abbey of Crime, Westen House, Tiny Quest, etc.&lt;/li&gt;
-
-
-
-&lt;li&gt;Timex 2068, Tatung Einstein 256, MSX, Amstrad CPC, Atari ST/Falcon.&lt;/li&gt;
-
-
-
-&lt;li&gt;Conversiones de colecciones Spectrum (Squonk, Homebrew, Topo Siglo XXI) a SAM Coupé y Timex 2068.&lt;/li&gt;
-
-
-
-&lt;li&gt;Títulos recientes para Spectrum 128K: Encounter, Space 1999, Oric Boulder Dash…&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En 2026 arranca un nuevo capítulo: crear y convertir juegos para ordenadores clásicos con ayuda de ChatGPT y Codex, manteniendo el hardware de época y la misma curiosidad de siempre.&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img decoding="async" src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/Blaks7-spectrum-1024x830.png" alt="Blake’s 7 Spectrum" class="wp-image-197709831" srcset="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/Blaks7-spectrum-1024x830.png 1024w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/Blaks7-spectrum-300x243.png 300w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/Blaks7-spectrum-768x623.png 768w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/Blaks7-spectrum.png 1183w" sizes="(max-width: 1024px) 100vw, 1024px"&gt;&lt;figcaption class="wp-element-caption"&gt;Una auténtica aventura point and clic basada en la serie de TV&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;h2 class="wp-block-heading"&gt;Blake’s 7 para Sinclair ZX Spectrum 128K — una auténtica aventura point &amp;amp; click&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Dentro de las nuevas conversiones hay algo que nos ha llamado mucho la atención. La última incorporación (y la que más merece la pena destacar) es &lt;strong&gt;Blake’s 7&lt;/strong&gt; para Spectrum 128K. Se trata de la conversión de la &lt;strong&gt;aventura gráfica point &amp;amp; click&lt;/strong&gt; originalmente desarrollada para Oric por José María “Chema” Enguita (Defence Force, 2017). El original recibió un 93 % en Retro Gamer y se inspiraba en las clásicas aventuras de LucasArts (Maniac Mansion, The Secret of Monkey Island) y, por supuesto, en la serie de televisión británica de la BBC creada por Terry Nation (1978–1981) y que llegó a TVE (aunque solo emitieron la primera temporada).&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En el juego interpretas a Roj Blake, un ciudadano aparentemente contento que vive en una de las ciudades-cúpula de la Tierra bajo el control de la Federación Terrana. Pronto descubrirás que las cosas no son lo que parecen: pesadillas, preocupaciones por tu familia y el encuentro con Ravella te empujarán a cuestionarlo todo y a iniciar el camino que convertirá a Blake en una leyenda.La versión Spectrum de Outsoftware incluye:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Textos en inglés (¿podría traducirse a español?), presentación, gráficos y sonido AY.&lt;/li&gt;
-
-
-
-&lt;li&gt;Cinco formatos de disco con multiload: DSK (+3), MGT (+D/DISCiPLE), OPD (Opus Discovery), TRD (Beta Disk/TR-DOS) y KDI (Kempston Disc + KDOS 128A6).&lt;/li&gt;
-
-
-
-&lt;li&gt;Controles intuitivos: puntero con QAOP, cursores o joystick; selección de verbos y objetos; menú in-game (teclado, Kempston, Sinclair); atajos numéricos; carga del último autosave.&lt;/li&gt;
-
-
-
-&lt;li&gt;Créditos claros: juego original de Chema Enguita / Defence Force; conversión Spectrum por OutSoftware usando ChatGPT &amp;amp; Codex.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Es, simplemente, genial: una de las pocas (y de las mejores) aventuras point &amp;amp; click “de verdad” disponibles en el Spectrum 128K. Explorar escenarios, hablar con personajes, recoger objetos y resolver enigmas con el estilo clásico de las aventuras gráficas de finales de los 80 y principios de los 90 funciona de maravilla.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Una web con todo, en español y lista para explorar&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Todo está perfectamente organizado en &lt;a href="https://outsoftware.it/es/" target="_blank" rel="noreferrer noopener"&gt;https://outsoftware.it/es/&lt;/a&gt;:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;Catálogo de juegos con descargas ZIP por máquina y fichas informativas en español.&lt;/li&gt;
-
-
-
-&lt;li&gt;Sección de conversiones Spectrum.&lt;/li&gt;
-
-
-
-&lt;li&gt;Preservación digital con miles de fichas y archivos.&lt;/li&gt;
-
-
-
-&lt;li&gt;Archivo histórico completo.&lt;/li&gt;
-
-
-
-&lt;li&gt;Enlaces a proyectos relacionados como The Spectrum Box.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Outsoftware demuestra que la pasión por los ordenadores clásicos no es solo nostalgia: es trabajo riguroso de preservación, adaptación técnica y, ahora, creación renovada. Para los lectores de El Mundo del Spectrum, su labor con conversiones al Spectrum (y desde el Spectrum) y la llegada de una auténtica point &amp;amp; click como Blake’s 7 son motivos de sobra para visitar la web, descargar, probar y agradecer décadas de dedicación.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/preservacion-y-conversiones-de-spectrum-y-otras-plataformas-clasicas/"/>
-    <published>2026-10-21T17:27:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709834</id>
     <title>MANIAC MANSION llega al ZX Spectrum</title>
@@ -2147,5 +1935,67 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/teki-teki-un-nuevo-juego-de-puzles-para-zx-spectrum-de-iron-chip/"/>
     <published>2026-12-09T17:34:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197709988</id>
+    <title>Operation Iron Fist: física e ingenio para Spectrum</title>
+    <updated>2026-12-11T11:55:24+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/Operation-Iron-Fist.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;Nos encantan esos juegos que nos obligan a observar la pantalla y darle vueltas a la cabeza. &lt;strong&gt;Operation Iron Fist&lt;/strong&gt;, es la ópera prima de Lesbeziers para nuestros Spectrums. Y vaya ópera prima. Un juego hecho con cariño y muy buen hacer.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Con una filosofía que nos recuerda al fantástico &lt;em&gt;The Incredible Machine&lt;/em&gt;, este juego de puzles nos propone conducir una bola a través de diferentes escenarios para conectar dos puntos de alimentación eléctrica. La particularidad es que no podemos controlar directamente la bola, sino modificar los elementos que encontrará a su paso.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Rampas, cintas transportadoras, ventiladores, imanes, trampolines, cañones y superficies con diferentes propiedades físicas serán nuestras herramientas para resolver cada uno de los desafíos. Tendremos que colocarlas, girarlas y combinarlas convenientemente antes de poner en marcha nuestro particular invento y comprobar si funciona.&lt;/p&gt;
+
+
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Si algo sale mal, podremos modificar nuestra creación y volver a intentarlo tantas veces como queramos. No hay vidas ni límite de tiempo, aunque su autor ya nos advierte de que no estamos ante un juego precisamente fácil.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Nos esperan 30 niveles&lt;/strong&gt;, con un sistema de contraseñas que nos permitirá retomar la partida, un motor de físicas en ensamblador Z80 y un atractivo apartado gráfico. Cada desafío superado activará uno de los mecanismos de una misteriosa máquina cuya verdadera capacidad descubriremos al completar el juego.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Como curiosidad, Matías (persona tras Lesbeziers) reconoce no tener conocimientos de programación y haber recurrido a la inteligencia artificial Claude para desarrollar el código y los efectos sonoros. El concepto, el diseño de los niveles y los gráficos son obra del propio autor, mientras que la música AY corre a cargo de su hijo, Springy-P.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Una propuesta tremendamente ingeniosa que aporta variedad al catálogo homebrew de nuestro querido ordenador. De esas que nos hacen disfrutar tanto encontrando la solución como viendo funcionar aquello que acabamos de construir. Este juego te pica desde la primera pantalla.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://lesbeziers.itch.io/operation-iron-fist" rel="noopener"&gt;&lt;strong&gt;Operation Iron Fist&lt;/strong&gt; está disponible gratuitamente en itch.io&lt;/a&gt;, tanto en castellano como en inglés, con sus correspondientes manuales de instrucciones y la posibilidad de realizar una aportación voluntaria.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Ojalá Matías se anime con más juegos para Spectrum. Si mantienen este nivel tendremos grandes lanzamientos en el futuro.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¡A estrujarse las neuronas!&lt;/p&gt;
+
+
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/operation-iron-fist-fisica-e-ingenio-para-spectrum/"/>
+    <published>2026-12-11T11:55:24+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-10T15:13:54+00:00</updated>
+  <updated>2026-12-11T22:27:35+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,54 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8205548303606872038</id>
-    <title>Civilization II is unofficially coming to the Commodore Amiga via AI/ghera</title>
-    <updated>2026-12-04T17:56:26+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVFBLypma-J89xJW20geTNPiJ71uAkdii39_zb9zFXuBXlwJpQVZdj5YZ4bBX46jiQcrhv7WUm3fIF9_k_Z4iIcRe6-ekEA4EQ6breiRmKP9AxjS7_d8Bx5N6T62vnyau0FqQ71w3s_4EiHAXyF9DZldgebewkQq3WrTyoZjS0hKSFufYK8FglcFJ5XMo/w1200-h630-p-k-no-nu/CIV.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8205548303606872038" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Developer ghera has just unveiled an unofficial port of Sid Meier’s Civilization II for the Commodore Amiga. Built with heavy AI assistance by the creator, who first cut his coding teeth on the platform as a kid—the project takes a clever technical route rather than rewriting the classic from scratch. Because the 1997 MacSoft/WizardWorks release includes a native 68k build, ghera's port runs the original Macintosh code directly while translating its system and Mac Toolbox calls for the Amiga. That means the core rules, map generation, and opponent AI remain 100% authentic to the original game, with players only needing their own copy of the 1997 Mac CD and a quick PC preparation script to get things running.&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/reVbNaKIRrw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=reVbNaKIRrw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Right now, the entire game is playable—complete with scenarios, the Civilopedia, and original sound effects—though the CD music and wonder videos are currently left out. While Amiga owners running RTG graphics cards will enjoy speeds matching or beating a real Mac under ShapeShifter, those on standard AGA setups (like a 68030 at 50MHz) will find the current chunky-to-planar conversion barely playable. Fortunately, ghera is already hard at work on a brand-new, native Intuition-based version inspired by the Amiga port of Colonization to give AGA users a much smoother experience. Amiga owners can grab the preview package right now via GitHub or in The Zone, with the full source code set to follow once everything is thoroughly tested.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://eab.abime.net/showthread.php?t=124679"&gt;Source &lt;/a&gt; 2) &lt;a href="https://github.com/ghera/civ2mac68k-amiga"&gt;Download&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/civilization-ii-is-unofficially-coming.html"/>
-    <published>2026-12-04T17:56:26+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2368962748760069079</id>
-    <title>Hopper Robo 512 - A 1983 Sega arcade platformer, available for the Amiga 500 via AI/Peppe74</title>
-    <updated>2026-12-05T19:44:21+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizS-Fjj8-PfE8r6hprURBos8cRcMg55_3HRcqtGiM9bqIWm9hJSzblauNfvhgeof5S7h1sHGyCmO1K8rqgUDGRTYZkIW-lOakl3MdZ_RfmjhEAnV2cjp_bIK0og_SUFdkD97ZQeP8lDiCxDj6Jaynb8NZbGSk0G3cwFYf3G4IfJDNJthdmklGT05Oh-gM/w640-h628/ahh.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2368962748760069079" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;A late night news article as developer Peppe74 has recently released Hopper Robo 512, a faithful port of Sega’s quirky 1983 arcade platformer. The game drops players into the metallic boots of a nimble little robot navigating industrial stages packed with ramps, springs, moving gears, and ledges. It is all about precision platforming—leaping across hazards and dodging rival droids while constantly keeping one eye on your dwindling energy bar before time runs out.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/l6zMUcDC0qY" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=l6zMUcDC0qY"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator this port replicates the exact logic and timing of the original coin-op cabinet so it feels indistinguishable from the 1983 arcade machine. Best of all, Peppe74 engineered this OCS conversion to run smoothly on any stock Amiga 500 with just 512K of RAM—alongside the Amiga 1000 equipped with the A1050 front panel expansion having full support for both PAL and NTSC machines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://peppe74.itch.io/hopper-robo-512"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/hopper-robo-512-1983-sega-arcade.html"/>
-    <published>2026-12-05T19:44:21+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1915812509899622805</id>
-    <title>RoboCop Arcade+ - Arcade to Amiga AGA conversion of Data East’s 1998 classic!</title>
-    <updated>2026-12-05T23:03:51+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7zx2Pe9B2zflOBeXXCmJJWPf0wm84hb-zfkANwhcxZ7I5458bL8wBkh2fxC37HAvlj7OEDWcf-RwO9D79irvCGPheO7fhUgO1BUsRBX809XXvN6iBaTFDg37O48LIJkUNcTIlrHK1UwlOVCleNAsPhWwpOLvLJA9R2nskmkNHtJJQ52-hgcBFzzVc_gw/w640-h546/robocop.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1915812509899622805" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Another RoboCop version has appeared, as Ranx has made available for testing RoboCop Arcade+ AGA. Built from the ground up for a stock Commodore Amiga 1200 with 2 MB of Chip RAM, the project was born out of a desire to fix the disappointment left by Ocean’s original home port. Following up on an earlier Amiga 500 version, Ranx tapped into the A1200's 68020 processor and AGA chipset to squeeze all nine stages—including both shooting galleries—onto a single floppy disk, with an optional and much improved WHDLoad package also available for hard drive users.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/aTxGRC2F22M" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=aTxGRC2F22M"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Despite its tiny footprint, the game packs in an impressive array of technical enhancements that follow closely with the Arcade version. The visuals run at a 1:1 arcade scale in 256 × 240 resolution, utilizing hardware scrolling, Blitter-based graphics, and a 64-colour playfield backed by the AGA’s 24-bit RGB palette alongside a dedicated palette just for RoboCop. Audio hasn't been left behind either with this version, featuring original arcade speech samples, sound effects, and tunes reworked for Paula’s four sound channels, all wrapped up with a nostalgic cracktro-style startup menu complete with plasma effects, a +4 trainer, and support for both one- and two-button joysticks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;WHDLoad version 1.1&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AGA hardware, a 68020 or higher, and 2 MB of Chip RAM.&lt;/li&gt;&lt;li&gt;4 MB of Fast RAM minimum; 8 MB recommended.&lt;/li&gt;&lt;li&gt;WHDLoad installed on your system.&lt;/li&gt;&lt;li&gt;Kickstart / Workbench 3.1 is the tested reference setup.&lt;/li&gt;&lt;li&gt;WHDLoad version 1.2 : Now loads stages faster : 40–46% shorter loading times in the measured cases&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Extra Notes&lt;/b&gt; : One EAB user stated that the frame rate crawled to around 5–7 FPS whenever the screen gets crowded, even though the original arcade version suffered from slowdowns too! Still, as the developer is working on it, there's hope for further optimizations down the line.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://ranx31.itch.io/robocop-arcade-amiga-1200-aga"&gt;Source &lt;/a&gt; - Thanks AmigaFrance for the heads up!&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/robocop-arcade-arcade-conversion-of.html"/>
-    <published>2026-12-05T23:03:51+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-1087069232990076919</id>
     <title>Alex Kidd GX in a Miracle AI World GX – An AI Conversion project is in the works bringing the SMS classic over to the Amstrad GX4000!</title>
@@ -330,5 +282,53 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/opend2k-westwood-studios-classic-dune.html"/>
     <published>2026-12-10T15:13:54+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-173965805000738795</id>
+    <title>Gravitar - A 1982 multidirectional shooter gets an Amiga port via AI/JOTD</title>
+    <updated>2026-12-11T14:16:06+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnDCeuc0kqy9IWzCc1lD7JxQ-AfiRUvoYEaid-8gGFwFHuZfHIFwarOQzgJJByNy4g9FYCcCQ7_PnOs5Ws8sQHuHxhyAFtKDNF7xDN5oMQC5PCjScjJo5HYII2z-Z5JUXMf59cNyO_GLPDh5JJSrobKbFoldNURC9dGVWFdZ6u1Es9bSw4x9gLreLKHNc/w486-h640/grav.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-173965805000738795" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;JOTD has just brought the notoriously brutal 1982 Atari arcade classic Gravitar over to the Commodore Amiga, marking the first time the multidirectional shooter has been unofficially playable on the system since its original coin-op and 1983 Atari 2600 releases. Built by disassembling the original arcade game and merging it with preserved source code from a Historical Source, the new port uses a 6502-to-68000 transcode to run the authentic game logic and sound effects on the Amiga hardware. The project also leaned on Claude AI to help write fast line-drawing and clipping routines, iron out code conversion bugs, and recreate the signature vector visuals using an eight-colour, high-resolution display, complete with custom icons by DanyPPC.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/0KaOkMvdIeM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=0KaOkMvdIeM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Because the original arcade release was famous for its punishing "rotate-and-thrust" gameplay, JOTD tweaked the default settings to make this version a little more forgiving without losing its edge. Players booting the game without extra arguments will automatically jump into a newly balanced easy mode, where fuel drains at half the usual speed, enemy turrets are less aggressive, and the gravity on the 9,000-point asteroid planet is reduced to a third of its original pull.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://jotd666.itch.io/gravitar"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/gravitar-1982-multidirectional-shooter.html"/>
+    <published>2026-12-11T14:16:06+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8131409904584926262</id>
+    <title>Quartet - Another Arcade to Amiga game appears, and it's Sega's 1986 Arcade run and gun via AI/Geezer Games</title>
+    <updated>2026-12-11T15:06:10+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN9DINQPxU_JuoeAynxOp0QW7OT0IgtfJ_nE_SfX_3i8qCWFkgnjdPnqf1hP1PB6rV4a7hrDvz0zHkdfRsrr-tfrzELiu23VRYa38Wp3JV3I9iPvDlQRU4sRd15Aez2mhkhDKcnsKU80skY04kB2VQjFAbizJOmWWAvYeUHXpxF0u6QPA4X2pNIAL4cQ0/w640-h448/quart.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8131409904584926262" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Another Arcade conversion has appeared, as Geezer Games has just dropped a new build of Quartet for the Commodore Amiga. Based on Sega’s classic 1986 run-and-gun coin-op, this single-ADF release packs in all 32 stages alongside every track from the original soundtrack—which the developer notes got the lion's share of attention, though a talented musician is still welcome to step in and give the audio a final polish. To help players test out the later levels, the virtual DIP switches are currently set to easy, giving you a generous 9,000 power to play with while you hunt down any lingering bugs.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Vb6GdXrdKis" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Vb6GdXrdKis"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Running the port requires a stock Amiga 1200, as it uses every last drop of the machine's 2MB RAM to handle the 8/31 display mode, dual playfield, and busy screen action without relying on hardware sprites. While the developer admits that an Amiga 500 version might technically be possible, pushing that hardware to match the arcade's resolution and sprite count proved too much of a stretch. Bringing this childhood arcade favourite to life also involved a community effort, with special thanks going out to Arnaud Carré for the LightSpeedPlayer code, Jeroen Knoester (Roondar) for the audio mixer, Einar Saukas for ZX0 compression, and Emmanuel Marty for the 68000 decompressor.&lt;/p&gt;&lt;p&gt;&lt;b&gt;DEV NOTES&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Quartet was a very popular game in my arcade and I enjoyed playing it with friends.  I had aspirations to bring it to the Amiga as a port but could never find the time among the other dev work, projects and real life balancing.  &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) S&lt;a href="https://mcgeezer.itch.io/quartet"&gt;ource &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/quartet-another-arcade-to-amiga-game.html"/>
+    <published>2026-12-11T15:06:10+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-3401315600919177286</id>
+    <title>Solar Rescue - A new space shooter for the Amiga dev'd with SEUCK from 1997</title>
+    <updated>2026-12-11T22:27:35+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9Qq9xiuhzkVoxxSkxQCTAkswOV4eHCMhZcjcO_HnlF1PnYLRVdONx5lIu_IgXZCBhRkxS3OjQtdrLYLhYBWP3U1AP42IeSQy17ROjLupH09sAJGU2ww0YrGSc2vaVLV-zTBdo2KxhkQ81OGVOSxltH0vBqNPV6stm8E79REUyvhTzoCtl_piSKYAZ4bU/w640-h468/space.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-3401315600919177286" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Welcome to Solar Rescue 2026, a freshly updated version of Kalsolar’s classic 1997 Commodore Amiga title. Originally built using Palace Software's iconic Shoot-'Em-Up Construction Kit (SEUCK), this new edition pushes the ageing engine to its limits to pack in as much gameplay variety as possible. The developer has tweaked the original release with updated graphics, revamped audio, and new enemy behaviours, while putting the game through extensive playtesting to guarantee a balanced, rewarding difficulty curve. &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/FFhUvaP4qhs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=FFhUvaP4qhs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Players start with seven lives—with extras available to earn and collect—and can tackle the action solo or team up with a friend. Adding a nice tactical layer to co-op play, both ships feature unique designs and distinct playstyles: Player 1 packs full-range firepower, while Player 2 trades weapon distance for a slight boost in speed. Solar Rescue 2026 runs smoothly straight out of the box on both the Amiga 500 and Amiga 500 Plus, but if you are playing on an Amiga 1200, you will need to tweak a few settings first by switching off the CPU cache and selecting Original or ECS graphics mode. Kalsolar also notes that A1200 owners might experience occasional sound effect dropouts during gameplay, so anyone running the title via an emulator is advised to stick to an A500 or A500+ configuration for the cleanest audio experience.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://kalsolar.itch.io/solar-rescue-2026"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/solar-rescue-new-space-shooter-for.html"/>
+    <published>2026-12-11T22:27:35+00:00</published>
   </entry>
 </feed>
