@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://encestando.es/feed/</id>
   <title>Encestando (texto completo)</title>
-  <updated>2026-12-12T09:08:00+00:00</updated>
+  <updated>2026-12-12T22:02:00+00:00</updated>
   <author>
     <name>Encestando</name>
   </author>
@@ -10,17 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/encestando-es-06e84561.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://encestando.es/feed/</subtitle>
-  <entry>
-    <id>https://encestando.es/?p=1004855</id>
-    <title>La jornada 11 continúa esta tarde con otros dos partidos y concluye el viernes</title>
-    <updated>2026-12-07T12:56:00+00:00</updated>
-    <author>
-      <name>Redacción</name>
-    </author>
-    <content type="html">Tenemos jornada Acb entre semana en un apretado calendario que lleva a estas cosas, los encuentros divididos desde este martes al viernes. Los cuatro de hoy son Barcelona-Lleida (12h), Baskonia-Obradoiro (12h), Leyma Coruña-Real Madrid (17h) y Joventut-Valencia Basket (19h). El miércoles se…</content>
-    <link href="https://encestando.es/la-jornada-11-arranca-este-martes-al-mediodia-con-dos-partidos-y-concluye-el-viernes/"/>
-    <published>2026-12-07T12:56:00+00:00</published>
-  </entry>
   <entry>
     <id>https://encestando.es/?p=1004853</id>
     <title>El Barcelona aprueba un moderado gasto extra para un fichaje; la parcela deportiva debate nombres</title>
@@ -229,5 +218,16 @@
     <content type="html">&lt;p&gt;&lt;img src="https://encestando.es/fotos/2026/12/1797067080860-85ce8eaa.webp"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="prosa mt-7"&gt;&lt;p&gt;Este lunes 14 de diciembre debe ser un día histórico en la Euroliga pues debe aprobarse, de forma definitiva, la admisión de seis nuevos equipos como franquicias y accionistas de la competición. Uno de ellos, el Valencia Basket, que pagará 50 millones por unirse al club de grandes propietarios de la mayor competición continental, una cifra que será casi el doble para el Dubai BC mientras que el Paok de Salónica abonará unos 130 millones.&lt;/p&gt;&lt;p&gt;Con estas seis franquicias y los trece accionistas actuales -contando con el CSKA, que está expulsado de la competición pero sigue siendo uno de los dueños-, la Euroliga tendrá 19 equipos rigiendo los destinos del torneo. Por ende, del baloncesto de alto nivel en Europa.&lt;/p&gt;&lt;p&gt;Una posición de privilegio evidente y que lleva dos años amenazada por la anunciada llegada de la NBA a Europa con su propia liga. Como las conversaciones entre la NBA y la Euroliga han ido mal estos dos años, pues el acuerdo parece lejano. Nuestra web avanzó en exclusiva el documento de la propuesta de la NBA a los trece accionistas de la Euroliga actuales: hacer una propuesta para ser admitidos, pagar 440 millones para poder obtener una licencia y asumir pérdidas durante al menos una década. Asimismo, la NBA ofrecía 520 millones por hacerse cargo de la Euroliga.&lt;/p&gt;&lt;p&gt;Era una oferta baja, ridícula según varios grandes clubs europeos, y fue rechazada por la Euroliga en octubre en una reunión de dueños y presidentes en Italia. Luego, hicieron una contrapropuesta a la NBA en la que pidieron que los doce accionistas actuales -todos menos el CSKA, excluido por la guerra de Rusia en Ucrania- fueran admitidos para esa liga NBA Europa y exonerados de pagar una licencia tan cara. También, que se tuviera en cuenta a esos nuevos seis equipos que van a ser admitidos como franquicias este lunes 14.&lt;/p&gt;&lt;p&gt;La NBA se negó y todo está atascado. Eso sí, la NBA sigue adelante con sus planes para Europa, indicó Adam Silver este viernes en una conferencia de prensa. "Nuestro proyecto sigue su curso, seguimos con el plan de comenzar la competición la próxima temporada", dijo el comisionado de la NBA. "No hay ningún escenario en el que abandonamos este proyecto", añadió Silver.&lt;/p&gt;&lt;p&gt;Reiteró que siguen abiertos al diálogo con Euroliga "pero no es requisito" llegar a un acuerdo para seguir adelante en alusión a las frustradas negociaciones y las ofertas realizadas por parte de NBA. Por parte de la nueva competición, como han expresado recientemente Jorge Garbajosa, presidente de FIBA Europa, y George Aivazoglu, director general de la NBA para Europa y Oriente Próximo, se esperan anuncios importantes en este próximo trimestre y el propio Adam Silver habló al respecto: "Seguimos conversando con FIBA sobre cómo será la competición desde el inicio para la próxima temporada. Es un proyecto a largo plazo, empezar una competición desde cero es algo de gran envergadura".&lt;/p&gt;&lt;p&gt;Como quieren empezar su liga con 16 equipos, 12 fijos y cuatro provenientes de un torneo clasificatorio organizado por la Fiba, la NBA no quiere admitir en bloque a los accionistas de la Euroliga ni a las nuevas franquicias. Sólo a una parte de ellas, con ciudades clave como Madrid, Barcelona, París, Milán o Atenas entre las más codiciadas. Como los equipos principales de estas ciudades están unidos a la Euroliga y deberían pagar 80 millones de multa por romper su contrato, el escenario es endiablado.&lt;/p&gt;&lt;p&gt;En enero-febrero se espera que la NBA anuncie las dos primeras ciudades con franquicia para su liga en Europa y todas las apuestas van hacia París y Londres.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
     <link href="https://encestando.es/adam-silver-avisa-de-que-lanzaran-la-nba-europa-en-2027-aun-sin-acuerdo-con-la-euroliga-que-tiene-una-cita-clave-este-lunes-para-afianzar-su-modelo/"/>
     <published>2026-12-12T09:08:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://encestando.es/?p=1004874</id>
+    <title>El Real Madrid gana en Lugo (104-126) con récord anotador a domicilio</title>
+    <updated>2026-12-12T22:02:00+00:00</updated>
+    <author>
+      <name>Rodrigo Crespo</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://encestando.es/fotos/2026/12/1797110852297-d7da3a41.webp"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="prosa mt-7"&gt;&lt;p&gt;El Real Madrid vivió otro encuentro realmente sencillo y cómodo en Lugo, lo que no es ni desmerecer al conjunto blanco ni al propio Breogán. Simplemente su superioridad fue insultante durante 35 minutos y como sin esfuerzo, sin despeinarse. Con enorme acierto de inicio y menos luego cuando perdió tensión competitiva. Aun así los de Pedro Martínez terminaron con 126 puntos en su estadística, su récord a domicilio.&lt;/p&gt;&lt;p&gt;Sólo hicieron falta unos minutos para comprobar que el Madrid las metía todas y que el Breogán estaba absolutamente superado (7-19, min. 5). El acierto blanco fue a más y un 19-39 al acabar el primer cuarto con seis triples anotados, un 6 de 7 en tiros de dos y un 9 de 10 desde la personal. La ventaja fue a más (19-44), tuvo un tope máximo de nuevo con el 30-57 y finalmente un 41-66 al descanso. No fue mayor la renta por el 1 de 8 en tiros de tres entre Luwawu-Cabarrot y Llull, mientras Campazzo había convertido un 4 de 6 y Feliz, un 2 de 2.&lt;/p&gt;&lt;p&gt;El intercambio de canastas en la reanudación benefició mucho al Madrid para jugar sin desgaste físico y quitarse otra fecha y otro viaje del calendario. Llevó su ventaja a casi 30 puntos con el 70-98 a falta del último cuarto y eso que su grado de acierto, sobre todo desde la línea de 6,75, había bajado bastante. Pero su claro dominio del rebote le daba segundas opciones e, igualmente, en transición sí anotaban con facilidad.&lt;/p&gt;&lt;p&gt;El partido perdió tensión de forma alarmante, había menos intensidad que en el típico primer amistoso de finales de agosto cuando las piernas pesan en pretemporada y casi no apetece ni jugar. Tras el 90-117 del minuto 36 el Madrid estaba deseando de forma clara que acabara el choque y el Breogán pudo maquillar algo la paliza. Llull corrigió su desacierto en la recta final, Luwawu persistió en él y firmó un 0 de 7 desde el arco, 20 puntos para Campazzo y Shulga jugó los minutos de la basura en un día en el que Sarr y Smith fueron los descartes.&lt;/p&gt;&lt;p&gt;&lt;img src="https://encestando.es/fotos/2026/12/1797112930804-dad7983f.webp"&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content>
+    <link href="https://encestando.es/el-1004874/"/>
+    <published>2026-12-12T22:02:00+00:00</published>
   </entry>
 </feed>
