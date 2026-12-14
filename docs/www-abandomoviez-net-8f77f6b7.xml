@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-13T21:51:52+00:00</updated>
+  <updated>2026-12-14T08:04:32+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,25 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47921</id>
-    <title>El director de “Contratiempo” estrena hoy en Netflix el thriller “En nombre de otro”</title>
-    <updated>2026-12-11T15:13:03+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47921.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=50193" class="am-entity-link" data-tipo="pelicula" data-id="50193"&gt;En nombre de otro&lt;/a&gt; &lt;b&gt;ya está disponible en Netflix España desde hoy, 11 de diciembre&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=57734" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="57734"&gt;Oriol Paulo&lt;/a&gt;, responsable de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=31142" class="am-entity-link" data-tipo="pelicula" data-id="31142"&gt;Contratiempo&lt;/a&gt;, regresa al thriller con una película protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7967" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="7967"&gt;Eduard Fernández&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38069" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="38069"&gt;Mario Casas&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=23547" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="23547"&gt;Blanca Suárez&lt;/a&gt;, en la que entregarse a la policía abre tantas preguntas como debería resolver.
-&lt;/p&gt;
-&lt;p&gt;Todo comienza la mañana de Nochebuena, cuando un hombre entra en una comisaría y asegura haber matado a dos personas… o quizá tres. La incógnita va más allá del número de víctimas: &lt;/p&gt;&lt;p&gt;&lt;b&gt;hay que descubrir por qué ha elegido ese momento para confesar y qué persigue realmente&lt;/b&gt;. Su declaración termina conectada con otro crimen que parecía esclarecido, obligando a revisar una historia que se daba por cerrada.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/NF50RpRymzE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=NF50RpRymzE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La culpa detrás del rompecabezas&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Según &lt;/p&gt;&lt;p&gt;&lt;a href="https://about.netflix.com/es_es/news/proxies-is-coming-to-netflix-on-december-11"&gt;explicó Paulo en la presentación de la película&lt;/a&gt;, su intención era dar a la intriga una dimensión de tragedia: explorar cómo el dolor, la culpa y la búsqueda de respuestas pueden llevar a los personajes a comprometer sus principios.
-&lt;/p&gt;
-&lt;p&gt;El cineasta comparte el guion con &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=380365" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="380365"&gt;Guillem Clua&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=305545" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="305545"&gt;Nicolás Francella&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=27752" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="27752"&gt;Alexandra Jiménez&lt;/a&gt; completan el reparto principal de esta producción de Juanita Films. &lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47921"/>
-    <published>2026-12-11T15:13:03+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47922</id>
     <title>“Halo” y “Warcraft” se suman a “Secret Level”: primer avance de la segunda temporada</title>
@@ -468,5 +449,24 @@
 &lt;br /&gt;En 2024 participó con un cameo en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=41506"&gt;El especialista&lt;/a&gt;, la adaptación cinematográfica de su serie ochentera dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=31718"&gt;David Leitch&lt;/a&gt; y protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3623"&gt;Ryan Gosling&lt;/a&gt;. En esa aparición estuvo acompañado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10577"&gt;Heather Thomas&lt;/a&gt;, su compañera en la producción original.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47940"/>
     <published>2026-12-13T21:51:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47941</id>
+    <title>“Vengadores: Doomsday” y “Dune 3” apuntan a superar juntos los 1.000 millones mundiales en su estreno</title>
+    <updated>2026-12-14T08:04:32+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47941.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt; podrían sumar &lt;b&gt;unos 1.070 millones de dólares mundiales durante su primer fin de semana&lt;/b&gt;. Así lo recoge &lt;a href="https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/"&gt;Deadline&lt;/a&gt;, que atribuye las previsiones a fuentes del sector consultadas por el medio.
+&lt;br /&gt;
+&lt;br /&gt;El desglose apunta a &lt;b&gt;876 millones mundiales para Marvel y 195 millones para la película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58228"&gt;Denis Villeneuve&lt;/a&gt;&lt;/b&gt;. Dentro de esas cantidades estarían incluidos unos 300 millones y 90 millones, respectivamente, procedentes de Estados Unidos y Canadá.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Las preventas refuerzan las expectativas&lt;/b&gt;Según los datos publicados por &lt;a href="https://rentrakboxoffice.substack.com/p/avengers-doomsday-box-office-mighty"&gt;Nancy Tartaglione en Rentrak Global Box Office&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt; superaba los 1,25 millones de entradas anticipadas en Corea, equivalentes a unos 10,7 millones de dólares. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt; rebasaba los 4,1 millones, estableciendo un &lt;b&gt;récord de preventa para Warner Bros. en ese mercado&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;En China, la aventura de Marvel registraba unos 33 millones de dólares en entradas anticipadas antes de su lanzamiento del 16 de diciembre. La película de Villeneuve llegará allí el 31 de diciembre, por lo que ambos estrenos estarán separados por dos semanas en ese territorio.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;En España llegarán con un día de diferencia&lt;/b&gt;&lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt; se estrenará el jueves 17 de diciembre&lt;/b&gt;, mientras que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt; llegará el viernes 18. En Estados Unidos ambas coincidirán el día 18.
+&lt;br /&gt;
+&lt;br /&gt;Villeneuve ya había reconocido que &lt;a href="https://www.abandomoviez.net/noticia.php?film=47863"&gt;valoró mover la fecha para evitar el enfrentamiento&lt;/a&gt;, aunque el compromiso con IMAX condicionó el calendario. Ahora, las previsiones plantean un fin de semana capaz de atraer público para las dos producciones.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47941"/>
+    <published>2026-12-14T08:04:32+00:00</published>
   </entry>
 </feed>
