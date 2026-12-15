@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-12T08:28:00+00:00</updated>
+  <updated>2026-12-14T14:44:49+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,54 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709845</id>
-    <title>Rompelatas y el secreto de las gemas, nueva aventura para Spectrum 128K</title>
-    <updated>2026-10-27T09:38:29+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/rompelatas.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Llega al Spectrum una nueva propuesta 128K de la mano de MIRALO soft. Se trata de &lt;strong&gt;Rompelatas y el secreto de las gemas&lt;/strong&gt;, una aventura de exploración, misterio y ciertos toques de terror que ya está disponible en versión demo.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Tras la muerte de su abuelo, nuestro protagonista descubre un misterioso mapa, una vieja lámpara y un medallón que hace las veces de llave. Con estos objetos en la mochila se adentra en unas grutas olvidadas repletas de secretos, huesos, criaturas del inframundo… y latas. Muchas latas.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Armado únicamente con su ingenio y la lámpara, deberá recorrer laberintos, resolver enigmas, esquivar trampas y enfrentarse a extrañas criaturas, haciendo uso del poder de unas misteriosas gemas para seguir adelante. El juego apuesta por la exploración y la resolución de puzles, recuperando ese espíritu de las aventuras de los 80 en el que cada rincón esconde algo y cada descubrimiento acerca un poco más al secreto familiar.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La demo está disponible tanto para emuladores como en versión preparada para cinta de casete, y se puede jugar en español e inglés (el portugués llegará próximamente). Los controles son los clásicos del Spectrum (Q, A, O, P para moverse e I para el inventario), y a lo largo de la aventura se irán indicando nuevas acciones especiales.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Si te apetece echarle un vistazo, puedes descargarla desde aquí: &lt;a href="https://miralo-soft.itch.io/rompelatas-y-el-secreto-de-las-gemas" target="_blank" rel="noreferrer noopener nofollow"&gt;Descargar Rompelatas y el secreto de las gemas (demo)&lt;/a&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La versión definitiva está en camino. Mientras tanto, no olvides la lámpara y mantén los ojos bien abiertos.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/rompelatas-y-el-secreto-de-las-gemas-nueva-aventura-para-spectrum-128k/"/>
-    <published>2026-10-27T09:38:29+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709855</id>
     <title>Zamonarr 2, la secuela de Cyberbig, llega 37 años después</title>
@@ -1939,5 +1891,64 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/prehistorik-2-llegara-al-zx-spectrum-mas-de-30-anos-despues/"/>
     <published>2026-12-12T08:28:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197709997</id>
+    <title>El Mundo del Spectrum Podcast 15×01 – FRED – IA – Fernando Rada</title>
+    <updated>2026-12-14T14:44:49+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/rsz_portada-podcast-15x01-1.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;article id="the-post" class="container-wrapper post-content tie-standard"&gt;
+
+		
+
+		&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;Estrenamos la temporada número 15 de El Mundo del Spectrum Podcast. Casi nada. 15 años al pie del cañón hablando del Spectrum, de una industria incipiente como si fuéramos arqueólogos o periodistas de investigación. Hace 15 años había una gran oscuridad en muchos de los temas que hemos tratado en estos tres lustros.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Y hablando de arqueólogos, hoy traemos de nuevo al podcast un juego mítico donde los haya: FRED. Por muchos motivos es uno de los títulos más importantes de la historia del software español. Lo desgranaremos al detalle con uno de sus autores, Fernando Rada (Made in Spain, Zigurat, etc) y dos hermanos que conocen a la perfección el interior de FRED.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Recuperamos también una sección algo olvidada: El Debate. Y lo hacemos con un debate a 7 tratando un asunto de rabiosa actualidad: la Inteligencia Artificial (IA). Ha llegado a la escena del Spectrum y queremos saber si está siendo beneficiosa o desastrosa.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Comenzamos el programa con un paquete sorpresa y lo acabamos deseándoos a todos unos felices días navideños y una maravillosa entrada de año nuevo. Esperamos que disfrutéis de este último programa del 2026, el año de nuestro 30 aniversario.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Bienvenidos una vez más a El Mundo del Spectrum Podcast.&lt;/strong&gt;&lt;/p&gt;
+
+
+
+
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://go.ivoox.com/rf/185326194" target="_blank" rel="noreferrer noopener"&gt;El Mundo del Spectrum Podcast 15×01 en iVoox&lt;/a&gt;.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;p class="clearfix"&gt;&lt;/p&gt;
+		
+
+		
+
+		
+	&lt;/article&gt;
+
+	
+	&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/el-mundo-del-spectrum-podcast-15x01/"/>
+    <published>2026-12-14T14:44:49+00:00</published>
   </entry>
 </feed>
