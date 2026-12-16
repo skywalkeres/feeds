@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-12-14T21:59:45+00:00</updated>
+  <updated>2026-12-16T03:12:56+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,90 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136489</id>
-    <title>HomeView 27.2.2 Update Released with Unspecified Bug Fixes</title>
-    <updated>2026-12-03T09:02:07+00:00</updated>
-    <author>
-      <name>Paul Horowitz</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-610x247.jpg" alt="HomeView software updates are available" class="size-large wp-image-136350" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-610x247.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-300x122.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-768x311.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup-1536x622.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/homeview-lineup.jpg 1910w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;Apple has quietly released a new software update for HomeView, versioned as HomeView 27.2.2. &lt;/p&gt;
-&lt;p&gt;The update includes unspecified bug fixes, and is recommended to install for any HomeView user, as it could help to remedy some of the &lt;a href="https://osxdaily.com/2026/11/17/troubleshooting-common-homeview-problems-issues/"&gt;issues and complaints observed by early adopters&lt;/a&gt; of the otherwise pretty nifty new device. &lt;/p&gt;
-&lt;p&gt;The HomeView will install the update by itself automatically, most likely overnight assuming it is connected to the internet, but you can also perform a manual update to move things along quicker.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136489"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;How to Install the HomeView 27.2.2 Update Manually&lt;/h2&gt;
-&lt;p&gt;HomeView will update automatically on its own, but you can also initiate an update manually if you don’t want to wait for the automatic update process. &lt;/p&gt;
-&lt;p&gt;Here’s how to update directly on the HomeView itself:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;On HomeView, open “Settings”&lt;/li&gt;
-&lt;li&gt;Go to “System” and then to “Software Update”&lt;/li&gt;
-&lt;li&gt;Choose to install the update as you see available&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Updating HomeView can also be done from the Home app on any associated iPhone, iPad, or Mac:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Open the “Home” app on any linked device&lt;/li&gt;
-&lt;li&gt;Choose the (…) button in the corner&lt;/li&gt;
-&lt;li&gt;Select “Home Settings”&lt;/li&gt;
-&lt;li&gt;Choose to Update for HomeView, or select Update All if you have multiple devices that need updates to apply them all&lt;/li&gt;
-&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-369x800.jpg" alt="How to install a HomeView update" class="aligncenter size-large wp-image-136349" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-369x800.jpg 369w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-139x300.jpg 139w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-768x1663.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-709x1536.jpg 709w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update-946x2048.jpg 946w, https://cdn.osxdaily.com/wp-content/uploads/2026/11/how-install-homeview-update.jpg 960w" sizes="(max-width: 369px) 100vw, 369px"&gt;
-&lt;/p&gt;&lt;/ol&gt;
-&lt;p&gt;HomeView will now download and install the update,  restart, then be back to its usual self.&lt;/p&gt;
-&lt;p&gt;Release notes for the HomeView 27.2.2 update are exceptionally brief and nonspecific, &lt;a href="https://support.apple.com/en-us/127196" target="_blank"&gt;via Apple&lt;/a&gt;:&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;This update provides bug fixes for your HomeView.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;Even if you have found HomeView to be a trouble-free experience, it’s good practice to install updates to any device as they become available. &lt;/p&gt;
-&lt;p&gt;HomeView is seemingly turning into a bit of a sleeper hit for Apple, as the device is currently completely sold out from Apple retail, Apple Store online, as well as retailers &lt;a rel="nofollow" href="https://link.amazon/B01QtjtGf" target="_blank"&gt;including Amazon&lt;/a&gt;, and usually as soon as Amazon or Apple gets models in stock they sell out again quickly. While at the moment the HomeView is basically a HomePod Mini with a screen that allows you to control HomeKit devices, play music/podcasts, set timers and alarms, and browse the web with a neat auto-recipe detection capability, the device has undeniable potential far beyond the current utility as well.&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/12/03/homeview-27-2-2-update-released-with-unspecified-bug-fixes/"/>
-    <published>2026-12-03T09:02:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://osxdaily.com/?p=136490</id>
-    <title>Enjoy a Christmas Tree Baubles Wallpaper from Apple</title>
-    <updated>2026-12-03T12:35:00+00:00</updated>
-    <author>
-      <name>Paul Horowitz</name>
-    </author>
-    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
-&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/baubles-on-battersea-apple-christmas-tree-wallpaper-610x322.jpg" alt="Baubles on Battersea Apple UK Christmas wallpaper" class="size-large wp-image-136491" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/baubles-on-battersea-apple-christmas-tree-wallpaper-610x322.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/baubles-on-battersea-apple-christmas-tree-wallpaper-300x158.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/baubles-on-battersea-apple-christmas-tree-wallpaper-768x405.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/baubles-on-battersea-apple-christmas-tree-wallpaper.jpg 1172w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
-&lt;p&gt;Apple UK is running a fun promotion this Christmas season where they are soliciting iPad drawings of baubles, and, if your bauble drawing is chosen, Apple will project those baubles onto the towers of the Apple Battersea campus in London. &lt;/p&gt;
-&lt;p&gt;As part of the promotion, Apple has released a nice little Christmas bauble themed wallpaper for Mac, iPhone, and iPad as well, and that’s what we’re primarily sharing here, but we do want to mention the bauble contest too since those in the UK could have fun with that.&lt;/p&gt;
-&lt;p&gt;So first things first, sharing the wallpaper. Here are links to Apple for the bauble wallpapers (or you can simply click the thumbnail shown to open the full size version into a new window):&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://cdn.osxdaily.com/wp-content/uploads/2026/12/apple-baubles-on-battersea-wallpaper-desktop.jpg" target="_blank"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/apple-baubles-on-battersea-wallpaper-desktop.jpg" alt="" class="aligncenter size-large wp-image-136492"&gt;&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;And while you’re decorating your Mac for Christmas and the holiday season, don’t forget you can also &lt;a href="https://osxdaily.com/2026/11/28/macsnow-makes-it-snow-on-your-mac-desktop/"&gt;make it snow with MacSnow&lt;/a&gt;, or you can go all out get Christmas lights, Santa Claus, snow storms, and &lt;a href="https://osxdaily.com/2026/11/26/griswold-adds-christmas-lights-santa-snow-more-to-the-mac-desktop/"&gt;the whole Christmas Vacation shebang with Griswold&lt;/a&gt;. &lt;/p&gt;
-&lt;p&gt;&lt;span id="more-136490"&gt;&lt;/span&gt;&lt;br&gt;
-If you’re interested in the baubles promotion and drawing yourself, you can download the bauble template and decorate your Christmas bauble with any graphic editor on the iPad, and then submit it to Apple through &lt;a href="https://www.apple.com/uk/apple-christmas-trees/" target="_blank"&gt;the Apple UK Baubles on Battersea website here&lt;/a&gt;. Presumably the bauble decorating contest is limited to UK residents for obvious reasons (the baubles are projected onto towers in London after all), but anyone from anywhere can download the bauble templates if they feel like doodling some baubles on their iPad, and anyone can download and appreciate the wallpapers too.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.apple.com/uk/apple-christmas-trees/" target="_blank"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-6.22.25-PM-610x421.png" alt="Baubles on Battersea for Apple UK Christmas " class="aligncenter size-large wp-image-136494" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-6.22.25-PM-610x421.png 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-6.22.25-PM-300x207.png 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-6.22.25-PM-768x529.png 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-6.22.25-PM-1536x1059.png 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-6.22.25-PM.png 1668w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
-
-&lt;/div&gt;
-
-
-
-
-
-
-
-&lt;/div&gt;</content>
-    <link href="https://osxdaily.com/2026/12/03/enjoy-a-christmas-tree-baubles-wallpaper-from-apple/"/>
-    <published>2026-12-03T12:35:00+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136451</id>
     <title>Watch Charlie Brown Christmas Free on Apple TV (2026)</title>
@@ -655,5 +571,79 @@ https://support.apple.com/100100&lt;/p&gt;
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/12/14/ios-27-3-update-for-iphone-ipad-released-with-new-features-bug-fixes/"/>
     <published>2026-12-14T21:59:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136597</id>
+    <title>MacOS Tahoe 26.7.4, MacOS Sequoia 15.8.4, &amp; Safari 27.3 Released with Adaptive Dark Mode &amp; Security Fixes</title>
+    <updated>2026-12-15T20:01:12+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/macos-sequoia-15-8-4-update-610x580.jpg" alt="MacOS Sequoia 15.8.4 update" class="aligncenter size-large wp-image-136598" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/macos-sequoia-15-8-4-update-610x580.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/macos-sequoia-15-8-4-update-300x285.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/macos-sequoia-15-8-4-update-768x730.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/macos-sequoia-15-8-4-update-1536x1460.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/macos-sequoia-15-8-4-update.jpg 1654w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Apple has released MacOS Tahoe 26.7.4 along with MacOS Sequoia 15.8.4 as software updates to Mac users who are not running the Mac OS 27 Golden Gate operating system. &lt;/p&gt;
+&lt;p&gt;The software updates include hundreds of security patches for Mac, and are recommended to install for all users. Alongside MacOS Tahoe 26.7.4 and MacOS Sequoia 15.8.4 updates, you will also find&lt;/p&gt;
+&lt;p&gt;The same security updates are also available in the just released &lt;a href="https://osxdaily.com/2026/12/14/macos-golden-gate-27-3-update-with-new-features-bug-fixes-security-patches/"&gt;MacOS 27.3 Golden Gate&lt;/a&gt;, &lt;a href="https://osxdaily.com/2026/12/14/ios-27-3-update-for-iphone-ipad-released-with-new-features-bug-fixes/"&gt;iOS 27.3 for iPhone, and iPadOS 27.3 for iPad&lt;/a&gt;, though those versions of system software include new features too.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136597"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h2&gt;How to Download &amp;amp; Install MacOS Sequoia 15.8.4 Update or MacOS Tahoe 26.7.4 Update&lt;/h2&gt;
+&lt;p&gt;Be sure to &lt;a href="https://osxdaily.com/how-to-backup-a-mac-with-time-machine/"&gt;backup your Mac with Time Machine&lt;/a&gt; before starting any system software update.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;From the  Apple menu, go to “System Settings”&lt;/li&gt;
+&lt;li&gt;Select “General” and then go to “Software Update”&lt;/li&gt;
+&lt;li&gt;Scroll down below the “MacOS 27.2.3” banner, and under “Other Updates” you can find MacOS Tahoe 26.7.4 or MacOS Sequoia 15.8.4 to install &lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;If you choose to get more info about the updates, be sure you select “MacOS Sequoia 15.8.4” or “MacOS Tahoe 26.7.4” manually, because you might find that MacOS 27.3 Golden Gate is actually selected to install here. If you’re curious about &lt;a href="https://osxdaily.com/2026/10/09/how-to-update-macos-sequoia-without-installing-macos-27-golden-gate/"&gt;not accidentally installing MacOS Golden Gate read here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/safari-27-3-update-610x580.jpg" alt="Safari 27.3 and MacOS 27.3 Golden Gate" class="aligncenter size-large wp-image-136599" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/safari-27-3-update-610x580.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/safari-27-3-update-300x285.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/safari-27-3-update-768x730.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/safari-27-3-update-1536x1460.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/safari-27-3-update.jpg 1654w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Your Mac must restart to complete installation. &lt;/p&gt;
+&lt;h3&gt;Download Links for MacOS Tahoe 26.7.4 &amp;amp; MacOS Sequoia 15.8.4 Full Installers&lt;/h3&gt;
+
+&lt;p&gt;You might find it helpful to &lt;a href="https://osxdaily.com/where-download-macos-installers/"&gt;bookmark our list of all available MacOS installers here&lt;/a&gt; if you find yourself downloading installers often.&lt;/p&gt;
+&lt;p&gt;Don’t forget to update your others Macs, iPhones, iPads, Apple Watch, Apple TV, and just about any other Apple device you own, since nearly everything actively supported received recent updates. &lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/15/macos-tahoe-26-7-4-macos-sequoia-15-8-4-safari-27-3-released-with-adaptive-dark-mode-security-fixes/"/>
+    <published>2026-12-15T20:01:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136610</id>
+    <title>First Beta of iOS 27.4 &amp; MacOS 27.4 Available for Testing</title>
+    <updated>2026-12-16T03:12:56+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.png-610x206.jpg" alt="The OS 27 suite of public betas" class="aligncenter size-large wp-image-135174" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.png-610x206.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.png-300x101.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.png-768x259.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.png-1536x518.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/07/os-27-suite-public-betas.png.jpg 1998w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Apple has issued the first beta versions of iOS 27.4, iPadOS 27.4, and MacOS 27.4 Golden Gate. The beta is available for anyone enrolled in the beta testing programs for Apple system software, but is generally only appropriate for advanced users. &lt;/p&gt;
+&lt;p&gt;It’s not yet clear what the focus of iOS 27.4, iPadOS 27.4, and MacOS 27.4 Golden Gate will be yet, but presumably some new small features will be introduced, alongside the usual bug fixes, and security patches.&lt;/p&gt;
+&lt;p&gt;Assuming your device is enrolled in the beta testing programs:&lt;/p&gt;
+&lt;p&gt;For iPhone and iPad beta testers, you can find iOS 27.4 beta 1 or iPadOS 27.4 beta 1 available in Settings &amp;gt; General &amp;gt; Software Update&lt;/p&gt;
+&lt;p&gt;For Mac beta testers, you can find MacOS 27.4 beta 1 in System Settings &amp;gt; General &amp;gt; Software Update.&lt;/p&gt;
+&lt;p&gt;Currently the most recent stable versions of system software are &lt;a href="https://osxdaily.com/2026/12/14/ios-27-3-update-for-iphone-ipad-released-with-new-features-bug-fixes/"&gt;iOS 27.3 and iPadOS 27.3&lt;/a&gt;, &lt;a href="https://osxdaily.com/2026/12/14/macos-golden-gate-27-3-update-with-new-features-bug-fixes-security-patches/"&gt;MacOS 27.3 Golden Gate&lt;/a&gt;, &lt;a href="https://osxdaily.com/2026/12/15/macos-tahoe-26-7-4-macos-sequoia-15-8-4-safari-27-3-released-with-adaptive-dark-mode-security-fixes/"&gt;MacOS Tahoe 26.7.4, and MacOS Sequoia 15.8.4&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/15/first-beta-of-ios-27-4-macos-27-4-available-for-testing/"/>
+    <published>2026-12-16T03:12:56+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-14T14:44:49+00:00</updated>
+  <updated>2026-12-15T16:19:00+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,55 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709855</id>
-    <title>Zamonarr 2, la secuela de Cyberbig, llega 37 años después</title>
-    <updated>2026-10-27T18:58:27+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/rsz_zamonarr-2-spectrum.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;article id="the-post" class="container-wrapper post-content tie-standard"&gt;
-
-		
-
-		&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Slow Glass, o lo que es lo mismo, Alberto Pérez y Manuel Domínguez, a los que tuvimos el placer de entrevistar en &lt;a href="https://www.elmundodelspectrum.com/el-mundo-del-spectrum-podcast-12x05/" data-type="post" data-id="197707065"&gt;El Mundo del Spectrum Podcast 12×05&lt;/a&gt;, han vuelto y han cumplido su promesa. La promesa que le hicieron a Cano, hacer la secuela de Cyberbig. Aquí tenéis ante todos vosotros &lt;strong&gt;Zamonarr II&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;No os perdáis la edición física de este juego del que pronto os mostraremos Gameplay. Si os sorprendió el nivel técnico del primero, comprobaréis de lo que un Spectrum es capaz y de la capacidad de esta entrañable pareja.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;De momento os dejamos con otro gran trabajo de MATRA, una cuidada edición física repleta de sorpresas.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;p class="clearfix"&gt;&lt;/p&gt;
-		
-
-		
-
-		
-	&lt;/article&gt;
-
-	
-	&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/zamonarr-2-la-secuela-de-cyberbig-llega-37-anos-despues/"/>
-    <published>2026-10-27T18:58:27+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709862</id>
     <title>Nace ZXMetalCircle, un nuevo y completísimo emulador de Spectrum para Raspberry Pi</title>
@@ -1950,5 +1901,179 @@
 	&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/el-mundo-del-spectrum-podcast-15x01/"/>
     <published>2026-12-14T14:44:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710005</id>
+    <title>Una de novedades para ZX Spectrum Next</title>
+    <updated>2026-12-15T16:19:00+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/zx-spectrum-next-navidad2026.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;Los que tenéis un &lt;strong&gt;ZX Spectrum Next&lt;/strong&gt; estáis de enhorabuena. En los últimos días hemos recibido varios correos de desarrolladores que nos anuncian sus nuevos trabajos para la máquina. Algunos recuperan clásicos de nuestro querido Spectrum, otros nos traen juegos que difícilmente hubiéramos imaginado ver funcionando en él y también hay sitio para las aventuras conversacionales y los juegos de estrategia.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Nos disponemos a recopilar todas estas novedades, que no son pocas.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Abu Simbel Profanation y otros clásicos renovados&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Qué os parecería volver a recorrer las endiabladas pantallas de &lt;a href="https://teclasdegoma.itch.io/abu-simbel-profanation-nxt" target="_blank" rel="nofollow noopener"&gt;Abu Simbel Profanation&lt;/a&gt; aprovechando las capacidades gráficas del Spectrum Next?&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Bajo el nombre de &lt;strong&gt;teclasdegoma&lt;/strong&gt;, un desarrollador ha reconstruido el mítico juego de Víctor Ruiz publicado por Dinamic en 1985. La lógica del juego original permanece intacta: las mismas salas, los mismos saltos milimétricos y esa dificultad que tantos quebraderos de cabeza nos dio en su día.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Lo que cambia es su aspecto. Las habitaciones del templo han sido redibujadas utilizando la paleta de 512 colores del Next, se han incorporado sprites por hardware, eliminando el temido &lt;em&gt;colour clash&lt;/em&gt;, y se ha renovado el apartado sonoro mediante AY Turbo Sound.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Uno de los detalles más curiosos es que podemos alternar entre el aspecto original de 1985 y el renovado en plena partida con solo pulsar una tecla. También se ha incorporado un modo de dificultad más asequible para quienes no quieran sufrir tanto como hace cuatro décadas.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Pero Abu Simbel Profanation no es el único clásico que ha pasado por las manos de teclasdegoma. También tenemos disponibles versiones renovadas de &lt;a href="https://teclasdegoma.itch.io/manic-miner-nxt" target="_blank" rel="nofollow noopener"&gt;Manic Miner&lt;/a&gt;, &lt;a href="https://teclasdegoma.itch.io/ghosts-n-goblins-nxt" target="_blank" rel="nofollow noopener"&gt;Ghosts ‘n’ Goblins&lt;/a&gt; y &lt;a href="https://teclasdegoma.itch.io/sir-fred-nxt" target="_blank" rel="nofollow noopener"&gt;Sir Fred&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Se trata de proyectos personales, gratuitos y no oficiales, realizados con ayuda de la inteligencia artificial tanto en la programación como en los gráficos. Actualmente se encuentran en fase beta y su autor agradecería las pruebas de quienes dispongan de un Spectrum Next real.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;DOOM para ZX Spectrum Next&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Parece que aquello de hacer funcionar DOOM en cualquier máquina que se precie no tiene fin. Ahora le toca el turno al ZX Spectrum Next de la mano de Outsoftware, que nos trae su particular adaptación de &lt;a href="https://outsoftware.it/games/doom-zx-spectrum-next/" target="_blank" rel="nofollow noopener"&gt;DOOM&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Esta adaptación amateur del clásico de id Software incluye los tres episodios originales, con un total de 27 mapas, cinco niveles de dificultad, mapa automático, posibilidad de guardar partidas, música AY y efectos de sonido digitalizados.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Todo ello funcionando con 1 MB de RAM y a 28 MHz.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Conviene aclarar que no estamos ante una conversión exacta del DOOM de PC. Para adaptarlo a las posibilidades del Next se ha empleado un motor gráfico basado en cuadrículas, con una resolución de 256 × 192 píxeles y una simplificación de las texturas y animaciones.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Sus desarrolladores, que también han recurrido a herramientas de inteligencia artificial durante el desarrollo, solicitan la colaboración de la comunidad para probar el juego en máquinas reales. Por el momento, las pruebas automatizadas en emulador han recorrido los 27 mapas.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La descarga es completamente gratuita. Desde luego, tenemos curiosidad por verlo funcionando en un Next real.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Drácula, ahora también en español para Spectrum Next&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Hace un tiempo os hablábamos de &lt;a href="https://giadacu.itch.io/dracula-espaol-next-illustrated-edition" target="_blank" rel="nofollow noopener"&gt;Dracula Illustrated Edition&lt;/a&gt;, la aventura conversacional de G. B. Aicardi, quien ha retomado su actividad como desarrollador bajo el sello DJSoft después de muchos años.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Ahora también podemos disfrutar de la aventura en nuestro idioma en el ZX Spectrum Next, tal y como os adelantamos hace unos días en nuestras redes sociales.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Esta edición cuenta con 48 localizaciones ilustradas a todo color, 18 puzles y una duración estimada de entre cinco y ocho horas. Su sistema de interpretación de comandos ha sido desarrollado específicamente para el juego, permitiéndonos interactuar con personajes, examinar objetos y explorar los escenarios mediante la introducción de texto.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Si disfrutasteis en su día de las aventuras conversacionales de Melbourne House, aquí tenéis una nueva oportunidad de recuperar aquellas sensaciones.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El juego tiene un precio de 2,99 dólares y dispone de una demo gratuita.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;A Christmas Carol, una aventura para estas Navidades&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;También de la mano de DJSoft nos llega una propuesta especialmente apropiada para estas fechas. &lt;a href="https://giadacu.itch.io/a-christmas-carol-zx-spectrum-next" target="_blank" rel="nofollow noopener"&gt;A Christmas Carol&lt;/a&gt; adapta el conocido Cuento de Navidad de Charles Dickens al terreno de las aventuras conversacionales.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Nos pondremos en la piel del avaro Ebenezer Scrooge para recorrer el Londres victoriano y vivir los acontecimientos de aquella inolvidable Nochebuena.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Se trata del desarrollo más ambicioso de DJSoft hasta la fecha, con tres capítulos dedicados al pasado, el presente y el futuro, 45 localizaciones ilustradas y una duración estimada de entre seis y nueve horas. Incluye además un manual ilustrado y un libro de pistas para aquellos momentos en los que nos quedemos atascados.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Su autor nos escribe para comunicarnos que, con motivo de las fiestas navideñas, el juego estará disponible con un &lt;strong&gt;50 % de descuento hasta el próximo 10 de enero de 2027&lt;/strong&gt;, pasando de 9,99 a 4,99 dólares.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Además de la versión para Spectrum Next, existen ediciones para ZX Spectrum 128K, Commodore Amiga, Windows, Mac y Android.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En esta ocasión el juego está únicamente disponible en inglés y, dada la extensión de sus textos, no está prevista una traducción al español. Tenéis una demo gratuita para probarlo.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Go 9×9 da el salto al Spectrum Next&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Recordáis aquel juego de Go para Spectrum del que os hablamos hace un tiempo? Su autor, Yuri (LAWLORD), nos vuelve a escribir para anunciarnos que ya está disponible &lt;a href="https://lawlord.itch.io/go-9x9-next" target="_blank" rel="nofollow noopener"&gt;Go 9×9 para ZX Spectrum Next&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Y no se ha limitado precisamente a añadir más colores.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El maestro con el que nos enfrentamos tiene ahora una habitación que ocupa toda la pantalla. Le veremos colocar las piedras sobre el tablero, pensar mientras sostiene su abanico, reírse, fruncir el ceño e incluso quedarse dormido si tardamos demasiado en realizar nuestra jugada.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Por la ventana podremos observar cómo cambia el jardín con las estaciones del año y, de vez en cuando, aparecerá un gato dispuesto a echarse una siesta. Detalles que dan mucha personalidad al conjunto.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Pero lo más interesante es su faceta didáctica. El maestro puede explicarnos el motivo de sus movimientos, analizar nuestras decisiones y sugerirnos jugadas alternativas. También incluye un curso completo de Go sobre un tablero de 9×9 y nada menos que 609 problemas extraídos de partidas reales.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Las posibilidades del Next han permitido mejorar considerablemente su capacidad de juego. Según su autor, funcionando a 28 MHz, esta nueva versión gana nueve de cada diez partidas frente a la edición para Spectrum 128K.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Go 9×9 es completamente gratuito y, en este caso, ha sido probado satisfactoriamente en un ZX Spectrum Next real. También podéis &lt;a href="https://zxart.ee/prod/606941" target="_blank" rel="nofollow noopener"&gt;jugar directamente desde vuestro navegador gracias a ZX-Art&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Como veis, hay propuestas para todos los gustos. Desde recuperar algunos de los grandes clásicos de los años 80 hasta aprender a jugar al Go, pasando por aventuras conversacionales o un DOOM que busca hacerse un hueco en nuestras tarjetas SD.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Habéis probado ya alguno de estos juegos en vuestro Spectrum Next? Nos encantará conocer vuestras impresiones en los comentarios.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/una-de-novedades-para-zx-spectrum-next/"/>
+    <published>2026-12-15T16:19:00+00:00</published>
   </entry>
 </feed>
