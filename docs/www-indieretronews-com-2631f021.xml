@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-15T22:21:05+00:00</updated>
+  <updated>2026-12-16T15:26:55+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,22 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5040862831921632514</id>
-    <title>Dynamite Dux - A 1988 chaotic cartoon like brawler gets an unofficial AI Sega Mega Drive port by ShinobiZ</title>
-    <updated>2026-12-10T14:52:05+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw23qKtDZjp6u-i6kWnChjN7UckmfzdAxD-azCHHju9Rw0Jgv7JtewecLYMHemFqxOnclqvOVdIv3Dz0FzPIT1fj_tyPiKyF_M0GfuoOdfiBZnE4HtBkHqArwMUtxOBldFNymjgkUSOOwfg_PPSx0ikeBPT_5dEkx2zUHUKthL2j0NuSfu9SHttKzUnc8/w640-h508/dyanite.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5040862831921632514" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;ShinobiZ with the help of AI, has brought Sega’s classic arcade brawler Dynamite Dux to the Sega Mega Drive and Genesis, letting players step into the boots of Bin and Pin as they set out to rescue Lucy from the wicked Achacha. Supporting both solo play and two-player co-op, the port packs in all six arcade stages, the bonus game, the cloud tunnel, and both endings, all hopefully running at decent frame rates on both PAL and NTSC consoles from a single cartridge. Players can punch, throw, and blast their way through the adventure while enjoying built-in battery saves that keep their high scores and settings intact.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ZmjKFucSFy4" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ZmjKFucSFy4"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sadly due to copyright issues and not being a fully packed game, the release is strictly for private use and does not include any original game files. Instead, players must legally own the original game and supply their own ROMs, which can be patched using the shareable SRB recipes and the ShinobiZ ROM Builder tool. The developer goes on to say that any PlayStation 3 packages or Windows executables rebuilt from those original files are strictly for personal enjoyment and cannot be shared, uploaded, sold, or distributed in any form.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Mega Drive shows fewer colours and has fewer FM channels than the arcade board, so some shades and instruments differ slightly. Very busy two-player scenes can drop display frames, while the game speed stays exact. The PAL and NTSC versions have been compared step by step with the arcade logic and played to both endings in emulators. Original arcade game by SEGA (1988). Unofficial Mega Drive / Genesis adaptation by ShinobiZ, with the help of Claude.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://shinobiz72.itch.io/ddux"&gt; Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/dynamite-dux-chaotic-cartoon-like.html"/>
-    <published>2026-12-10T14:52:05+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-2441034721250969842</id>
     <title>OpenD2K - Westwood Studios classic 'Dune 2000' is rebuilt and modernized! ( Requested news feature )</title>
@@ -330,5 +314,16 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/08/lemmings-reloaded-this-enhanced-version.html"/>
     <published>2026-12-15T22:21:05+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8476367608481860885</id>
+    <title>Atomic Bomberman Fan Rewrite AGA 020 for the Amiga</title>
+    <updated>2026-12-16T15:26:55+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">GoldenCode (known to old university pals as "Inqui") has finalized the development of the 68k Commodore Amiga port of the Atomic Bomberman Fan Rewrite. The project originally began back in 2011 after a nostalgic university reunion revealed just how broken and unstable the late-90s PC classic had become on modern Windows machines. Frustrated by constant crashes and widescreen issues, the developer</content>
+    <link href="https://www.indieretronews.com/2026/12/atomic-bomberman-fan-rewrite-aga-020-is.html"/>
+    <published>2026-12-16T15:26:55+00:00</published>
   </entry>
 </feed>
