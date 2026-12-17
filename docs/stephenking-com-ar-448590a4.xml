@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://stephenking.com.ar/feed/</id>
   <title>INSOMNIA (texto completo)</title>
-  <updated>2026-12-08T21:04:52+00:00</updated>
+  <updated>2026-12-17T16:57:26+00:00</updated>
   <author>
     <name>INSOMNIA</name>
   </author>
@@ -10,37 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/stephenking-com-ar-448590a4.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://stephenking.com.ar/feed/</subtitle>
-  <entry>
-    <id>https://stephenking.com.ar/?p=34019</id>
-    <title>‘Welcome to Derry’ ha estrenado un episodio especial</title>
-    <updated>2026-10-31T11:20:42+00:00</updated>
-    <author>
-      <name>INSOMNIA</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://stephenking.com.ar/wp-content/uploads/2025/07/Welcome-to-Derry-Poster-00-1.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content"&gt;
-			
-&lt;p class="wp-block-paragraph"&gt;Aunque todavía tenemos que esperar para ver la Temporada 2 de &lt;em&gt;Welcome to Derry&lt;/em&gt; aprovechando la festividad de Halloween la plataforma HBO Max ha querido dar una sorpresa a sus suscriptores estrenando un episodio especial de la serie basada en la novela de Stephen King.&lt;/p&gt;
-
-
-
-&lt;p&gt;&lt;span id="more-34019"&gt;&lt;/span&gt;
-
-
-
-&lt;/p&gt;&lt;p class="wp-block-paragraph"&gt;El episodio titulado &lt;em&gt;A Story of Derry (La historia de Derry)&lt;/em&gt; transcurre cientos de años atrás de la aparición de Pennywise contándonos los orígenes del pueblo de Derry, y dura 27 minutos.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Sin duda un detalle de agradecer como antesala a los nuevos episodios cuya historia retrocederán hasta 1935, en plena Gran Depresión estadounidense, y estará centrada en la masacre de la banda de Bradley, un grupo de atracadores de bancos que llega a Derry para comprar munición y termina protagonizando uno de los episodios más sangrientos de la localidad. Este es un acontecimiento que Stephen King ya describió en su novela original.&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Relacionado&lt;/em&gt;&lt;/h3&gt;
-		&lt;/div&gt;
-
-		&lt;/div&gt;</content>
-    <link href="https://stephenking.com.ar/2026/10/31/it-welcome-to-derry-ha-estrenado-un-episodio-especial/"/>
-    <published>2026-10-31T11:20:42+00:00</published>
-  </entry>
   <entry>
     <id>https://stephenking.com.ar/?p=34025</id>
     <title>Portadas de ‘Hunger’</title>
@@ -461,5 +430,32 @@
 		&lt;/div&gt;</content>
     <link href="https://stephenking.com.ar/2026/12/08/despues-de-medianoche/"/>
     <published>2026-12-08T21:04:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://stephenking.com.ar/?p=34112</id>
+    <title>‘Carrie’ es nominada en los Globos de Oro 2027</title>
+    <updated>2026-12-17T16:57:26+00:00</updated>
+    <author>
+      <name>INSOMNIA</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://stephenking.com.ar/wp-content/uploads/2026/09/Carrie-promo-serie-00.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content"&gt;
+			
+&lt;p class="wp-block-paragraph"&gt;La serie &lt;em&gt;Carrie&lt;/em&gt;, de Mike Flanagan para Prime Video, quedó entre las nominadas a Mejor serie de televisión dramática en la 84.ª edición de los Globos de Oro. Los nominados se anunciaron el 7 de diciembre de 2026 y la gala está prevista para el 10 de enero de 2027, con Nikki Glaser como presentadora por tercer año consecutivo.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;span id="more-34112"&gt;&lt;/span&gt;
+
+
+
+&lt;/p&gt;&lt;p class="wp-block-paragraph"&gt;Según la lista que publica la web de los Globos de Oro, la categoría reúne a seis series: &lt;em&gt;A Knight of the Seven Kingdoms, Carrie, Furious, Slow Horses, The Diplomat&lt;/em&gt; y &lt;em&gt;The Pitt.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Relacionado&lt;/em&gt;&lt;/h3&gt;
+		&lt;/div&gt;
+
+		&lt;/div&gt;</content>
+    <link href="https://stephenking.com.ar/2026/12/17/carrie-es-nominada-en-los-globos-de-oro-2027/"/>
+    <published>2026-12-17T16:57:26+00:00</published>
   </entry>
 </feed>
