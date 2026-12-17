@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-17T08:27:14+00:00</updated>
+  <updated>2026-12-17T12:06:18+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,49 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47958</id>
-    <title>“La bola negra” iguala el récord histórico de los Goya con 20 nominaciones</title>
-    <updated>2026-12-15T13:45:32+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47958.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=76839"&gt;La bola negra&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=234929"&gt;Javier Ambrossi&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=228404"&gt;Javier Calvo&lt;/a&gt;, encabeza las nominaciones a los &lt;b&gt;Goya 2027 con 20 candidaturas&lt;/b&gt;. La película iguala así el récord histórico de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=64652"&gt;El buen patrón&lt;/a&gt; y competirá en los principales apartados de la 41.ª edición, según el &lt;a href="https://www.premiosgoya.com/pdfs/listado-de-nominaciones-premios-goya-2027/" rel="noopener noreferrer" target="_blank"&gt;listado anunciado por la Academia de Cine&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Su principal perseguidora es &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=74677"&gt;El ser querido&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=101623"&gt;Rodrigo Sorogoyen&lt;/a&gt;, con &lt;b&gt;14 nominaciones&lt;/b&gt;, incluidas las de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2126"&gt;Javier Bardem&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=191953"&gt;Victoria Luengo&lt;/a&gt; como protagonistas. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=70896"&gt;Amarga Navidad&lt;/a&gt; consigue nueve y una candidatura a mejor dirección para &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=55475"&gt;Pedro Almodóvar&lt;/a&gt;, aunque queda fuera de las cinco aspirantes a mejor película.
-&lt;br /&gt;
-&lt;br /&gt;Una parte importante del resultado de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=76839"&gt;La bola negra&lt;/a&gt; procede de su reparto, con siete intérpretes nominados: &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=936"&gt;Penélope Cruz&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=62600"&gt;Lola Dueñas&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=165837"&gt;Carlos González&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=465825"&gt;Miguel Bernardeau&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=803957"&gt;Guitarricadelafuente&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=803958"&gt;Milo Quifes&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=802590"&gt;Yenesi&lt;/a&gt;, distribuidos entre las categorías de reparto y revelación.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;“5 minutos más” y “Sacamantecas” encuentran su sitio&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49802"&gt;5 minutos más&lt;/a&gt;, la propuesta de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58070"&gt;Javier Ruiz Caldera&lt;/a&gt; que introduce un bucle temporal en una escapada rural, suma &lt;b&gt;siete nominaciones&lt;/b&gt;. Además de mejor película y dirección, opta a guion original para &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=271946"&gt;Berto Romero&lt;/a&gt;, actor de reparto para &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=62573"&gt;Javier Cámara&lt;/a&gt;, montaje, sonido y efectos especiales.
-&lt;br /&gt;
-&lt;br /&gt;El thriller &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47768"&gt;Sacamantecas&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=525055"&gt;David Pérez Sañudo&lt;/a&gt;, obtiene &lt;b&gt;seis candidaturas&lt;/b&gt;, concentradas en sus apartados técnicos: dirección de producción, fotografía, dirección de arte, vestuario, maquillaje y peluquería y efectos especiales. La película reconstruye los crímenes de Juan Díaz de Garayo en la Álava del siglo XIX.
-&lt;br /&gt;
-&lt;br /&gt;El terror también estará representado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48130"&gt;La virgen de la Tosquera&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=60530"&gt;Laura Casabe&lt;/a&gt;, nominada a mejor película iberoamericana por Argentina. Su historia combina los celos adolescentes con la brujería y las maldiciones.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Las cinco candidatas a mejor película&lt;/b&gt;El premio principal se disputará entre estas producciones:
-&lt;br /&gt;
-&lt;br /&gt;&lt;ul&gt;&lt;li&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=76839"&gt;La bola negra&lt;/a&gt;, de Javier Ambrossi y Javier Calvo.&lt;/li&gt;&lt;li&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=74677"&gt;El ser querido&lt;/a&gt;, de Rodrigo Sorogoyen.&lt;/li&gt;&lt;li&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=77767"&gt;El director&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=307458"&gt;Dani de la Orden&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49802"&gt;5 minutos más&lt;/a&gt;, de Javier Ruiz Caldera.&lt;/li&gt;&lt;li&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=76951"&gt;Tres adioses&lt;/a&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57993"&gt;Isabel Coixet&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;
-&lt;br /&gt;Los Goya 2027 se entregarán el &lt;b&gt;sábado 6 de febrero en el Navarra Arena de Pamplona&lt;/b&gt;, en una ceremonia presentada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=63174"&gt;Carmen Machi&lt;/a&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47958"/>
-    <published>2026-12-15T13:45:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47959</id>
-    <title>Primeras reacciones a “Vengadores: Doomsday”: elogios a Downey y críticas al guion</title>
-    <updated>2026-12-15T14:46:50+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47959.jpg" /&gt;&lt;/p&gt;El Doctor Doom de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=5821"&gt;Robert Downey Jr.&lt;/a&gt; concentra algunos de los elogios de las primeras reacciones a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;, publicadas tras su estreno mundial en Los Ángeles. Las impresiones compartidas en redes también muestran diferencias sobre &lt;b&gt;el ritmo, la acumulación de personajes y la claridad del relato&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a href="https://x.com/JackKennedy/status/2132717297739632923" rel="noopener noreferrer" target="_blank"&gt;Kenjac, de Barstool Sports&lt;/a&gt;, considera un acierto la nueva encarnación del villano e incluso lo sitúa por encima de Thanos como personaje. Su entusiasmo incluye reservas sobre el primer acto y una advertencia: cree que la película exige conocer una cantidad considerable de historias anteriores del universo Marvel.
-&lt;br /&gt;
-&lt;br /&gt;Entre las opiniones más favorables figura también la de &lt;a href="https://x.com/ErikDavis/status/2132717299425771522" rel="noopener noreferrer" target="_blank"&gt;Erik Davis, de Fandango&lt;/a&gt;, que celebra la ambición del proyecto y las combinaciones entre personajes durante las escenas de acción. Para él, la película consigue dar momentos de protagonismo a buena parte de su enorme reparto y apuesta por un tono especialmente oscuro y violento.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Más reservas sobre el guion y los efectos visuales&lt;/b&gt;Perri Nemiroff, cuya reacción recoge &lt;a href="https://www.joblo.com/avengers-doomsday-early-reactions/" rel="noopener noreferrer" target="_blank"&gt;JoBlo&lt;/a&gt;, asegura haber disfrutado de la película, aunque considera que se apoya demasiado en la nostalgia y en sus intérpretes. También señala ideas temáticas poco desarrolladas, una narración confusa y resultados visuales desiguales.
-&lt;br /&gt;
-&lt;br /&gt;Bastante más crítico se muestra &lt;a href="https://x.com/ADLeadbeater/status/2132717299253620834" rel="noopener noreferrer" target="_blank"&gt;Alex Leadbeater, de ScreenRant&lt;/a&gt;. Reconoce potencial emocional en algunas de sus ideas, pero considera que queda perjudicado por un ritmo atropellado, una acción poco legible y la falta de una sensación convincente de riesgo para los personajes.
-&lt;br /&gt;
-&lt;br /&gt;Dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=100745"&gt;Anthony Russo&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52336"&gt;Joe Russo&lt;/a&gt;, la película enfrenta a héroes de tres universos distintos con una amenaza para su existencia. &lt;b&gt;Vengadores: Doomsday llegará a los cines españoles este jueves 17 de diciembre&lt;/b&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47959"/>
-    <published>2026-12-15T14:46:50+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47960</id>
     <title>Nuevo tráiler de “Narnia: El sobrino del mago”, la adaptación de Greta Gerwig</title>
@@ -442,5 +399,37 @@
 &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47977"/>
     <published>2026-12-17T08:27:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47978</id>
+    <title>“La venganza de La Llorona” presenta su nueva sinopsis oficial</title>
+    <updated>2026-12-17T09:55:31+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47978.jpg" /&gt;&lt;/p&gt; Intentar librarse de La Llorona podría obligar a sus próximas víctimas a abrir la puerta a otra presencia sobrenatural. Ese es el nuevo elemento que introduce la sinopsis oficial de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49033"&gt;La venganza de La Llorona&lt;/a&gt;&lt;/i&gt;, facilitada por Warner Bros. a &lt;a href="https://www.dreadcentral.com/news/600955/revenge-of-la-llorona-synopsis/" rel="noopener noreferrer" target="_blank"&gt;Dread Central&lt;/a&gt;: &lt;b&gt;para combatir a un espíritu, la familia protagonista podría necesitar invocar a otro poder&lt;/b&gt; 
+&lt;br /&gt;
+&lt;br /&gt; La historia seguirá a los Olvera, una familia dividida que tendrá que afrontar su pasado y recuperar el contacto con su abuelo, un curandero del que se habían distanciado. Juntos intentarán frenar a la entidad antes de que destruya a la familia, aunque la identidad de esa segunda fuerza y las consecuencias de recurrir a ella &lt;b&gt;siguen siendo un misterio&lt;/b&gt;. 
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Raymond Cruz vuelve a enfrentarse a La Llorona&lt;/b&gt; &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=64619"&gt;Raymond Cruz&lt;/a&gt; recupera su papel de Rafael Olvera, el curandero de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=35914"&gt;La Llorona&lt;/a&gt;&lt;/i&gt; (2019), acompañado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=347718"&gt;Monica Raymund&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10563"&gt;Jay Hernandez&lt;/a&gt;. La dirección corre a cargo de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=495446"&gt;Santiago Menghini&lt;/a&gt;, responsable de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=42227"&gt;Nadie saldrá vivo de aquí&lt;/a&gt;&lt;/i&gt;, con guion de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=56106"&gt;Sean Tretta&lt;/a&gt;. 
+&lt;br /&gt;
+&lt;br /&gt; &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53722"&gt;James Wan&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=111302"&gt;Gary Dauberman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=379259"&gt;Emile Gladstone&lt;/a&gt; producen esta continuación, cuyo &lt;b&gt;estreno en cines españoles está previsto para el 26 de febrero de 2027&lt;/b&gt;. Warner Bros. la lanzará ese mismo día en Estados Unidos.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47978"/>
+    <published>2026-12-17T09:55:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47979</id>
+    <title>“Somos Zombis” llegará en Blu-ray el 26 de enero de la mano de A Contracorriente</title>
+    <updated>2026-12-17T12:06:18+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47979.jpg" /&gt;&lt;/p&gt;&lt;b&gt;A Contracorriente Films&lt;/b&gt; editará &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=43069"&gt;Somos Zombis&lt;/a&gt;&lt;/i&gt; en &lt;b&gt;Blu-ray el 26 de enero de 2027&lt;/b&gt;, con un precio de venta recomendado de &lt;b&gt;19,95 euros&lt;/b&gt;. La comedia de terror del colectivo canadiense RKSS, responsable de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=27719"&gt;Turbo Kid&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=34797"&gt;Verano del 84&lt;/a&gt;&lt;/i&gt;, propone un mundo en el que los muertos vivientes han dejado de ser los depredadores para convertirse en ciudadanos de segunda.
+&lt;br /&gt;
+&lt;br /&gt;La edición presenta la película en &lt;b&gt;alta definición 1080p y formato 2.39:1&lt;/b&gt;, con &lt;b&gt;sonido DTS-HD Master Audio 5.1&lt;/b&gt;. Incluye la versión original en inglés y el doblaje en castellano, subtítulos en &lt;b&gt;castellano y catalán&lt;/b&gt;, y el &lt;b&gt;tráiler como contenido adicional&lt;/b&gt;.&lt;a class="am-news-edition-3d" href="https://www.abandomoviez.net/formato-fisico/edicion/ad3046381750d267-somos-zombis-blu-ray-amaray/"&gt;&lt;i class="fa fa-cube"&gt;&lt;/i&gt;Ver carátula en 3D&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Los muertos vivientes también son un negocio&lt;/b&gt;Los zombis, rebautizados como “discapacitados vitales”, conviven pacíficamente con los humanos, aunque buena parte de la sociedad los desprecia. La corporación Coleman ha encontrado una oportunidad en ese rechazo y ofrece a las familias un servicio para retirar de sus hogares a los parientes que han regresado de la tumba.
+&lt;br /&gt;
+&lt;br /&gt;Karl, Freddy y Maggie aprovechan ese sistema para montar su propia estafa, hasta que el engaño sale a la luz y los mete en problemas. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=75356"&gt;Alexandre Nachi&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=542176"&gt;Derek Johns&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=418835"&gt;Megan Peta Hill&lt;/a&gt; encabezan el reparto de esta adaptación del cómic &lt;i&gt;Los zombis que se comieron el mundo&lt;/i&gt;, de Jerry Frissen y Guy Davis.
+&lt;br /&gt;
+&lt;br /&gt;Detrás de RKSS están &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=187802"&gt;François Simard&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=187803"&gt;Anouk Whissell&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=363306"&gt;Yoann-Karl Whissell&lt;/a&gt;. La película pasó por Sitges y fue la encargada de clausurar el Fantasia Film Festival, donde obtuvo el &lt;b&gt;Premio del Público a la Mejor Película de Quebec&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47979"/>
+    <published>2026-12-17T12:06:18+00:00</published>
   </entry>
 </feed>

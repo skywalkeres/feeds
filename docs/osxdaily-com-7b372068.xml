@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://osxdaily.com/feed/</id>
   <title>OS X Daily (texto completo)</title>
-  <updated>2026-12-16T03:51:01+00:00</updated>
+  <updated>2026-12-17T14:06:24+00:00</updated>
   <author>
     <name>OS X Daily</name>
   </author>
@@ -10,18 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/osxdaily-com-7b372068.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://osxdaily.com/feed/</subtitle>
-  <entry>
-    <id>https://osxdaily.com/?p=136530</id>
-    <title>Deals: AirPods 5 for $89, AirPods Pro 3 for $149, &amp; More</title>
-    <updated>2026-12-07T09:06:59+00:00</updated>
-    <author>
-      <name>OSXDaily</name>
-    </author>
-    <content type="html">&lt;p&gt;Amazon is discounting AirPods 5 by 31%, bringing the price down to $89, from the $129 retail price. AirPods 5 &amp;#8211; $89 (from $129) They&amp;#8217;re also offering amazing deals on AirPods Pro 3 at 40% off, and AirPods Max, AirPods Pro 3 is back at their Black Friday price, cutting $100 off the $249 retail ... &lt;a class="read-more" href="https://osxdaily.com/2026/12/07/deals-airpods-5-for-89/"&gt;Read More&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://osxdaily.com/2026/12/07/deals-airpods-5-for-89/"&gt;Deals: AirPods 5 for $89, AirPods Pro 3 for $149, &amp;#038; More&lt;/a&gt; appeared first on &lt;a href="https://osxdaily.com"&gt;OS X Daily&lt;/a&gt;.&lt;/p&gt;</content>
-    <link href="https://osxdaily.com/2026/12/07/deals-airpods-5-for-89/"/>
-    <published>2026-12-07T09:06:59+00:00</published>
-  </entry>
   <entry>
     <id>https://osxdaily.com/?p=136487</id>
     <title>How to Translate Webpages in Chrome, Edge, Brave on Mac</title>
@@ -651,5 +639,47 @@ https://support.apple.com/100100&lt;/p&gt;
 &lt;/div&gt;</content>
     <link href="https://osxdaily.com/2026/12/15/enjoy-a-beautiful-carina-nebula-wallpaper-from-the-roman-space-telescope/"/>
     <published>2026-12-16T03:51:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://osxdaily.com/?p=136632</id>
+    <title>How to Use Adaptive Dark Mode in Safari for Mac</title>
+    <updated>2026-12-17T14:06:24+00:00</updated>
+    <author>
+      <name>Paul Horowitz</name>
+    </author>
+    <content type="html">&lt;div&gt;&lt;div class="contenttext"&gt;
+&lt;p&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-610x495.jpg" alt="Try Adaptive Dark Mode on Safari for Mac" class="aligncenter size-large wp-image-136634" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-610x495.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-300x243.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-768x623.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-1536x1246.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-2048x1661.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;p&gt;Adaptive Dark Mode is a great new feature that automatically changes a websites appearance into dark mode &lt;a href="https://osxdaily.com/2023/11/30/how-to-enable-dark-mode-in-macos-sonoma-ventura/"&gt;when the Mac is in Dark Mode&lt;/a&gt; as well. This is obviously useful for sites that do not have dark mode on their own, like &lt;a href="https://osxdaily.com"&gt;this one&lt;/a&gt;, where we long ago embraced a retro-ish web 2.0 vibe. The Adaptive Dark Mode feature is turned off by default, but you can enable it in Safari for webpages, and it works quite well. &lt;/p&gt;
+&lt;p&gt;The useful feature was introduced in the latest version of Safari included in &lt;a href="https://osxdaily.com/2026/12/14/macos-golden-gate-27-3-update-with-new-features-bug-fixes-security-patches/"&gt;MacOS 27.3 Golden Gate&lt;/a&gt;, &lt;a href="https://osxdaily.com/2026/12/15/macos-tahoe-26-7-4-macos-sequoia-15-8-4-safari-27-3-released-with-adaptive-dark-mode-security-fixes/"&gt;MacOS Tahoe 26.7.4, and MacOS Sequoia 15.8.4&lt;/a&gt;, so if you don’t have the feature you will need to update your Mac first. The Adaptive Dark Mode feature is also available in iOS 27.3 and iPadOS 27.3, but we’ll cover those devices separately. &lt;/p&gt;
+&lt;p&gt;&lt;span id="more-136632"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h2&gt;How to Use Adaptive Dark Mode in Safari for Mac&lt;/h2&gt;
+&lt;p&gt;When you first update to the latest Safari and visit a website with Dark Mode enabled, you will see a “Try Adaptive Dark Mode” button near the top of the Safari window. &lt;/p&gt;
+&lt;p&gt;&lt;a href="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-1.jpg"&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-1-610x495.jpg" alt="Try Adaptive Dark Mode on Safari for Mac" class="aligncenter size-large wp-image-136633" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-1-610x495.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-1-300x243.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-1-768x623.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-1-1536x1246.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-1-2048x1661.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Then, you will see the first splash screen to enable Adaptive Dark Mode.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2.jpg"&gt;&lt;img fetchpriority="high" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-610x495.jpg" alt="Try Adaptive Dark Mode on Safari for Mac" class="aligncenter size-large wp-image-136634" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-610x495.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-300x243.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-768x623.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-1536x1246.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-2-2048x1661.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The webpage will transform into a Dark Mode theme that works impressively well. I have tested it here on this website, other news sites and blogs, web email providers, online banks, and they all have been flawless. If it doesn’t work great for a particular webpage, you can disable it specifically for that webpage.&lt;/p&gt;
+&lt;p&gt;&lt;img decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-3-610x495.jpg" alt="Trying Adaptive Dark Mode on Safari for Mac" class="aligncenter size-large wp-image-136635" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-3-610x495.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-3-300x243.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-3-768x623.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-3-1536x1246.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-3-2048x1661.jpg 2048w" sizes="(max-width: 610px) 100vw, 610px"&gt;&lt;/p&gt;
+&lt;h2&gt;How to Enable or Disable Adaptive Dark Mode Manually Per Webpage in Safari&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;When on a webpage that you would like to enable/disable Adaptive Dark Mode for, click the page menu button in the URL bar that looks like a square with lines under it, then go to down to “Adaptive Dark Mode”, and choose “On” or “Off”&lt;/li&gt;
+&lt;p&gt;&lt;img loading="lazy" decoding="async" src="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-6-610x495.jpg" alt="How to toggle Adaptive Dark Mode off or on in Safari for Mac" class="aligncenter size-large wp-image-136636" srcset="https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-6-610x495.jpg 610w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-6-300x243.jpg 300w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-6-768x623.jpg 768w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-6-1536x1246.jpg 1536w, https://cdn.osxdaily.com/wp-content/uploads/2026/12/adaptive-dark-mode-safari-mac-6-2048x1661.jpg 2048w" sizes="auto, (max-width: 610px) 100vw, 610px"&gt;
+&lt;/p&gt;&lt;/ol&gt;
+&lt;p&gt;You can also choose an option to turn Adaptive Dark Mode off completely for that particular site.&lt;/p&gt;
+&lt;p&gt;Adaptive Dark Mode is a really useful new Safari feature that I’m appreciating quite a bit. I often switch back and forth between browsers, but Adaptive Dark Mode has been a great excuse for me to switch back to Safari for the foreseeable future. Check it out, you’ll probably like it too!&lt;/p&gt;
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Related&lt;/em&gt;&lt;/h3&gt;
+
+&lt;/div&gt;
+
+
+
+
+
+
+
+&lt;/div&gt;</content>
+    <link href="https://osxdaily.com/2026/12/17/how-to-use-adaptive-dark-mode-in-safari-for-mac/"/>
+    <published>2026-12-17T14:06:24+00:00</published>
   </entry>
 </feed>
