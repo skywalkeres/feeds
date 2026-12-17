@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-15T16:19:00+00:00</updated>
+  <updated>2026-12-16T17:49:21+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,244 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709862</id>
-    <title>Nace ZXMetalCircle, un nuevo y completísimo emulador de Spectrum para Raspberry Pi</title>
-    <updated>2026-10-28T18:35:00+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/10/ZX-Metal-Circle.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;La escena de la emulación del ZX Spectrum sigue creciendo. Carlos Palmero, conocido como &lt;strong&gt;Shaeon&lt;/strong&gt;, acaba de publicar &lt;strong&gt;ZXMetalCircle&lt;/strong&gt;, un nuevo emulador para Raspberry Pi que llega con una primera versión sorprendentemente completa. Su lanzamiento oficial tuvo lugar el 27 de octubre de 2026 y permite emular prácticamente toda la familia clásica del ZX Spectrum, desde el primer modelo de 16K hasta el +3e.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Una de sus características más interesantes es que funciona directamente sobre el hardware de la Raspberry Pi, sin necesidad de instalar Linux ni ningún otro sistema operativo. Es lo que conocemos como un emulador &lt;em&gt;bare-metal&lt;/em&gt;: basta con preparar una tarjeta SD, introducirla en la Raspberry y encenderla para encontrarnos directamente con nuestro querido Spectrum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Y atención, porque no estamos hablando de un proyecto limitado a ejecutar juegos en formato TAP. Las posibilidades de ZXMetalCircle van mucho más allá.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Del Spectrum 16K al +3e&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La primera versión pública, denominada &lt;strong&gt;ZXMetalCircle 1.00&lt;/strong&gt;, incorpora emulación de los modelos Spectrum 16K, 48K, 128K, +2 gris, +2A, +3 y +3e.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El programa utiliza las temporizaciones de JSpeccy e implementa aspectos del hardware original como la contención de memoria, el bus flotante y la representación de pantalla y borde teniendo en cuenta los ciclos de reloj del Z80.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Esto último resulta especialmente interesante para los aficionados a las demos y a los programas que exprimen el hardware del Spectrum, ya que permite reproducir efectos multicolor y efectos gráficos en el borde.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;También incorpora compatibilidad con &lt;strong&gt;ULAplus&lt;/strong&gt;, la ampliación que permite utilizar una paleta de 64 colores, así como diferentes tamaños de borde y la posibilidad de activar las conocidas &lt;em&gt;scanlines&lt;/em&gt; para conseguir una apariencia más cercana a la de los antiguos monitores.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El apartado sonoro tampoco se queda atrás. Tenemos emulación del beeper y del AY-3-8912, con diferentes configuraciones estéreo y salida de audio a 48 kHz.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cintas, disquetes, microdrives y mucho más&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Aquí es donde ZXMetalCircle empieza a demostrar sus posibilidades.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El emulador admite imágenes de cinta &lt;strong&gt;TAP, TZX, PZX y CSW&lt;/strong&gt;, con tres modalidades de carga: instantánea, rápida y a velocidad real. Esta última permite recuperar incluso el característico sonido de las cargas originales.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;También incluye aceleración de cargadores especiales, arranque y parada automáticos de la cinta y un navegador de bloques que facilita moverse entre las distintas partes de un juego multicarga.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Por supuesto, es posible cargar y guardar snapshots en formatos Z80, SNA y SZX.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Pero hay mucho más. ZXMetalCircle incorpora emulación de las disqueteras del Spectrum +3, con soporte para imágenes DSK y determinadas protecciones originales, incluyendo Speedlock.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El +3e permite utilizar imágenes de disco duro mediante la interfaz ZXMMC, mientras que la compatibilidad con divMMC y esxDOS 0.8.9 abre la puerta a utilizar algunas de las funcionalidades de almacenamiento que conocemos de las ampliaciones modernas del Spectrum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;También encontramos emulación del &lt;strong&gt;Interface 1 con hasta ocho microdrives&lt;/strong&gt;, cartuchos ROM del Interface 2, ampliación de memoria LEC de 528 KB e incluso su correspondiente CP/M.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Y todavía queda una sorpresa: soporte para &lt;strong&gt;Spectranet&lt;/strong&gt;, la conocida interfaz que permite dotar de conectividad de red al Spectrum, y para los dispositivos Multiface One, Multiface 128 y Multiface 3. En este último caso, tendremos que aportar nuestras propias ROMs, ya que no se incluyen por cuestiones de derechos.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Un Spectrum conectado a Internet&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Otra de las funciones que más nos han llamado la atención es la conectividad.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;ZXMetalCircle puede utilizar la conexión WiFi o Ethernet de la Raspberry Pi para acceder a servicios de red.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Dispone de un &lt;strong&gt;servidor web integrado&lt;/strong&gt; que permite gestionar los archivos de la tarjeta SD directamente desde el navegador de un ordenador o teléfono móvil. Desde ahí podemos subir juegos, descargar archivos, crear carpetas e incluso ordenar la carga de determinados programas en el emulador.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;También incorpora búsqueda y descarga de software utilizando la base de datos ZXDB, además de acceso a servidores TNFS, desde los que podemos explorar y cargar programas disponibles en la red.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Es decir, podemos tener nuestra Raspberry funcionando como un Spectrum independiente y gestionar buena parte de su biblioteca desde otro dispositivo, sin necesidad de estar sacando continuamente la tarjeta SD.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Incluso se contempla la comunicación mediante RS232 y la emulación de la red ZX Net del Interface 1, aunque el autor advierte de que estas últimas funciones todavía tienen pruebas pendientes sobre Raspberry Pi reales.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Teclados originales y mandos modernos&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Para quienes prefieren una experiencia más cercana a la máquina original, ZXMetalCircle permite conectar un teclado auténtico de Spectrum a través de los pines GPIO de la Raspberry Pi.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;También admite el teclado Recreated ZX Spectrum y joysticks clásicos conectados mediante GPIO.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En cuanto a los dispositivos modernos, soporta teclados USB, ratones y hasta cuatro mandos de juego, incluyendo modelos de PlayStation, Xbox, Nintendo Switch y 8BitDo.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Se pueden seleccionar diferentes sistemas de control, como Kempston, Sinclair, Fuller o Cursor, e incluso utilizar un ratón USB como ratón Kempston.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Otra característica especialmente curiosa es la posibilidad de &lt;strong&gt;conectar un reproductor de casetes real&lt;/strong&gt; y cargar programas desde una cinta física, utilizando una entrada GPIO con el circuito apropiado o una tarjeta de sonido USB compatible.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Una funcionalidad que seguramente hará las delicias de quienes todavía conservan sus cintas originales.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Compatible con Raspberry Pi 1, 2, 3, 4 y 5&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La compatibilidad con el hardware es bastante amplia.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;ZXMetalCircle ofrece versiones para Raspberry Pi 1, Zero, Zero W, Zero 2 W, Raspberry Pi 2, 3, 4 y 400. También contempla las Raspberry Pi 5 y 500, aunque el soporte para estas últimas todavía se considera experimental.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El proyecto dispone de versiones de 32 y 64 bits, utilizando un mismo código fuente.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Conviene tener presente que algunas configuraciones todavía necesitan más pruebas en hardware real. El autor señala expresamente que la emulación en Raspberry Pi 5 no está completamente verificada y que existen funciones pendientes de comprobar, como determinadas opciones del servidor web y el reconocimiento automático del teclado Recreated.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Un proyecto con raíces conocidas&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Detrás de ZXMetalCircle encontramos nombres muy familiares para la comunidad del Spectrum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Su autor reconoce expresamente la influencia de &lt;strong&gt;José Luis Sánchez&lt;/strong&gt;, creador de JSpeccy y ZXBaremulator, dos proyectos que han servido de inspiración para este nuevo desarrollo.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;De hecho, ZXMetalCircle utiliza el núcleo de emulación Z80 desarrollado por José Luis Sánchez, así como componentes procedentes de JSpeccy.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;También está construido sobre &lt;strong&gt;Circle&lt;/strong&gt;, la biblioteca de Rene Stange que permite desarrollar aplicaciones bare-metal para Raspberry Pi.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El proyecto se beneficia igualmente de trabajos procedentes de otros emuladores y herramientas, como Fuse, SpectRusty y MAME, cuyos autores aparecen convenientemente acreditados.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Shaeon también explica en la documentación que ha utilizado &lt;strong&gt;Claude, de Anthropic, como herramienta de asistencia&lt;/strong&gt; en determinadas tareas de programación, pruebas, depuración y documentación. Según indica, las decisiones de diseño, la integración, las pruebas sobre hardware real y la revisión final han quedado bajo su responsabilidad.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Una curiosidad que conecta directamente con el debate sobre la inteligencia artificial y el desarrollo de software retro que hemos abordado recientemente en El Mundo del Spectrum.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Ya disponible para descargar&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;ZXMetalCircle se distribuye gratuitamente como software libre bajo licencia GPL v3 o posterior.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La instalación es sencilla: descargamos el archivo &lt;strong&gt;ZXMetalCircle-1.00-sd.zip&lt;/strong&gt;, formateamos una tarjeta microSD en FAT32 y descomprimimos su contenido en la raíz. Después podemos añadir nuestros juegos y conectar la tarjeta a una Raspberry Pi con teclado USB y pantalla HDMI.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Al encenderla, el emulador arranca directamente. La tecla F1 permite acceder a la ayuda y a las diferentes opciones de configuración.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El proyecto cuenta con documentación muy extensa en español, instrucciones de instalación y un detallado historial de desarrollo.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Estamos ante una incorporación muy interesante al panorama de la emulación del Spectrum. Especialmente para quienes buscan convertir una Raspberry Pi en una máquina dedicada exclusivamente a nuestro ordenador favorito, sin depender de un sistema operativo convencional.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Habrá que seguir de cerca su evolución, pero desde luego ZXMetalCircle tiene argumentos de sobra para despertar la curiosidad de los aficionados.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Más información y descarga:&lt;/strong&gt; ZXMetalCircle 1.00, disponible en GitHub.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Enlace directo a la versión 1.00:&lt;/strong&gt; &lt;a href="https://github.com/shaeon/ZXMetalCircle/releases/tag/v1.00" target="_blank" rel="noreferrer noopener nofollow"&gt;Descargar ZXMetalCircle desde GitHub&lt;/a&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Repositorio y documentación en español:&lt;/strong&gt; &lt;a href="https://github.com/shaeon/ZXMetalCircle" target="_blank" rel="noreferrer noopener nofollow"&gt;Proyecto ZXMetalCircle&lt;/a&gt;&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/nace-zxmetalcircle-un-nuevo-y-completisimo-emulador-de-spectrum-para-raspberry-pi/"/>
-    <published>2026-10-28T18:35:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709849</id>
     <title>¿Cuánto tiempo le dedicamos al Spectrum?</title>
@@ -2075,5 +1837,108 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/una-de-novedades-para-zx-spectrum-next/"/>
     <published>2026-12-15T16:19:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710020</id>
+    <title>FRED y la Guía del programador de Scratch avanzado</title>
+    <updated>2026-12-16T17:49:21+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/rsz_guia_del_programador_de_scratch_avanzado.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;article id="the-post" class="container-wrapper post-content tie-standard"&gt;
+
+		
+
+		&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;En &lt;strong&gt;&lt;a href="https://www.elmundodelspectrum.com/el-mundo-del-spectrum-podcast-15x01/" data-type="post" data-id="197709997"&gt;El Mundo del Spectrum Podcast 15×01&lt;/a&gt;&lt;/strong&gt; hablamos con los hermanos Catalina, Alfredo y Miguel. Nos contaron junto a &lt;a href="https://www.elmundodelspectrum.com/entrevista-made-in-spain/"&gt;Fernando Rada&lt;/a&gt; todos los secretos de &lt;a href="https://www.elmundodelspectrum.com/fred-1983-indescomp/" data-type="post" data-id="98300"&gt;Fred&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Para todos aquellos que os hayáis quedado con ganas de comprar el libro de Alfredo o jugar a las versiones de Fred para Android o iOS aquí tenéis los detalles y enlaces:&lt;/p&gt;
+
+
+
+&lt;h1 class="wp-block-heading"&gt;Guía del programador de Scratch avanzado&lt;/h1&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Aprende y aplica técnicas de programación avanzadas en Scratch programando un videojuego clásico.&lt;/li&gt;
+
+
+
+&lt;li&gt;Guía paso a paso para portar &lt;em&gt;Fred&lt;/em&gt; (ZX Spectrum) a Scratch preservando al 100 % la experiencia del título original.&lt;/li&gt;
+
+
+
+&lt;li&gt;Más de &lt;strong&gt;750 páginas&lt;/strong&gt;, con cientos de figuras y decenas de diagramas que explican en detalle su funcionamiento.&lt;/li&gt;
+
+
+
+&lt;li&gt;La sintaxis de Scratch, muy próxima al pseudocódigo, permite seguir el código con facilidad incluso a lectores con poca experiencia en programación.&lt;/li&gt;
+
+
+
+&lt;li&gt;Un apéndice narra la historia del desarrollo y comercialización de &lt;em&gt;Fred&lt;/em&gt;, repasa las críticas aparecidas en las revistas especializadas e incorpora más de &lt;strong&gt;160 referencias&lt;/strong&gt; procedentes de revistas, libros, blogs y podcasts.&lt;/li&gt;
+
+
+
+&lt;li&gt;Incluye una relación de los remakes y ports publicados hasta la fecha.&lt;/li&gt;
+
+
+
+&lt;li&gt;Código, ilustraciones y diagramas en inglés.&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.8bitfred.com/es/retro-fred/documentation/book/" target="_blank" rel="noreferrer noopener"&gt;Más información y enlaces de compra de Guía del programador de Scratch avanzado&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;El juego para móviles&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://play.google.com/store/apps/details?id=com.eightbitfred.retro_fred&amp;amp;hl=es_419" target="_blank" rel="noreferrer noopener nofollow"&gt;FRED para Android&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://apps.apple.com/us/app/retro-fred/id6738402036" target="_blank" rel="noreferrer noopener nofollow"&gt;FRED para iPhone&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.8bitfred.com/es/retro-fred/ports/" target="_blank" rel="noreferrer noopener nofollow"&gt;Otros&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Si todavía no has escuchado El Mundo del Spectrum Podcast 15×01, hazlo, merece mucho la pena.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-wp-embed is-provider-el-mundo-del-spectrum wp-block-embed-el-mundo-del-spectrum"&gt;&lt;/figure&gt;
+
+
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;p class="clearfix"&gt;&lt;/p&gt;
+		
+
+		
+
+		
+	&lt;/article&gt;
+
+	
+	&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/fred-y-la-guia-del-programador-de-scratch-avanzado/"/>
+    <published>2026-12-16T17:49:21+00:00</published>
   </entry>
 </feed>

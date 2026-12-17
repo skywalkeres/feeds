@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-16T22:08:18+00:00</updated>
+  <updated>2026-12-16T22:53:19+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,43 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47954</id>
-    <title>De “Posesión infernal” a “Alien”: Sébastien Vaniček vuelve a sonar para dirigir una nueva entrega</title>
-    <updated>2026-12-15T07:41:20+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47954.jpg" class="img-responsive center-block am-content-img-noticia" alt="De “Posesión infernal” a “Alien”: Sébastien Vaniček vuelve a sonar para dirigir una nueva entrega" title="De “Posesión infernal” a “Alien”: Sébastien Vaniček vuelve a sonar para dirigir una nueva entrega" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=588199" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="588199"&gt;Sébastien Vaniček&lt;/a&gt;, responsable de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44358" class="am-entity-link" data-tipo="pelicula" data-id="44358"&gt;Posesión infernal: En llamas&lt;/a&gt;, vuelve a estar vinculado a una nueva película de &lt;i&gt;Alien&lt;/i&gt;. El informador Daniel Richtman asegura que el cineasta francés dirigirá otra entrega para 20th Century Studios, aunque &lt;b&gt;el estudio todavía no ha anunciado su contratación&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;Su nombre ya había aparecido relacionado con la franquicia en agosto, sin que aquellas informaciones desembocaran en una confirmación pública. El nuevo rumor tampoco aclara qué película dirigiría, una cuestión especialmente relevante porque el futuro cinematográfico de la saga tiene varios frentes abiertos.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;¿La continuación de “Romulus” u otro proyecto?&lt;/b&gt;&lt;/h3&gt;En octubre, &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/new-alien-movie-in-the-works-1236739216/" target="_blank" rel="noopener noreferrer"&gt;The Hollywood Reporter&lt;/a&gt; adelantó que &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=113796" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="113796"&gt;Aaron Guzikowski&lt;/a&gt; escribiría una película producida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38002" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="38002"&gt;Ridley Scott&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=379967" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="379967"&gt;Michael Pruss&lt;/a&gt;. Aquel proyecto era independiente de la secuela de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=30458" class="am-entity-link" data-tipo="pelicula" data-id="30458"&gt;Alien: Romulus&lt;/a&gt; y estaría relacionado con &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=2925" class="am-entity-link" data-tipo="pelicula" data-id="2925"&gt;Prometheus&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=9120" class="am-entity-link" data-tipo="pelicula" data-id="9120"&gt;Alien: Covenant&lt;/a&gt;, con el androide David como posible conexión.
-&lt;br&gt;
-&lt;br&gt;Por otra parte, sigue pendiente el futuro de la continuación de &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=30458" class="am-entity-link" data-tipo="pelicula" data-id="30458"&gt;Alien: Romulus&lt;/a&gt;, cuya dirección dejó &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=31323" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="31323"&gt;Fede Álvarez&lt;/a&gt;, aunque participó en la escritura del guion.  
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47954"/>
-    <published>2026-12-15T07:41:20+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47955</id>
     <title>HBO busca una nueva serie de “Star Trek” mientras Alex Kurtzman prepara su salida de CBS</title>
@@ -444,5 +407,24 @@
 &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47973"/>
     <published>2026-12-16T22:08:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47974</id>
+    <title>Adam Scott será la voz del droide compañero de Ryan Gosling en “Star Wars: Starfighter”</title>
+    <updated>2026-12-16T22:53:19+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47974.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=744" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="744"&gt;Adam Scott&lt;/a&gt; pondrá voz en versión original a &lt;b&gt;Ratchet (RT-CH8), el droide compañero del personaje de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3623" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3623"&gt;Ryan Gosling&lt;/a&gt;&lt;/b&gt; en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44361" class="am-entity-link" data-tipo="pelicula" data-id="44361"&gt;Star Wars: Starfighter&lt;/a&gt;&lt;/i&gt;. La incorporación se ha desvelado en una entrevista exclusiva de &lt;a href="https://ew.com/star-wars-starfighter-casting-exclusive-adam-scott-voicing-droid-ratchet-12352593" target="_blank" rel="noopener noreferrer"&gt;Entertainment Weekly&lt;/a&gt; con el actor y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7819" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="7819"&gt;Shawn Levy&lt;/a&gt;, acompañada de nuevas imágenes de ambos personajes.
+&lt;/p&gt;
+&lt;p&gt;Ratchet es un antiguo droide minero que lleva años recorriendo la galaxia junto a Kade Auberon, el piloto interpretado por Gosling. Se conocen lo suficiente como para discutirse las decisiones y anticiparse a los problemas. Levy compara esa complicidad con la de &lt;/p&gt;&lt;p&gt;&lt;b&gt;Han Solo y Chewbacca&lt;/b&gt;: pueden sacarse de quicio, pero saben que contarán el uno con el otro cuando las cosas se compliquen.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/gZPH0Rg7XWs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=gZPH0Rg7XWs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un compañero con las marcas de su pasado&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;El origen minero también explica su aspecto: Ratchet tiene un taladro en lugar de mano izquierda y luce abolladuras y reparaciones por todo el cuerpo. Según Levy, el equipo dedicó seis meses a encontrar su diseño, buscando que su historia pudiera percibirse en su apariencia.
+
+&lt;/p&gt;&lt;p&gt;La elección de Scott llegó por sugerencia del guionista &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=124155" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="124155"&gt;Jonathan Tropper&lt;/a&gt;, después de probar numerosas voces. Para el director, la combinación de su tono y su sentido de la comedia encajaba con un personaje cuya relación con Kade será &lt;b&gt;fundamental para el humor y el corazón de la película&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44361" class="am-entity-link" data-tipo="pelicula" data-id="44361"&gt;Star Wars: Starfighter&lt;/a&gt;&lt;/i&gt; seguirá a Auberon cuando su pasado lo arrastre a una peligrosa aventura galáctica. Disney mantiene su &lt;b&gt;estreno en los cines españoles para el 28 de mayo de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47974"/>
+    <published>2026-12-16T22:53:19+00:00</published>
   </entry>
 </feed>
