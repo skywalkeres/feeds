@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-17T14:48:25+00:00</updated>
+  <updated>2026-12-18T22:25:30+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,54 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6277455394664002255</id>
-    <title>Penguin Adventure - A conversion based on the original 1986 MSX version for the Commodore Amiga 500</title>
-    <updated>2026-12-12T12:55:57+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIieUAkp_Kq-r_-iSydrWfWhNLmzNboHgcXjaSVyJI9P5NewjBgCBTp-eRfNYS37wxs674U_qtNUu4EpSfNi3-g3zQhRdWxeoMkFGnpQZabN9QOHeE3JjxD05_bor0TFjcu4LdpJfTHJ-SIY7hKIoJeDDTKqx1SPaCU-Rlib2KDvziOLn-SA992mQljR0/w640-h382/pengun.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6277455394664002255" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's another Amiga game for you all, as Peppe74 has brought Konami’s beloved 1986 MSX hit Penguin Adventure to the Commodore Amiga 500. Serving as the expanded sequel to Antarctic Adventure, this faithful conversion puts players back in control of Penta on a race against the clock to rescue Princess Penguette and track down the Golden Apple. Across 24 varied stages—spanning icy rivers, caves, and underwater levels—you’ll dodge hazards, battle giant bosses, and gather fish to spend on upgrades at hidden shops, all accompanied by classic tunes inspired by the original MSX soundtrack.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/BAlVy3M8wAo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=BAlVy3M8wAo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Best of all, Peppe74 has carefully optimized the port to run on a completely stock, unexpanded 512 KB Amiga 500, while adding a handy new sidebar to display your score, lives, current stage, and collected items to take advantage of the Amiga’s larger screen. The game supports standard Port 2 joysticks, including two-button controllers (with the keyboard's M key doubling as the secondary button to fire your gun). While the PAL release is ready to play right now, Peppe74 is still polishing a 60Hz NTSC mode—it’s accessible in the settings, though currently marked as an experimental work in progress.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Extra Notes&lt;/b&gt; : Peppe74 has also converted Antarctic Adventure, a homebrew port of Konami's beloved 1983 MSX classic for the Commodore Amiga 500&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://peppe74.itch.io/penguin-adventure"&gt;Penguin Adventure&lt;/a&gt; 2) &lt;a href="https://peppe74.itch.io/antarctic-adventure"&gt;Antarctic Adventure&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/penguin-adventure-conversion-based-on.html"/>
-    <published>2026-12-12T12:55:57+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1528969830866701123</id>
-    <title>Reticulating Splines - A free, standalone recompiled fan remake of SimCity 2000!</title>
-    <updated>2026-12-12T13:13:53+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwCzz618h_1RBc2PVylmItfZBMP9ilPdPYLJrkOAGa8cSem0nEInsJqaC2xFUP_M-GvDewl313c8ZMivnQ1p1SnCQK8xUfbKX5f6QPTshtECCETZfCTcem20cyKF6ZNesU3lX5Lxnh8-bCxWKUviYKrURhiQwL9vASVT8PzMY6lUDhpvFZWuLmuBGUTb0/w1200-h630-p-k-no-nu/sim.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1528969830866701123" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Realm667 has released Reticulating Splines, a free, standalone fan remake of the 1990s classic SimCity 2000. Available across Windows, macOS, Linux, and Android, this reimagined take lets mayors either break ground on a brand-new metropolis or load up their old SimCity 2000 save files. SimCity Players can choose between Classic or Expanded rulesets, expand across entire regions, and even team up or compete with friends in a beta multiplayer mode complete with shared-control, ownership, and municipal-account mechanics. The remake also adds optional modern touches like dynamic lighting and weather effects, which spruce up the visuals without altering the underlying single-player simulation rules.&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTIhvoLaRzuVADmfrFUBK9HGrOw2Zw9nAGtuRTWYB8CLcOnY3YT-2ldPp_gtqdcy0HHBd8RHc3hHOWFVhIZk5iU6lbfywqDBXRvxxWWb2ahjeee6QuxeThqe1w4qI8l3GflLQ7DfPwjI7Zlj3Mx78-IBA8_pEgSYu_zWyM9JH_Mp6XJDkCMQ2nj-nE95k/s1753/simcity.jpg" imageanchor="1"&gt;&lt;img border="0" data-original-height="983" data-original-width="1753" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTIhvoLaRzuVADmfrFUBK9HGrOw2Zw9nAGtuRTWYB8CLcOnY3YT-2ldPp_gtqdcy0HHBd8RHc3hHOWFVhIZk5iU6lbfywqDBXRvxxWWb2ahjeee6QuxeThqe1w4qI8l3GflLQ7DfPwjI7Zlj3Mx78-IBA8_pEgSYu_zWyM9JH_Mp6XJDkCMQ2nj-nE95k/w640-h358/simcity.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Rather than patching or running the original executable, Reticulating Splines runs independently and offers plenty of flexibility depending on what you have in your library. If you own a supported copy of SimCity 2000, you can import your original graphics, music, and sound effects directly into the new engine—and even turn off the modern visual enhancements if you strictly want that authentic 1993 look and feel. Since original copyrighted assets aren't bundled with the download, anyone without a copy of the classic game can still jump right in and experience all the exact same features using Realm667’s custom-made graphics, music, and sound packs.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://recomplauncher.com/game/reticulating-splines"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/reticulating-splines-free-standalone.html"/>
-    <published>2026-12-12T13:13:53+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-7697890022851995563</id>
-    <title>DIG DUG - Namco's 1982 Arcade classic comes to the Amstrad CPC via AI/DVG Games</title>
-    <updated>2026-12-12T13:36:50+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYa30DDTt1F1_ALrSlQ_B-1QBvzmBbG-4o39NJH1__06nPqN67odt9Mz5FvCoxyksiqsLgA0ahBw5p4y9QlpTTlWeucpFbX4wV25zn2aHQwnLCagi75_YmxU2SUwGNEnnrcQNURv8hZQuXBeKIgJuve_2tghrURDJ2t32YFDsdvtaHHDGD2LtWp4bfyls/w640-h480/Clipboard_12-12-2026_01.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-7697890022851995563" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;It's time for an Amstrad CPC feature, as DVG Games has brought Namco’s iconic 1982 arcade classic DIG DUG to the 8-bit home computer. Built directly from the original arcade ROM with the help of AI, this conversion aims to capture everything that made the coin-op original so addictive. You’ll dig tunnels beneath the earth, inflate Pookas and fire-breathing Fygars until they pop, crush baddies with falling rocks, and snatch up bonus vegetables—all while keeping an eye out for enemies phasing through the dirt as ghosts. Because it pulls enemy speeds, round layouts, scoring, and audio straight from the arcade hardware and sound chip, the developer hopes it plays just like the machine you remember.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/XwERzGpqXmY" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=XwERzGpqXmY"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Visually, the port takes full advantage of the CPC’s 16-colour Mode 0 with overscan to deliver 256 screen lines that match the original arcade proportions. Mr. DVG has also packed in all the authentic touches, from Dig Dug’s opening walk-on entrance and round-tracking flowers to extra lives at 10,000 and 40,000 points—and yes, it even includes all 256 stages right up to the infamous round 256 kill screen. You can also customize the starting lives (1, 2, 3, or 5) and difficulty settings (A through D) right from the menu just like the arcade cabinet's DIP switches, alongside extra additions like a pause function, a high score table, and a cheat menu featuring invulnerability, round skipping, and stage select.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://andrea-mr-dvg-pastore.itch.io/dig-dug-amstrad-cpc"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/dig-dug-namcos-1982-classic-comes-to.html"/>
-    <published>2026-12-12T13:36:50+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-2758845335928163595</id>
     <title>Yoomp!GX - This banging Atari 8-Bit homebrew is now on your Amstrad Plus and GX4000 via NBSystems</title>
@@ -330,5 +282,54 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/lemmings-enhanced-amigacd32cdtv.html"/>
     <published>2026-12-17T14:48:25+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-765285332935725894</id>
+    <title>Dandy Remake Amiga - An unofficial Amiga remake of the 1986 ZX Spectrum classic</title>
+    <updated>2026-12-18T16:41:24+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoDav8czPKM64elgNoPYTCBd3fVYY7wth2rEEHE8WoSML-9fcMjAzDQ0Jjbg8QKH-b8QdeIw9kA6AZeGaGoj73AodUxEFn7JYadyq9sdH-m3gED6XwzsQrwfst56hspsbJD2tXgTAQOAhhPLlMwbHWUEnMIckzOquYDW0ZU2iy7lt5Ae_ZngK8CFc9d-4/w640-h560/dandy.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-765285332935725894" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;The latest release for today is 'Dandy Remake', an unofficial Commodore Amiga 500 overhaul of the 1986 ZX Spectrum top down dungeon crawler from developer IcarusLab. This latest release trades 8-bit colour clash for hand-crafted pixel art and four-channel tracker music. Players descend through 18 floors and 192 rooms either solo as Thor or alongside a friend on a second joystick as Sheba, blasting through monster hordes, golden Minotaurs, destructible walls, and teleporters.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/-sQO5uZi_9E" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=-sQO5uZi_9E"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Survival is a constant tug-of-war because your energy ticks down even when you stand still, forcing you to scavenge food, smash monster lairs so enemies stay dead, and cash in hard-earned gold for health. Unpredictable magic scrolls can freeze foes or clear a room in a pinch, though co-op partners share one pool of gold and scrolls—meaning whoever grabs the last spell might have some explaining to do.&lt;/p&gt;&lt;p&gt;System Requirements&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Amiga 500 or compatible&lt;/li&gt;&lt;li&gt;1 MB RAM (512 KB Chip + 512 KB expansion)&lt;/li&gt;&lt;li&gt;PAL&lt;/li&gt;&lt;li&gt;Joystick or keyboard&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://icaruslab.itch.io/dandy-amiga-remake"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/dandy-remake-amiga-unofficial-amiga.html"/>
+    <published>2026-12-18T16:41:24+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4482775097991433418</id>
+    <title>FASTER - A super-fast and silky-smooth racing game for the Atari STE by Jonathan Thomas gets an Amiga version! [AGA UPDATE]</title>
+    <updated>2026-12-18T16:51:23+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeetmi4QAHdsfVHHYUeTV97B4meMSz9NmWovir-WTA9cXlVcZq8oRa7kcnZuK_CAdwLA_dKU7-95zXCkLLMlGS5kVhyvDZDEvZ7bfLbQq8BWBVvc6zQ7zJB0cw6-ElFZa7-QYf7nSO30wik7SgAexxG7Bh6KLodWLnjjgIdJoMfeI0js7yZq-1syULMuY/w640-h394/Clipboard_12-18-2026_01.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4482775097991433418" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Glorious news Amiga owners, as we've just found out through Twitter, that Jonathan Thomas has brought over the super fast and silky smooth facing game of 'FASTER' from the &lt;a href="https://www.indieretronews.com/2024/12/faster-new-super-fast-and-silky-smooth.html"&gt;Atari STE&lt;/a&gt; over to the Commodore Amiga. As in the words of the creator about the STE version "Don't expect endless game modes, achievements, tutorials or cutscenes - this is pure, unfettered and uncomplicated 1980's-style arcade action". To coincide with this news, we've got some footage from the game so you know what to expect with the Amiga version released today.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/G84wr1q3VZk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=G84wr1q3VZk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Meet FASTER, a brand-new, silky-smooth 2.5D racer built from scratch for the Atari STE—and now available on the Amiga, too. By combining modern development tools and techniques with classic hardware, this game pushes these retro machines to the max. In fact, the Atari STE version took home 1st place in the Atari ST/STE games competition way back in the Silly Venture 2024 WE!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Here is what you can expect under the hood:&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;True 50fps speed: Blistering racing action running smoothly on an 8MHz Atari STE or Amiga.&lt;/li&gt;&lt;li&gt;Packed screens: Over 15 large, full-colour sprites rendered at once using the Blitter chip.&lt;/li&gt;&lt;li&gt;Rich visuals: More than 30 colours on screen at a time, taking full advantage of the STE's expanded palette.&lt;/li&gt;&lt;li&gt;Dynamic lighting: A full 24-hour day-to-night cycle as you race.&lt;/li&gt;&lt;li&gt;Layered audio: Simultaneous digital engine roars, sound effects, and a classic YM soundtrack playing together.&lt;/li&gt;&lt;li&gt;visceral feedback: Custom screen-shaking effects powered by the STE's hardware scrolling.&lt;/li&gt;&lt;li&gt;&lt;b&gt;[UPDATE]&lt;/b&gt; A brand new racing minigame for Amiga 1200/AGA. Batters the AGA chipset with 50 frames per second action, textured road, fogging effects and tons of colours on screen.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://retroracing.itch.io/faster-atari-ste"&gt;Source&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/11/faster-super-fast-and-silky-smooth.html"/>
+    <published>2026-12-18T16:51:23+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6421671862431072756</id>
+    <title>Tony Montezuma’s Gold - A fantastic platformer by Monochrome Productions has arrived on the Amstrad CPC</title>
+    <updated>2026-12-18T22:25:30+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiArR2LZm5tcu-KqGWnhUhehaa2F6kHQM_1j3AA-qVYuzVhyeLrtIBEQtKU0i16IlFSsRhbOt1JdtlZqPnI5G_idPavUSWNZPd3ik_dULNAOP1TROLmdnC9K6YBgzR44QdrhvYs-nG9QAG9GkX3Ah-21xu_0_XH6yUVkbK-_NKn1thlIe2izwRWV2G0mls/w640-h430/tony.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6421671862431072756" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;We've recently been informed by Xenomorph, that the highly enjoyable game of Tony - Montezuma's Gold by Monochrome Productions. Which was previously released for the Amiga, AtariXL, Commodore 64 and ZX Spectrum, has now appeared on the Amstrad CPC. A game that I feel it would be right at home on a classic Macintosh with monochrome graphics! As ever, has provided below is the video showing some gameplay footage of Tony created by Rafal Dudek, Bartłomiej Kseniak and Adam Gilmore.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/qKdEAEGSyr8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=qKdEAEGSyr8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;And here's the latest details from the website. "Embark on a pixelated journey inspired by Tony Halik, the real-life Polish explorer and filmmaker whose adventures spanned continents and decades. He was exploring ancient civilisations for NBC, Tony's love of discovery knew no bounds. Now it's your turn to step into Tony's digital shoes and unravel the mysteries of Montezuma's Castle in this nostalgic 8-bit homage".&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;p class="separator"&gt;&lt;b&gt;Credits :&lt;/b&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;ul&gt;&lt;li&gt;Game concept &amp;amp; graphics: Rafał Dudek &lt;/li&gt;&lt;li&gt;Programming:  Bartłomiej Kseniak&lt;/li&gt;&lt;li&gt;Music: Adam Gilmore&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;&lt;p class="separator"&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://monochrome-productions.itch.io/tony-montezumas-gold-amstrad-cpc"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/tony-montezumas-gold-fantastic.html"/>
+    <published>2026-12-18T22:25:30+00:00</published>
   </entry>
 </feed>

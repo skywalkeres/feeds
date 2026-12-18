@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-18T13:34:55+00:00</updated>
+  <updated>2026-12-18T20:45:25+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,41 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47975</id>
-    <title>Mike Flanagan descarta una secuela de “Misa de medianoche”: su historia ya está terminada</title>
-    <updated>2026-12-17T07:44:27+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47975.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59699" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="59699"&gt;Mike Flanagan&lt;/a&gt; ha descartado continuar &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=3841" class="am-entity-link" data-tipo="serie" data-id="3841"&gt;Misa de medianoche&lt;/a&gt;&lt;/i&gt;. El cineasta ha respondido a un seguidor que le preguntaba si alguna vez haría una secuela de su miniserie de Netflix, dejando claro que &lt;b&gt;considera concluida la historia&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;&lt;i&gt;“No, esa historia ya está contada hasta el final”&lt;/i&gt;&lt;/b&gt;, escribió en &lt;a href="https://flanaganfilm.blog/post/835744556596215808/hello-mike-would-you-ever-do-a-sequel-to-midnight" target="_blank" rel="noopener noreferrer"&gt;su cuenta de Tumblr&lt;/a&gt; el pasado 11 de diciembre. La respuesta reafirma el carácter autoconclusivo con el que se presentó la serie, estrenada el 24 de septiembre de 2021.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/jmrfoOyoswE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=jmrfoOyoswE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Fe, milagros y miedo en Crockett Island&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La trama sitúa al espectador en una pequeña comunidad isleña alterada por dos llegadas: la de Riley Flynn, interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12056" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12056"&gt;Zach Gilford&lt;/a&gt;, y la del carismático padre Paul, al que da vida &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10078" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="10078"&gt;Hamish Linklater&lt;/a&gt;. Los aparentes milagros que acompañan al sacerdote avivan el fervor religioso mientras empiezan a acumularse las señales de que algo inquietante ocurre en la isla.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=24320" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="24320"&gt;Kate Siegel&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=342533" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="342533"&gt;Rahul Kohli&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3050" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3050"&gt;Henry Thomas&lt;/a&gt; también forman parte del reparto. Los &lt;b&gt;siete episodios de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=3841" class="am-entity-link" data-tipo="serie" data-id="3841"&gt;Misa de medianoche&lt;/a&gt;&lt;/i&gt; siguen disponibles en Netflix España&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47975"/>
-    <published>2026-12-17T07:44:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47976</id>
-    <title>“Dulce sabor a muerte”, el terror de Eli Roth, llega hoy al alquiler y la compra digital en España</title>
-    <updated>2026-12-17T08:13:29+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47976.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49091" class="am-entity-link" data-tipo="pelicula" data-id="49091"&gt;Dulce sabor a muerte&lt;/a&gt;&lt;/i&gt; &lt;b&gt;llega hoy, 17 de diciembre, al alquiler y la compra digital en España&lt;/b&gt;. La película dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20002" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="20002"&gt;Eli Roth&lt;/a&gt; da el salto al mercado doméstico después de su estreno en los cines españoles el pasado 4 de septiembre.
-&lt;/p&gt;
-&lt;p&gt;En &lt;/p&gt;&lt;p&gt;&lt;a href="https://tv.apple.com/es/movie/dulce-sabor-a-muerte/umc.cmc.239mbolyeuudbfuerc3ppeh73" target="_blank" rel="noopener noreferrer"&gt;Apple TV&lt;/a&gt; y en Prime Video ya puede encontrarse por &lt;b&gt;4,99 euros en alquiler y 11,99 euros en compra&lt;/b&gt;. La edición se ofrece en 4K e incluye audio en castellano y versión original en inglés. 
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/hFOoKOfFVdE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=hFOoKOfFVdE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un heladero convierte el verano en una pesadilla&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La historia arranca cuando un vendedor de helados llega a una tranquila localidad y reparte unos dulces capaces de desatar una maldición entre los niños. Tres amigos que consiguen escapar de sus efectos tendrán que descubrir de dónde procede la amenaza y cómo detenerla antes de que su vecindario quede sumido en el caos.
-
-&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=293184" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="293184"&gt;Ari Millen&lt;/a&gt; interpreta al heladero, acompañado en el reparto por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=549642" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="549642"&gt;Charlie Zeltzer&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=737440" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="737440"&gt;Kole Parks&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=592803" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="592803"&gt;Shiloh O'Reilly&lt;/a&gt;. La película combina terror y comedia y cuenta con un guion firmado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20002" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="20002"&gt;Eli Roth&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=668446" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="668446"&gt;Noah Belson&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47976"/>
-    <published>2026-12-17T08:13:29+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47977</id>
     <title>El director de “Psycho Goreman” prepara “Birdie”, una pesadilla con un espectro coronado de cabezas</title>
@@ -393,5 +358,40 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47994"/>
     <published>2026-12-18T13:20:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47995</id>
+    <title>Robert Eggers confirma una escena eliminada de “Licántropo” para el Blu-ray</title>
+    <updated>2026-12-18T18:10:45+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47995.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=225645" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="225645"&gt;Robert Eggers&lt;/a&gt; ya ha señalado uno de los contenidos que acompañarán a &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48258" class="am-entity-link" data-tipo="pelicula" data-id="48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, cuyo título original es &lt;i&gt;Werwulf&lt;/i&gt;, cuando llegue al formato físico. En una &lt;a href="https://bloody-disgusting.com/exclusives/3978591/werwulf-robert-eggers-interview-explained-deleted-scene/" target="_blank" rel="noopener noreferrer"&gt;entrevista exclusiva con Bloody Disgusting&lt;/a&gt;, el director ha adelantado que &lt;b&gt;el Blu-ray incluirá una escena eliminada de un cazador haciendo sus necesidades en el bosque&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;El personaje está interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=115621" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="115621"&gt;Jack Morris&lt;/a&gt;. Para preparar el plano, actor y director intercambiaron imágenes de manuscritos medievales que representaban esa misma acción. Eggers estaba orgulloso del resultado y lamentó descartarlo, aunque admite que la película funciona mejor sin él.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/k-XPYkoXZEg" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=k-XPYkoXZEg"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El clima obligó a replantear el rodaje&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;El cineasta también explica que trabajar en localizaciones naturales alteró parte de lo previsto: el viento impidió realizar una escena de acción con cables y obligó a buscar otra forma de rodarla. Aun así, considera que ese caos acabó beneficiando a la película.
+
+&lt;/p&gt;&lt;p&gt;Ambientada en la Inglaterra del siglo XIII y protagonizada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=16830" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="16830"&gt;Aaron Taylor-Johnson&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=349598" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="349598"&gt;Lily-Rose Depp&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=849" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="849"&gt;Willem Dafoe&lt;/a&gt;, &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48258" class="am-entity-link" data-tipo="pelicula" data-id="48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt; llegará a los cines españoles el &lt;b&gt;8 de enero de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47995"/>
+    <published>2026-12-18T18:10:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47996</id>
+    <title>“La loca historia de las galaxias: La nueva” parodia a “Vengadores: Doomsday” en un nuevo clip</title>
+    <updated>2026-12-18T20:45:25+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47996.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=24316" class="am-entity-link" data-tipo="pelicula" data-id="24316"&gt;La loca historia de las galaxias: La nueva&lt;/a&gt;&lt;/i&gt; tiene un nuevo objetivo para sus bromas: &lt;b&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; y la promoción de los grandes formatos de cine&lt;/b&gt;. Amazon MGM Studios ha lanzado una pieza titulada &lt;i&gt;The Format Awakens&lt;/i&gt;, que presenta su propia alternativa: SchwartzVision, acompañada del reclamo “Ludicrous Format”.
+&lt;/p&gt;
+&lt;p&gt;La parodia también alcanza a Casco Oscuro, al que vuelve a interpretar &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4033" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4033"&gt;Rick Moranis&lt;/a&gt;. El personaje adopta una apariencia que remite a Doctor Doom mientras se enfrenta a los nuevos protagonistas, interpretados por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=70567" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="70567"&gt;Josh Gad&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=20570" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="20570"&gt;Keke Palmer&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436184" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="436184"&gt;Lewis Pullman&lt;/a&gt;. La secuela amplía así sus burlas al cine de superhéroes, después de que su anterior tráiler apuntara a las grandes sagas de ciencia ficción.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/dSPB3a7C_Qo" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=dSPB3a7C_Qo"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La broma de las versiones incompletas&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La campaña continúa en las redes oficiales de la película con un aviso deliberadamente absurdo: solo las sesiones en SchwartzVision incluirían el comienzo, escenas fundamentales de la trama, todos los personajes y un cameo sorpresa. Las demás, según el chiste, ofrecerían &lt;/p&gt;&lt;p&gt;&lt;b&gt;únicamente el 88 % de la película&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;Dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=404855" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="404855"&gt;Josh Greenbaum&lt;/a&gt;, la continuación recupera también a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=14604" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="14604"&gt;Mel Brooks&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2633" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2633"&gt;Bill Pullman&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1597" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1597"&gt;Daphne Zuniga&lt;/a&gt;. &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=24316" class="am-entity-link" data-tipo="pelicula" data-id="24316"&gt;La loca historia de las galaxias: La nueva&lt;/a&gt;&lt;/i&gt; llegará a los cines españoles el &lt;b&gt;23 de abril de 2027&lt;/b&gt;, cuarenta años después de la película original.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47996"/>
+    <published>2026-12-18T20:45:25+00:00</published>
   </entry>
 </feed>
