@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-18T07:53:55+00:00</updated>
+  <updated>2026-12-18T13:34:55+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,64 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47973</id>
-    <title>Snake Plissken se enfrenta a la yakuza en el nuevo cómic “Escape from Tokyo”</title>
-    <updated>2026-12-16T22:08:18+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47973.jpg" class="img-responsive center-block am-content-img-noticia" alt="Snake Plissken se enfrenta a la yakuza en el nuevo cómic “Escape from Tokyo”" title="Snake Plissken se enfrenta a la yakuza en el nuevo cómic “Escape from Tokyo”" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    Snake Plissken tiene una nueva misión en Japón. Mad Cave Studios y Studiocanal han anunciado &lt;i&gt;Escape from New York: Escape from Tokyo&lt;/i&gt;, un &lt;b&gt;cómic autoconclusivo de 40 páginas&lt;/b&gt; que enfrentará al protagonista de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=228" class="am-entity-link" data-tipo="pelicula" data-id="228"&gt;1997: Rescate en Nueva York&lt;/a&gt;&lt;/i&gt; con la yakuza.
-&lt;br&gt;
-&lt;br&gt;El encargo llega de Grayson Porter, un multimillonario de la tecnología de vigilancia cuya hija ha sido secuestrada. Después de que sus fuerzas de seguridad fracasen al intentar recuperarla, contratará a Snake para entregar el rescate y traerla de vuelta.
-&lt;br&gt;
-&lt;br&gt;La recompensa es lo que hace especialmente tentadora la misión: Porter puede &lt;b&gt;borrar a Plissken del sistema de seguimiento más poderoso del mundo&lt;/b&gt;. Órdenes de búsqueda, registros financieros, reconocimiento facial y alertas fronterizas dejarían de perseguirlo si consigue salir con vida y cumplir su parte del trato.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una aventura completa, con dos portadas&lt;/b&gt;&lt;/h3&gt;Dan Panosian firma el guion y una de las cubiertas, mientras que Alessio Petillo se encarga del dibujo y Jeff Eckleberry de la rotulación. La segunda portada llevará la firma de Francesco Francavilla, según el &lt;a href="https://madcavestudios.com/news/mad-cave-studios-and-studiocanal-send-snake-plissken-to-japan-in-one-shot-coming-in-2027/" target="_blank" rel="noopener noreferrer"&gt;anuncio de Mad Cave&lt;/a&gt;.
-&lt;br&gt;
-&lt;br&gt;Plissken debutó en el cine en 1981, interpretado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=836" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="836"&gt;Kurt Russell&lt;/a&gt; bajo la dirección de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1244" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="1244"&gt;John Carpenter&lt;/a&gt;. Mad Cave publicará esta nueva aventura el &lt;b&gt;31 de marzo de 2027&lt;/b&gt;.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47973"/>
-    <published>2026-12-16T22:08:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47974</id>
-    <title>Adam Scott será la voz del droide compañero de Ryan Gosling en “Star Wars: Starfighter”</title>
-    <updated>2026-12-16T22:53:19+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47974.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=744" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="744"&gt;Adam Scott&lt;/a&gt; pondrá voz en versión original a &lt;b&gt;Ratchet (RT-CH8), el droide compañero del personaje de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3623" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3623"&gt;Ryan Gosling&lt;/a&gt;&lt;/b&gt; en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44361" class="am-entity-link" data-tipo="pelicula" data-id="44361"&gt;Star Wars: Starfighter&lt;/a&gt;&lt;/i&gt;. La incorporación se ha desvelado en una entrevista exclusiva de &lt;a href="https://ew.com/star-wars-starfighter-casting-exclusive-adam-scott-voicing-droid-ratchet-12352593" target="_blank" rel="noopener noreferrer"&gt;Entertainment Weekly&lt;/a&gt; con el actor y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7819" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="7819"&gt;Shawn Levy&lt;/a&gt;, acompañada de nuevas imágenes de ambos personajes.
-&lt;/p&gt;
-&lt;p&gt;Ratchet es un antiguo droide minero que lleva años recorriendo la galaxia junto a Kade Auberon, el piloto interpretado por Gosling. Se conocen lo suficiente como para discutirse las decisiones y anticiparse a los problemas. Levy compara esa complicidad con la de &lt;/p&gt;&lt;p&gt;&lt;b&gt;Han Solo y Chewbacca&lt;/b&gt;: pueden sacarse de quicio, pero saben que contarán el uno con el otro cuando las cosas se compliquen.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/gZPH0Rg7XWs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=gZPH0Rg7XWs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un compañero con las marcas de su pasado&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;El origen minero también explica su aspecto: Ratchet tiene un taladro en lugar de mano izquierda y luce abolladuras y reparaciones por todo el cuerpo. Según Levy, el equipo dedicó seis meses a encontrar su diseño, buscando que su historia pudiera percibirse en su apariencia.
-
-&lt;/p&gt;&lt;p&gt;La elección de Scott llegó por sugerencia del guionista &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=124155" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="124155"&gt;Jonathan Tropper&lt;/a&gt;, después de probar numerosas voces. Para el director, la combinación de su tono y su sentido de la comedia encajaba con un personaje cuya relación con Kade será &lt;b&gt;fundamental para el humor y el corazón de la película&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44361" class="am-entity-link" data-tipo="pelicula" data-id="44361"&gt;Star Wars: Starfighter&lt;/a&gt;&lt;/i&gt; seguirá a Auberon cuando su pasado lo arrastre a una peligrosa aventura galáctica. Disney mantiene su &lt;b&gt;estreno en los cines españoles para el 28 de mayo de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47974"/>
-    <published>2026-12-16T22:53:19+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47975</id>
     <title>Mike Flanagan descarta una secuela de “Misa de medianoche”: su historia ya está terminada</title>
@@ -416,5 +358,40 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47992"/>
     <published>2026-12-18T07:53:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47993</id>
+    <title>“Vampyr” presenta su teaser: un thriller que imagina a Edvard Munch como asesino en serie</title>
+    <updated>2026-12-18T13:34:55+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47993.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Un diario del siglo XIX que apunta a Edvard Munch como asesino de mujeres pone en marcha el misterio de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53356" class="am-entity-link" data-tipo="pelicula" data-id="53356"&gt;Vampyr&lt;/a&gt;&lt;/i&gt;, el thriller noruego que acaba de presentar su primer teaser. La película dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=101956" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="101956"&gt;Arild Fröhlich&lt;/a&gt; ha sido seleccionada para la sección Big Screen Competition del &lt;b&gt;Festival de Rotterdam de 2027&lt;/b&gt;, donde celebrará su estreno mundial.
+&lt;/p&gt;
+&lt;p&gt;La historia sigue al escritor Steffen Kverneland mientras prepara una exposición para el Museo Munch. Su investigación lo lleva hasta ese inquietante documento y, cuando empieza a encontrar indicios que parecen respaldarlo, aparece un cadáver en el museo: el crimen reproduce los asesinatos descritos en el diario.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/P5Op4JryfQw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=P5Op4JryfQw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una investigación entre el arte y la paranoia&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La aparición de nuevas víctimas convierte al investigador en sospechoso y lo arrastra a una situación en la que ya no sabe si está descubriendo una conspiración o perdiendo la razón. &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=329771" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="329771"&gt;Pål Sverre Hagen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=40617" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="40617"&gt;Ane Dahl Torp&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=551562" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="551562"&gt;Kristine Kujath Thorp&lt;/a&gt; encabezan el reparto.
+&lt;/p&gt;
+&lt;p&gt;El festival se celebrará del 28 de enero al 7 de febrero. Tras su paso por Rotterdam, &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53356" class="am-entity-link" data-tipo="pelicula" data-id="53356"&gt;Vampyr&lt;/a&gt;&lt;/i&gt; llegará a los cines noruegos el &lt;b&gt;26 de febrero de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47993"/>
+    <published>2026-12-18T13:34:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47994</id>
+    <title>Shyamalan sitúa “Nunca olvides que te quiero” junto a “El sexto sentido” y “Señales”</title>
+    <updated>2026-12-18T13:20:05+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47994.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=922" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="922"&gt;M. Night Shyamalan&lt;/a&gt; encuentra en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48279" class="am-entity-link" data-tipo="pelicula" data-id="48279"&gt;Nunca olvides que te quiero&lt;/a&gt;&lt;/i&gt;, conocida internacionalmente como &lt;i&gt;Remain&lt;/i&gt;, un regreso al tono de sus primeros éxitos. En una entrevista con &lt;a href="https://www.empireonline.com/movies/news/remain-m-night-shyamalan-back-to-his-sixth-sense-days-exclusive/" target="_blank" rel="noopener noreferrer"&gt;Empire&lt;/a&gt;, el cineasta sitúa su nueva película en la misma familia que &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46" class="am-entity-link" data-tipo="pelicula" data-id="46"&gt;El sexto sentido&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=148" class="am-entity-link" data-tipo="pelicula" data-id="148"&gt;Señales&lt;/a&gt;&lt;/i&gt;: &lt;b&gt;“Pensaríais que la hice en aquella época”&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;Su descripción del proyecto es la de un romance poco habitual, con &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6180" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6180"&gt;Jake Gyllenhaal&lt;/a&gt; como un arquitecto marcado por el duelo que se instala en Cape Cod después de abandonar una clínica psiquiátrica. Allí conoce a una misteriosa mujer, interpretada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=435126" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="435126"&gt;Phoebe Dynevor&lt;/a&gt;, y acaba envuelto en un peligroso misterio.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/tlFBEgFLE4c" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=tlFBEgFLE4c"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La novela no contará exactamente la misma historia&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Shyamalan también aclara que la película y el libro de Nicholas Sparks parten de una idea común, pero desarrollan caminos propios. Aunque comparten los grandes acontecimientos, algunos personajes son diferentes y hay pasajes de la novela que no aparecen en el filme, además de situaciones creadas exclusivamente para la película.
+
+&lt;/p&gt;&lt;p&gt;Ambos autores desarrollaron sus versiones por separado, con Shyamalan escribiendo el guion y Sparks la novela. &lt;/p&gt;&lt;p&gt;&lt;i&gt;Nunca olvides que te quiero&lt;/i&gt; llegará a los cines españoles el &lt;b&gt;5 de febrero de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47994"/>
+    <published>2026-12-18T13:20:05+00:00</published>
   </entry>
 </feed>
