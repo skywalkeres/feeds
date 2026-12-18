@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-17T20:55:13+00:00</updated>
+  <updated>2026-12-18T07:53:55+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,51 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47971</id>
-    <title>Scarlett Johansson investiga entre sombras en la nueva imagen de “El exorcista: Mártires”</title>
-    <updated>2026-12-16T20:24:34+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47971.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3026" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3026"&gt;Scarlett Johansson&lt;/a&gt; vuelve a ponerse tras la pista del mal en una &lt;b&gt;nueva imagen de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44549" class="am-entity-link" data-tipo="pelicula" data-id="44549"&gt;El exorcista: Mártires&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;. El fotograma, publicado en exclusiva por &lt;a href="https://www.empireonline.com/movies/news/the-exorcist-martyrs-scarlett-johansson-charge-into-darkness-mike-flanagan-exclusive/" target="_blank" rel="noopener noreferrer"&gt;Empire&lt;/a&gt;, muestra a su detective Julie Miller explorando un espacio en penumbra con una linterna en la mano.
-&lt;/p&gt;
-&lt;p&gt;El vistazo llega acompañado de unas declaraciones de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59699" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="59699"&gt;Mike Flanagan&lt;/a&gt; sobre el trabajo con su protagonista. Johansson no suele ver cine de terror, pero el guion la convenció: el director explica que le pidió concentrar ese miedo y trasladarlo a una mujer que debe adentrarse en aquello que la aterra.
-&lt;/p&gt;
-&lt;h3&gt;&lt;b&gt;Crímenes, fe y demonología&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Flanagan también relaciona la película con su educación católica y la presencia de la demonología en lo que aprendió de niño. Según el cineasta, esa influencia atraviesa tanto la trama como el recorrido de Julie durante la investigación, situando sus convicciones frente al mal que intenta comprender.
-
-&lt;/p&gt;&lt;p&gt;La detective detuvo trece años antes al asesino satánico Padre Sunday, interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4393" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4393"&gt;John Leguizamo&lt;/a&gt;, y ahora otro criminal la arrastra de vuelta al caso al escribir su nombre con sangre. &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44549" class="am-entity-link" data-tipo="pelicula" data-id="44549"&gt;El exorcista: Mártires&lt;/a&gt;&lt;/i&gt;, escrita y dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59699" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="59699"&gt;Mike Flanagan&lt;/a&gt;, &lt;b&gt;se estrenará en los cines españoles el 12 de marzo de 2027&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/zjj_i4gP8_0" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=zjj_i4gP8_0"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47971"/>
-    <published>2026-12-16T20:24:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47972</id>
-    <title>De la fiesta macabra de “The Loved Ones” a los mundos paralelos de “Crossworlds”: cuatro películas recién llegadas a Prime Video</title>
-    <updated>2026-12-16T20:37:40+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_tnt_52_f1893d361fc4474bf88012d9.jpg" /&gt;&lt;/p&gt;Prime Video acaba de sumar cuatro películas que difícilmente se habrían sentado juntas en una misma sesión: un baile de fin de curso convertido en pesadilla, una aventura entre dimensiones, un cuadro que no debería cobrar vida y una secta encerrada entre cuatro paredes. La más conocida para los aficionados al terror es &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=12695"&gt;The Loved Ones&lt;/a&gt;, pero el resto tiene suficiente personalidad como para echarles un vistazo.
-&lt;br /&gt;
-&lt;br /&gt;Hay títulos para quien busca una noche movida y otros que prefieren incomodar con calma.   Estas son las cuatro propuestas.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=12695"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER01The Loved Ones (2009) VOSEBrent rechaza la invitación de Lola al baile de graduación. Ella se toma el «no» bastante peor de lo razonable y monta una fiesta privada en la que el invitado de honor no tiene ninguna intención de quedarse. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=12695"&gt;The Loved Ones&lt;/a&gt; parte de una situación reconocible y en pocos minutos la lleva a un lugar muy poco recomendable.
-&lt;br /&gt;
-&lt;br /&gt;La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58643"&gt;Sean Byrne&lt;/a&gt; mezcla humor negro, tensión y violencia sin perder el ritmo. Lo mejor es &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=30263"&gt;Robin McLeavy&lt;/a&gt;&lt;/b&gt;: su Lola consigue que un vestido rosa y una corona de papel den bastante más miedo que muchos monstruos. Si se os escapó en su día, esta es la incorporación que pondríamos primero en la cola.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=4521"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER02Crossworlds (1996)Un desconocido irrumpe en la vida de Joe Talbot y le hace descubrir que existen otros mundos, además de gente muy interesada en un cristal que ha llegado a sus manos. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=4521"&gt;Crossworlds (Entre dos Mundos)&lt;/a&gt; tiene esa mezcla noventera de ciencia ficción, aventura y objetos capaces de decidir el destino del universo.
-&lt;br /&gt;
-&lt;br /&gt;Entre sus reclamos está &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2061"&gt;Rutger Hauer&lt;/a&gt;&lt;/b&gt;, siempre bienvenido cuando una historia necesita a alguien que parezca saber más que todos los demás. También aparecen &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=13617"&gt;Josh Charles&lt;/a&gt;&lt;/b&gt;, &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=13616"&gt;Andrea Roth&lt;/a&gt;&lt;/b&gt; y un joven &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7357"&gt;Jack Black&lt;/a&gt;&lt;/b&gt;. No es la película más pulida del lote, pero sí una curiosidad muy de videoclub para quienes disfrutan descubriendo fantasía de los noventa.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=52111"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER03The Canvas (2026) VOSEEn una casa aislada, un padre y su hijo encuentran un cuadro que parece tener vida propia. A partir de ahí, sus pesadillas empiezan a meterse en la realidad y los recuerdos que preferían mantener enterrados dejan de estarlo. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=52111"&gt;The Canvas&lt;/a&gt; propone un terror sobrenatural de espacios cerrados y amenazas que salen, literalmente, de la pared.
-&lt;br /&gt;
-&lt;br /&gt;La dirige &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=306751"&gt;John Real&lt;/a&gt;, que también figura en el reparto junto a &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=12034"&gt;Angus Macfadyen&lt;/a&gt;&lt;/b&gt; y &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=449120"&gt;Nicolette McKeown&lt;/a&gt;&lt;/b&gt;. Es el estreno más reciente de esta selección y una opción para quien tenga ganas de probar una película pequeña sin conocer de antemano todos sus sobresaltos.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=37057"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER04Casa de sudor y lágrimas (2018) Una comunidad vive aislada bajo las órdenes de una líder a la que llaman Ella. La llegada de un extraño altera una convivencia que ya parecía difícil de sostener. En &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=37057"&gt;Casa de sudor y lágrimas&lt;/a&gt;, el miedo nace tanto de lo que sucede en la casa como de la facilidad con la que todos han aceptado sus reglas.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=60020"&gt;Sonia Escolano&lt;/a&gt; se toma su tiempo para encerrar al espectador con el grupo y dejar que la incomodidad crezca. Es la propuesta española y la más austera de las cuatro: conviene entrar esperando una atmósfera opresiva antes que una sucesión de sustos.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47972"/>
-    <published>2026-12-16T20:37:40+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47973</id>
     <title>Snake Plissken se enfrenta a la yakuza en el nuevo cómic “Escape from Tokyo”</title>
@@ -429,5 +384,37 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47990"/>
     <published>2026-12-17T20:55:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47991</id>
+    <title>“Vengadores: Doomsday” bate el récord de estreno en España con más de 3,4 millones en un día</title>
+    <updated>2026-12-18T07:09:18+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47991.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; ha superado los &lt;b&gt;3,4 millones de euros en su primer día de exhibición en España&lt;/b&gt;. Rentrak Spain ha comunicado que la recaudación del jueves 17 de diciembre supone el mejor primer día de estreno de la historia del mercado español.
+&lt;br /&gt;
+&lt;br /&gt;El arranque coincide con unas primeras cifras también de récord en Norteamérica. Según las fuentes consultadas por &lt;a href="https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/" rel="noopener noreferrer" target="_blank"&gt;Deadline en exclusiva&lt;/a&gt;, los pases previos del jueves apuntan a &lt;b&gt;más de 72 millones de dólares&lt;/b&gt;, con posibilidad de alcanzar los 75 millones. Se trata de estimaciones iniciales, pendientes de la cifra oficial del estudio.
+&lt;br /&gt;
+&lt;br /&gt;El registro anterior pertenecía a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40013"&gt;Spider-Man: Brand New Day&lt;/a&gt;&lt;/i&gt;, con 72 millones, aunque aquel total incluía cuatro millones de sesiones anticipadas del miércoles. En el caso de &lt;i&gt;Doomsday&lt;/i&gt;, la cifra corresponde únicamente al jueves. Como referencia dentro de la propia saga, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30020"&gt;Vengadores: Endgame&lt;/a&gt;&lt;/i&gt; consiguió 60 millones de dólares en sus pases previos de 2019.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;“Dune: Parte tres” supera los 19 millones en anticipos&lt;/b&gt;La otra gran novedad del fin de semana, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;&lt;/i&gt;, acumula más de 19 millones de dólares en pases anticipados norteamericanos, también según las estimaciones de Deadline. En su caso, el importe reúne sesiones celebradas desde el lunes, inicialmente en formatos premium, y no solo las del jueves. La película llega hoy, 18 de diciembre, a los cines españoles.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47991"/>
+    <published>2026-12-18T07:09:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47992</id>
+    <title>Robert Pattinson y Matt Reeves producirán el remake de “Hidden (Lo oculto)”</title>
+    <updated>2026-12-18T07:53:55+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47992.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10476" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="10476"&gt;Robert Pattinson&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=19452" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="19452"&gt;Matt Reeves&lt;/a&gt; producirán para New Line una nueva versión de &lt;i&gt;Hidden (Lo oculto)&lt;/i&gt;. Según ha adelantado &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/" target="_blank" rel="noopener noreferrer"&gt;The Hollywood Reporter en exclusiva&lt;/a&gt;, el proyecto todavía &lt;b&gt;no tiene director ni actores vinculados&lt;/b&gt;, por lo que la participación de Pattinson se limita por ahora a la producción.
+&lt;/p&gt;
+&lt;p&gt;El guion correrá a cargo de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=676220" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="676220"&gt;Ajon Singh&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=920800" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="920800"&gt;Tyler Falbo&lt;/a&gt;. La producción reunirá a Icki Eneo Arlo, la compañía de Pattinson y Brighton McCloskey, con 6th &amp;amp; Idaho, donde Reeves trabaja junto a Lynn Harris. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=101462" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="101462"&gt;Jim Kouf&lt;/a&gt;, autor del libreto original, ya había escrito un borrador anterior del remake.
+&lt;/p&gt;
+&lt;img src="https://images.abandomoviez.net/noticias/noticia_45387.jpg" alt="Hidden (Lo oculto)" class="img-responsive" loading="lazy"&gt;
+&lt;h3&gt;&lt;b&gt;Un extraterrestre que cambia de cuerpo&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La película original, &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=139" class="am-entity-link" data-tipo="pelicula" data-id="139"&gt;Hidden (Lo oculto)&lt;/a&gt;&lt;/i&gt; (1987), fue dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=52496" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="52496"&gt;Jack Sholder&lt;/a&gt; y protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=874" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="874"&gt;Kyle MacLachlan&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=876" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="876"&gt;Michael Nouri&lt;/a&gt;. Combinaba investigación policial, acción y terror alrededor de una criatura capaz de pasar de una persona a otra, convirtiendo a ciudadanos aparentemente normales en criminales violentos.
+&lt;/p&gt;
+&lt;p&gt;La nueva versión se plantea alrededor de dos protagonistas, aunque todavía no se han detallado sus personajes ni los cambios respecto al original.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47992"/>
+    <published>2026-12-18T07:53:55+00:00</published>
   </entry>
 </feed>
