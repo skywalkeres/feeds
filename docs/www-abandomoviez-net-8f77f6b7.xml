@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-19T07:46:08+00:00</updated>
+  <updated>2026-12-19T13:51:01+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,20 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47978</id>
-    <title>“La venganza de La Llorona” presenta su nueva sinopsis oficial</title>
-    <updated>2026-12-17T09:55:31+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47978.jpg" /&gt;&lt;/p&gt; Intentar librarse de La Llorona podría obligar a sus próximas víctimas a abrir la puerta a otra presencia sobrenatural. Ese es el nuevo elemento que introduce la sinopsis oficial de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49033"&gt;La venganza de La Llorona&lt;/a&gt;&lt;/i&gt;, facilitada por Warner Bros. a &lt;a href="https://www.dreadcentral.com/news/600955/revenge-of-la-llorona-synopsis/" rel="noopener noreferrer" target="_blank"&gt;Dread Central&lt;/a&gt;: &lt;b&gt;para combatir a un espíritu, la familia protagonista podría necesitar invocar a otro poder&lt;/b&gt; 
-&lt;br /&gt;
-&lt;br /&gt; La historia seguirá a los Olvera, una familia dividida que tendrá que afrontar su pasado y recuperar el contacto con su abuelo, un curandero del que se habían distanciado. Juntos intentarán frenar a la entidad antes de que destruya a la familia, aunque la identidad de esa segunda fuerza y las consecuencias de recurrir a ella &lt;b&gt;siguen siendo un misterio&lt;/b&gt;. 
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Raymond Cruz vuelve a enfrentarse a La Llorona&lt;/b&gt; &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=64619"&gt;Raymond Cruz&lt;/a&gt; recupera su papel de Rafael Olvera, el curandero de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=35914"&gt;La Llorona&lt;/a&gt;&lt;/i&gt; (2019), acompañado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=347718"&gt;Monica Raymund&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10563"&gt;Jay Hernandez&lt;/a&gt;. La dirección corre a cargo de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=495446"&gt;Santiago Menghini&lt;/a&gt;, responsable de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=42227"&gt;Nadie saldrá vivo de aquí&lt;/a&gt;&lt;/i&gt;, con guion de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=56106"&gt;Sean Tretta&lt;/a&gt;. 
-&lt;br /&gt;
-&lt;br /&gt; &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53722"&gt;James Wan&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=111302"&gt;Gary Dauberman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=379259"&gt;Emile Gladstone&lt;/a&gt; producen esta continuación, cuyo &lt;b&gt;estreno en cines españoles está previsto para el 26 de febrero de 2027&lt;/b&gt;. Warner Bros. la lanzará ese mismo día en Estados Unidos.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47978"/>
-    <published>2026-12-17T09:55:31+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47979</id>
     <title>“Somos Zombis” llegará en Blu-ray el 26 de enero de la mano de A Contracorriente</title>
@@ -368,5 +354,21 @@
 &lt;br /&gt;La franquicia ya llegó al cine en 2016 con &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=10802"&gt;Warcraft: El origen&lt;/a&gt;&lt;/i&gt;, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57138"&gt;Duncan Jones&lt;/a&gt;. Esta nueva serie aún no tiene plataforma ni fecha de estreno anunciadas, y tampoco se ha concretado qué personajes o etapa de la historia de Azeroth protagonizarán la adaptación.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47997"/>
     <published>2026-12-19T07:46:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47998</id>
+    <title>Alex Cox busca 500.000 dólares en Kickstarter para rodar “Repo Man 2”</title>
+    <updated>2026-12-19T13:51:01+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47998.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53967"&gt;Alex Cox&lt;/a&gt; quiere sacar adelante &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45671"&gt;Repo Man 2: The Wages of Beer&lt;/a&gt;&lt;/i&gt; con la ayuda de los espectadores. El cineasta ha abierto una &lt;a href="https://www.kickstarter.com/projects/alexcoxfilms/repo-man-2" rel="noopener noreferrer" target="_blank"&gt;campaña en Kickstarter&lt;/a&gt; con un objetivo de &lt;b&gt;500.000 dólares y fecha límite el 4 de enero de 2027&lt;/b&gt;. La financiación funciona bajo el modelo de todo o nada: el proyecto recibirá las aportaciones si alcanza esa cantidad antes de que termine el plazo.
+&lt;br /&gt;
+&lt;br /&gt;La historia continúa las peripecias de Otto, el protagonista de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2808"&gt;El recuperador&lt;/a&gt;&lt;/i&gt; (1984), que &lt;b&gt;solo ha envejecido 90 minutos pese a sus viajes por el espacio y el tiempo&lt;/b&gt;. En un futuro cercano, recupera vehículos tomando el control de sus ordenadores sin salir de la oficina. Un desastre laboral lo llevará a huir como polizón en una misión a Marte de cinco multimillonarios, cuya nave intentará devolver a la Tierra.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Otto todavía no tiene actor&lt;/b&gt;Cox aclara en una actualización de la campaña que &lt;b&gt;aún no ha elegido al intérprete de Otto&lt;/b&gt;. Tampoco regresará &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1544"&gt;Emilio Estevez&lt;/a&gt; al papel: el director explica que necesita mantener la edad del personaje original. Su intención es rodar la mayor parte de las escenas de acción real en marzo o abril de 2027 y terminar la película a finales de ese año, un calendario que presenta como una previsión.
+&lt;br /&gt;
+&lt;br /&gt;Los especialistas Ken Rogerson y Tom Gibbons, con experiencia en Tippett Studio, se han sumado a los efectos visuales. La propuesta incluye además una sátira de la inteligencia artificial: Cox prevé generar imágenes a partir de material propio para representar los contenidos basura que invaden la pantalla del ordenador de Otto mientras intenta trabajar.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47998"/>
+    <published>2026-12-19T13:51:01+00:00</published>
   </entry>
 </feed>
