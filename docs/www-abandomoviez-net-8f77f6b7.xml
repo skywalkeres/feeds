@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-18T20:45:25+00:00</updated>
+  <updated>2026-12-19T07:46:08+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,45 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47977</id>
-    <title>El director de “Psycho Goreman” prepara “Birdie”, una pesadilla con un espectro coronado de cabezas</title>
-    <updated>2026-12-17T08:27:14+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47977.jpg" class="img-responsive center-block am-content-img-noticia" alt="El director de “Psycho Goreman” prepara “Birdie”, una pesadilla con un espectro coronado de cabezas" title="El director de “Psycho Goreman” prepara “Birdie”, una pesadilla con un espectro coronado de cabezas" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=62220" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="62220"&gt;Steven Kostanski&lt;/a&gt;, responsable de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=40427" class="am-entity-link" data-tipo="pelicula" data-id="40427"&gt;Psycho Goreman&lt;/a&gt;&lt;/i&gt; y codirector de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=30765" class="am-entity-link" data-tipo="pelicula" data-id="30765"&gt;The Void (El Vacío)&lt;/a&gt;&lt;/i&gt;, prepara una nueva criatura para su cine de terror. Su próximo proyecto, &lt;i&gt;Birdie&lt;/i&gt;, enfrentará a una adolescente con &lt;b&gt;un espectro cubierto de alquitrán y coronado con las cabezas cortadas de sus víctimas&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;La historia se sitúa en Lennard, una pequeña localidad que un año antes fue aterrorizada por un asesino en serie. Brooke, de 17 años, se encuentra cara a cara con esa aparición y descubre que la muerte del criminal no ha puesto fin a la pesadilla: es el comienzo de una amenaza todavía más monstruosa.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Monstruos y heridas que siguen abiertas&lt;/b&gt;&lt;/h3&gt;Según los detalles y las declaraciones recogidos en exclusiva por &lt;a href="https://variety.com/2026/film/global/berlin-efm-frontieres-focus-rob-grant-alejandro-fadel-1236973732/" target="_blank" rel="noopener noreferrer"&gt;Variety&lt;/a&gt;, la propuesta combinará el terror de criaturas con una historia de madurez. La productora &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=395200" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="395200"&gt;Liz Jarvis&lt;/a&gt; explica que explorará el duelo, el trauma y el legado de la violencia, mientras Kostanski plantea una narración contemporánea con personajes jóvenes que conecte con el miedo colectivo a lo desconocido.
-&lt;br&gt;
-&lt;br&gt;El guion corre a cargo de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=325484" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="325484"&gt;Conor Sweeney&lt;/a&gt; y la producción reúne a Low End y Buffalo Gal Pictures, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=395200" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="395200"&gt;Liz Jarvis&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=459894" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="459894"&gt;Brian Robertson&lt;/a&gt; como productores. Elevation Pictures ya ha adquirido los derechos de distribución para Canadá.
-&lt;br&gt;
-&lt;br&gt;&lt;i&gt;Birdie&lt;/i&gt; forma parte de los ocho proyectos seleccionados para el &lt;b&gt;EFM Frontières Focus del 13 de febrero de 2027&lt;/b&gt;, dentro del mercado cinematográfico de Berlín. La película se encuentra en fase avanzada de financiación y todavía no tiene fecha de estreno anunciada.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47977"/>
-    <published>2026-12-17T08:27:14+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47978</id>
     <title>“La venganza de La Llorona” presenta su nueva sinopsis oficial</title>
@@ -393,5 +354,19 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=47996"/>
     <published>2026-12-18T20:45:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=47997</id>
+    <title>Skydance prepara una película de “Halo” y una serie de “Warcraft” con los productores de “Fallout”</title>
+    <updated>2026-12-19T07:46:08+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47997.jpg" /&gt;&lt;/p&gt;&lt;b&gt;&lt;i&gt;Halo&lt;/i&gt; tendrá una nueva película y &lt;i&gt;Warcraft&lt;/i&gt; se convertirá en una serie de televisión&lt;/b&gt;. Skydance y Xbox han &lt;a href="https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/" rel="noopener noreferrer" target="_blank"&gt;anunciado un acuerdo&lt;/a&gt; para desarrollar ambas adaptaciones en colaboración con los equipos creativos de los videojuegos. La producción ejecutiva de la serie correrá a cargo de Kilter Films, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=109776"&gt;Jonathan Nolan&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=323551"&gt;Lisa Joy&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=373742"&gt;Athena Wickham&lt;/a&gt;, también implicados en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=4000"&gt;Fallout&lt;/a&gt;&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;En el caso de &lt;i&gt;Halo&lt;/i&gt;, el estudio trabajará con Xbox y los responsables de la franquicia para llevar su universo de ciencia ficción al cine. &lt;b&gt;Todavía no se han anunciado director, reparto ni fecha de estreno&lt;/b&gt;. El Jefe Maestro ya protagonizó la serie &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=3848"&gt;Halo&lt;/a&gt;&lt;/i&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=78548"&gt;Pablo Schreiber&lt;/a&gt;, que tuvo dos temporadas entre 2022 y 2024 antes de su cancelación en Paramount+; el anuncio no detalla si el largometraje tendrá alguna conexión con ella.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;“Warcraft” buscará una nueva entrada a Azeroth&lt;/b&gt;La adaptación televisiva aprovechará las historias acumuladas por la saga de Blizzard desde su nacimiento en 1994, con la intención de ofrecer &lt;b&gt;un punto de entrada para quienes todavía no conocen ese mundo&lt;/b&gt;. La participación de Nolan, Joy y Wickham está confirmada como productores ejecutivos, mientras que los responsables del guion, la dirección y el reparto se darán a conocer más adelante.
+&lt;br /&gt;
+&lt;br /&gt;La franquicia ya llegó al cine en 2016 con &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=10802"&gt;Warcraft: El origen&lt;/a&gt;&lt;/i&gt;, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57138"&gt;Duncan Jones&lt;/a&gt;. Esta nueva serie aún no tiene plataforma ni fecha de estreno anunciadas, y tampoco se ha concretado qué personajes o etapa de la historia de Azeroth protagonizarán la adaptación.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=47997"/>
+    <published>2026-12-19T07:46:08+00:00</published>
   </entry>
 </feed>
