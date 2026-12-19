@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-19T12:32:42+00:00</updated>
+  <updated>2026-12-19T17:37:27+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,39 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4287647541732114566</id>
-    <title>220 - A rather cool browser based homage to the Amiga racer Jaguar XJ220</title>
-    <updated>2026-12-13T11:49:24+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBUbM7C8rcNDw_8DQlFuWmxlo7SYmSdRVea4gPEgKxBflcGsSjtstzAfkcBI_55LwmLdbfJHxHRAFa44r5sxPtjJIEEByuBgPExCYWk977Ji5MXrDYZ5LChBptw27sso18_kMzSuKOyRYtvQkKPUZH5nTXjNeW6SHk7rO7SOXbEcoL_rLALg5SG1gp-7Y/w640-h360/XJ.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4287647541732114566" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;If you miss the golden era of 16-bit arcade racers, a newly released browser game called 220 is ready to take you right back to 1992. Created by shotokan_111, the title serves as a playable love letter to Core Design’s Commodore Amiga classic, Jaguar XJ220. Rather than simply porting the old code, the developer crafted brand-new car sprites, dashboard instruments, and scenic panoramas that capture the thrill of slipstreaming past a rival before a sharp bend. Best of all, the tracks have been cleverly reworked so that one circuit flows seamlessly into the next, letting you tear across a 20-car grid either solo or in local two-player split-screen, where Player 1 takes the wheel of a silver supercar and Player 2 gets classic British Racing Green.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Further additions to the game include a five-track soundtrack—featuring presets like "Night Ferry" and "Turbo Track 90"—put together with help from Logan (Spiderhands). Shotokan_111 also made sure to tip their hat to the original Core Design legends who inspired the project in the first place, including programmer Sarah Jane Avory, artist Jason Gee, track designer Mark Price, and composer Martin Iveson. Since it runs directly in your web browser with zero downloads required, it is an easy, authentic blast from the past for anyone who grew up with an Amiga!&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Graphics&lt;/b&gt; Generative tools assisted with graphics and code, including scenery and promotional artwork. The screenshots and gameplay reel come from the release renderer. The page and devlog drafts were written with AI assistance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://shotokan-111.itch.io/220"&gt;Source&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/220-rather-cool-browser-based-homage-to.html"/>
-    <published>2026-12-13T11:49:24+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-7353538196963545234</id>
-    <title>Ghouls 'n Ghosts - CFou! also sets out to improve an Amiga port of an Arcade classic {WIP}</title>
-    <updated>2026-12-13T12:22:28+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglNgdVxK62ZbKAnqKMQP4o5w-Q06T5I3ua3N2bKFAylrTcgwW0t_fQu5eZ2mivMxrw5MHFZNflECnEiNgiVbGj__ry10vlZHSc7KwJV6rE5-pdMpJCgX9DS-Y7tUurA_FWBbtugSDzBa6satJDVfex_21XbypxtshcsW5lIDFqVsRV-Cj7mo2X1tkiRCk/w518-h640/ghouls.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-7353538196963545234" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;The 1989 Commodore Amiga port of Capcom’s arcade classic Ghouls 'n Ghosts looks to be getting a face-lift courtesy of CFou!. While the original Software Creations port—published by U.S. Gold—was a respectable attempt for its time, it famously suffered from a common issue among era-specific ports by failing to utilise any of the Amiga’s powerful custom hardware. The new version by CFou! may well overcome these shortcomings by being a 50fps conversion/port of the X68000 version and developed using assembly language&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/YdzyAoyHgFE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=YdzyAoyHgFE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;TEST FOOTAGE&lt;/p&gt;&lt;p&gt;CFOU also shared a new technical update on his upcoming Amiga AGA port of Ghouls 'n Ghosts, detailing an optimised 256x256, PAL 50 Hz graphics engine that utilises six bitplanes and 64-bit fetch mode (FMODE 3). Operating as a single playfield with direct colour indices from 0 to 63, the setup allocates 27 opaque colours to the foreground—leaving indices 28–31 in reserve—while dedicating blocks 32–47 and 48–63 to two autonomous monster palettes.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiC7sVoXW2gV0648yzLGrYZBsDRiPAFZIcNWtsisEH4S8Nln2D104aIt02V16gSI29uAOL-Kk3SGalqqwXk-GGU_0ze1XLdnC68pc9spqJLmaLz0RPK79x45vKCAFYC-kzTramRoWa22VjDk193Nx8t5zkiPsR4v0dUyeRG5vnTB4AiwLIZK8ruYowLgSw/s885/Clipboard_12-13-2026_01.jpg"&gt;&lt;img border="0" data-original-height="809" data-original-width="885" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiC7sVoXW2gV0648yzLGrYZBsDRiPAFZIcNWtsisEH4S8Nln2D104aIt02V16gSI29uAOL-Kk3SGalqqwXk-GGU_0ze1XLdnC68pc9spqJLmaLz0RPK79x45vKCAFYC-kzTramRoWa22VjDk193Nx8t5zkiPsR4v0dUyeRG5vnTB4AiwLIZK8ruYowLgSw/w640-h586/Clipboard_12-13-2026_01.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;To boost performance and free up memory by dropping legacy bitmap backgrounds and P8 buffers, CFOU has replaced the traditional backdrop with an experimental "50c2" sprite-based background. This setup uses three attached sprite pairs—with pairs 2 and 3 horizontally reused by the Copper coprocessor—decoding two-bit fields across banks A and B for black and two opaque colours alongside a full-level raster in build 50c3a, while mirroring the hero's seven dynamic colours in both banks. Both Copper lists and sprite buffers are now double-buffered, and although the new background temporarily displaces the HUD, rain, and leaf visuals on sprite channels 2–7, their underlying game logic remains fully intact!&lt;/p&gt;&lt;p&gt;&lt;b&gt;REQUIREMENTS&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Amiga 1200 (AGA chipset), 68020 or better. Earlier branch tested on a real&lt;/li&gt;&lt;li&gt;559232 bytes (546.125 KiB) of main chip allocation, excluding OS/audio (screen buffers, copper lists, sprites, BOB&lt;/li&gt;&lt;li&gt;shapes), plus fast RAM for the level file (strongly recommended).&lt;/li&gt;&lt;li&gt;AmigaOS 3.x (the program takes over the hardware and gives it back on&lt;/li&gt;&lt;li&gt;exit).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;If you're interested Modern Vintage Gamer is also working on Ghouls 'n Ghosts which can be found (&lt;a href="https://www.indieretronews.com/2026/12/ghouls-n-ghosts-could-sega-mega-drive.html"&gt;HERE&lt;/a&gt;)&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://eab.abime.net/showthread.php?t=124697&amp;amp;page=2"&gt;Source &amp;amp; Download&lt;/a&gt; ( Test Versions )&lt;/p&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/ghouls-n-ghosts-cfou-also-sets-out-to.html"/>
-    <published>2026-12-13T12:22:28+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-4114797185724757569</id>
     <title>Altered Beast - A new conversion of Sega's 1988 coin-op for the Commodore Amiga via AI/GuruVision</title>
@@ -326,5 +293,27 @@
     <content type="html">HUSHFALL, a new atmospheric side-scrolling adventure from 8 Bit Games developed with AI assistance for the Amstrad CPC Plus has arrived! Taking its cue from INSIDE, the side-scroller follows a lone child in an orange scarf through a flooded, ruined world with no text, no score and no explanation, where beams of light can kill and shadows are the only cover. Its seven chapters keep the pressure</content>
     <link href="https://www.indieretronews.com/2026/12/hushfall-atmospheric-side-scrolling.html"/>
     <published>2026-12-19T12:32:42+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2961322892449390766</id>
+    <title>Archon's Annual Archery Axe Travaganza - A charming action game for your Amiga!</title>
+    <updated>2026-12-19T16:55:09+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Archon’s Annual Archery Axe-travaganza, a new Commodore Amiga action release from Tedzogh, has arrived in public beta ahead of the 31 December AmiGameJam 9 deadline. Set in Archon Village, the game brings back Node for the settlement’s first annual tournament, this time backed by a roster of companions whose special perks are left for players to uncover themselves.Players are up against the clock</content>
+    <link href="https://www.indieretronews.com/2026/12/archon-annual-archery-axe-travaganza.html"/>
+    <published>2026-12-19T16:55:09+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1809088290407929195</id>
+    <title>Balls Of Ice And Fury - South Park unofficially arrives on the Amiga AGA via Electric Black Sheep! {WIP}</title>
+    <updated>2026-12-19T17:37:27+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">If you love watching South Park and find it hilarious, then it's well worth checking out Electric Black Sheep's latest Commodore Amiga AGA South Park tribute called Balls of Ice and Fury. Built purely as a non-profit labour of love—with no affiliation with, endorsement from, or sponsorship by Comedy Partners (Paramount Global) or South Park Digital Studios—the project leans on old-school graft:</content>
+    <link href="https://www.indieretronews.com/2026/12/balls-of-ice-and-fury-south-park.html"/>
+    <published>2026-12-19T17:37:27+00:00</published>
   </entry>
 </feed>
