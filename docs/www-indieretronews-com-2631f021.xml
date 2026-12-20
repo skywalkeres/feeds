@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-19T17:37:27+00:00</updated>
+  <updated>2026-12-20T12:41:46+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,38 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4114797185724757569</id>
-    <title>Altered Beast - A new conversion of Sega's 1988 coin-op for the Commodore Amiga via AI/GuruVision</title>
-    <updated>2026-12-13T14:11:59+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Mq08Gq1tPqp4Ttj9Ww4_mg164Wgzf6SoVw1R00LC0v_CD0nKwGL6OOQx5Dnrhr5WjCJ45G-fw1JCzcHV3_exsVbVFjY0IyT1JrNRc9zOwo-d8G4a8kZ_-r1B2rauiVhjptTIFqLXdLPD8tlS1PqYStnqCZIVPN08Qaq9_9PlGy38NcGxl2W-uDqfiQs/w640-h214/wVct8d.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4114797185724757569" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;GuruVision has rolled out a massive update for its ground-up Commodore Amiga AI conversion of Sega’s 1988 coin-op classic, Altered Beast. Rather than basing the project on the lacklustre 1989 home port, this version is built directly from the original Sega System 16B arcade cabinet—and remarkably, it runs on a standard Amiga 500 with just 1 MB of RAM. The latest milestone pushes arcade authenticity further than ever by restoring the original coin-op sound effects. By reverse-engineering the cabinet's Z80 processor and YM2151 sound chip, the team adapted the classic audio to play natively through the Amiga's Paula chip.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/D7QT9plSBk8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=D7QT9plSBk8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The update introduces a new "Universal" distribution packed with two dedicated engines and automatic hardware detection, running at 25 FPS on OCS/ECS machines and 50 FPS on AGA systems. Gameplay has also been  fine-tuned through tens of thousands of automated tests comparing the port directly against the original arcade routines, resulting in sharper hitboxes, smarter enemy attacks, smoother camera scrolling, and refined two-player co-op across all five stages. In fact, you can even grab the update right now as a hard-drive installation or a bootable Universal HDF image, with standard ADF floppy images slated to follow soon.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This is not an A500 50 fps game. On a plain A500 the game runs at arcade speed, but the screen is redrawn 15–20 times a second, depending on the scene. Faster machines do better.&lt;/li&gt;&lt;li&gt;On a 68000 there are never more than three enemies at once (plus the white wolf).&lt;/li&gt;&lt;li&gt;The menu artwork and the enemies' death animation come from the Mega Drive version, where the arcade's were too heavy for the machine.&lt;/li&gt;&lt;li&gt;Tested mostly in emulation (FS-UAE, Kickstart 1.3) and on an A600 with 4 MB Fast. Reports from other real machines are very welcome — leave a comment.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://guruvision.itch.io/altered-beast-a500"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/altered-beast-new-conversion-of-segas.html"/>
-    <published>2026-12-13T14:11:59+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4321114856103403271</id>
-    <title>Cactstyle - Tales Of Also - A lovely XMAS demo for the Commodore Amiga!</title>
-    <updated>2026-12-13T14:41:16+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2nJAtG_CS9XErXpxyVjKBvMgMcCVJshFIYyVBNfoUGNN8lyHleHCYdydzFUuCc1oTycN_uBvrEJd6xwo2mgqsrZYbvDvUNeSxg0pZWe_ax1rQkvorLYiq25Qbkv_97GAcNQnyLAksG8fGBU0biMjRYzZuTsc-ebMFnb8fXvCqtoZnr8NR11GIsUE_fJc/w640-h318/ahhhhhhhhhhh.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4321114856103403271" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Commodore Amiga owners here's a festive treat to boot up this holiday season, as developer Mute . Ink has just dropped a playable XMAS demo for Cactstyle - Tales Of Also (The Story Of Freestyle - Tales Of Itch Side B). Fit for Christmas, the release acts as a companion piece to the earlier Amiga title Freestyle - Tales Of Itch. While the original game put players in the paws of Stupid Cat, this new chapter flips the script to show what his co-star, Cactus, was getting up to between levels—wrapping the same bizarre universe in a fresh perspective and completely different gameplay mechanics.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVYBO1tVG23iB2SOLbl-G_HXtRvwxEkc5ZdMHQ6ZpLzxFw9Q2w5bdnPrmPbmoKNgl9AHYj_ePf3ZN5QxlnYlv5itTtzIF5dHHXaxooMU1geFrylguSqW2kon-9eTncZ4i6t2j0Ej4r-ChD_mjoGCOrabiM0UGjIrFwYLg2_yNZtNQjPQIWqfwv_79MMoA/s530/QRKVnl.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="503" data-original-width="530" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVYBO1tVG23iB2SOLbl-G_HXtRvwxEkc5ZdMHQ6ZpLzxFw9Q2w5bdnPrmPbmoKNgl9AHYj_ePf3ZN5QxlnYlv5itTtzIF5dHHXaxooMU1geFrylguSqW2kon-9eTncZ4i6t2j0Ej4r-ChD_mjoGCOrabiM0UGjIrFwYLg2_yNZtNQjPQIWqfwv_79MMoA/w640-h608/QRKVnl.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWemDxw-mQF39IL6Yw7C8ISJKTObnY8la1tkppk3FThtulIJgoxWlqU_7U1gS7wkq7rzONQ4tdX7rZ_nafs7wRUn4IKA9Uc1Y7AuSRsJnvB3C_fDYalesWBZuqbeO_mN9nw9_ou5IqEZvOQ8l5CD9qsYm8Q4j6tKniNB7jwex2NUHC81FNje0ntXmvkOI/s527/sGIjdW.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="501" data-original-width="527" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWemDxw-mQF39IL6Yw7C8ISJKTObnY8la1tkppk3FThtulIJgoxWlqU_7U1gS7wkq7rzONQ4tdX7rZ_nafs7wRUn4IKA9Uc1Y7AuSRsJnvB3C_fDYalesWBZuqbeO_mN9nw9_ou5IqEZvOQ8l5CD9qsYm8Q4j6tKniNB7jwex2NUHC81FNje0ntXmvkOI/w640-h608/sGIjdW.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;In this "Side B" adventure, Cactus isn't exactly spreading holiday cheer; he is on a mission to destroy Stupid Cat as payback for being mean to him. To pull this off, players have to guide Cactus as he tumbles deeper and deeper into an underground trap, scavenging the world's cutlery to bend it and unlock "ultimate Chin power." It is a delightfully oddball premise that fits right into the homebrew Amiga scene and suited for Christmas entertainment.&lt;/p&gt;&lt;p&gt;&lt;b&gt;REQUIREMENTS!&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ECS or better. Fast Ram or Pistorm (or equivalent) preferred for no slowdown.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;CREDITS!&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Game design and art Mark Pursell&lt;/li&gt;&lt;li&gt;Music used with permission by Frank E. Larsen (curt_cool), Roald Strauss and Mark Pursell&lt;/li&gt;&lt;li&gt;Freestyle and all related art and characters (c) Mute.Ink (Mark Pursell) 2026&lt;/li&gt;&lt;li&gt;Game Developed for Amiga using Scorpion Engine &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://kickyfunkfresh.itch.io/cactstylechristmasdemo"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/cactstyle-tales-of-also-lovely-xmas.html"/>
-    <published>2026-12-13T14:41:16+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-232251268148740354</id>
     <title>H.E.R.O CPC - A graphically superior version of H.E.R.O for your Amstrad CPC</title>
@@ -330,5 +298,37 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/balls-of-ice-and-fury-south-park.html"/>
     <published>2026-12-19T17:37:27+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-3707666655036463977</id>
+    <title>Knights of the Round - A fantastic Arcade game is getting an unofficial AI/sebagiova Amiga AGA port</title>
+    <updated>2026-12-20T11:50:15+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixc2Aq-YQax8cJe4prxOsoPxpCK29AQL5T-cIFGQn6NBf2scUxfsnFxgsiEmyqrSH0ErHX8EHzMLVKiQiNibh-rvrhP1ZfWmAWoz9xtQC8yZNPKNRB0jFFz5ZKRxtfyqzLyhs_MFJziK1MbkAtrHOQkN-0a7aRZ5GNrtiGByG6nefb0jSLzrudOBwg8Io/w640-h386/ahhh.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-3707666655036463977" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;An unofficial Amiga AGA port of Knights of the Round, developed by sebagiova with AI-assisted coding, is in the works! Bringing Capcom's 1991 arcade brawler to the Amiga 1200. Rewritten in 68020 assembly after studying the coin-op original, this fan conversion lets you step into the boots of Arthur, Lancelot, or Perceval—solo or with a mate—and fight through seven stages toward Garibaldi, retaining staples like enemies, bosses, horses, level-ups, and evolving armour. &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bGkf0fTDU3U" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bGkf0fTDU3U"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator he is aiming to target 25 fps with 256-colour multi-layer backgrounds, an intro, kingdom map, music, and sound effects, with requirements of an Amiga 1200 equipped with 2 MB of Chip RAM and 8 MB of Fast RAM. Anyone keen to try it out can grab a free WHDLoad taster via Knights of the Round (A1200) on itch.io, though that early build only includes levels 3 and 4. While the finished version is slated to pack in all seven stages and every boss, sebagiova has flagged that he may ask for financial support&lt;/p&gt;&lt;p&gt;Thanks AmigaGuru for the heads up!&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://sebagiova.itch.io/knights-of-the-round-a1200"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/knights-of-round-fantastic-arcade-game.html"/>
+    <published>2026-12-20T11:50:15+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2394956789509228463</id>
+    <title>F1 (AGA) Amiga - An enhanced AGA version of a classic Amiga racing game via AmigaJay</title>
+    <updated>2026-12-20T12:41:46+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY6aysTgBdUfwkjWQC0BErzGm_6rZ2xTXsNddDEazkrqdas7DdpDjKf_YKOsbxQlisU7BfkyEWyCAJ2Qnl9xmVCk7aBmUhcXp5mAz5vUg_VHkjviqz7wKQMpmDbG_nu9bl_wlav4Ltr6oSczocJkFHr4Y6LKBLQRmXYtB2V2gLDBSRSbPJkK6WgtGMuQY/w640-h230/aheee.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2394956789509228463" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;AmigaJay has just released F1 (AGA) Amiga, a major overhaul of the classic Domark racer. While keeping the original game’s iconic steering wheel, gloves, and dashboard artwork intact, this release takes full advantage of the AGA chipset to give the track a vibrant new lease of life. You will immediately notice smoother Copper gradients across the blue skies, richer green grass with graduated shading, and a much more detailed, shaded asphalt road surface. The update also irons out old visual quirks by matching horizon colours for seamless scenery transitions and fixing the colour banding that used to appear when driving downhill, alongside giving the tyres, three-shade traffic lights, and HUD a fresh coat of paint topped off with a metallic gold F1 logo.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/j0oFUGicvc8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=j0oFUGicvc8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The presentation outside the cockpit has been given just as much care and attention too, featuring a sleek dark charcoal-to-warm-copper gradient on the menus and gleaming gold Domark background lettering. Even the animated "RACE" and "GAME OVER" text has received a metallic gold and bronze makeover to match the new aesthetic. For those who prefer racing head-to-head on the sofa, AmigaJay has also overhauled the two-player mode, fixing the split-screen Copper timing and applying the same enhanced gradients to both players' screens for a much smoother multiplayer experience.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://amigajay.itch.io/f1-aga-amiga"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/f1-aga-amiga-enhanced-aga-version-of.html"/>
+    <published>2026-12-20T12:41:46+00:00</published>
   </entry>
 </feed>
