@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://dentrodelmonolito.com/feed</id>
   <title>Dentro del Monolito (texto completo)</title>
-  <updated>2026-12-11T09:25:24+00:00</updated>
+  <updated>2026-12-20T20:33:50+00:00</updated>
   <author>
     <name>Dentro del Monolito</name>
   </author>
@@ -10,18 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/dentrodelmonolito-com-924c00d4.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://dentrodelmonolito.com/feed</subtitle>
-  <entry>
-    <id>https://dentrodelmonolito.com/?p=34947</id>
-    <title>5 librazos recién adquiridos</title>
-    <updated>2026-09-28T09:39:32+00:00</updated>
-    <author>
-      <name>José Luis Pascual</name>
-    </author>
-    <content type="html">&lt;img alt="" class="webfeedsFeaturedVisual wp-post-image" height="169" src="https://dentrodelmonolito.com/wp-content/uploads/2026/09/5ultimascompras-300x169.jpg" style="display: block; margin-bottom: 5px; clear: both;" width="300" /&gt;&lt;p&gt;Os muestro cinco libros recién comprados que, como es habitual, no veréis en otros canales. &lt;/p&gt;
-&lt;p&gt;La entrada &lt;a href="https://dentrodelmonolito.com/2026/09/5-librazos-recien-adquiridos.html" rel="nofollow"&gt;5 librazos recién adquiridos&lt;/a&gt; se publicó primero en &lt;a href="https://dentrodelmonolito.com" rel="nofollow"&gt;Dentro del Monolito&lt;/a&gt;.&lt;/p&gt;</content>
-    <link href="https://dentrodelmonolito.com/2026/09/5-librazos-recien-adquiridos.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=5-librazos-recien-adquiridos"/>
-    <published>2026-09-28T09:39:32+00:00</published>
-  </entry>
   <entry>
     <id>https://dentrodelmonolito.com/?p=34930</id>
     <title>El cuarto de Verónica – Ira Levin</title>
@@ -137,5 +125,17 @@
 			&lt;/div&gt;</content>
     <link href="https://dentrodelmonolito.com/2026/12/desolacion.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=desolacion"/>
     <published>2026-12-11T09:25:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dentrodelmonolito.com/?p=35115</id>
+    <title>4 libros sobre la muerte</title>
+    <updated>2026-12-20T20:33:50+00:00</updated>
+    <author>
+      <name>José Luis Pascual</name>
+    </author>
+    <content type="html">&lt;img alt="" class="webfeedsFeaturedVisual wp-post-image" height="169" src="https://dentrodelmonolito.com/wp-content/uploads/2026/12/4-libros-sobre-la-muerte-300x169.jpg" style="display: block; margin-bottom: 5px; clear: both;" width="300" /&gt;&lt;p&gt;Hablamos de cuatro obras que, de maneras muy distintas, se acercan al tema de la muerte para ofrecer una panorámica global y muy diversa sobre cómo se manifiesta y cómo nos enfrentamos a ella.&lt;/p&gt;
+&lt;p&gt;La entrada &lt;a href="https://dentrodelmonolito.com/2026/12/4-libros-sobre-la-muerte.html" rel="nofollow"&gt;4 libros sobre la muerte&lt;/a&gt; se publicó primero en &lt;a href="https://dentrodelmonolito.com" rel="nofollow"&gt;Dentro del Monolito&lt;/a&gt;.&lt;/p&gt;</content>
+    <link href="https://dentrodelmonolito.com/2026/12/4-libros-sobre-la-muerte.html?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=4-libros-sobre-la-muerte"/>
+    <published>2026-12-20T20:33:50+00:00</published>
   </entry>
 </feed>
