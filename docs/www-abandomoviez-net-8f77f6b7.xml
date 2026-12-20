@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-20T09:02:42+00:00</updated>
+  <updated>2026-12-20T17:24:06+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,24 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47984</id>
-    <title>Neon producirá la película de “Outlast” con el guionista de los videojuegos</title>
-    <updated>2026-12-17T18:33:01+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47984.jpg" /&gt;&lt;/p&gt;Neon ha adquirido los &lt;b&gt;derechos mundiales de la adaptación cinematográfica de &lt;i&gt;Outlast&lt;/i&gt;&lt;/b&gt; y producirá la película junto al estudio canadiense Red Barrels. La saga de videojuegos de terror retoma así su camino hacia el cine, según adelanta &lt;a href="https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/" rel="noopener noreferrer" target="_blank"&gt;Deadline en exclusiva&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;El guion correrá a cargo de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=379083"&gt;JT Petty&lt;/a&gt;, que ya escribió el videojuego original y las posteriores entregas de la franquicia. La producción reunirá a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=80937"&gt;Roy Lee&lt;/a&gt;, de Vertigo Entertainment, y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=256050"&gt;Lucan Toh&lt;/a&gt;, de Two &amp; Two Pictures, en colaboración con Red Barrels.
-&lt;br /&gt;
-&lt;br /&gt;El proyecto ya había pasado por Lionsgate en 2024, con Lee, Petty y los creadores del juego implicados. &lt;b&gt;La incorporación de Neon es el nuevo paso de una adaptación que todavía no tiene director anunciado&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;El terror de sobrevivir sin poder defenderse&lt;/b&gt;El primer &lt;i&gt;Outlast&lt;/i&gt;, publicado en 2013, sigue al periodista independiente Miles Upshur cuando se introduce en el hospital psiquiátrico Mount Massive, en las montañas de Colorado. El centro ha reabierto bajo la gestión de la corporación Murkoff y oculta una investigación que acaba atrapando al reportero dentro de sus instalaciones.
-&lt;br /&gt;
-&lt;br /&gt;Una de las señas de identidad de los juegos es &lt;b&gt;la imposibilidad de combatir a sus perseguidores&lt;/b&gt;: sobrevivir exige esconderse, huir y evitar los enfrentamientos. La franquicia desarrolla alrededor de Murkoff una trama de experimentos de control mental, torturas y encubrimientos.
-&lt;br /&gt;
-&lt;br /&gt;Por ahora no se ha concretado qué parte de ese universo trasladará la película a la pantalla ni se ha anunciado una fecha de estreno.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47984"/>
-    <published>2026-12-17T18:33:01+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47985</id>
     <title>Nuevo tráiler de “El tercer padre”, subtitulado en español, con Crispin Glover y Rob Lowe</title>
@@ -381,5 +363,25 @@
 &lt;br /&gt;&lt;b&gt;Alex Garland ya ha escrito el cierre de la trilogía&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=107294"&gt;Alex Garland&lt;/a&gt; ya ha escrito el cierre de la historia, un trabajo que Boyle vuelve a elogiar y que contempla un papel importante para &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1822"&gt;Cillian Murphy&lt;/a&gt;. El director considera que la propuesta funciona como conclusión de la trilogía y mantiene su deseo de sacarla adelante.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48003"/>
     <published>2026-12-20T09:02:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48004</id>
+    <title>“Vengadores: Doomsday” bate el récord de estreno en Norteamérica con 365 millones de dólares</title>
+    <updated>2026-12-20T17:24:06+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48004.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; ha conseguido &lt;b&gt;el mayor estreno de fin de semana de la historia en Estados Unidos y Canadá, con 365 millones de dólares&lt;/b&gt;, según las estimaciones del domingo. La película de los hermanos Russo, proyectada en 4.020 cines, supera por cinco millones el récord que &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40013"&gt;Spider-Man: Brand New Day&lt;/a&gt;&lt;/i&gt; había establecido este verano.
+&lt;br /&gt;
+&lt;br /&gt;El lanzamiento mundial alcanza los &lt;b&gt;975 millones de dólares&lt;/b&gt;, de los que 610 millones proceden de los mercados internacionales, de acuerdo con &lt;a href="https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/" rel="noopener noreferrer" target="_blank"&gt;Variety&lt;/a&gt;. Es el segundo mayor arranque global, por detrás de los aproximadamente 1.200 millones de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30020"&gt;Vengadores: Endgame&lt;/a&gt;&lt;/i&gt; y por encima de los 932 millones de &lt;i&gt;Brand New Day&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La respuesta del público deja una &lt;b&gt;B en CinemaScore&lt;/b&gt;, frente a las A y A+ de las anteriores entregas de los Vengadores. La producción ha costado unos 400 millones de dólares, a los que se añade una campaña de promoción superior a 150 millones.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;“Dune: Parte tres” se estrena con 78 millones en Norteamérica&lt;/b&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;&lt;/i&gt; ocupa el segundo puesto con &lt;b&gt;78 millones de dólares en 3.602 cines norteamericanos&lt;/b&gt;. Queda por debajo de los 82,5 millones con los que arrancó &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41347"&gt;Dune: Parte dos&lt;/a&gt;&lt;/i&gt; en 2024. Fuera de Estados Unidos y Canadá suma otros 103 millones, para un estreno mundial de &lt;b&gt;181 millones&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58228"&gt;Denis Villeneuve&lt;/a&gt; obtiene una &lt;b&gt;A- en CinemaScore&lt;/b&gt; y dispone de tres semanas de exclusividad en las salas IMAX. El resto de formatos premium se reparte entre las dos grandes novedades del fin de semana.
+&lt;br /&gt;
+&lt;br /&gt;Entre ambas películas reúnen 443 millones de dólares en Norteamérica. Con el resto de la cartelera, el mercado supera los &lt;b&gt;460 millones y firma el mayor fin de semana de su historia&lt;/b&gt;, por encima del anterior máximo de 437 millones registrado este verano.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48004"/>
+    <published>2026-12-20T17:24:06+00:00</published>
   </entry>
 </feed>
