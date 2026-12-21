@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-17T11:43:00+00:00</updated>
+  <updated>2026-12-21T15:47:15+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,72 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709873</id>
-    <title>La Multinacional, una aventura de sigilo y ficción interactiva</title>
-    <updated>2026-11-04T10:00:10+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/the-company-spectrum.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;El desarrollador &lt;a href="https://www.elmundodelspectrum.com/?s=juanma2k"&gt;juanma2k&lt;/a&gt; vuelve a la carga con un nuevo juego para ZX Spectrum. Se trata de &lt;strong&gt;LA MULTINACIONAL&lt;/strong&gt;, una aventura de texto ilustrada con elementos de rol que nos propone infiltrarnos en una empresa aparentemente idílica para descubrir lo que realmente se esconde detrás de sus impecables instalaciones.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La premisa no puede ser más sugerente. En esta multinacional todo parece funcionar a la perfección, pero bajo esa fachada se ocultan prácticas poco ejemplares. Nuestra misión será recuperar cuatro informes confidenciales que demuestran las malas prácticas de la compañía. Para conseguirlo tendremos que actuar con sigilo, explorar las instalaciones, enfrentarnos a diferentes rivales y resolver puzles. Todo ello procurando no ser descubiertos y, sobre todo, evitando acabar despedidos (o algo peor).&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Como el propio autor apunta con bastante ironía: «Todo parecido con la realidad es mera coincidencia».&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Una aventura desarrollada con Boriel Basic&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Desde el punto de vista técnico, LA MULTINACIONAL ha sido programado en Boriel Basic y está diseñado para &lt;strong&gt;ZX Spectrum 128K&lt;/strong&gt;. El proyecto utiliza el compilador de José Rodríguez (Boriel) y el entorno de desarrollo ZXBasicStudio, creado por el Dr. Gusman.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Juanma2k también ha querido agradecer el apoyo recibido por Duefectu, especialmente por su libro y colaboración, y Juntelart, por su revisión y ayuda durante el desarrollo. Un reconocimiento que pone de manifiesto la importancia de la comunidad que continúa manteniendo viva la creación de software para nuestros ordenadores favoritos.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Otro detalle interesante es que el juego también se distribuye mediante ejecutables para Windows y Linux que incorporan el emulador Spectrator, facilitando así que podamos disfrutar de la aventura sin necesidad de configurar previamente un emulador.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Ya disponible para descargar&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Por el momento tenemos disponible la versión en castellano, acompañada de su correspondiente manual. El autor ha anunciado que durante el mes de noviembre llegarán las versiones en inglés y portugués, ampliando así las posibilidades de disfrutar de esta aventura.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;LA MULTINACIONAL es completamente gratuita&lt;/strong&gt;, aunque su distribución utiliza el sistema «paga lo que quieras», por lo que podremos realizar una aportación voluntaria para apoyar el trabajo de juanma2k.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Una nueva propuesta para los aficionados a las aventuras conversacionales y la ficción interactiva que demuestra que todavía hay espacio para explorar historias y planteamientos originales en nuestro querido ZX Spectrum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Podéis &lt;a href="https://juanma2k.itch.io/the-company" target="_blank" rel="noreferrer noopener nofollow"&gt;descargar LA MULTINACIONAL&lt;/a&gt; desde la página oficial del proyecto en itch.io.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/la-multinacional-una-aventura-de-sigilo-y-ficcion-interactiva/"/>
-    <published>2026-11-04T10:00:10+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709877</id>
     <title>ZXGEN, nace un nuevo Generador de Juegos para ZX Spectrum</title>
@@ -2014,5 +1948,85 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/green-beret-rygar-out-ran-y-otras-novedades-de-guardirock-para-zx-spectrum/"/>
     <published>2026-12-17T11:43:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197709983</id>
+    <title>Os Meninos do Buraco Negro, nuevo sorprendente juego de Spectrum</title>
+    <updated>2026-12-21T15:47:15+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/uwxFg4.gif"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;De vez en cuando aparece un juego que nos hace preguntarnos cómo es posible que nuestro querido Spectrum sea capaz de hacer determinadas cosas. &lt;strong&gt;Os Meninos do Buraco Negro (Black Hole Kids)&lt;/strong&gt; es uno de esos juegos. Sí, en el desarrollo se ha usado IA pero se nota el cariño y supervisión de su autor.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Desde Portugal nos llega esta nueva producción de Luís, quien se ha pasado buena parte del año desarrollando un arcade para Spectrum 128K que sorprende tanto por su apartado técnico como por la originalidad de su planteamiento.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Con claras influencias de clásicos como &lt;em&gt;&lt;a href="https://www.elmundodelspectrum.com/el-mundo-del-spectrum-podcast-2x08/"&gt;Bubble Bobble&lt;/a&gt;&lt;/em&gt;, &lt;em&gt;&lt;a href="https://www.elmundodelspectrum.com/rainbow-islands-1990-ocean/" data-type="post" data-id="21500"&gt;Rainbow Islands&lt;/a&gt;&lt;/em&gt; o &lt;em&gt;&lt;a href="https://www.elmundodelspectrum.com/rod-land-1991-storm/" data-type="post" data-id="40400"&gt;Rodland&lt;/a&gt;&lt;/em&gt;, Black Hole Kids nos propone recorrer una serie de pantallas fijas en las que tendremos que eliminar a los enemigos y recuperar el color que estos han robado.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Para ello contamos con dos protagonistas con habilidades muy diferentes. La niña utiliza un gancho con el que atrapa y lanza a los enemigos, mientras que el niño es capaz de absorber su color. Antes de afrontar cada pantalla podremos elegir con cuál de los dos personajes jugar.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Y atención, porque sus 32 pantallas están conectadas formando un teseracto, es decir, un cubo de cuatro dimensiones. A ello hay que sumar singularidades gravitacionales que deforman las habitaciones y un enorme jefe final con tres fases.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Un auténtico alarde técnico&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Es en movimiento donde Black Hole Kids muestra todo su potencial. Efectos de partículas propios de la demoscene, ondas gravitacionales que alteran los colores, espectaculares transiciones entre pantallas y un inteligente aprovechamiento de las particularidades gráficas del Spectrum para minimizar el temido &lt;em&gt;attribute clash&lt;/em&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Todos los gráficos han sido dibujados a mano por su autor, quien también ha adaptado al chip AY composiciones musicales procedentes de los grupos en los que tocó años atrás.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Luís nos confesaba que su intención era crear un juego que nos hubiera dejado con la boca abierta en los años ochenta y que, al mismo tiempo, resultara atractivo y divertido hoy en día. Todo ello respetando las limitaciones de un Spectrum 128K real.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;También está prevista una edición especial para iPhone y iPad que ejecutará el mismo código del Spectrum, incorporando una curiosa cámara dinámica que amplía la imagen y sigue a los protagonistas.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;a href="https://sarronco.itch.io/os-meninos-do-buraco-negro" target="_blank" rel="noreferrer noopener"&gt;Black Hole Kids está disponible gratuitamente en itch.io&lt;/a&gt;&lt;/strong&gt;, con la posibilidad de realizar una aportación voluntaria a su autor.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Sin duda, un lanzamiento muy interesante de este 2026. A estas alturas del año, y cuando parecía que ya estaba todo el pescado vendido, ha llegado está sorpresita desde Portugal. ¡Una chulada!&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¡No os perdáis el tráiler!&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
+
+&lt;/p&gt;&lt;/figure&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/os-meninos-do-buraco-negro-nuevo-sorprendente-juego-de-spectrum/"/>
+    <published>2026-12-21T15:47:15+00:00</published>
   </entry>
 </feed>

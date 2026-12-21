@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-21T07:53:11+00:00</updated>
+  <updated>2026-12-21T13:32:53+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,26 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47986</id>
-    <title>Tráiler final de “Jumanji: Mundo abierto”, que llegará a los cines en Navidad</title>
-    <updated>2026-12-17T18:51:29+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47986.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://sonypictures.es/pelicula/jumanji-mundo-abierto" target="_blank" rel="noopener noreferrer"&gt;Sony Pictures&lt;/a&gt; ha lanzado el &lt;b&gt;tráiler final de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=40829" class="am-entity-link" data-tipo="pelicula" data-id="40829"&gt;Jumanji: Mundo abierto&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, la nueva entrega de la saga que llegará a los cines españoles el &lt;b&gt;25 de diciembre&lt;/b&gt;. El avance pone en marcha la última cuenta atrás para la aventura que cerrará esta etapa de la franquicia.
-&lt;/p&gt;
-&lt;p&gt;La premisa lleva los peligros del juego fuera de sus límites habituales. Después de haber escapado de la jungla, los protagonistas deberán afrontar una situación inversa: &lt;/p&gt;&lt;p&gt;&lt;b&gt;Jumanji se libera de la consola y desata el caos en nuestro mundo&lt;/b&gt;. Los animales y las amenazas del universo virtual pasan a formar parte de una partida que ya no puede mantenerse aislada de la realidad.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8086" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8086"&gt;Dwayne Johnson&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7357" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="7357"&gt;Jack Black&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6680" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6680"&gt;Kevin Hart&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=31110" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="31110"&gt;Karen Gillan&lt;/a&gt; vuelven a reunirse como los cuatro avatares de la saga. El reparto recupera también a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=63570" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="63570"&gt;Nick Jonas&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=7233" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="7233"&gt;Danny DeVito&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/SLiWA0DIMQw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=SLiWA0DIMQw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La última partida de la trilogía&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=97561" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="97561"&gt;Jake Kasdan&lt;/a&gt; vuelve a ponerse detrás de las cámaras y firma el guion junto a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=199891" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="199891"&gt;Jeff Pinkner&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=108639" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="108639"&gt;Scott Rosenberg&lt;/a&gt;. Sony presenta la película como el cierre de la trilogía moderna, iniciada en 2017 y continuada en 2019.
-&lt;/p&gt;
-&lt;p&gt;El regreso del juego al mundo real recupera además una idea central de &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=3426" class="am-entity-link" data-tipo="pelicula" data-id="3426"&gt;Jumanji&lt;/a&gt;&lt;/i&gt;, la película de 1995 protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8407" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8407"&gt;Robin Williams&lt;/a&gt;, en la que las consecuencias de cada tirada también invadían la vida de sus jugadores.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47986"/>
-    <published>2026-12-17T18:51:29+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47987</id>
     <title>A24 prepara el remake en inglés de “La mesita del comedor” con Caye Casas y Curry Barker</title>
@@ -381,5 +361,24 @@
 &lt;br /&gt;La televisión le dio otro personaje central en su carrera con &lt;b&gt;Frank Black, el antiguo agente del FBI de &lt;i&gt;Millennium&lt;/i&gt;&lt;/b&gt;. La serie creada por Chris Carter se emitió entre 1996 y 1999 y le valió tres nominaciones consecutivas al Globo de Oro al mejor actor de drama. Carter lo describió como su primera y última elección para el papel.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48005"/>
     <published>2026-12-21T07:53:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48006</id>
+    <title>Netflix presenta el primer teaser de “Entre la bruma”, el thriller de los directores de “El conde de Montecristo”</title>
+    <updated>2026-12-21T13:32:53+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48006.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=18743" class="am-entity-link" data-tipo="serie" data-id="18743"&gt;Entre la bruma&lt;/a&gt;&lt;/i&gt; presenta su &lt;b&gt;primer teaser&lt;/b&gt; y ya tiene fecha de estreno en España: &lt;b&gt;25 de febrero de 2027 en &lt;a href="https://www.netflix.com/es/title/81780966" target="_blank" rel="noopener noreferrer"&gt;Netflix&lt;/a&gt;&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=74279" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="74279"&gt;Pio Marmaï&lt;/a&gt; encabeza este thriller francés, en el que un policía apartado del mundo debe conseguir que la única superviviente de un asesino en serie rompa su silencio.
+&lt;/p&gt;
+&lt;p&gt;La serie reúne a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=253233" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="253233"&gt;Matthieu Delaporte&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=109864" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="109864"&gt;Alexandre de La Patellière&lt;/a&gt;, responsables de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=71110" class="am-entity-link" data-tipo="indie" data-id="71110"&gt;El conde de Montecristo&lt;/a&gt;&lt;/i&gt; (2024). Ambos figuran como creadores junto a Sylvain Caron en esta adaptación de &lt;b&gt;la novela &lt;i&gt;Dans les brumes de Capelans&lt;/i&gt;, de Olivier Norek&lt;/b&gt;, que cambia la aventura de época por una investigación criminal en un entorno aislado.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/qa5HwV1FB8Q" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=qa5HwV1FB8Q"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una superviviente y un refugio que se convierte en una trampa&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Victor Coste vive retirado en una remota isla del Atlántico cuando acepta una última misión: proteger a Anna, una joven que ha escapado de un asesino en serie y no habla desde lo ocurrido. Su testimonio puede ayudar a los investigadores de París a evitar nuevos crímenes, pero la llegada de una densa niebla convierte la isla en una trampa mientras el peligro se acerca.
+
+&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=609587" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="609587"&gt;Alice Da Luz&lt;/a&gt; interpreta a Anna junto al Victor Coste de Marmaï. El reparto incluye también a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=35542" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="35542"&gt;Bouli Lanners&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=93061" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="93061"&gt;Stéphane Caillard&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=493036" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="493036"&gt;Zineb Triki&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=26052" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="26052"&gt;Patrick Mille&lt;/a&gt;. El avance se ha publicado a través del canal oficial de Netflix Francia en versión original francesa.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48006"/>
+    <published>2026-12-21T13:32:53+00:00</published>
   </entry>
 </feed>
