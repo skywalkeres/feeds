@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-20T17:24:06+00:00</updated>
+  <updated>2026-12-21T07:53:11+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,24 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47985</id>
-    <title>Nuevo tráiler de “El tercer padre”, subtitulado en español, con Crispin Glover y Rob Lowe</title>
-    <updated>2026-12-17T18:42:31+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47985.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46618" class="am-entity-link" data-tipo="pelicula" data-id="46618"&gt;El tercer padre&lt;/a&gt;&lt;/i&gt; presenta su &lt;b&gt;nuevo tráiler completo, que os traemos subtitulado en español desde nuestro canal&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=732" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="732"&gt;Crispin Glover&lt;/a&gt; interpreta a Tommy Taffy, una figura de apariencia humana que se instala en una familia para asumir una autoridad tan absoluta como aterradora.
-&lt;/p&gt;
-&lt;p&gt;La historia arranca durante las celebraciones del 4 de julio en un barrio residencial estadounidense. La llegada de Tommy transforma la vida de sus habitantes: el intruso se atribuye el papel de un tercer padre y somete a una de las familias a sus normas. &lt;/p&gt;&lt;p&gt;&lt;b&gt;La obediencia deja de ser una elección&lt;/b&gt; cuando esa presencia convierte el hogar en su territorio.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Mi5s2fsk-lM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Mi5s2fsk-lM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Del creepypasta a la gran pantalla&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59807" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="59807"&gt;David Michaels&lt;/a&gt; escribe y dirige la adaptación de los relatos de terror de Elias Witherow, difundidos en Internet bajo el nombre de &lt;i&gt;The Third Parent&lt;/i&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1916" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1916"&gt;Rob Lowe&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=15057" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="15057"&gt;Roselyn Sánchez&lt;/a&gt; encabezan junto a Glover el reparto, que también incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=600625" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="600625"&gt;Bethany Milner&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=669566" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="669566"&gt;Rafael de Belligny&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://bleeckerstreetmedia.com/the-third-parent" target="_blank" rel="noopener noreferrer"&gt;Bleecker Street&lt;/a&gt; estrenará la película en los cines de Estados Unidos el &lt;b&gt;22 de enero de 2027&lt;/b&gt;. Por el momento no hay una fecha de estreno anunciada para España.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47985"/>
-    <published>2026-12-17T18:42:31+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47986</id>
     <title>Tráiler final de “Jumanji: Mundo abierto”, que llegará a los cines en Navidad</title>
@@ -383,5 +365,21 @@
 &lt;br /&gt;Entre ambas películas reúnen 443 millones de dólares en Norteamérica. Con el resto de la cartelera, el mercado supera los &lt;b&gt;460 millones y firma el mayor fin de semana de su historia&lt;/b&gt;, por encima del anterior máximo de 437 millones registrado este verano.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48004"/>
     <published>2026-12-20T17:24:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48005</id>
+    <title>Muere Lance Henriksen a los 86 años, Bishop en “Aliens” y Frank Black en “Millennium”</title>
+    <updated>2026-12-21T07:53:11+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48005.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=142"&gt;Lance Henriksen&lt;/a&gt; ha fallecido a los &lt;b&gt;86 años&lt;/b&gt;. El actor murió el pasado &lt;b&gt;17 de diciembre&lt;/b&gt;, según el comunicado difundido en su cuenta oficial de X y recogido por &lt;a href="https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/" rel="noopener noreferrer" target="_blank"&gt;Deadline&lt;/a&gt;. Su trayectoria deja personajes fundamentales para los aficionados al terror y la ciencia ficción, desde el androide Bishop de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=18"&gt;Aliens: El regreso&lt;/a&gt;&lt;/i&gt; hasta el investigador Frank Black de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=432"&gt;Millennium&lt;/a&gt;&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Su colaboración con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=8518"&gt;James Cameron&lt;/a&gt; dio lugar a dos de sus papeles más conocidos. En &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=728"&gt;Terminator&lt;/a&gt;&lt;/i&gt; (1984) interpretó al detective Hal Vukovich, antes de convertirse en &lt;b&gt;Bishop en &lt;i&gt;Aliens&lt;/i&gt; (1986)&lt;/b&gt;. La serenidad del androide y su relación con Ripley lo convirtieron en una presencia muy distinta de las amenazas que Henriksen también supo encarnar dentro del género.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;De los vampiros de Kathryn Bigelow a “Millennium”&lt;/b&gt;En &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=632"&gt;Los viajeros de la noche&lt;/a&gt;&lt;/i&gt; (1987), de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52822"&gt;Kathryn Bigelow&lt;/a&gt;, fue Jesse, el líder de una familia de vampiros que recorría las carreteras estadounidenses. Un año después protagonizó &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=180"&gt;Pacto de sangre&lt;/a&gt;&lt;/i&gt;, conocida también como &lt;i&gt;Pumpkinhead&lt;/i&gt;, en la piel de un padre que recurre a una criatura demoníaca para vengar la muerte de su hijo.
+&lt;br /&gt;
+&lt;br /&gt;La televisión le dio otro personaje central en su carrera con &lt;b&gt;Frank Black, el antiguo agente del FBI de &lt;i&gt;Millennium&lt;/i&gt;&lt;/b&gt;. La serie creada por Chris Carter se emitió entre 1996 y 1999 y le valió tres nominaciones consecutivas al Globo de Oro al mejor actor de drama. Carter lo describió como su primera y última elección para el papel.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48005"/>
+    <published>2026-12-21T07:53:11+00:00</published>
   </entry>
 </feed>
