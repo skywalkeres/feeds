@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-21T13:32:53+00:00</updated>
+  <updated>2026-12-21T20:22:46+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,96 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47987</id>
-    <title>A24 prepara el remake en inglés de “La mesita del comedor” con Caye Casas y Curry Barker</title>
-    <updated>2026-12-17T20:10:43+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_47987.jpg" class="img-responsive center-block am-content-img-noticia" alt="A24 prepara el remake en inglés de “La mesita del comedor” con Caye Casas y Curry Barker" title="A24 prepara el remake en inglés de “La mesita del comedor” con Caye Casas y Curry Barker" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44930" class="am-entity-link" data-tipo="pelicula" data-id="44930"&gt;La mesita del comedor&lt;/a&gt;&lt;/i&gt; tendrá un &lt;b&gt;remake en inglés para A24 dirigido de nuevo por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=371618" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="371618"&gt;Caye Casas&lt;/a&gt;&lt;/b&gt;. El cineasta español está desarrollando el proyecto junto a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=584067" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="584067"&gt;Curry Barker&lt;/a&gt;, responsable de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48920" class="am-entity-link" data-tipo="pelicula" data-id="48920"&gt;Obsession&lt;/a&gt;&lt;/i&gt;, según adelanta &lt;a href="https://deadline.com/2026/12/curry-barker-the-coffee-table-english-remake-a24-caye-casas-1237253297/" target="_blank" rel="noopener noreferrer"&gt;Deadline en exclusiva&lt;/a&gt;.
-&lt;br&gt;
-&lt;br&gt;La producción contará con Circle Management + Production, la compañía que representa a Casas. &lt;b&gt;La función concreta de Barker todavía no se ha anunciado&lt;/b&gt;, y tampoco se ha dado a conocer quién escribirá el guion de esta nueva versión, desarrollada bajo el título de &lt;i&gt;The Coffee Table&lt;/i&gt;.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una compra que convierte el hogar en una pesadilla&lt;/b&gt;&lt;/h3&gt;La película original sigue a una pareja que acaba de tener un bebé y atraviesa una crisis. La compra de una mesita para el comedor desencadena una sucesión de acontecimientos que transforma por completo sus vidas, en una historia que combina el terror con el humor negro.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=352055" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="352055"&gt;David Pareja&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=317736" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="317736"&gt;Estefanía de los Santos&lt;/a&gt; protagonizaron el largometraje español, con guion de Casas y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=587976" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="587976"&gt;Cristina Borobia&lt;/a&gt;. La nueva adaptación recuperará al director de aquella película, aunque todavía no se han anunciado su reparto, el calendario de rodaje ni una fecha de estreno.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47987"/>
-    <published>2026-12-17T20:10:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47988</id>
-    <title>Dylan O’Brien negocia protagonizar “Magic”, la nueva película de terror de Sam Raimi</title>
-    <updated>2026-12-17T20:19:49+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47988.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=232542"&gt;Dylan O’Brien&lt;/a&gt; está en &lt;b&gt;negociaciones finales para protagonizar &lt;i&gt;Magic&lt;/i&gt;&lt;/b&gt;, la nueva adaptación de la novela de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=107195"&gt;William Goldman&lt;/a&gt; que dirigirá &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1247"&gt;Sam Raimi&lt;/a&gt; para Lionsgate. El posible fichaje, adelantado por &lt;a href="https://deadline.com/2026/12/dylan-obrien-to-star-magic-sam-raimi-lionsgate-1237253247/" rel="noopener noreferrer" target="_blank"&gt;Deadline en exclusiva&lt;/a&gt;, volvería a reunir al actor y al cineasta después de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45010"&gt;Send Help (Enviad Ayuda)&lt;/a&gt;&lt;/i&gt;.
-&lt;br /&gt;
-&lt;br /&gt;También regresan los guionistas de aquella película, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=107129"&gt;Mark Swift&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=107130"&gt;Damian Shannon&lt;/a&gt;, que firman esta nueva versión. Raimi ha expresado su entusiasmo por trabajar otra vez con O’Brien y ha descrito el proyecto como &lt;b&gt;una historia de amor terrorífica&lt;/b&gt;, aunque los detalles de su enfoque siguen reservados.
-&lt;br /&gt;
-&lt;br /&gt;El director ya se encuentra en Australia preparando la producción. El rodaje está previsto en Perth Film Studios y en la región de Perth, con Raimi y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=80937"&gt;Roy Lee&lt;/a&gt; entre los productores. Por el momento no se ha anunciado una fecha de estreno.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;El regreso de la historia que protagonizó Anthony Hopkins&lt;/b&gt;Publicada en 1976, la novela sigue a un ventrílocuo que acaba sometido al control de su malévolo muñeco. Al retirarse a las montañas de Catskill y reencontrarse con un antiguo amor, esa relación se convierte en el centro de una pesadilla psicológica.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3307"&gt;Richard Attenborough&lt;/a&gt; dirigió la anterior adaptación, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=3711"&gt;Magic - el muñeco diabólico&lt;/a&gt;&lt;/i&gt; (1978), con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2202"&gt;Anthony Hopkins&lt;/a&gt; como protagonista y un guion escrito por el propio Goldman. La película de Raimi abordará de nuevo aquel material literario.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47988"/>
-    <published>2026-12-17T20:19:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47989</id>
-    <title>J.A. Bayona dirigirá la adaptación en acción real de “Ataque a los titanes” para Warner</title>
-    <updated>2026-12-17T20:28:59+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47989.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54579"&gt;J.A. Bayona&lt;/a&gt; se pondrá al frente de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=33956"&gt;Ataque a los titanes&lt;/a&gt;&lt;/i&gt;, la adaptación en acción real que prepara &lt;b&gt;Warner Bros.&lt;/b&gt; a partir del manga de Hajime Isayama. El cineasta español también producirá la película, según ha adelantado &lt;a href="https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/" rel="noopener noreferrer" target="_blank"&gt;Deadline en exclusiva&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La incorporación abre una nueva etapa para un proyecto que lleva años en desarrollo. En 2018 se anunció que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58339"&gt;Andy Muschietti&lt;/a&gt; sería su director, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=131584"&gt;David Heyman&lt;/a&gt; en la producción; ahora será Bayona quien asuma la tarea de trasladar a Hollywood este mundo de gigantes devoradores de humanos.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=578742"&gt;Justin Kuritzkes&lt;/a&gt; está &lt;b&gt;reescribiendo el guion de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=110467"&gt;Jane Goldman&lt;/a&gt;&lt;/b&gt;. El equipo de producción incluye a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=131209"&gt;Belén Atienza&lt;/a&gt;, colaboradora habitual de Bayona, y a Heyday Films, la compañía de Heyman.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;La humanidad, cercada por gigantes&lt;/b&gt;La historia creada por Isayama sitúa a los supervivientes de la humanidad tras enormes murallas que los protegen de los titanes. La amenaza de estas criaturas sirve de punto de partida para una fantasía oscura en la que también pesan la guerra, la corrupción política y los ciclos de odio.
-&lt;br /&gt;
-&lt;br /&gt;El responsable de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=4447"&gt;El orfanato&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=69743"&gt;La sociedad de la nieve&lt;/a&gt;&lt;/i&gt; suma así un nuevo proyecto de gran escala a su trayectoria. Por el momento &lt;b&gt;no se han anunciado el reparto ni la fecha de estreno&lt;/b&gt; de esta adaptación.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47989"/>
-    <published>2026-12-17T20:28:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47990</id>
-    <title>Tráiler de “Atrapado”, el thriller con Salva Reina y Damián Alcázar que llegará en febrero</title>
-    <updated>2026-12-17T20:55:13+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47990.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://tripictures.com/peliculas/atrapado/" target="_blank" rel="noopener noreferrer"&gt;Tripictures&lt;/a&gt; ha presentado el tráiler de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=50152" class="am-entity-link" data-tipo="pelicula" data-id="50152"&gt;Atrapado&lt;/a&gt;&lt;/i&gt;, un thriller protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=347067" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="347067"&gt;Salva Reina&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=17415" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="17415"&gt;Damián Alcázar&lt;/a&gt; que concentra su acción en una noche en Madrid. La película llegará a las salas españolas el &lt;b&gt;19 de febrero de 2027&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;La pesadilla comienza cuando Alex, un actor que se gana la vida conduciendo un Uber, queda encerrado en un apartamento junto al cadáver de una mujer a la que acaba de conocer. Salir con vida dependerá de cómo afronte tanto sus propios miedos como &lt;/p&gt;&lt;p&gt;&lt;b&gt;la creciente paranoia de quienes lo retienen&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/o-MNEVeomqc" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=o-MNEVeomqc"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una noche narrada en tiempo real&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=138299" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="138299"&gt;Ignacio Salazar-Simpson&lt;/a&gt;, hasta ahora conocido por su trayectoria como productor, firma su primer largometraje de ficción como director. El cineasta ha explicado que el desafío consistía en contar la historia en tiempo real dentro de un espacio claustrofóbico, recurriendo a planos muy cerrados para trabajar la tensión entre los personajes.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=416256" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="416256"&gt;María de Nati&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30449" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30449"&gt;Javier Godino&lt;/a&gt; forman parte de un reparto que también incluye a &lt;a href="https://www.abandomoviez.net/noticia.php?film=47990" class="am-entity-link am-entity-missing" data-tipo="persona" data-rol="actor" data-nombre="Israel Gómez" data-id="0"&gt;Israel Gómez&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=118610" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="118610"&gt;Joaquín Andújar&lt;/a&gt; firma el libreto a partir de un guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=188144" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="188144"&gt;Tacho González&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=203592" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="203592"&gt;Salvador Perpiñá&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;Rodada íntegramente en Madrid, &lt;/p&gt;&lt;p&gt;&lt;i&gt;Atrapado&lt;/i&gt; es una producción de Mogambo, Nephilim Producciones y 4 Cats Pictures, con la participación de Prime Video.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47990"/>
-    <published>2026-12-17T20:55:13+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47991</id>
     <title>“Vengadores: Doomsday” bate el récord de estreno en España con más de 3,4 millones en un día</title>
@@ -380,5 +290,101 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48006"/>
     <published>2026-12-21T13:32:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48007</id>
+    <title>Sorteamos 5 entradas dobles para “Licántropo”, el 8 de enero exclusivamente en cines</title>
+    <updated>2026-12-21T17:26:59+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48007.jpg" /&gt;&lt;/p&gt;Universal Pictures y Abandomoviez sorteamos &lt;b&gt;5 entradas dobles&lt;/b&gt; para ver &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, que se estrena el &lt;b&gt;8 de enero, exclusivamente en cines&lt;/b&gt;. Repartiremos dos entradas dobles entre quienes participen en esta noticia y otras tres entre los participantes de nuestra cuenta de X.
+&lt;br /&gt;
+&lt;br /&gt;La nueva película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt;, protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16830"&gt;Aaron Taylor-Johnson&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=849"&gt;Willem Dafoe&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=349598"&gt;Lily-Rose Depp&lt;/a&gt;, propone una historia de devoción, perdición y del demonio que llevamos dentro.
+&lt;br /&gt;
+&lt;br /&gt;Además, celebramos la &lt;a href="https://science.nasa.gov/moon/supermoons/" rel="noopener noreferrer" target="_blank"&gt;superluna del 24 de diciembre&lt;/a&gt; con una oportunidad adicional: &lt;b&gt;compartir el concurso en Stories sumará una participación extra&lt;/b&gt; en cada uno de los dos sorteos en los que participes.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;¿Cómo participar?&lt;/b&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;En la web — 2 entradas dobles:&lt;/b&gt; deja un comentario en esta noticia con tu usuario registrado respondiendo a esta pregunta: &lt;b&gt;¿Cuál es tu película de hombres lobo favorita y por qué?&lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;En X — 3 entradas dobles:&lt;/b&gt; sigue a &lt;a href="https://x.com/abandomoviez" rel="noopener noreferrer" target="_blank"&gt;@abandomoviez&lt;/a&gt;, da Me gusta y haz RT a la publicación del concurso, y responde mencionando a la persona con la que irías al cine.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Una participación extra por Stories:&lt;/b&gt; comparte la imagen o la publicación del concurso en tus Stories de Instagram, menciona a &lt;b&gt;@abandomoviez&lt;/b&gt; e incluye el hashtag &lt;b&gt;#LICÁNTROPO&lt;/b&gt;. Envíanos una captura por mensaje privado en Instagram indicando tu usuario de la web y/o de X para que podamos vincularla a tu participación.&lt;/li&gt;&lt;/ul&gt;
+&lt;br /&gt;
+&lt;br /&gt;La Story añade &lt;b&gt;una única participación extra por persona en cada sorteo en el que haya participado&lt;/b&gt;; compartir varias Stories no acumula más oportunidades. No sustituye a los pasos de participación de la web o de X. El plazo termina el &lt;b&gt;31 de diciembre de 2026 a las 23:59, hora peninsular española&lt;/b&gt;. Elegiremos al azar a dos ganadores en la web y tres en X, y cada uno obtendrá una entrada doble.
+&lt;br /&gt;
+&lt;br /&gt;Las entradas son &lt;b&gt;digitales y se canjean en la taquilla&lt;/b&gt; de KINÉPOLIS, CINE SUR, CINES ABC, MK2 PALACIO DE HIELO, OCINE, LA DEHESA y CINES ACEC, &lt;b&gt;excepto Filmax Gran Vía y Cinemax Almenara&lt;/b&gt;. Podrán utilizarse a partir del estreno del &lt;b&gt;8 de enero&lt;/b&gt;, siempre que la película esté en la cartelera del cine elegido.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48007"/>
+    <published>2026-12-21T17:26:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48008</id>
+    <title>“Jason” presenta sus primeras imágenes y recupera a un asesino más humano</title>
+    <updated>2026-12-21T19:25:22+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48008.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=11444"&gt;Jason&lt;/a&gt;&lt;/i&gt; ya tiene primeras imágenes. &lt;a href="https://ew.com/jason-first-look-13th-friday-the-13th-movie-scariest-jason-has-ever-been-exclusive-12392755" rel="noopener noreferrer" target="_blank"&gt;Entertainment Weekly&lt;/a&gt; las publica en un reportaje exclusivo desde el rodaje de la decimotercera entrega de la saga, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52551"&gt;Steve Miner&lt;/a&gt;. Su productor, &lt;a class="am-entity-link am-entity-missing" href=""&gt;Robbie Barsamian&lt;/a&gt;, adelanta &lt;b&gt;un asesino más humano&lt;/b&gt;, inspirado en la atmósfera de las entregas segunda, tercera y cuarta.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=456778"&gt;Schuyler White&lt;/a&gt;, que interpreta al personaje, promete una película muy violenta, con abundante gore y &lt;b&gt;efectos prácticos para las muertes&lt;/b&gt;. Barsamian considera que esa versión humana puede resultar más aterradora que el Jason resucitado de otras entregas. Las fotografías también presentan a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=276199"&gt;Natalie Alyn Lind&lt;/a&gt; como Lauren y a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=447225"&gt;Matt Cornett&lt;/a&gt; como Asher.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Steve Miner quiere volver a centrar el miedo en Jason&lt;/b&gt;Miner describe al asesino como un tiburón blanco en tierra firme y plantea la película como el comienzo de una nueva etapa. El cineasta, responsable de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=107"&gt;Viernes 13 (2.ª Parte)&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=109"&gt;Viernes 13 (Parte III)&lt;/a&gt;&lt;/i&gt;, busca que el personaje recupere el protagonismo como amenaza.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=587386"&gt;Lilia Buckingham&lt;/a&gt; interpreta a Madison. Con guion de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=535296"&gt;David Fliegel&lt;/a&gt; y distribución norteamericana de Cineverse, la película tiene previsto llegar a los cines de Estados Unidos el &lt;b&gt;13 de agosto de 2027&lt;/b&gt;, dieciocho años después de la anterior entrega cinematográfica.
+&lt;br /&gt;
+&lt;br /&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48008"/>
+    <published>2026-12-21T19:25:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48009</id>
+    <title>Nuevo tráiler en español de “El exorcista: Mártires”, el terror de Mike Flanagan con Scarlett Johansson</title>
+    <updated>2026-12-21T19:42:22+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48009.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44549" class="am-entity-link" data-tipo="pelicula" data-id="44549"&gt;El exorcista: Mártires&lt;/a&gt;&lt;/i&gt; presenta su &lt;b&gt;segundo tráiler, ya disponible en español&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59699" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="59699"&gt;Mike Flanagan&lt;/a&gt; escribe y dirige esta nueva entrega de la saga, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3026" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3026"&gt;Scarlett Johansson&lt;/a&gt; al frente de una investigación criminal que termina enfrentándola a una amenaza demoníaca.
+&lt;/p&gt;
+&lt;p&gt;Johansson interpreta a Julie Miller, una detective de Nueva York que hace trece años puso fin a los crímenes del asesino satánico conocido como Padre Sunday. Ahora, &lt;/p&gt;&lt;p&gt;&lt;b&gt;otro asesino escribe su nombre con la sangre de un monaguillo en una cripta&lt;/b&gt;, obligándola a regresar al caso que creía haber dejado atrás. El nuevo avance incide en esa vertiente policial de la historia.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/jfaZahsxEvE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=jfaZahsxEvE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una investigación que amenaza a su propia familia&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La detective contará con la ayuda del padre William, interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4796" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4796"&gt;Chiwetel Ejiofor&lt;/a&gt;, que escuchó la última confesión de Sunday, y de la agente novata Gina Restrepo, a quien da vida &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=527375" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="527375"&gt;Sasha Calle&lt;/a&gt;. Mientras busca la conexión entre los asesinatos, &lt;b&gt;su hijo de doce años se convierte en objetivo de una fuerza demoníaca&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=556816" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="556816"&gt;Jacobi Jupe&lt;/a&gt; interpreta al niño.
+&lt;/p&gt;
+&lt;p&gt;El reparto incluye también a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6497" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6497"&gt;Diane Lane&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=81" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="81"&gt;Laurence Fishburne&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4393" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4393"&gt;John Leguizamo&lt;/a&gt;. Universal estrenará la película &lt;b&gt;exclusivamente en los cines españoles el 12 de marzo de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48009"/>
+    <published>2026-12-21T19:42:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48010</id>
+    <title>Taika Waititi dirigirá la película de “Dungeon Crawler Carl”, que se desarrollará junto a la serie de Peacock</title>
+    <updated>2026-12-21T20:22:46+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48010_3c3a1e0d3bd3.jpg" class="img-responsive center-block am-content-img-noticia" alt="Taika Waititi dirigirá la película de “Dungeon Crawler Carl”, que se desarrollará junto a la serie de Peacock" title="Taika Waititi dirigirá la película de “Dungeon Crawler Carl”, que se desarrollará junto a la serie de Peacock" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=87880" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="87880"&gt;Taika Waititi&lt;/a&gt; dirigirá una &lt;b&gt;película de &lt;i&gt;Dungeon Crawler Carl&lt;/i&gt; para Universal&lt;/b&gt;. Según adelanta en exclusiva &lt;a href="https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/" target="_blank" rel="noopener noreferrer"&gt;Variety&lt;/a&gt;, NBCUniversal ha ampliado sus planes para adaptar la saga de &lt;b&gt;Matt Dinniman&lt;/b&gt;: además de la serie ya encargada por Peacock, desarrollará un largometraje destinado a los cines.
+&lt;br&gt;
+&lt;br&gt;La historia imagina una invasión extraterrestre que acaba con buena parte de la humanidad y obliga a los supervivientes a competir en &lt;b&gt;un sádico concurso televisivo intergaláctico&lt;/b&gt;. Carl, un veterano de la Guardia Costera, intenta sobrevivir junto a Princess Donut, la gata parlante de su exnovia. Monstruos, alienígenas y otros participantes convierten el apocalipsis en entretenimiento para la audiencia.
+&lt;br&gt;
+&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Carl y Donut irán al cine; la serie ampliará su mundo&lt;/b&gt;&lt;/h3&gt;El plan actual concentra la historia de ambos protagonistas en la película, con posibilidad de nuevas entregas, mientras la producción televisiva explorará otras historias de ese universo. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=616666" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="616666"&gt;Jeff Hays&lt;/a&gt;, narrador de los audiolibros originales, &lt;b&gt;pondrá voz a Donut tanto en el largometraje como en la serie&lt;/b&gt;.
+&lt;br&gt;
+&lt;br&gt;Waititi también participará en la producción junto a Dinniman, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=13549" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="13549"&gt;Seth MacFarlane&lt;/a&gt;, Erica Huggins y Chris Yost. Este último trabaja en la adaptación televisiva con Eric Heisserer, que continúa vinculado a la serie de Peacock.
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48010"/>
+    <published>2026-12-21T20:22:46+00:00</published>
   </entry>
 </feed>

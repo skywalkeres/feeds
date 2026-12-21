@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-20T12:41:46+00:00</updated>
+  <updated>2026-12-21T18:45:43+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,86 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-232251268148740354</id>
-    <title>H.E.R.O CPC - A graphically superior version of H.E.R.O for your Amstrad CPC</title>
-    <updated>2026-12-14T16:41:17+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_cQrjf38-FMS5fAw-lVnpxxOogl_xhAwkhPmViOlKTs9oryXYz0yyOeVdxEzT85HNXV16fRCuu3Vxi-o5m_B9LhrdQ_7h4uqZcIiozvi30rMN5n5gid7WVBLW2VWF5wSvakh82rVUdePO81OuB6jNsN0PWwICNfVCm4SK3aDJxUghmT2o1fYo7HVsFSg/w640-h432/H.E.R.O.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-232251268148740354" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's a classic for you, it's H.E.R.O CPC, a newly polished take on the beloved rescue action title. Rather than starting entirely from scratch, the project takes the original &lt;a href="https://www.genesis8bit.fr/amstrad/game-rom/amstrad-game.php?prog_id=5764"&gt;2005 Amstrad CPC&lt;/a&gt; source code and gives it a comprehensive visual overhaul, resulting in noticeably sharper and more vibrant graphics than its twenty-year-old predecessor and the original Atari 2600 version. To make sure everyone can have a go regardless of their setup, the release is split into two separate archives—one tailored specifically for the CPC 464 and 664, and another built for the CPC 6128. Tape users are also well catered for, with the choice between two distinct file versions depending on whether they want the long wait of a loading screen or prefer to jump straight in.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/hqpGOWaWNUI" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=hqpGOWaWNUI"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Even with its crisp new coat of paint, the developers are treating this launch as an ongoing community effort to achieve arcade perfection. Players who download the game are actively encouraged to put it through its paces and report any lingering bugs, visual glitches, or quirks in the gameplay mechanics. The ultimate goal is to iron out any remaining discrepancies so that the experience aligns seamlessly with the classic original, ensuring this upgraded version plays every bit as good as it looks.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Graphics, Sounds, Text : Port of the game from 2005 Amstrad CPC source code&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://borkoran.itch.io/hero-cpc"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/hero-cpc-graphically-superior-version.html"/>
-    <published>2026-12-14T16:41:17+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4293911957414380528</id>
-    <title>Theme Park - A static recompilation of Bullfrog's classic theme park game for your PC!</title>
-    <updated>2026-12-14T17:05:11+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtQtvJvmytFnprEWZ6Xqolmn79NCNUS6aiIsGuy5MyVzmYemlz_kkFzcu9n2UfnRRtAlLfMitcf-NhuBPI5ZjPbeKGetWGv0UB5tl13O87l980428TSFYlimtnRwyvzyZRJeHh8BkNQY0VO2ShpLpRBH-_dYW5Et-WdDJYUKY7znIA1RIzMWBdWnkrI0A/w640-h360/theme%20park.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4293911957414380528" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Fancy a trip back to 1990s management sims? Well thanks to developer sp00nznet, he has released a native PC recompile of Bullfrog’s 1994 hit, Theme Park. Rather than relying on DOSBox or traditional emulation, the project uses a tool called pcrecomp to statically recompile the original 32-bit DOS code directly into C, allowing it to run natively across Windows, Linux, and macOS—with experimental builds even available for web browsers and the Nintendo 3DS. Setup is handled via a straightforward one-click installer that pulls the necessary game assets from your own GOG installation or original 1994 CD, ensuring no copyrighted files are distributed with the project. Once booted up, players are treated to a host of modern quality-of-life upgrades, including a fixed 640x480 high-resolution mode by default, integer scaling with CRT and smooth shaders, proper speed limiting, save states, and full Xbox controller support.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKvX4MJvWelkbpo4luWyksAmhGZSMHNRwc6j3mtyxfMvZANnjib3qTI6kOmRwidFEjgwXbuITElMmKl2EhVHrk5zmhTiFzE4S6Z19XR-2q0VtPHlnPe8FjZpXLC9CBoT-Q8rPQCNgRu78TcQOGuCpZFagmQ0tSDcUJG56WrQgtmYNfivpH5gXIrjJACPU/s960/hires-park.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="720" data-original-width="960" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKvX4MJvWelkbpo4luWyksAmhGZSMHNRwc6j3mtyxfMvZANnjib3qTI6kOmRwidFEjgwXbuITElMmKl2EhVHrk5zmhTiFzE4S6Z19XR-2q0VtPHlnPe8FjZpXLC9CBoT-Q8rPQCNgRu78TcQOGuCpZFagmQ0tSDcUJG56WrQgtmYNfivpH5gXIrjJACPU/w640-h480/hires-park.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;Furthermore, bullfrog originally tucked away a two-to-four-player mode behind antiquated NetBIOS networking, which sp00nznet has revived to work effortlessly over modern TCP connections. Friends can now build competing parks in a shared world, trade research, transfer cash, or even send thugs to sabotage rival attractions, complete with drop-in reconnection support if someone disconnects. Lastly there's extra modern conveniences like right-click dragging to quickly delete stretches of path, mod folder overlays, and support for custom music packs—including a script to rip the soundtrack straight from an original PlayStation disc!&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;ul&gt;&lt;li&gt;You need Windows 10 or 11 (x64), Linux or macOS (below), and Theme Park: from GOG, either installed through GOG Galaxy or GOG's offline installer (setup_theme_park_1.01_cs_(77027).exe), or the original 1994 CD (the UK release or EA's CD-ROM Classics reissue; mount an ISO by double-clicking it). The CD's MAIN.EXE is GOG's except for two small mouse fixes GOG made, which run_lift.py applies, so both build the same program.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://github.com/sp00nznet/themepark-recomp"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/theme-park-static-recompilation-of.html"/>
-    <published>2026-12-14T17:05:11+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5439012174669704991</id>
-    <title>Monkey Island 2: LeChuck's Revenge - Part V: The Awakening - An unofficial Monkey Island adventure for the PC (Requested Feature)</title>
-    <updated>2026-12-14T17:20:37+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhudHvb7Z1HWNnlqY7-VFZzqu1J2DUEphs0k7zYq0xk4Xmt9rPWyMPWKfmaWljKILqP0qj8KJwl4XD_puOnT58SWdehGcYGd9PHTwhU12ci4_osqQ48U5HEuwqIsopt2dSJBmoLp_cVTTxBLziHbO31vZWyBbukpYf8Cc6C_EGkM0D3yYwScfp-PDxUvSY/w640-h404/whoop.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5439012174669704991" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Longtime fans of the classic point-and-click adventure series have a new, unofficial chapter to explore on PC with the release of Monkey Island 2: LeChuck's Revenge — Part V: The Awakening. Created by pixelplus2d with the help of AI just in time for the franchise's 35th anniversary, this playable fan-game sets out to answer some of the biggest lingering mysteries left behind by the original 1991 sequel. Specifically, the project acts as a "missing link" bridging the gap between the surreal ending of LeChuck's Revenge and the start of The Curse of Monkey Island—even tackling long-standing fan questions like why the eponymous island was missing from the second game entirely and what happened to the monkeys featured in its opening credits.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/t4Kga_1dNK0" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=t4Kga_1dNK0"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Despite having no prior coding or art experience, pixelplus2d leaned on AI tools to bring his own years-long daydream to life, building a complete adventure from the ground up. The developer hopes that his finished game stays faithful to the humour, atmosphere, and puzzle-solving spirit of the LucasArts originals, offering adventure fans a full, start-to-finish narrative experience that hopefully connects two of the most beloved titles in adventure gaming history. As the creator succeeded or is there a long way to go?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://pixelplus2d.itch.io/mi2-lr-pv-ta"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/monkey-island-2-lechucks-revenge-part-v.html"/>
-    <published>2026-12-14T17:20:37+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1511424681364825744</id>
-    <title>Ultima Trilogy – Amiga AGA Enhanced Edition via AI/thall72</title>
-    <updated>2026-12-15T11:09:36+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_7GLKxRGON98cg55Za27hyC_DAV1IDdjWdXouN62lKA9dYuahrau3yLDUdC42nGFu70RoNuDkXY52pIkK-9hS9r9xjJTeQbDGupB-hfV_cVWfJFiMuGc6l19eIfgEvW8UDD9LKgxHFhMs0ciG7CJo81-LDt5OpIxJgdiVFbeXpQa2U5BdxFffyG41L3Q/w640-h360/U1.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1511424681364825744" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Welcome to a new release by thall72 called the 'Ultima Trilogy – Amiga AGA Enhanced Edition'. This project brings the obscure 1990 Japanese FM Towns compilation to Commodore's AGA, fully translated into English for the first time. While Origin Systems originally brought Ultima III through VI to the platform back in the eighties and nineties, Ultima I: The First Age of Darkness and Ultima II: The Revenge of the Enchantress notoriously skipped the system altogether. Now, Amiga owners can finally play through the entire Age of Darkness saga—taking on Mondain, chasing Minax through time, and leading a party of four against Exodus—complete with the rare FM Towns edition's redrawn tiles, large painted illustrations, FM soundtrack, and CD audio.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxriyIQrQ2xNxV8hBWzNTjCZRIb1Oulfs-LG13a3wG-Pt1cpTIADKG4JDxtVxmYR1bPfFzZKNbSnf7f4KhLm4hzZqnxldhUhzw39ACLXF1ApsLIRHOvFt5u1_FHhYRgBOc-vHS0hkPKMNZKwWQuFjOgRKdCB063ne1XtpzxywlyGEY3AxAshkLt4IttqI/s794/0Fhxqw.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="537" data-original-width="794" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxriyIQrQ2xNxV8hBWzNTjCZRIb1Oulfs-LG13a3wG-Pt1cpTIADKG4JDxtVxmYR1bPfFzZKNbSnf7f4KhLm4hzZqnxldhUhzw39ACLXF1ApsLIRHOvFt5u1_FHhYRgBOc-vHS0hkPKMNZKwWQuFjOgRKdCB063ne1XtpzxywlyGEY3AxAshkLt4IttqI/w640-h432/0Fhxqw.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Rather than relying on emulation or automated code conversion, thall72 built each title from the ground up as a native, hand-written 68000/68020 port. Every single function was coded manually and checked byte by byte against the original Japanese software to guarantee that every map, NPC, shop price, and monster behaves exactly as Lord British originally intended. Even for veterans who played the 1986 Amiga port of Ultima III, this AGA-powered release offers a fresh way to experience the classic trilogy with its enhanced Japanese artwork and audio intact.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;b&gt;WHAT'S NEW ON THE AMIGA&lt;/b&gt;&lt;/p&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;🖼️ The FM Towns redrawn tiles, towns, castles and dungeons, on AGA at the original's high resolution in full English&lt;/li&gt;&lt;li&gt;🐉 New title art: newly painted title pictures for Ultima II and III, and new logos for Ultima I and II.&lt;/li&gt;&lt;li&gt;🧟 Ultima I's 24 dungeon monsters redrawn in full colour, from the bat to the balron.&lt;/li&gt;&lt;li&gt;🌅 Newly painted endings: five new pictures each for Ultima II and Ultima III.&lt;/li&gt;&lt;li&gt;🎞️ The airbrushed opening stories in 256 colours, with smooth copper fades.&lt;/li&gt;&lt;li&gt;📦 A high-resolution box art loader picture, and a credits screen before each game.&lt;/li&gt;&lt;li&gt;🎹 The full FM Towns FM soundtrack, rebuilt for Paula from the game's own FM instruments. Every tune was checked part by part against the original: same notes, same timing.&lt;/li&gt;&lt;li&gt;💿 The CD audio tracks from the FM Towns disc: the title themes, the character creation music and the ending music.&lt;/li&gt;&lt;li&gt;🔊 The original sound effects for every hit, miss, spell and footstep.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://thall72.itch.io/ultima-trilogy-amiga-aga-enhanced-edition"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/ultima-trilogy-amiga-aga-enhanced.html"/>
-    <published>2026-12-15T11:09:36+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8551018100150225209</id>
-    <title>Marble Madness 2 - A cancelled arcade game from 1990 gets a AI/JOTD Amiga port {WIP}</title>
-    <updated>2026-12-15T11:44:39+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtfx26QIVLlC-EhbwRcn2WfZxmgw2DqWyZ2fiOapq8pAhXnXZRlaNeQbWfPCixSKqok6QxTZFG6Eckt9uhCl85wAFMX1d7JTz15Wros6TNgwQNXyYyzPYQwMWI-3EWZPXt6r0YYVx53UwaM764BziGEdpfq4q2y79O_pXrvz6vs39M6twFVsNQ1AFxQeI/w640-h484/marble.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8551018100150225209" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;The cancelled 1990 arcade sequel Marble Madness 2 which was unavailable until two years ago when one of the 3 owners of a working cabinet gave permission to dump the roms, is heading to the Commodore Amiga, courtesy of JOTD. Although JOTD had wanted to tackle the project after finishing his Bad Dudes port, the complex Atari VAD display hardware originally proved too daunting. To overcome that hurdle, he turned to Claude AI as an experiment, feeding the tool code from his previous Commando and Bad Dudes ports to demonstrate how to handle scrolling and patching. Remarkably, within just an hour and a few tweaks, the AI ripped the graphics and patched the original 68000 arcade binary—rather than using decompiled C code—to get a playable 64-colour version running smoothly on a stock Amiga 1200 setup without FastRAM.&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/4mX1-WxxYAY" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=4mX1-WxxYAY"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;While the early build already boasts decent speed and frame rates—avoiding the sluggish, high-spec requirements of a now-vanished RTG attempt by another coder—there is still plenty of work ahead before release. JOTD noted that he still needs to work on sound and music, iron out sprite priority issues, and segment the graphics so all the levels can fit into memory at once. He also plans to manually relocate the code to FastRAM to squeeze even more performance out of the hardware, a tricky step that the AI skipped over. For now, JOTD has shared early footage of the playable prototype to let the retro community know the definitive Amiga conversion is actively in the works, with an alpha available for testing.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://jotd666.itch.io/marble-madness-2"&gt; Source &lt;/a&gt;(ALPHA)&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/marble-madness-2-cancelled-arcade-game.html"/>
-    <published>2026-12-15T11:44:39+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-5653602623183419507</id>
     <title>Lemmings Reloaded Plus - This enhanced version of a classic looks awesome for the C64 and you can play it NOW! [UPDATE]</title>
@@ -330,5 +250,85 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/f1-aga-amiga-enhanced-aga-version-of.html"/>
     <published>2026-12-20T12:41:46+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5303523804980678311</id>
+    <title>Multi-Moley Xmas - A Christmas bonanza supporting Weston Park Cancer Care</title>
+    <updated>2026-12-21T17:42:27+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1KVxY83o7CdKuCX7bocC8j1t9_C4dzV7BTQVl5b9cjPyZmVyGtV-EN7LGHlWZhcsURyHPN05HD7prO96yt4enkpOu_ZQXCc1CIZz6ySzZ79S7K6pSZUl_317w0gw2th7HdbulpB1o5GjnhiHOxZn2Xx7DDkgoemQ5bQi0TIH7eWg7tY0wpCaU7P8DNWs/w640-h334/moley.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5303523804980678311" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Festive gaming nostalgia is making a charitable return this holiday season with the release of the Multi-Moley Xmas bundle. Originally given away on a Your Sinclair cover tape back in December 1987, the classic seasonal platformer has been rounded up into a massive retro selection box. Alongside the original, you can dive into ports for the Spectrum Next, Atari 8-bit, Atari Jaguar, Atari Lynx, Game Boy, Game Boy Color, and two distinct versions for the Commodore 64—with the developers hoping to add even more planned ports to the collection as they wrap up development.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;On top of the digital goodness the bundle also includes a printable 12-page Gremlin colouring book designed to keep both kids and grown-up retro fans entertained over the holidays. Best of all, the entire project is raising money for a great cause: every penny raised (minus standard itch.io platform fees) goes straight to Weston Park Cancer Care, a charity based right in Monty Mole's hometown of Sheffield.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1)&lt;a href="https://gremlingraphics.itch.io/moley-xmas"&gt; Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/multi-moley-xmas-christmas-bonanza.html"/>
+    <published>2026-12-21T17:42:27+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-994062999877392379</id>
+    <title>Celeste C64 - A Commodore 64 adaptation of the PICO-8 classic</title>
+    <updated>2026-12-21T17:51:17+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0YSvWI41AY9ByMdBN5oH9OlQuvJqtNms1C_r8fTszMLL_8uatoTIcR_x7fWiVx9sHBzzpDjBwxW4YaRJ5SiYFCyHEAKF0N1snsXRG63NjheXBQZownhB_3Qhx5QhSY6xV8iB2_qWraN8aWcvgCObCKL4i91Vzf2qsXkrVd1pHj2BlS3fZOagPQ2FvRTE/w640-h392/cel.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-994062999877392379" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Prepare for a very challenging game! As Celeste C64, a Commodore 64 adaptation of the beloved PICO-8 original has been released. Coded in XC=BASIC 3, the game challenges players to scale the mountain from 100 m all the way to the 3100 m summit across all 31 screens. Along the way, you'll have to navigate spikes, moving clouds, balloons, springs, and crumbling blocks while hunting down 18 strawberries—some out in the open, others tucked behind breakable walls, or locked inside chests that require a hidden key. It also nails the classic C64 atmosphere with falling snow on every screen, scrolling credits, a SID title track, in-game sound effects, and handy death and timer counters.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/axyqJNvQCIE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=axyqJNvQCIE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Rather than forcing a strict one-to-one conversion, the developer aimed to fit the Commodore 64's specific strengths and quirks. Because the C64 uses a wider 320 x 200 display with its own sprite and colour limitations compared to the PICO-8's square 128 x 128 screen, every room has been redrawn and redesigned to flow naturally on the C64. Even more notably, the controls have been streamlined for a classic single-button joystick: jumping, wall-jumping, and eight-directional dashing all happen contextually using just the one fire button, giving the game a feel that sets it apart as a true adaptation rather than a simple copy.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqdkg0Gcqf5TST5m2ZySeHYK31UT25OehO_X1Oi25UAHNyvdwt5V1NUlAsgzmNdf420IGIM9CLaJDFD418EPo6BnvFIZSxjLQKp1Ziv04FvH9812Leu_3nZoEHwUxQrFt9qT-DwS0RED557Pq_icvDZICNWtKOI7TMbQ2YgYJk9I25A4qecbnd-9cVseA/s1152/To2RlK.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="816" data-original-width="1152" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqdkg0Gcqf5TST5m2ZySeHYK31UT25OehO_X1Oi25UAHNyvdwt5V1NUlAsgzmNdf420IGIM9CLaJDFD418EPo6BnvFIZSxjLQKp1Ziv04FvH9812Leu_3nZoEHwUxQrFt9qT-DwS0RED557Pq_icvDZICNWtKOI7TMbQ2YgYJk9I25A4qecbnd-9cVseA/w640-h454/To2RlK.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;If you are planning to give it a spin on real hardware or an emulator, there is one important technical caveat to keep in mind however. Celeste C64 was built strictly for European 50 Hz PAL machines, and NTSC setups are not officially supported. Running it on a 60 Hz NTSC system or emulator will force the game, timer, music, and sound effects to run roughly 20% faster than intended—so be sure to toggle your emulator settings to PAL before starting your climb.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://antonioab.itch.io/celeste-c64"&gt;Website &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/celeste-c64-commodore-64-adaptation-of.html"/>
+    <published>2026-12-21T17:51:17+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-7255804571275516298</id>
+    <title>Dynamite Dan has finally arrived on the Commodore Plus/4!</title>
+    <updated>2026-12-21T18:04:35+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5B6xR_XcgagXQNtPExiElr2uM9Gd3F6tpE1gkkaLWHtf5fg2SEODdEKurG2qXNX4Zyp8LgGTBcJWyVYuAcR4YGnv-zazIGHRYL4pmTpRUOLirsbppqzGNXjGOAlNwBBIYn6p5PhmT6v2nDHHOnVb9Klt3MA-tt9855xABCzY9cDlrIwdemyzYqM6CJjg/w640-h468/dynamite.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-7255804571275516298" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;The 1985 Mirrorsoft platformer called Dynamite Dan has unofficially arrived on the Commodore Plus/4. Originally written by Rod Bowkett for the ZX Spectrum and later the Commodore 64, this notoriously tough 8-bit classic tasks you with breaking into the evil Dr. Blitzen's mansion to gather eight sticks of dynamite, blow open his safe, and make a daring getaway in your airship. With razor-sharp jumps, strange foes, and lethal hazards around every corner, it remains anything but a walk in the park.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/8iz9-0W9hv0" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=8iz9-0W9hv0"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;More than forty years after its initial debut, developer serpentchain (also credited as KiCHY) via the plus/4 website has brought the Commodore 64 edition over to the Plus/4. Built in 64K machine code with both PAL and NTSC support, the port lets fans experience a beloved retro favourite right at home on their Plus/4. Grab your joystick or warm up your keyboard, because you can download this new release right now over at Plus/4 World.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://plus4world.com/software/Dynamite_Dan_Plus4"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/dynamite-dan-has-finally-arrived-on.html"/>
+    <published>2026-12-21T18:04:35+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2370728097929788150</id>
+    <title>Road Fighter  - Konami’s 1984 arcade racer comes to the Amiga 500</title>
+    <updated>2026-12-21T18:23:33+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHeRzUlefwBTY4O-UfpD5rnT-lxiiMxAv4Ols9DcxxfoUcdhhoW0zaP3T-IJ5zH7sV46HJWFMMYI-gooOkCj3asKFRInN7XF0f4szhIlANJ2CwkEKyiH6IAzZFiACsG674uXQwZFQoGI1-k7s8t54kUpGcmPKJ3-wFDGVtDjUcaGh4q8z-09HVfvvBuhU/w1200-h630-p-k-no-nu/racea.jpg"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ob2JWrD5dpw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ob2JWrD5dpw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2370728097929788150" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Konami’s 1984 arcade racer Road Fighter has arrived on the Amiga as a full-speed showcase built around Modern Vintage Gamer’s challenge to get the coin-op classic running properly on original OCS hardware. The gameplay keeps every bit of its original edge as well, forcing players to tear through each stage before the clock or fuel tank hits zero while dodging rival traffic and bumping into special cars for a mid-race refill. Aimed at a stock 68000 Amiga 500 with OCS, the floppy release requires 512 KB of Chip RAM alongside a 512 KB trapdoor slow RAM expansion.&lt;/p&gt;&lt;p&gt;Being a huge success back in the Arcade days, this has anchored a surprisingly long lineage! As looking through the wikipedia page it started with the spiritual successor Konami GT (1986) and continued with Midnight Run: Road Fighter 2 (1995) and Winding Heat (1996). Just be aware that while this is an AI assisted game of a brilliant Arcade hit, it's still getting positive feedback and not so much AI Slop!&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://modernvintagegamer.itch.io/road-fighter-a500-edition"&gt; Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/road-fighter-konamis-1984-arcade-racer.html"/>
+    <published>2026-12-21T18:23:33+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-9188620561194534293</id>
+    <title>Donut Dodo - Pixel's Arcade game Donut Dodo looks fantastic on the GX4000/Amstrad CPC Plus!</title>
+    <updated>2026-12-21T18:45:43+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNbdjsGT9fdLmiHDo1zwsHKown74EMvWr0TaLrYEVzjn6XkAt3aMZMe65v-BIvW45jEwoNt36ktMdL7gW85jpGIBU05m95eWCGYsmDSgBA3ijriPS4TFHs0XurDNagY_vJObwGpHlXrej0XbOk4VuKXNJSxjprZ_56RdUASXbkridnk_-G9YVFw6XNa18/w640-h480/donut.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-9188620561194534293" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;DeadSystem has brought Donut Dodo, the arcade throwback originally from Pixel Games, to the Amstrad GX4000 and Amstrad CPC Plus, where it looks surprisingly good in this latest video provided by Xenomorph. Players step into the shoes of pastry chef Billy Burns after an unhinged bird makes off with his batch, dashing, leaping, and climbing through 1983-style fixed-screen stages to round up the stock and teach that dodo some manners.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/fcUsSjNYq4k" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=fcUsSjNYq4k"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;Music seems broken in video!&lt;/p&gt;&lt;p&gt;Coded from scratch in Z80 assembler for the Amstrad Plus and GX4000 cartridge format, the conversion relies hardware sprites, smooth scrolling, and the hardware's 4,096-colour ASIC palette to keep the slapstick visuals sharp and high quality. While the game is a joy to play however, please make sure to grab the latest version as a minor bug cropped up on level two. The team has already sorted this with a fix and apologised for the slip.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://deadsystem.itch.io/donut-dodo"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/donut-dodo-pixels-arcade-game-donut.html"/>
+    <published>2026-12-21T18:45:43+00:00</published>
   </entry>
 </feed>
