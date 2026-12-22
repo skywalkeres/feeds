@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-21T20:22:46+00:00</updated>
+  <updated>2026-12-22T11:21:58+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,73 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47991</id>
-    <title>“Vengadores: Doomsday” bate el récord de estreno en España con más de 3,4 millones en un día</title>
-    <updated>2026-12-18T07:09:18+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47991.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; ha superado los &lt;b&gt;3,4 millones de euros en su primer día de exhibición en España&lt;/b&gt;. Rentrak Spain ha comunicado que la recaudación del jueves 17 de diciembre supone el mejor primer día de estreno de la historia del mercado español.
-&lt;br /&gt;
-&lt;br /&gt;El arranque coincide con unas primeras cifras también de récord en Norteamérica. Según las fuentes consultadas por &lt;a href="https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/" rel="noopener noreferrer" target="_blank"&gt;Deadline en exclusiva&lt;/a&gt;, los pases previos del jueves apuntan a &lt;b&gt;más de 72 millones de dólares&lt;/b&gt;, con posibilidad de alcanzar los 75 millones. Se trata de estimaciones iniciales, pendientes de la cifra oficial del estudio.
-&lt;br /&gt;
-&lt;br /&gt;El registro anterior pertenecía a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40013"&gt;Spider-Man: Brand New Day&lt;/a&gt;&lt;/i&gt;, con 72 millones, aunque aquel total incluía cuatro millones de sesiones anticipadas del miércoles. En el caso de &lt;i&gt;Doomsday&lt;/i&gt;, la cifra corresponde únicamente al jueves. Como referencia dentro de la propia saga, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30020"&gt;Vengadores: Endgame&lt;/a&gt;&lt;/i&gt; consiguió 60 millones de dólares en sus pases previos de 2019.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;“Dune: Parte tres” supera los 19 millones en anticipos&lt;/b&gt;La otra gran novedad del fin de semana, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;&lt;/i&gt;, acumula más de 19 millones de dólares en pases anticipados norteamericanos, también según las estimaciones de Deadline. En su caso, el importe reúne sesiones celebradas desde el lunes, inicialmente en formatos premium, y no solo las del jueves. La película llega hoy, 18 de diciembre, a los cines españoles.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47991"/>
-    <published>2026-12-18T07:09:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47992</id>
-    <title>Robert Pattinson y Matt Reeves producirán el remake de “Hidden (Lo oculto)”</title>
-    <updated>2026-12-18T07:53:55+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47992.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10476" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="10476"&gt;Robert Pattinson&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=19452" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="19452"&gt;Matt Reeves&lt;/a&gt; producirán para New Line una nueva versión de &lt;i&gt;Hidden (Lo oculto)&lt;/i&gt;. Según ha adelantado &lt;a href="https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/" target="_blank" rel="noopener noreferrer"&gt;The Hollywood Reporter en exclusiva&lt;/a&gt;, el proyecto todavía &lt;b&gt;no tiene director ni actores vinculados&lt;/b&gt;, por lo que la participación de Pattinson se limita por ahora a la producción.
-&lt;/p&gt;
-&lt;p&gt;El guion correrá a cargo de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=676220" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="676220"&gt;Ajon Singh&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=920800" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="920800"&gt;Tyler Falbo&lt;/a&gt;. La producción reunirá a Icki Eneo Arlo, la compañía de Pattinson y Brighton McCloskey, con 6th &amp;amp; Idaho, donde Reeves trabaja junto a Lynn Harris. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=101462" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="101462"&gt;Jim Kouf&lt;/a&gt;, autor del libreto original, ya había escrito un borrador anterior del remake.
-&lt;/p&gt;
-&lt;img src="https://images.abandomoviez.net/noticias/noticia_45387.jpg" alt="Hidden (Lo oculto)" class="img-responsive" loading="lazy"&gt;
-&lt;h3&gt;&lt;b&gt;Un extraterrestre que cambia de cuerpo&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La película original, &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=139" class="am-entity-link" data-tipo="pelicula" data-id="139"&gt;Hidden (Lo oculto)&lt;/a&gt;&lt;/i&gt; (1987), fue dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=52496" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="52496"&gt;Jack Sholder&lt;/a&gt; y protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=874" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="874"&gt;Kyle MacLachlan&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=876" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="876"&gt;Michael Nouri&lt;/a&gt;. Combinaba investigación policial, acción y terror alrededor de una criatura capaz de pasar de una persona a otra, convirtiendo a ciudadanos aparentemente normales en criminales violentos.
-&lt;/p&gt;
-&lt;p&gt;La nueva versión se plantea alrededor de dos protagonistas, aunque todavía no se han detallado sus personajes ni los cambios respecto al original.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47992"/>
-    <published>2026-12-18T07:53:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47993</id>
-    <title>“Vampyr” presenta su teaser: un thriller que imagina a Edvard Munch como asesino en serie</title>
-    <updated>2026-12-18T13:34:55+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47993.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
-    Un diario del siglo XIX que apunta a Edvard Munch como asesino de mujeres pone en marcha el misterio de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53356" class="am-entity-link" data-tipo="pelicula" data-id="53356"&gt;Vampyr&lt;/a&gt;&lt;/i&gt;, el thriller noruego que acaba de presentar su primer teaser. La película dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=101956" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="101956"&gt;Arild Fröhlich&lt;/a&gt; ha sido seleccionada para la sección Big Screen Competition del &lt;b&gt;Festival de Rotterdam de 2027&lt;/b&gt;, donde celebrará su estreno mundial.
-&lt;/p&gt;
-&lt;p&gt;La historia sigue al escritor Steffen Kverneland mientras prepara una exposición para el Museo Munch. Su investigación lo lleva hasta ese inquietante documento y, cuando empieza a encontrar indicios que parecen respaldarlo, aparece un cadáver en el museo: el crimen reproduce los asesinatos descritos en el diario.
-
-&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/P5Op4JryfQw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=P5Op4JryfQw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una investigación entre el arte y la paranoia&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La aparición de nuevas víctimas convierte al investigador en sospechoso y lo arrastra a una situación en la que ya no sabe si está descubriendo una conspiración o perdiendo la razón. &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=329771" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="329771"&gt;Pål Sverre Hagen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=40617" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="40617"&gt;Ane Dahl Torp&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=551562" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="551562"&gt;Kristine Kujath Thorp&lt;/a&gt; encabezan el reparto.
-&lt;/p&gt;
-&lt;p&gt;El festival se celebrará del 28 de enero al 7 de febrero. Tras su paso por Rotterdam, &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=53356" class="am-entity-link" data-tipo="pelicula" data-id="53356"&gt;Vampyr&lt;/a&gt;&lt;/i&gt; llegará a los cines noruegos el &lt;b&gt;26 de febrero de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47993"/>
-    <published>2026-12-18T13:34:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=47994</id>
-    <title>Shyamalan sitúa “Nunca olvides que te quiero” junto a “El sexto sentido” y “Señales”</title>
-    <updated>2026-12-18T13:20:05+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_47994.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=922" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="922"&gt;M. Night Shyamalan&lt;/a&gt; encuentra en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48279" class="am-entity-link" data-tipo="pelicula" data-id="48279"&gt;Nunca olvides que te quiero&lt;/a&gt;&lt;/i&gt;, conocida internacionalmente como &lt;i&gt;Remain&lt;/i&gt;, un regreso al tono de sus primeros éxitos. En una entrevista con &lt;a href="https://www.empireonline.com/movies/news/remain-m-night-shyamalan-back-to-his-sixth-sense-days-exclusive/" target="_blank" rel="noopener noreferrer"&gt;Empire&lt;/a&gt;, el cineasta sitúa su nueva película en la misma familia que &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46" class="am-entity-link" data-tipo="pelicula" data-id="46"&gt;El sexto sentido&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=148" class="am-entity-link" data-tipo="pelicula" data-id="148"&gt;Señales&lt;/a&gt;&lt;/i&gt;: &lt;b&gt;“Pensaríais que la hice en aquella época”&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;Su descripción del proyecto es la de un romance poco habitual, con &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6180" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6180"&gt;Jake Gyllenhaal&lt;/a&gt; como un arquitecto marcado por el duelo que se instala en Cape Cod después de abandonar una clínica psiquiátrica. Allí conoce a una misteriosa mujer, interpretada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=435126" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="435126"&gt;Phoebe Dynevor&lt;/a&gt;, y acaba envuelto en un peligroso misterio.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/tlFBEgFLE4c" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=tlFBEgFLE4c"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La novela no contará exactamente la misma historia&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Shyamalan también aclara que la película y el libro de Nicholas Sparks parten de una idea común, pero desarrollan caminos propios. Aunque comparten los grandes acontecimientos, algunos personajes son diferentes y hay pasajes de la novela que no aparecen en el filme, además de situaciones creadas exclusivamente para la película.
-
-&lt;/p&gt;&lt;p&gt;Ambos autores desarrollaron sus versiones por separado, con Shyamalan escribiendo el guion y Sparks la novela. &lt;/p&gt;&lt;p&gt;&lt;i&gt;Nunca olvides que te quiero&lt;/i&gt; llegará a los cines españoles el &lt;b&gt;5 de febrero de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=47994"/>
-    <published>2026-12-18T13:20:05+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=47995</id>
     <title>Robert Eggers confirma una escena eliminada de “Licántropo” para el Blu-ray</title>
@@ -386,5 +319,90 @@
 &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48010"/>
     <published>2026-12-21T20:22:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48011</id>
+    <title>Primer teaser de “Seasons”: Lily James y Jack Reynor deberán cumplir rituales para sobrevivir en su nuevo hogar</title>
+    <updated>2026-12-22T09:16:35+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48011.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48853"&gt;Seasons&lt;/a&gt;&lt;/i&gt;, la nueva película de terror de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=365369"&gt;Drew Hancock&lt;/a&gt; tras &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45360"&gt;La acompañante&lt;/a&gt;&lt;/i&gt;, ya tiene primer teaser. Amazon MGM Studios ha elegido el solsticio de invierno para presentar este avance, publicado en la &lt;a href="https://www.reddit.com/r/SeasonsFilm/comments/1yqhkjn/seasons_winter_begins_tonight/" rel="noopener noreferrer" target="_blank"&gt;cuenta oficial de la película en Reddit&lt;/a&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=307010"&gt;Lily James&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=214861"&gt;Jack Reynor&lt;/a&gt; como protagonistas.
+&lt;br /&gt;
+&lt;br /&gt;La pareja interpreta a un matrimonio que compra el rancho de sus sueños y descubre que el terreno está habitado por espíritus ancestrales. Para sobrevivir deberán someterse a &lt;b&gt;rituales cada vez más perturbadores con el cambio de cada estación&lt;/b&gt;: instalarse en la casa supone aceptar unas reglas que van mucho más allá de convivir con una presencia sobrenatural.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Del terror de “Old Country” a la gran pantalla&lt;/b&gt;Hancock también firma el guion, basado en la novela &lt;i&gt;Old Country&lt;/i&gt;, de Harrison y Matt Query. La producción reúne a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53722"&gt;James Wan&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=134781"&gt;Jason Blum&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7819"&gt;Shawn Levy&lt;/a&gt;, entre otros.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=156"&gt;Ron Perlman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=20351"&gt;Elizabeth McGovern&lt;/a&gt; encarnan a los vecinos del matrimonio. El reparto incluye también a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=545782"&gt;Dane DiLiegro&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2555"&gt;Wes Studi&lt;/a&gt;, y su estreno en los cines españoles está previsto para el &lt;b&gt;12 de noviembre de 2027&lt;/b&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48011"/>
+    <published>2026-12-22T09:16:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48012</id>
+    <title>Se filtra el montaje preliminar de “Gremlins”, con escenas inéditas y más violencia</title>
+    <updated>2026-12-22T09:24:51+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48012.jpg" /&gt;&lt;/p&gt;El montaje preliminar de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=646"&gt;Gremlins&lt;/a&gt;&lt;/i&gt; ha comenzado a circular por internet. Según &lt;a href="https://bloody-disgusting.com/movie/3979225/3-hour-long-gremlins-assembly-cut-leaked-online/" rel="noopener noreferrer" target="_blank"&gt;Bloody Disgusting&lt;/a&gt;, la copia se difundió durante el fin de semana y varias publicaciones en YouTube y X fueron retiradas por reclamaciones de derechos de autor.
+&lt;br /&gt;
+&lt;br /&gt;La existencia de esta versión ya se conocía: &lt;a href="https://www.abandomoviez.net/noticia.php?film=45881"&gt;en mayo os contamos su proyección privada en Los Ángeles&lt;/a&gt;. Aquel pase, de unos &lt;b&gt;155 minutos&lt;/b&gt;, recuperaba un montaje de trabajo de 1983 a partir de una cinta VHS conservada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=15448"&gt;Joe Dante&lt;/a&gt; y digitalizada por el Gremlins Museum. Su equipo lamenta ahora la filtración y mantiene su deseo de que Warner Bros. lo publique oficialmente.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Más personajes y otras decisiones de montaje&lt;/b&gt;El material amplía el desarrollo de los personajes durante el primer acto y contiene más violencia de los Mogwai. Entre sus diferencias figura una escena más extensa del profesor interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=26988"&gt;Glynn Turman&lt;/a&gt;, que estudia a las criaturas y explica por qué la nieve no provoca su reproducción. En cambio, falta el conocido monólogo navideño del personaje de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3082"&gt;Phoebe Cates&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Dante ha defendido que este primer ensamblaje &lt;b&gt;no sustituye al montaje estrenado en cines&lt;/b&gt;. Warner Bros. todavía no ha anunciado una edición oficial de la versión recuperada.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48012"/>
+    <published>2026-12-22T09:24:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48013</id>
+    <title>Ben Affleck cuenta que Netflix le pidió volver a añadir IA a “Animales” dos semanas antes del estreno</title>
+    <updated>2026-12-22T11:08:58+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48013.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3012"&gt;Ben Affleck&lt;/a&gt; ha contado que Netflix le pidió &lt;b&gt;reincorporar inteligencia artificial a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45450"&gt;Animales&lt;/a&gt;&lt;/i&gt; dos semanas antes de su estreno&lt;/b&gt;, después de que los abogados le hubieran solicitado eliminarla. El cineasta lo explicó en una conversación con Nick Thompson, de The Atlantic, recogida por &lt;a href="https://au.variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-43911/" rel="noopener noreferrer" target="_blank"&gt;Variety&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La petición inicial llegó mientras se negociaba la compra de InterPositive, su empresa de herramientas de IA, por parte de Netflix. Affleck aceptó retirar esa tecnología porque la película no dependía demasiado de los efectos visuales. Meses después del cierre de la operación, la plataforma quiso que el thriller sirviera como escaparate de su uso y le pidió recuperarla cuando el trabajo ya estaba terminado.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Affleck responde a las escenas señaladas por los espectadores&lt;/b&gt;El director también sostiene que los planos criticados en redes por su supuesto uso de IA &lt;b&gt;no eran los que habían empleado esa tecnología&lt;/b&gt;. Según su explicación, las intervenciones reales pasaron inadvertidas: su objetivo era que el espectador no pudiera percibirlas. Affleck defiende estas herramientas y asumió un papel de asesor en Netflix tras la compra de InterPositive.
+&lt;br /&gt;
+&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45450"&gt;Animales&lt;/a&gt;&lt;/i&gt; está disponible en Netflix y sigue a un candidato a la alcaldía de Los Ángeles y a su esposa, obligados a reunir el rescate de su hijo secuestrado. Affleck protagoniza el thriller junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=33906"&gt;Kerry Washington&lt;/a&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9167"&gt;Gillian Anderson&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=199679"&gt;Steven Yeun&lt;/a&gt; en el reparto.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48013"/>
+    <published>2026-12-22T11:08:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48014</id>
+    <title>“Yeti”: Michael Chaves confirma que ILM crea la criatura de su película de monstruos con Chris Pine</title>
+    <updated>2026-12-22T11:21:58+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48014_0f4c1930f65e.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Yeti”: Michael Chaves confirma que ILM crea la criatura de su película de monstruos con Chris Pine" title="“Yeti”: Michael Chaves confirma que ILM crea la criatura de su película de monstruos con Chris Pine" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48610" class="am-entity-link" data-tipo="pelicula" data-id="48610"&gt;Yeti&lt;/a&gt;&lt;/i&gt;, la película de Netflix protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=18826" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="18826"&gt;Chris Pine&lt;/a&gt;, tendrá una criatura creada por &lt;b&gt;Industrial Light &amp;amp; Magic&lt;/b&gt;. Su director, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=422133" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="422133"&gt;Michael Chaves&lt;/a&gt;, lo ha adelantado en una &lt;a href="https://bloody-disgusting.com/movie/3979208/yeti-movie-monster-michael-chaves-chris-pine/" target="_blank" rel="noopener noreferrer"&gt;entrevista exclusiva con Bloody Disgusting&lt;/a&gt;, en la que define el proyecto como una gran película de monstruos a la antigua usanza, con elementos de cine de catástrofes.
+&lt;br&gt;
+&lt;br&gt;Chaves explica que han rodado en los &lt;b&gt;Alpes suizos&lt;/b&gt; y defiende que Netflix le ha permitido trabajar a una escala que otros estudios no habrían asumido. El cineasta asegura que el proyecto había intentado salir adelante en otras compañías y elogia el apoyo de la plataforma tanto a la película como a sus responsables.
+&lt;br&gt;
+&lt;br&gt;La historia arranca cuando una avalancha libera una presencia ancestral atrapada en el hielo. Un padre, interpretado por Pine, y su hija, a la que da vida &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=624668" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="624668"&gt;Iona Bell&lt;/a&gt;, quedan aislados y sin posibilidad de rescate, perseguidos por un depredador que se camufla entre la nieve.
+&lt;br&gt;
+&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9760" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9760"&gt;Ray Winstone&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=246449" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="246449"&gt;Sofia Boutella&lt;/a&gt; completan el reparto principal. El guion está firmado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=359429" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="359429"&gt;Peter Gaffney&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=56106" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="56106"&gt;Sean Tretta&lt;/a&gt;, con producción de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=130201" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="130201"&gt;Erik Feig&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=563163" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="563163"&gt;Jessica Switch&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=575567" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="575567"&gt;Dan Kagan&lt;/a&gt;.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48014"/>
+    <published>2026-12-22T11:21:58+00:00</published>
   </entry>
 </feed>

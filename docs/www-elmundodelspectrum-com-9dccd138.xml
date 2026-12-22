@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-21T15:47:15+00:00</updated>
+  <updated>2026-12-22T09:35:33+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,60 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709877</id>
-    <title>ZXGEN, nace un nuevo Generador de Juegos para ZX Spectrum</title>
-    <updated>2026-11-05T10:47:58+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/rsz_11zxgen__del_editor_al_juego.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Los motores para crear videojuegos en nuestro querido Spectrum no dejan de evolucionar. Hoy os presentamos &lt;strong&gt;ZXGEN&lt;/strong&gt;, una nueva herramienta creada por buenos amigos que permite desarrollar juegos para ZX Spectrum 128K sin necesidad de escribir código. Y lo cierto es que sus posibilidades son bastante más amplias de lo que podríamos esperar.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Se trata de un generador con editor visual que permite crear juegos con scroll vertical, horizontal, plataformas, pantalla a pantalla e incluso movimiento libre en ocho direcciones. Podemos diseñar nuestros propios escenarios, dibujar y animar personajes, colocar enemigos, objetos y puertas, y configurar diferentes aspectos de la jugabilidad.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Entre sus características encontramos &lt;strong&gt;tiles de 8×8 y 16×16 píxeles&lt;/strong&gt;, efectos de profundidad que permiten pasar por delante o por detrás de determinados elementos del escenario, inventario, reglas para desarrollar pequeñas aventuras, música PT3 y efectos de sonido. También incluye un curioso modo mezcla que permite conseguir tonalidades adicionales mediante la alternancia de pantallas.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Todo ello funciona sobre un motor escrito en ensamblador Z80. Una vez terminado nuestro proyecto, el generador crea directamente un archivo &lt;strong&gt;.tap&lt;/strong&gt; que podemos cargar en un emulador o en un Spectrum 128K real.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Para quienes quieran empezar a experimentar, el paquete incluye varios juegos de ejemplo, como TERRA ZX, que permiten comprobar sus posibilidades y aprender a utilizar las diferentes herramientas del editor.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Otro aspecto interesante es que en su desarrollo se ha utilizado &lt;strong&gt;Claude, la inteligencia artificial de Anthropic&lt;/strong&gt;. Precisamente hace poco hablábamos en El Mundo del Spectrum sobre la irrupción de la IA en la escena homebrew. Este proyecto es otro ejemplo de hasta dónde está llegando esta tecnología.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;ZXGEN ya está disponible en su versión 1.1.0&lt;/strong&gt;, con ejecutables para Windows, Linux y macOS, además del código fuente y un completo manual de uso. Todo se distribuye gratuitamente bajo licencia MIT, con la intención de compartirlo con la comunidad y que cualquiera pueda experimentar con él.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://github.com/estopon/zxgen/" target="_blank" rel="noreferrer noopener nofollow"&gt;Podéis descargarlo desde &lt;strong&gt;GitHub&lt;/strong&gt;&lt;/a&gt;, donde encontraréis todos los archivos necesarios para empezar a crear vuestros propios juegos.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Y ahora os toca a vosotros. ¿Qué os parece este nuevo motor? Si os animáis a probarlo, dejadnos vuestras impresiones, sugerencias y descubrimientos en los comentarios. ¡Quién sabe si alguno de los próximos juegos que anunciemos por aquí terminará saliendo de ZXGEN!&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/zxgen-nace-un-nuevo-generador-de-juegos-para-zx-spectrum/"/>
-    <published>2026-11-05T10:47:58+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709887</id>
     <title>Una BBS como las de antaño lista para trastear desde un Spectrum real</title>
@@ -2028,5 +1974,60 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/os-meninos-do-buraco-negro-nuevo-sorprendente-juego-de-spectrum/"/>
     <published>2026-12-21T15:47:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710031</id>
+    <title>Fallece Chris Curry, el hombre que trabajó codo a codo con Sinclair antes de crear el gran rival del Spectrum</title>
+    <updated>2026-12-22T09:35:33+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/chris-curry.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;article id="the-post" class="container-wrapper post-content tie-standard"&gt;
+
+		
+
+		&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;El Mundo del Spectrum se viste de luto ante una noticia que, aunque centrada en el universo Acorn, toca de lleno los orígenes de la leyenda del Spectrum. Chris Curry, cofundador de Acorn Computers y una de las figuras clave de la informática británica de los 80, ha fallecido a los 80 años.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;Antes de fundar Acorn en Cambridge en diciembre de 1978 junto a Hermann Hauser y Andy Hopper, Curry trabajó en Sinclair Radionics, la empresa del inventor Sir Clive Sinclair. Allí formó parte del equipo que sentó las bases de lo que más tarde se convertiría en el fenómeno Spectrum. Esa etapa compartida con Sinclair es el nexo más directo y significativo para los aficionados al ZX Spectrum: Curry estuvo en el corazón de la máquina que más tarde competiría directamente con el ordenador que él mismo ayudaría a popularizar desde el otro bando.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;La rivalidad entre Sinclair y Acorn quedó inmortalizada en la película de la BBC &lt;a href="https://www.elmundodelspectrum.com/subtitulos-para-micromen-en-espanol/" data-type="post" data-id="17400"&gt;Micro Men&lt;/a&gt; (2009), donde Martin Freeman interpretó a Curry y Alexander Armstrong a Sinclair. Aquella batalla tecnológica —el Spectrum frente al BBC Micro— definió toda una generación de jóvenes británicos y, por extensión, de usuarios de Spectrum en España y en todo el mundo hispanohablante.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;Aunque el legado más conocido de Curry es el BBC Micro (el ordenador que introdujo la informática en las escuelas británicas) y el posterior desarrollo del procesador ARM (hoy presente en miles de millones de dispositivos), su paso por Sinclair Radionics lo convierte en una pieza fundamental del puzle que dio origen al Spectrum. Sin aquella experiencia previa junto a Clive Sinclair, la historia de la microinformática británica —y la del propio Spectrum— habría sido distinta.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;Desde El Mundo del Spectrum enviamos nuestro más sentido pésame a familiares, amigos y a toda la comunidad retro. Chris Curry no solo construyó rivales del Spectrum: formó parte de los cimientos sobre los que se alzó la leyenda que tantos de nosotros aún disfrutamos hoy.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;Descansa en paz, Chris.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;p class="clearfix"&gt;&lt;/p&gt;
+		
+
+		
+
+		
+	&lt;/article&gt;
+
+	
+	&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/fallece-chris-curry-el-hombre-que-trabajo-codo-a-codo-con-sinclair-antes-de-crear-el-gran-rival-del-spectrum/"/>
+    <published>2026-12-22T09:35:33+00:00</published>
   </entry>
 </feed>
