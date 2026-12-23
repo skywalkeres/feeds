@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-23T17:38:33+00:00</updated>
+  <updated>2026-12-23T21:32:19+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,128 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48010</id>
-    <title>Taika Waititi dirigirá la película de “Dungeon Crawler Carl”, que se desarrollará junto a la serie de Peacock</title>
-    <updated>2026-12-21T20:22:46+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48010_3c3a1e0d3bd3.jpg" class="img-responsive center-block am-content-img-noticia" alt="Taika Waititi dirigirá la película de “Dungeon Crawler Carl”, que se desarrollará junto a la serie de Peacock" title="Taika Waititi dirigirá la película de “Dungeon Crawler Carl”, que se desarrollará junto a la serie de Peacock" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=87880" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="87880"&gt;Taika Waititi&lt;/a&gt; dirigirá una &lt;b&gt;película de &lt;i&gt;Dungeon Crawler Carl&lt;/i&gt; para Universal&lt;/b&gt;. Según adelanta en exclusiva &lt;a href="https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/" target="_blank" rel="noopener noreferrer"&gt;Variety&lt;/a&gt;, NBCUniversal ha ampliado sus planes para adaptar la saga de &lt;b&gt;Matt Dinniman&lt;/b&gt;: además de la serie ya encargada por Peacock, desarrollará un largometraje destinado a los cines.
-&lt;br&gt;
-&lt;br&gt;La historia imagina una invasión extraterrestre que acaba con buena parte de la humanidad y obliga a los supervivientes a competir en &lt;b&gt;un sádico concurso televisivo intergaláctico&lt;/b&gt;. Carl, un veterano de la Guardia Costera, intenta sobrevivir junto a Princess Donut, la gata parlante de su exnovia. Monstruos, alienígenas y otros participantes convierten el apocalipsis en entretenimiento para la audiencia.
-&lt;br&gt;
-&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Carl y Donut irán al cine; la serie ampliará su mundo&lt;/b&gt;&lt;/h3&gt;El plan actual concentra la historia de ambos protagonistas en la película, con posibilidad de nuevas entregas, mientras la producción televisiva explorará otras historias de ese universo. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=616666" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="616666"&gt;Jeff Hays&lt;/a&gt;, narrador de los audiolibros originales, &lt;b&gt;pondrá voz a Donut tanto en el largometraje como en la serie&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;Waititi también participará en la producción junto a Dinniman, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=13549" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="13549"&gt;Seth MacFarlane&lt;/a&gt;, Erica Huggins y Chris Yost. Este último trabaja en la adaptación televisiva con Eric Heisserer, que continúa vinculado a la serie de Peacock.
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48010"/>
-    <published>2026-12-21T20:22:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48011</id>
-    <title>Primer teaser de “Seasons”: Lily James y Jack Reynor deberán cumplir rituales para sobrevivir en su nuevo hogar</title>
-    <updated>2026-12-22T09:16:35+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48011.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48853"&gt;Seasons&lt;/a&gt;&lt;/i&gt;, la nueva película de terror de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=365369"&gt;Drew Hancock&lt;/a&gt; tras &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45360"&gt;La acompañante&lt;/a&gt;&lt;/i&gt;, ya tiene primer teaser. Amazon MGM Studios ha elegido el solsticio de invierno para presentar este avance, publicado en la &lt;a href="https://www.reddit.com/r/SeasonsFilm/comments/1yqhkjn/seasons_winter_begins_tonight/" rel="noopener noreferrer" target="_blank"&gt;cuenta oficial de la película en Reddit&lt;/a&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=307010"&gt;Lily James&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=214861"&gt;Jack Reynor&lt;/a&gt; como protagonistas.
-&lt;br /&gt;
-&lt;br /&gt;La pareja interpreta a un matrimonio que compra el rancho de sus sueños y descubre que el terreno está habitado por espíritus ancestrales. Para sobrevivir deberán someterse a &lt;b&gt;rituales cada vez más perturbadores con el cambio de cada estación&lt;/b&gt;: instalarse en la casa supone aceptar unas reglas que van mucho más allá de convivir con una presencia sobrenatural.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Del terror de “Old Country” a la gran pantalla&lt;/b&gt;Hancock también firma el guion, basado en la novela &lt;i&gt;Old Country&lt;/i&gt;, de Harrison y Matt Query. La producción reúne a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53722"&gt;James Wan&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=134781"&gt;Jason Blum&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7819"&gt;Shawn Levy&lt;/a&gt;, entre otros.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=156"&gt;Ron Perlman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=20351"&gt;Elizabeth McGovern&lt;/a&gt; encarnan a los vecinos del matrimonio. El reparto incluye también a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=545782"&gt;Dane DiLiegro&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2555"&gt;Wes Studi&lt;/a&gt;, y su estreno en los cines españoles está previsto para el &lt;b&gt;12 de noviembre de 2027&lt;/b&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48011"/>
-    <published>2026-12-22T09:16:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48012</id>
-    <title>Se filtra el montaje preliminar de “Gremlins”, con escenas inéditas y más violencia</title>
-    <updated>2026-12-22T09:24:51+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48012.jpg" /&gt;&lt;/p&gt;El montaje preliminar de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=646"&gt;Gremlins&lt;/a&gt;&lt;/i&gt; ha comenzado a circular por internet. Según &lt;a href="https://bloody-disgusting.com/movie/3979225/3-hour-long-gremlins-assembly-cut-leaked-online/" rel="noopener noreferrer" target="_blank"&gt;Bloody Disgusting&lt;/a&gt;, la copia se difundió durante el fin de semana y varias publicaciones en YouTube y X fueron retiradas por reclamaciones de derechos de autor.
-&lt;br /&gt;
-&lt;br /&gt;La existencia de esta versión ya se conocía: &lt;a href="https://www.abandomoviez.net/noticia.php?film=45881"&gt;en mayo os contamos su proyección privada en Los Ángeles&lt;/a&gt;. Aquel pase, de unos &lt;b&gt;155 minutos&lt;/b&gt;, recuperaba un montaje de trabajo de 1983 a partir de una cinta VHS conservada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=15448"&gt;Joe Dante&lt;/a&gt; y digitalizada por el Gremlins Museum. Su equipo lamenta ahora la filtración y mantiene su deseo de que Warner Bros. lo publique oficialmente.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Más personajes y otras decisiones de montaje&lt;/b&gt;El material amplía el desarrollo de los personajes durante el primer acto y contiene más violencia de los Mogwai. Entre sus diferencias figura una escena más extensa del profesor interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=26988"&gt;Glynn Turman&lt;/a&gt;, que estudia a las criaturas y explica por qué la nieve no provoca su reproducción. En cambio, falta el conocido monólogo navideño del personaje de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3082"&gt;Phoebe Cates&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Dante ha defendido que este primer ensamblaje &lt;b&gt;no sustituye al montaje estrenado en cines&lt;/b&gt;. Warner Bros. todavía no ha anunciado una edición oficial de la versión recuperada.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48012"/>
-    <published>2026-12-22T09:24:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48013</id>
-    <title>Ben Affleck cuenta que Netflix le pidió volver a añadir IA a “Animales” dos semanas antes del estreno</title>
-    <updated>2026-12-22T11:08:58+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48013.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3012"&gt;Ben Affleck&lt;/a&gt; ha contado que Netflix le pidió &lt;b&gt;reincorporar inteligencia artificial a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45450"&gt;Animales&lt;/a&gt;&lt;/i&gt; dos semanas antes de su estreno&lt;/b&gt;, después de que los abogados le hubieran solicitado eliminarla. El cineasta lo explicó en una conversación con Nick Thompson, de The Atlantic, recogida por &lt;a href="https://au.variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-43911/" rel="noopener noreferrer" target="_blank"&gt;Variety&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La petición inicial llegó mientras se negociaba la compra de InterPositive, su empresa de herramientas de IA, por parte de Netflix. Affleck aceptó retirar esa tecnología porque la película no dependía demasiado de los efectos visuales. Meses después del cierre de la operación, la plataforma quiso que el thriller sirviera como escaparate de su uso y le pidió recuperarla cuando el trabajo ya estaba terminado.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Affleck responde a las escenas señaladas por los espectadores&lt;/b&gt;El director también sostiene que los planos criticados en redes por su supuesto uso de IA &lt;b&gt;no eran los que habían empleado esa tecnología&lt;/b&gt;. Según su explicación, las intervenciones reales pasaron inadvertidas: su objetivo era que el espectador no pudiera percibirlas. Affleck defiende estas herramientas y asumió un papel de asesor en Netflix tras la compra de InterPositive.
-&lt;br /&gt;
-&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45450"&gt;Animales&lt;/a&gt;&lt;/i&gt; está disponible en Netflix y sigue a un candidato a la alcaldía de Los Ángeles y a su esposa, obligados a reunir el rescate de su hijo secuestrado. Affleck protagoniza el thriller junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=33906"&gt;Kerry Washington&lt;/a&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9167"&gt;Gillian Anderson&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=199679"&gt;Steven Yeun&lt;/a&gt; en el reparto.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48013"/>
-    <published>2026-12-22T11:08:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48014</id>
-    <title>“Yeti”: Michael Chaves confirma que ILM crea la criatura de su película de monstruos con Chris Pine</title>
-    <updated>2026-12-22T11:21:58+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48014_0f4c1930f65e.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Yeti”: Michael Chaves confirma que ILM crea la criatura de su película de monstruos con Chris Pine" title="“Yeti”: Michael Chaves confirma que ILM crea la criatura de su película de monstruos con Chris Pine" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48610" class="am-entity-link" data-tipo="pelicula" data-id="48610"&gt;Yeti&lt;/a&gt;&lt;/i&gt;, la película de Netflix protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=18826" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="18826"&gt;Chris Pine&lt;/a&gt;, tendrá una criatura creada por &lt;b&gt;Industrial Light &amp;amp; Magic&lt;/b&gt;. Su director, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=422133" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="422133"&gt;Michael Chaves&lt;/a&gt;, lo ha adelantado en una &lt;a href="https://bloody-disgusting.com/movie/3979208/yeti-movie-monster-michael-chaves-chris-pine/" target="_blank" rel="noopener noreferrer"&gt;entrevista exclusiva con Bloody Disgusting&lt;/a&gt;, en la que define el proyecto como una gran película de monstruos a la antigua usanza, con elementos de cine de catástrofes.
-&lt;br&gt;
-&lt;br&gt;Chaves explica que han rodado en los &lt;b&gt;Alpes suizos&lt;/b&gt; y defiende que Netflix le ha permitido trabajar a una escala que otros estudios no habrían asumido. El cineasta asegura que el proyecto había intentado salir adelante en otras compañías y elogia el apoyo de la plataforma tanto a la película como a sus responsables.
-&lt;br&gt;
-&lt;br&gt;La historia arranca cuando una avalancha libera una presencia ancestral atrapada en el hielo. Un padre, interpretado por Pine, y su hija, a la que da vida &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=624668" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="624668"&gt;Iona Bell&lt;/a&gt;, quedan aislados y sin posibilidad de rescate, perseguidos por un depredador que se camufla entre la nieve.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9760" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9760"&gt;Ray Winstone&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=246449" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="246449"&gt;Sofia Boutella&lt;/a&gt; completan el reparto principal. El guion está firmado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=359429" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="359429"&gt;Peter Gaffney&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=56106" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="56106"&gt;Sean Tretta&lt;/a&gt;, con producción de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=130201" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="130201"&gt;Erik Feig&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=563163" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="563163"&gt;Jessica Switch&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=575567" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="575567"&gt;Dan Kagan&lt;/a&gt;.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48014"/>
-    <published>2026-12-22T11:21:58+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48015</id>
     <title>Primer cartel de “The Legend of Zelda”, la película de imagen real que llegará a los cines en abril de 2027</title>
@@ -464,18 +342,143 @@
     <id>https://www.abandomoviez.net/noticia.php?film=48029</id>
     <title>Nuevo tráiler de la temporada 2 de “El problema de los 3 cuerpos”: la humanidad lleva la batalla al espacio</title>
     <updated>2026-12-23T17:38:33+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48029.jpg" /&gt;&lt;/p&gt;&lt;b&gt;Netflix ha lanzado un nuevo tráiler de la segunda temporada de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=4970"&gt;El problema de los 3 cuerpos&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, que regresará el &lt;b&gt;&lt;a href="https://media.netflix.com/es/only-on-netflix/81024821" rel="noopener noreferrer" target="_blank"&gt;14 de enero de 2027 con sus seis episodios disponibles desde el primer día&lt;/a&gt;&lt;/b&gt;. Después del avance presentado en noviembre, la adaptación de la trilogía de Liu Cixin enseña ahora una humanidad muy distinta a la que conocimos en su primera entrega.
-&lt;br /&gt;
-&lt;br /&gt;El tráiler arranca con Saul, interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=404918"&gt;Jovan Adepo&lt;/a&gt;, despertándose junto a Da Shi, el personaje de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=23846"&gt;Benedict Wong&lt;/a&gt;, y preguntando en qué año se encuentran. Ese salto temporal abre las puertas a un futuro en el que nuestra especie ha desarrollado una flota espacial, con naves desplegadas alrededor de Júpiter. Los San-Ti siguen observándonos, pero la Tierra también ha aprovechado el tiempo para preparar su respuesta.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;Netflix ha restringido el avance por edad: &lt;a href="https://www.youtube.com/watch?v=_7NcHgMewJk" rel="noopener noreferrer" target="_blank"&gt;puedes verlo directamente en YouTube&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Una flota espacial frente a una invasión cada vez más cercanaLa segunda temporada ampliará el conflicto más allá de nuestro planeta. Mientras la amenaza extraterrestre se aproxima, una misión espacial de siglos de duración y un secreto encerrado en la mente de un hombre podrían decidir el destino de la humanidad. La serie se adentra así en el terreno de &lt;i&gt;El bosque oscuro&lt;/i&gt;, la segunda novela de la saga.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=109426"&gt;David Benioff&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=204125"&gt;D. B. Weiss&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=346794"&gt;Alexander Woo&lt;/a&gt; continúan al frente de la adaptación, que cuenta con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=199687"&gt;Jeremy Podeswa&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53262"&gt;Miguel Sapochnik&lt;/a&gt; en la dirección de esta temporada. Regresan también &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=598130"&gt;Jess Hong&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=321963"&gt;Eiza González&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3331"&gt;Liam Cunningham&lt;/a&gt;, dentro de una historia cuyo cierre está previsto para la tercera entrega.</content>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48029.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;b&gt;Netflix ha lanzado un nuevo tráiler de la segunda temporada de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4970" class="am-entity-link" data-tipo="serie" data-id="4970"&gt;El problema de los 3 cuerpos&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, que regresará el &lt;b&gt;&lt;a href="https://media.netflix.com/es/only-on-netflix/81024821" target="_blank" rel="noopener noreferrer"&gt;14 de enero de 2027 con sus seis episodios disponibles desde el primer día&lt;/a&gt;&lt;/b&gt;. Después del avance presentado en noviembre, la adaptación de la trilogía de Liu Cixin enseña ahora una humanidad muy distinta a la que conocimos en su primera entrega.
+&lt;/p&gt;
+&lt;p&gt;El tráiler arranca con Saul, interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=404918" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="404918"&gt;Jovan Adepo&lt;/a&gt;, despertándose junto a Da Shi, el personaje de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=23846" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="23846"&gt;Benedict Wong&lt;/a&gt;, y preguntando en qué año se encuentran. Ese salto temporal abre las puertas a un futuro en el que nuestra especie ha desarrollado una flota espacial, con naves desplegadas alrededor de Júpiter. Los San-Ti siguen observándonos, pero la Tierra también ha aprovechado el tiempo para preparar su respuesta.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/qH09ROp8gOI" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=qH09ROp8gOI"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Una flota espacial frente a una invasión cada vez más cercana&lt;/h3&gt;&lt;p&gt;La segunda temporada ampliará el conflicto más allá de nuestro planeta. Mientras la amenaza extraterrestre se aproxima, una misión espacial de siglos de duración y un secreto encerrado en la mente de un hombre podrían decidir el destino de la humanidad. La serie se adentra así en el terreno de &lt;/p&gt;&lt;p&gt;&lt;i&gt;El bosque oscuro&lt;/i&gt;, la segunda novela de la saga.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=109426" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="109426"&gt;David Benioff&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=204125" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="204125"&gt;D. B. Weiss&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=346794" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="346794"&gt;Alexander Woo&lt;/a&gt; continúan al frente de la adaptación, que cuenta con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=199687" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="199687"&gt;Jeremy Podeswa&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=53262" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="53262"&gt;Miguel Sapochnik&lt;/a&gt; en la dirección de esta temporada. Regresan también &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=598130" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="598130"&gt;Jess Hong&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=321963" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="321963"&gt;Eiza González&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3331" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3331"&gt;Liam Cunningham&lt;/a&gt;, dentro de una historia cuyo cierre está previsto para la tercera entrega.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48029"/>
     <published>2026-12-23T17:38:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48030</id>
+    <title>Tom Holland volverá a ser Spider-Man en “Vengadores: Secret Wars”</title>
+    <updated>2026-12-23T19:10:06+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48030.jpg" class="img-responsive center-block am-content-img-noticia" alt="Tom Holland volverá a ser Spider-Man en “Vengadores: Secret Wars”" title="Tom Holland volverá a ser Spider-Man en “Vengadores: Secret Wars”" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;b&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=263503" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="263503"&gt;Tom Holland&lt;/a&gt; volverá a ponerse el traje de Spider-Man en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43381" class="am-entity-link" data-tipo="pelicula" data-id="43381"&gt;Vengadores: Secret Wars&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, según una información exclusiva de &lt;a href="https://collider.com/avengers-secret-wars-tom-holland-spider-man/" target="_blank" rel="noopener noreferrer"&gt;Collider&lt;/a&gt;. El medio asegura haber confirmado su participación con sus propias fuentes, aunque todavía no concreta cuánto peso tendrá Peter Parker en esta nueva reunión de héroes de Marvel.
+&lt;br&gt;
+&lt;br&gt;La información acompaña a una entrevista de Steven Weintraub con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=52336" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="52336"&gt;Joe Russo&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100745" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100745"&gt;Anthony Russo&lt;/a&gt;. Los cineastas evitaron confirmar directamente la presencia del actor cuando les preguntaron por él y se limitaron a comentar que Holland es un hombre muy ocupado.
+&lt;br&gt;
+&lt;br&gt;&lt;b&gt;El rodaje comenzará en enero de 2027 en Londres&lt;/b&gt;, con los hermanos Russo de nuevo tras las cámaras. La película tiene previsto su estreno estadounidense para el 17 de diciembre de ese mismo año.
+&lt;br&gt;
+&lt;br&gt;Su regreso también reorganizaría la agenda del intérprete: Collider sostiene que el biopic de Fred Astaire que protagonizará se ha aplazado hasta el otoño de 2027 para dar prioridad a su trabajo con Marvel. Tom Rothman, responsable de Sony Pictures, había señalado por su parte que el guion de ese proyecto todavía necesita trabajo.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48030"/>
+    <published>2026-12-23T19:10:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48031</id>
+    <title>Harold Perrineau adelanta numerosas muertes en la quinta y última temporada de “From”</title>
+    <updated>2026-12-23T20:08:48+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48031.jpg" class="img-responsive center-block am-content-img-noticia" alt="Harold Perrineau adelanta numerosas muertes en la quinta y última temporada de “From”" title="Harold Perrineau adelanta numerosas muertes en la quinta y última temporada de “From”" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=13397" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="13397"&gt;Harold Perrineau&lt;/a&gt; ha adelantado que &lt;b&gt;la quinta y última temporada de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4538" class="am-entity-link" data-tipo="serie" data-id="4538"&gt;From&lt;/a&gt;&lt;/i&gt; dejará numerosas víctimas desde su arranque&lt;/b&gt;. En una entrevista con &lt;a href="https://deadline.com/2026/12/harold-perrineau-from-series-netflix-interview-1237246192/" target="_blank" rel="noopener noreferrer"&gt;Deadline&lt;/a&gt;, el intérprete de Boyd Stevens avisa: &lt;i&gt;“En la quinta temporada va a morir mucha gente”&lt;/i&gt;. Los nuevos episodios comenzarán con los personajes desprotegidos, expuestos al horror de la localidad que los mantiene atrapados.
+&lt;br&gt;
+&lt;br&gt;Perrineau explica que los guionistas están dispuestos a acabar con cualquiera de los personajes, pero que esas decisiones tienen una intención. Según el actor, el equipo medita a quién mata, cuándo lo hace y de qué manera, en lugar de repartir víctimas al azar.
+&lt;br&gt;
+&lt;br&gt;Para Boyd, la amenaza tampoco se limita a las criaturas. &lt;b&gt;El Parkinson tendrá un peso mayor en esta última entrega&lt;/b&gt;: los temblores de manos y los problemas de visión dificultarán su empeño por proteger a los demás. Perrineau describe a un hombre que sigue intentando encontrar una salida mientras su propio cuerpo se lo pone cada vez más difícil.
+&lt;br&gt;
+&lt;br&gt;La temporada ya ha terminado de rodarse en Halifax y llegará a MGM+ en Estados Unidos en &lt;b&gt;2027&lt;/b&gt;. El actor considera que este desenlace completa la historia que querían contar los guionistas y se muestra confiado en que el público lo recibirá con entusiasmo.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48031"/>
+    <published>2026-12-23T20:08:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48032</id>
+    <title>Robert Eggers revela que ya ha escrito una película de ciencia ficción con Sjón</title>
+    <updated>2026-12-23T20:12:04+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48032.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt; tiene escrito un guion de ciencia ficción junto al novelista y poeta islandés &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=111295"&gt;Sjón&lt;/a&gt;. El cineasta lo ha revelado durante una conversación con &lt;a href="https://www.youtube.com/watch?v=mO4YLWvQVnQ&amp;amp;t=619s" rel="noopener noreferrer" target="_blank"&gt;Tom Power, del programa &lt;i&gt;Q&lt;/i&gt; de CBC&lt;/a&gt;, al hablar de los proyectos que ambos han desarrollado y que todavía espera conseguir rodar.
+&lt;br /&gt;
+&lt;br /&gt;Del argumento ha compartido un detalle: se trata de &lt;b&gt;una película en la que el único personaje blanco es un holograma&lt;/b&gt;. Eggers la menciona entre varios trabajos que ha escrito con Sjón y que aún no han llegado a producirse, sin desvelar su título ni quiénes podrían protagonizarla.
+&lt;br /&gt;
+&lt;br /&gt;La colaboración entre ambos ya dio lugar a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40411"&gt;El hombre del norte&lt;/a&gt;&lt;/i&gt; y continúa en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;. Este guion abriría una vía hacia la ciencia ficción para un director que hasta ahora ha construido sus largometrajes alrededor de otras épocas, el folclore y las creencias de sus personajes.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Su siguiente película será una nueva adaptación de &lt;i&gt;Romeo y Julieta&lt;/i&gt;&lt;/b&gt;. En declaraciones a &lt;a href="https://bloody-disgusting.com/movie/3979528/robert-eggers-sci-fi-movie-sjon-werwulf/" rel="noopener noreferrer" target="_blank"&gt;Bloody Disgusting&lt;/a&gt;, el director ha explicado que dejó aparcada otra historia de terror porque no quería pasar otros dos o tres años sumergido en una oscuridad semejante.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48032"/>
+    <published>2026-12-23T20:12:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48033</id>
+    <title>“La venganza de La Llorona” retrasa su estreno en Estados Unidos hasta mayo de 2027</title>
+    <updated>2026-12-23T21:22:36+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48033.jpg" /&gt;&lt;/p&gt;&lt;b&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49033"&gt;La venganza de La Llorona&lt;/a&gt;&lt;/i&gt; llegará a los cines de Estados Unidos en mayo de 2027&lt;/b&gt;, después de que Warner Bros. haya retirado la fecha del 26 de febrero que tenía asignada. El cambio forma parte de una reorganización del calendario del estudio que recoge &lt;a href="https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/" rel="noopener noreferrer" target="_blank"&gt;Variety&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La secuela de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=35914"&gt;La Llorona&lt;/a&gt;&lt;/i&gt; está dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=495446"&gt;Santiago Menghini&lt;/a&gt;, con guion de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=56106"&gt;Sean Tretta&lt;/a&gt; y producción de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53722"&gt;James Wan&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=111302"&gt;Gary Dauberman&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=379259"&gt;Emile Gladstone&lt;/a&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=64619"&gt;Raymond Cruz&lt;/a&gt; regresa junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=347718"&gt;Monica Raymund&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10563"&gt;Jay Hernandez&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La historia sigue a una familia dividida que debe recuperar el contacto con su abuelo curandero para enfrentarse al espíritu. Su sinopsis introduce además otra amenaza: para detener a La Llorona, podrían tener que invocar una segunda presencia sobrenatural.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Shyamalan y los otros cambios del calendario de Warner&lt;/b&gt;Warner ha reservado &lt;b&gt;septiembre de 2028 para un nuevo largometraje de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=922"&gt;M. Night Shyamalan&lt;/a&gt;&lt;/b&gt;, todavía sin título. El anuncio no incluye detalles sobre su argumento ni su reparto.
+&lt;br /&gt;
+&lt;br /&gt;Por su parte, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=86019"&gt;Nasty&lt;/a&gt;&lt;/i&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=594875"&gt;Mary Bronstein&lt;/a&gt;, se estrenará en septiembre de 2027. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=340246"&gt;Jenna Ortega&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3622"&gt;Rose Byrne&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1009"&gt;Justin Long&lt;/a&gt; protagonizan esta historia de una gimnasta que lucha por una plaza olímpica mientras se enfrenta a su entrenadora.
+&lt;br /&gt;
+&lt;br /&gt;El estudio también ha retirado del calendario &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=70521"&gt;Animal Friends&lt;/a&gt;&lt;/i&gt;, prevista para el 22 de enero de 2027. La comedia para adultos, que mezcla imagen real y animación, cuenta con las voces de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1113"&gt;Ryan Reynolds&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21578"&gt;Jason Momoa&lt;/a&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48033"/>
+    <published>2026-12-23T21:22:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48034</id>
+    <title>Chris Carter terminó el guion para recuperar “Millennium” con un papel para Lance Henriksen</title>
+    <updated>2026-12-23T21:32:19+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48034.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=23055"&gt;Chris Carter&lt;/a&gt; había terminado un guion para recuperar &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=432"&gt;Millennium&lt;/a&gt;&lt;/i&gt; poco antes de la muerte de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=142"&gt;Lance Henriksen&lt;/a&gt;. El creador lo ha revelado en un &lt;a href="https://variety.com/2026/tv/news/lance-henriksen-chris-carter-tribute-millennium-reboot-1236983312/" rel="noopener noreferrer" target="_blank"&gt;homenaje al actor publicado en Variety&lt;/a&gt;, en el que explica que todavía espera llevar adelante el proyecto.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Henriksen tenía reservado un papel breve, pero importante&lt;/b&gt;. Su personaje, Frank Black, iba a ceder el protagonismo a su hija, ya adulta, que comparte su capacidad para ver a través de los ojos de los asesinos.
+&lt;br /&gt;
+&lt;br /&gt;El actor falleció el 17 de diciembre a los 86 años. Carter expresa su deseo de que el proyecto sobreviva a esa pérdida: &lt;i&gt;“Espero que podamos seguir adelante. Para honrar la memoria de Lance”&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Su primera opción para interpretar a Frank Black&lt;/b&gt;En el texto, Carter recuerda que escribió el piloto pensando en Henriksen, aunque el intérprete había rechazado antes una colaboración televisiva. Tras encontrárselo en un hotel, le dejó una nota que hizo llegar a su habitación; al día siguiente supo que quería leer el guion.
+&lt;br /&gt;
+&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=432"&gt;Millennium&lt;/a&gt;&lt;/i&gt; se emitió entre 1996 y 1999 y se prolongó durante tres temporadas. Carter también señala que, según le ha trasladado 20th Century Fox, los problemas con las licencias musicales han dificultado la distribución de la serie.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48034"/>
+    <published>2026-12-23T21:32:19+00:00</published>
   </entry>
 </feed>
