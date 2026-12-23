@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-22T14:37:01+00:00</updated>
+  <updated>2026-12-23T16:39:12+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,54 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1325695879476576168</id>
-    <title>Krondor AGA - A classic DOS RPG as an Amiga Enhanced Engine</title>
-    <updated>2026-12-17T12:08:50+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoNc3r4xpCvAb4o1RwgKG0Hu-u6lnqKajR4C2YQKXS3lghE6rDTrwpKcwHm6BFlK7JLiEuKxUE5IHvA0T9FshIplENbii0pqnezksPU7GB_ORMVx4EBH9lL2DKJ8QF4Ng4mtdlwvXMtBwjy5CpnfLbFxpKEV0n4ksyEb2oS6ZOT-wtXm7WvZqk1Buq02Y/w640-h444/bet.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1325695879476576168" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Krondor AGA/RTG 1.0.67, a native Amiga engine from Amiga_Fibi, brings the classic RPG Betrayal at Krondor to Amiga OS without relying on DOS emulation. According to the creator, the build targets smoother frame rates on AGA and RTG setups and lets you toggle mid-game between the original 320×200 look and an expanded 320×240 view with 40 extra vertical lines. The scenery gets a noticeable lift as well, pairing updated buildings and gentler terrain contours with animated rivers and waterfalls, adjustable draw distances, and a sky system that cycles through sunrises, sunsets, lunar phases, and drifting parallax clouds.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/_f_RnLtLuSQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=_f_RnLtLuSQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The release also smooths out the rough edges of a massive campaign with a two-page inventory, stat comparisons, 640×512 PAL hires interlace storybook screens, and an Amiga installer. Audio includes 22,050 Hz PCM playback via Paula or AHI 4.18 (with an optional mixer), separate volume controls for music, combat, magic, and ambience, an in-game music selector, distance-scaled spatial effects, surface-matched footsteps, and rich outdoor recordings. In terms of translations, the game has Full English and Polish coverage—including the option to set story and interface languages independently.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Requirement:&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AmigaOS 3.2.x , 68060 with FPU, 2 MB Chip and 32 MB Fast. /Pistorm / TheA1200 or Vampire ( 3.1 not tested)&lt;/li&gt;&lt;li&gt;Boot with SetPatch, CPU and math libraries or Workbench.&lt;/li&gt;&lt;li&gt;Prepare  500 MB of free  hard disk/CF space&lt;/li&gt;&lt;li&gt;in addition to the source files for RTG mode needs a P96 or CGX 8-bit drivers&lt;/li&gt;&lt;li&gt; need your own English DOS 1.02 copy  or a GOG-compatible ISO image/Folder or at least a directory containing these six original files: KRONDOR.001 KRONDOR.NHB KRONDOR.RMF STARTUP.GAM FRP.SX SX.OVL (if you don't want  ogg music )&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;A GOG store setup executable is not a game image.&lt;br&gt;&lt;br&gt;&lt;b&gt;Krondor AGA has a dedicated Amiga Workbench installer:&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;All gfx/music conversions run on Amiga. &lt;/li&gt;&lt;li&gt;The archive includes both engines, port sounds, and language PL/EN files. &lt;/li&gt;&lt;li&gt;The original game data and FM music are imported from your own copy GOG/DOS game.&lt;/li&gt;&lt;li&gt; Local FM synthesis can differ from DOS. (22khz)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://amiga-fibi.itch.io/krondor-aga"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/krondor-aga-classic-dos-rpg-as-amiga.html"/>
-    <published>2026-12-17T12:08:50+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1160040250181695883</id>
-    <title>Rome Rise and Fall - A new C64 strategy game set in Roman times by WindigoProductions</title>
-    <updated>2026-12-17T12:31:04+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE6AizoVECcOsxP-E4bpYfJAeyzgif_lGovLMOohFRqbDSd5Jnz6aWZ3hUSUNCRHs4bCN4mowd5KVOIjpIsZYpyvnicWT1N6yHmDpTFrP_3AI7EjypRdW4iguvpy7lpwtwC50CyJkGskzrpNLxIbEtkm3Exw4Cl5UHJrsaOkKDLbilH70H60dQgUkbJeo/w640-h460/rome.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1160040250181695883" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Rome Rise and Fall, a new Roman-era strategy game from Windigo Productions, has landed for the Commodore 64, giving you the experience of conquering the Mediterranean region as a Roman legion. What begins as a modest settlement along the Tiber soon turns into an unforgiving slog, where one sloppy move is all rival powers need to pile on. The main objective is straightforward enough—bring the entire Mediterranean under Rome's banner—but getting there means juggling expansion, tough calls, and pitched tactical fights.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Under the hood, the game mixes province economics, fleet-building, and historical scenarios with roughly a dozen rival factions and around a dozen unit types to command in battle. Windigo Productions has kept the quality-of-life basics covered too, offering English and German text, save-game support for longer runs, full joystick control, and compatibility across both PAL and NTSC machines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Key Features&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Economic management of provinces&lt;/li&gt;&lt;li&gt;Tactical battles with a dozend different unit types&lt;/li&gt;&lt;li&gt;Historical challenges&lt;/li&gt;&lt;li&gt;A dozen opposing factions&lt;/li&gt;&lt;li&gt;Germand and English language version&lt;/li&gt;&lt;li&gt;Savegames&lt;/li&gt;&lt;li&gt;Fully controllable via joystick&lt;/li&gt;&lt;li&gt;PAL and NTSC compatible&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://windigoproductions.itch.io/rome-rise-and-fall"&gt;Source&lt;/a&gt; 2) &lt;a href="https://ka-plus.pl/en/store/Windigo-Games-4-C64-floppy-Daimyo-Rome-Rise-and-Fall-p883503151"&gt;Boxed Edition via K&amp;amp;A Plus&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/rome-rise-and-fall-new-c64-strategy.html"/>
-    <published>2026-12-17T12:31:04+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2064706131471097916</id>
-    <title>Mikie 512 - Complete Arcade Edition for the Commodore Amiga by AI/Peppe74</title>
-    <updated>2026-12-17T14:32:26+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho8B7MlWTYLn_bA8cofYaKCQic4xjEslrjXezF0swzbpMhJq6r_8SIWzG2V_kj11vaY2ePrWsnsiZxHpNsnDvOBkZVXnRffndkYUArqQSun5Dz-nUww6i6KWIkk5IGsV3eS3dEvELLDiHoDmIvXwpyAim_wSYWgXF31ydtYDxKRJab2YAX7IlxrrfGCQ0/w640-h480/MIKIE.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2064706131471097916" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Mikie 512 – Complete Arcade Edition has arrived! A fresh homebrew conversion for the Commodore Amiga developed by Peppe74. Built to run smoothly on a standard Amiga 500 or 1000 with just 512K of RAM and an OCS chipset, this port captures all the chaotic 1984 schoolyard action of the original coin-op. Retrogamers who remember this classic can once again sprint through classroom corridors, dodge furious teachers, headbutt their way out of tight spots, and collect scattered hearts to win over their sweetheart—all backed by the classic tunes and fast-paced charm that defined 80s arcade gaming.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGJ4UDP-9VNXACjd1yJSkd41TmnlO6-KKDryPetWSy06yfUNhcN1ezHyrjJ82ojAQNuFR5H1ShurchNPhTsAoKuYXbLRu0Y746Y-hcNzP8t2cfkRClGfpNDqkD9rb44sa0aQJ0HFco2tt8XWk-0IxI3590nHPZvvI5mOPNEDAn6G-ZQCyoCZKxlOZyAvo/s752/emvwSU.png"&gt;&lt;img border="0" data-original-height="574" data-original-width="752" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGJ4UDP-9VNXACjd1yJSkd41TmnlO6-KKDryPetWSy06yfUNhcN1ezHyrjJ82ojAQNuFR5H1ShurchNPhTsAoKuYXbLRu0Y746Y-hcNzP8t2cfkRClGfpNDqkD9rb44sa0aQJ0HFco2tt8XWk-0IxI3590nHPZvvI5mOPNEDAn6G-ZQCyoCZKxlOZyAvo/w640-h488/emvwSU.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;What really makes this release stand out for Amiga owners is that it packs all three regional arcade variants onto a single disk image. Right from the main menu, you can seamlessly switch between the familiar World/European version of Mikie, the North American edition Mikie: High School Graffiti with its subtle gameplay adjustments, and the original Japanese release, Shinnyuushain Tooru-kun, which swaps the high school setting for an office complete with unique sprites and uniforms. Whether you are playing on real period-accurate hardware or firing it up through WinUAE or FS-UAE, Mikie 512 offers a lovely slice of arcade nostalgia from the 80's.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://peppe74.itch.io/mikie-512"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/mikie-512-complete-arcade-edition-for.html"/>
-    <published>2026-12-17T14:32:26+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-4091629453218437682</id>
     <title>Lemmings Enhanced (Amiga/CD32/CDTV) &amp; Lemmings Let's Groove - An Amiga double bonanza!</title>
@@ -330,5 +282,38 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/11/alex-kidd-gx-in-miracle-ai-world-gx-ai.html"/>
     <published>2026-12-22T14:37:01+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-3843952563122363033</id>
+    <title>Christmas Defender -  Defender-inspired game for the Amiga via AI/qupe75</title>
+    <updated>2026-12-23T12:39:20+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Christmas Defender - Amiga, a festive horizontal shoot 'em up from developer qupe75, has arrived on itch.io just in time for the Christmas festivities. Drawing on Defender's formula, the game puts players behind the reins with Santa and his reindeer across 40 stages and five themed worlds, racing to recover scattered gifts while dodging thieving elves and five animated bosses. Built with</content>
+    <link href="https://www.indieretronews.com/2026/12/christmas-defender-defender-inspired.html"/>
+    <published>2026-12-23T12:39:20+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1572076144816718558</id>
+    <title>Aircorgi - A Fort Apocalypse meets Airwolf kind of game for the Amiga, Atari 8-bit and C64 by AI/CorgiMind</title>
+    <updated>2026-12-23T14:31:17+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Aircorgi: Tank's Cavern Rescue, a new release from CorgiMind for the Amiga AGA, Atari 8-bit, and Commodore 64, mashes it up with Fort Apocalypse and Airwolf with a corgi in the cockpit. Born out of fond childhood cave runs—and the lingering urge to hurl a joystick at the wall—the project arrives about 40 years late to settle a few old scores. You fly a helicopter with a single spare seat as Tank</content>
+    <link href="https://www.indieretronews.com/2026/12/aircorgi-fort-apocalypse-meets-airwolf.html"/>
+    <published>2026-12-23T14:31:17+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-879124110014892108</id>
+    <title>The Secret of Monkey Island project for the Commodore 64 looks incredible, and it's nearly here!</title>
+    <updated>2026-12-23T16:39:12+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">The Secret of Monkey Island is getting a full Commodore 64 conversion from Joachim Ljunggren (The Sarge), Andreas Larsson (Jackasser), and Benni Dibb (Nordischsound), and early signs suggest it's going to be a stunner. Ljunggren is taking on the mammoth job of hand-drawing every backdrop, animation, and character for the classic hardware, backed up by Larsson on code and Dibb on music. While</content>
+    <link href="https://www.indieretronews.com/2026/12/the-secret-of-monkey-island-project-for.html"/>
+    <published>2026-12-23T16:39:12+00:00</published>
   </entry>
 </feed>
