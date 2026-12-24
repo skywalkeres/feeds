@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-24T16:30:48+00:00</updated>
+  <updated>2026-12-24T19:13:57+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,24 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48018</id>
-    <title>Nuevo clip de “Pendulum”: Joseph Gordon-Levitt y Phoebe Dynevor afrontan una inquietante parada en carretera</title>
-    <updated>2026-12-22T17:44:07+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48018.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;b&gt;Una parada en una gasolinera que está a punto de terminar en tragedia&lt;/b&gt; protagoniza el nuevo clip de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48149" class="am-entity-link" data-tipo="pelicula" data-id="48149"&gt;Pendulum&lt;/a&gt;&lt;/i&gt;, publicado en exclusiva por &lt;a href="https://bloody-disgusting.com/exclusives/3979265/pendulum-clip-exclusive/" target="_blank" rel="noopener noreferrer"&gt;Bloody Disgusting&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6628" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6628"&gt;Joseph Gordon-Levitt&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=435126" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="435126"&gt;Phoebe Dynevor&lt;/a&gt; encabezan esta historia de terror en la que las señales de peligro aparecen durante el propio viaje hacia un supuesto refugio para sanar.
-&lt;/p&gt;
-&lt;p&gt;Los actores interpretan a Patrick y Abigail, un matrimonio que acude a un &lt;/p&gt;&lt;p&gt;&lt;b&gt;retiro espiritual en Nuevo México tras sufrir un trauma&lt;/b&gt;. Él está dispuesto a ayudar a su esposa, pero empieza a desconfiar de la enigmática líder del centro, interpretada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=6468" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="6468"&gt;Jacki Weaver&lt;/a&gt;, mientras Abigail se siente cada vez más atraída por sus enseñanzas.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ylw-1d0UPYg" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ylw-1d0UPYg"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un retiro marcado por la desconfianza&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La tensión entre ambos crece a medida que intentan averiguar qué esconden las prácticas del grupo. &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=114011" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="114011"&gt;Mark Heyman&lt;/a&gt; firma el guion y debuta como director de largometrajes con una película inspirada en historias de su propia familia y rodada en el estado en el que creció.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=54061" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="54061"&gt;Darren Aronofsky&lt;/a&gt; produce a través de Protozoa Pictures y el reparto incluye también a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2357" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2357"&gt;Jena Malone&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=909" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="909"&gt;Norman Reedus&lt;/a&gt;. &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48149" class="am-entity-link" data-tipo="pelicula" data-id="48149"&gt;Pendulum&lt;/a&gt;&lt;/i&gt; llegará a los &lt;b&gt;cines estadounidenses el 1 de enero de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48018"/>
-    <published>2026-12-22T17:44:07+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48019</id>
     <title>Alex Essoe y Graham McTavish protagonizan “Analog”, un thriller de ciencia ficción rodado en Tenerife</title>
@@ -501,5 +483,23 @@
 &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48037"/>
     <published>2026-12-24T16:30:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48038</id>
+    <title>¡Feliz Navidad, abandomovieros! Otra Nochebuena juntos</title>
+    <updated>2026-12-24T19:13:57+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48038.jpg" /&gt;&lt;/p&gt;Nos hemos puesto a releer nuestras felicitaciones antiguas y, en &lt;a href="https://www.abandomoviez.net/noticia.php?film=15"&gt;la de 2003&lt;/a&gt;, ya os estábamos dando la lata con los langostinos. Más de veinte años después, aquí seguimos. Con otras películas de las que hablar, unos cuantos cambios en la web y la misma ilusión por asomarnos cada día a ver quién anda por aquí.
+&lt;br /&gt;
+&lt;br /&gt;Hay nicks que ya nos resultan familiares, aunque no nos hayamos visto nunca la cara. Gente que lleva años entrando, que desaparece una temporada y vuelve, que recomienda una película o encuentra tiempo para contestar a otro usuario. Releyendo aquellas noticias, también nos hemos quedado un rato en los comentarios: entre las bromas había muchos saludos de gente que se reconocía de un año para otro. Da gusto encontrarse eso.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Gracias a quienes hacéis posible Abandomoviez cada día&lt;/b&gt;: a los moderadores y colaboradores, a quienes completáis fichas, escribís críticas, enviáis curiosidades o nos avisáis cuando metemos la pata. Y a quienes simplemente entráis a leer. No hace falta dejar un comentario para formar parte de este sitio.
+&lt;br /&gt;
+&lt;br /&gt;Este año nos apetecía pediros un pequeño recuerdo: si os pasáis por los comentarios, contadnos cómo llegasteis a la web o qué os viene a la cabeza al pensar en vuestros primeros días por aquí. Seguro que sale alguna historia que merece la pena rescatar.
+&lt;br /&gt;
+&lt;br /&gt;Os deseamos una buena noche con los vuestros, con sobremesa larga, alguna risa y una película si el cuerpo lo pide. Un abrazo también a quienes os toque trabajar, estéis lejos de casa o este año no tengáis demasiadas ganas de celebraciones. Ojalá encontréis un rato agradable a vuestra manera.
+&lt;br /&gt;
+&lt;br /&gt;Y ahora sí: disfrutad, cuidad a los vuestros y &lt;b&gt;ojo con los langostinos, que el aviso ya tiene tradición&lt;/b&gt;. Mañana nos vemos por aquí, con o sin resaca. ¡Feliz Navidad, abandomovieros, y un abrazo muy fuerte de todo el equipo!</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48038"/>
+    <published>2026-12-24T19:13:57+00:00</published>
   </entry>
 </feed>
