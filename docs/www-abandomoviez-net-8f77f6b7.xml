@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-23T21:32:19+00:00</updated>
+  <updated>2026-12-24T09:08:11+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,27 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48015</id>
-    <title>Primer cartel de “The Legend of Zelda”, la película de imagen real que llegará a los cines en abril de 2027</title>
-    <updated>2026-12-22T14:49:45+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48015.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44731" class="am-entity-link" data-tipo="pelicula" data-id="44731"&gt;The Legend of Zelda&lt;/a&gt;&lt;/i&gt; ya tiene primer cartel para su adaptación en imagen real, dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=243753" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="243753"&gt;Wes Ball&lt;/a&gt;. La película de Nintendo y Sony Pictures mantiene su &lt;b&gt;estreno mundial para el 30 de abril de 2027&lt;/b&gt;, fecha confirmada por &lt;a href="https://www.nintendo.co.jp/corporate/release/en/2026/260908.html" target="_blank" rel="noopener noreferrer"&gt;Nintendo&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p&gt;El póster sitúa a Link en un bosque de grandes árboles, rodeado de pequeñas criaturas, y recupera tres palabras ligadas a la saga: &lt;/p&gt;&lt;p&gt;&lt;b&gt;sabiduría, poder y valor&lt;/b&gt;. La Trifuerza acompaña al título en la parte inferior de la imagen. Su presentación coincide con el Nintendo Direct dedicado a la película.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/vCSXGgZgC1g" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=vCSXGgZgC1g"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;img src="https://pbs.twimg.com/media/HaJhScfWMAAXEqv?format=jpg&amp;amp;name=large" alt="Primer cartel de The Legend of Zelda" class="img-responsive" loading="lazy"&gt;
-
-&lt;h3&gt;&lt;b&gt;Benjamin Evan Ainsworth y Bo Bragason dan vida a Link y Zelda&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=530777" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="530777"&gt;Benjamin Evan Ainsworth&lt;/a&gt; interpreta a Link y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=594291" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="594291"&gt;Bo Bragason&lt;/a&gt; encarna a la princesa Zelda. Ambos personajes ya habían aparecido en las primeras fotografías oficiales difundidas durante la producción en Nueva Zelanda.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=502109" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="502109"&gt;Shigeru Miyamoto&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=111317" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="111317"&gt;Avi Arad&lt;/a&gt; producen esta primera adaptación cinematográfica en imagen real de la franquicia. Sony Pictures se encargará de su distribución mundial en cines.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48015"/>
-    <published>2026-12-22T14:49:45+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48016</id>
     <title>Primeras impresiones de “Jumanji: Mundo abierto”: elogios al reparto y dudas sobre una fórmula conocida</title>
@@ -480,5 +459,23 @@
 &lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=432"&gt;Millennium&lt;/a&gt;&lt;/i&gt; se emitió entre 1996 y 1999 y se prolongó durante tres temporadas. Carter también señala que, según le ha trasladado 20th Century Fox, los problemas con las licencias musicales han dificultado la distribución de la serie.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48034"/>
     <published>2026-12-23T21:32:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48035</id>
+    <title>Joe Russo defiende “Vengadores: Doomsday” tras las críticas: “Son películas para niños”</title>
+    <updated>2026-12-24T09:08:11+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48035.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=52336" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="52336"&gt;Joe Russo&lt;/a&gt; ha defendido el enfoque de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; después de su recepción crítica. En una entrevista con &lt;i&gt;The New York Times&lt;/i&gt;, cuyas declaraciones &lt;a href="https://www.joblo.com/avengers-doomsday-kids-movies/" target="_blank" rel="noopener noreferrer"&gt;recoge JoBlo&lt;/a&gt;, el cineasta recuerda que estas producciones buscan ante todo conectar con una sensibilidad infantil, aunque también las disfruten espectadores adultos.
+&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;“Creo que a veces la gente olvida que estas son películas para niños”&lt;/i&gt;, afirma Russo. El director añade que le alegra que los adultos las vean, pero sitúa su objetivo en &lt;b&gt;apelar al niño de diez años que hay dentro de cada espectador&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/kZ2Nhqkx3-I" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=kZ2Nhqkx3-I"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Russo también explica que él y &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100745" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100745"&gt;Anthony Russo&lt;/a&gt; trabajan para audiencias de todo el mundo, de edades y situaciones económicas muy diferentes. Por eso defiende presentar determinados temas de una manera que un espectador de diez años pueda seguir la historia.
+&lt;/p&gt;
+&lt;p&gt;Las reservas hacia &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Doomsday&lt;/a&gt;&lt;/i&gt; se han concentrado en el guion, la acumulación de personajes y su dependencia de la siguiente entrega. Entre las valoraciones favorables, el reparto y las grandes secuencias de acción han encontrado defensores, con elogios a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5821" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5821"&gt;Robert Downey Jr.&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8721" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8721"&gt;Chris Evans&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48035"/>
+    <published>2026-12-24T09:08:11+00:00</published>
   </entry>
 </feed>
