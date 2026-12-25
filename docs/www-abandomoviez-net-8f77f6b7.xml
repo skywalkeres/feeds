@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-25T12:13:05+00:00</updated>
+  <updated>2026-12-25T17:59:53+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,61 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48020</id>
-    <title>Javier Bardem asegura que no conoce planes para una segunda temporada de “El cabo del miedo”</title>
-    <updated>2026-12-22T20:26:31+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48020.jpg" class="img-responsive center-block am-content-img-noticia" alt="Javier Bardem asegura que no conoce planes para una segunda temporada de “El cabo del miedo”" title="Javier Bardem asegura que no conoce planes para una segunda temporada de “El cabo del miedo”" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2126" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2126"&gt;Javier Bardem&lt;/a&gt; no tiene noticias de una segunda temporada de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=5126" class="am-entity-link" data-tipo="serie" data-id="5126"&gt;El cabo del miedo&lt;/a&gt;&lt;/i&gt;. Preguntado por una posible continuación en una entrevista con &lt;a href="https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/" target="_blank" rel="noopener noreferrer"&gt;Deadline&lt;/a&gt;, el intérprete de Max Cady ha respondido: &lt;b&gt;“Que yo sepa, no”&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;Bardem cree que la intención era dejar la historia tal como está para que alguien pueda retomarla con otro enfoque dentro de unos treinta años. El actor recuerda que ya hubo versiones en los años sesenta y noventa antes de esta adaptación televisiva, situando su participación como una nueva lectura de un personaje que ha ido pasando de una generación a otra.
-&lt;br&gt;
-&lt;br&gt;Apple presentó la producción como una &lt;b&gt;miniserie de diez episodios&lt;/b&gt;. Desarrollada por Nick Antosca, cuenta con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=15434" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="15434"&gt;Martin Scorsese&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38003" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="38003"&gt;Steven Spielberg&lt;/a&gt; entre sus productores ejecutivos y reúne a Bardem con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=18349" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="18349"&gt;Amy Adams&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9266" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9266"&gt;Patrick Wilson&lt;/a&gt;.
-&lt;br&gt;
-&lt;br&gt;La serie sigue al matrimonio de abogados Anna y Tom Bowden, cuya vida se ve amenazada cuando Cady sale de prisión dispuesto a vengarse de quienes contribuyeron a encerrarlo. Sus diez capítulos están disponibles en &lt;b&gt;Apple TV&lt;/b&gt;.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48020"/>
-    <published>2026-12-22T20:26:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48021</id>
-    <title>Primeras imágenes de “Play Dead”, el thriller bélico de Jaume Collet-Serra que llegará a Netflix en febrero</title>
-    <updated>2026-12-22T21:33:41+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48021.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48340"&gt;Play Dead&lt;/a&gt;&lt;/i&gt; ha presentado sus &lt;b&gt;primeras imágenes&lt;/b&gt; antes de su estreno en Netflix, previsto para el &lt;b&gt;5 de febrero de 2027&lt;/b&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53679"&gt;Jaume Collet-Serra&lt;/a&gt; dirige a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=396909"&gt;Noah Jupe&lt;/a&gt; en un thriller de supervivencia ambientado en los últimos días de la Segunda Guerra Mundial, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1247"&gt;Sam Raimi&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=96508"&gt;Rob Tapert&lt;/a&gt; entre sus productores.
-&lt;br /&gt;
-&lt;br /&gt;La historia sigue a un soldado que sobrevive a una emboscada en la que muere su unidad. Rodeado por un batallón de nazis, deberá &lt;b&gt;hacerse pasar por muerto durante toda la noche&lt;/b&gt;. Uno de los nuevos fotogramas muestra a Jupe tendido, con una hoja ensangrentada a escasos centímetros del rostro.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Noah Jupe al frente de una noche de supervivencia&lt;/b&gt;Jupe interpreta a Pinky, mientras que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=51472"&gt;Patrick Gibson&lt;/a&gt; encarna a Stan y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=32779"&gt;Matthias Schweighöfer&lt;/a&gt; da vida a un oficial nazi. Completan el reparto &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=584766"&gt;Juliette Gariépy&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=94858"&gt;Andreas Pietschmann&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=990555"&gt;Sebastian Griegel&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;El guion está firmado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=111009"&gt;Natalie Conway&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=55825"&gt;Peter Stanley-Ward&lt;/a&gt;. Las fotografías difundidas por Netflix, recogidas por &lt;a href="https://www.joblo.com/play-dead-first-look/" rel="noopener noreferrer" target="_blank"&gt;JoBlo&lt;/a&gt;, incluyen también un momento de Pinky sentado en un granero junto a otros soldados.
-&lt;br /&gt;
-&lt;br /&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48021"/>
-    <published>2026-12-22T21:33:41+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48022</id>
     <title>Un rumor apunta al desarrollo de “Iron Man 4” con Robert Downey Jr. como Tony Stark</title>
@@ -485,5 +430,37 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48039"/>
     <published>2026-12-25T12:13:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48040</id>
+    <title>“Monitor” presenta su primer teaser con una web de terror que pide acceso a tu cámara</title>
+    <updated>2026-12-25T17:57:46+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48040_01eda53758d4.jpg" /&gt;&lt;/p&gt;El primer teaser de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47881"&gt;Monitor&lt;/a&gt;&lt;/i&gt; ya se proyecta en Estados Unidos antes de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, y su campaña tiene una segunda parte fuera del cine: &lt;b&gt;una web que termina solicitando acceso a la cámara del visitante&lt;/b&gt;. La propuesta convierte al espectador en destinatario de la amenaza que anuncia la película.
+&lt;br /&gt;
+&lt;br /&gt;Según relata &lt;a href="https://www.dreadcentral.com/trailer/602234/monitor-teaser-it-sees-you-website/"&gt;Dread Central&lt;/a&gt;, la experiencia comienza introduciendo un nombre y viendo unas imágenes de pantallas que se repiten dentro de otras pantallas. Después llegan mensajes personalizados, la invitación a compartir el vídeo y, si se continúa, la petición de activar la cámara. Todo forma parte de la promoción alojada en &lt;a href="https://itseesyou.com/"&gt;ItSeesYou.com&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La campaña juega con la premisa del largometraje: &lt;b&gt;un vídeo inquietante libera una presencia capaz de desplazarse entre pantallas y perseguir a quienes lo ven&lt;/b&gt;. Sus responsables son &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=645809"&gt;Matt Black (II)&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=645810"&gt;Ryan Polly&lt;/a&gt;, que amplían aquí su cortometraje original.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=510361"&gt;Brittany O’Grady&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=534701"&gt;Taz Skylar&lt;/a&gt; forman parte del reparto. Searchlight estrenará la película el &lt;b&gt;16 de abril de 2027 en Estados Unidos&lt;/b&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48040"/>
+    <published>2026-12-25T17:57:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48041</id>
+    <title>“Sugar”, “Materia oscura” y “Citadel” han sido canceladas sin anuncios de las plataformas</title>
+    <updated>2026-12-25T17:59:53+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48041_d5c71ddf83c9.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;b&gt;No habrá tercera temporada&lt;/b&gt; de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=5235" class="am-entity-link" data-tipo="serie" data-id="5235"&gt;Sugar&lt;/a&gt;&lt;/i&gt;, &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=5148" class="am-entity-link" data-tipo="serie" data-id="5148"&gt;Materia oscura&lt;/a&gt;&lt;/i&gt; ni &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4946" class="am-entity-link" data-tipo="serie" data-id="4946"&gt;Citadel&lt;/a&gt;&lt;/i&gt;. Un &lt;a href="https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/sugar-canceled-apple-tv/"&gt;reportaje de Deadline&lt;/a&gt; ha desvelado el final de estas producciones, cuyas cancelaciones no habían sido anunciadas públicamente por sus plataformas.
+&lt;/p&gt;
+&lt;p&gt;En Apple TV, la decisión afecta tanto al detective interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1803" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1803"&gt;Colin Farrell&lt;/a&gt; como al thriller de realidades alternativas protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4067" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4067"&gt;Joel Edgerton&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2046" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2046"&gt;Jennifer Connelly&lt;/a&gt;. Ambas estrenaron su segunda temporada este año y se quedan sin continuación.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Vj8yzvaH4gI" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Vj8yzvaH4gI"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Prime Video también da por terminada &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4946" class="am-entity-link" data-tipo="serie" data-id="4946"&gt;Citadel&lt;/a&gt;&lt;/i&gt;, la serie de espionaje con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=263300" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="263300"&gt;Richard Madden&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=18481" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="18481"&gt;Priyanka Chopra Jonas&lt;/a&gt;. Su segunda temporada había llegado en mayo, tres años después de la primera.
+&lt;/p&gt;
+&lt;p&gt;El reportaje describe una práctica cada vez más habitual: &lt;/p&gt;&lt;p&gt;&lt;b&gt;dejar que una serie termine sin comunicar formalmente su cancelación&lt;/b&gt;. Las decisiones no se han tomado necesariamente ahora; en algunos casos llevaban meses sin hacerse públicas. Para quien esperaba noticias de una renovación, el resultado es una espera que se prolonga incluso cuando la plataforma ya ha decidido pasar página.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48041"/>
+    <published>2026-12-25T17:59:53+00:00</published>
   </entry>
 </feed>
