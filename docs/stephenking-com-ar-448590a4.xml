@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://stephenking.com.ar/feed/</id>
   <title>INSOMNIA (texto completo)</title>
-  <updated>2026-12-22T16:18:40+00:00</updated>
+  <updated>2026-12-25T14:00:41+00:00</updated>
   <author>
     <name>INSOMNIA</name>
   </author>
@@ -10,37 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/stephenking-com-ar-448590a4.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://stephenking.com.ar/feed/</subtitle>
-  <entry>
-    <id>https://stephenking.com.ar/?p=34057</id>
-    <title>King sobre la escritura y la muerte</title>
-    <updated>2026-11-09T16:51:28+00:00</updated>
-    <author>
-      <name>INSOMNIA</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://stephenking.com.ar/wp-content/uploads/2026/11/SK-The-View-2026.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content"&gt;
-			
-&lt;p class="wp-block-paragraph"&gt;Extraído de la entrevista de Stephen King en &lt;em&gt;The View&lt;/em&gt;, el viernes 6 de noviembre.&lt;/p&gt;
-
-
-
-&lt;p&gt;&lt;span id="more-34057"&gt;&lt;/span&gt;
-
-
-
-&lt;/p&gt;&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Joy Behar: &lt;/strong&gt;«¿Cuántas horas al día escribes?»&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;King: &lt;/strong&gt;«Suelen ser unas tres al día; necesito mantener el proceso fresco para poder generar material ´de manera constante. Además, ya sabes… ya no soy tan joven como antes. Sé que parezco joven, pero en realidad no lo soy. Así que, tarde o temprano, Dios me hará callar; espero que no sea demasiado pronto».&lt;/p&gt;
-
-&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
-	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Relacionado&lt;/em&gt;&lt;/h3&gt;
-		&lt;/div&gt;
-
-		&lt;/div&gt;</content>
-    <link href="https://stephenking.com.ar/2026/11/09/king-sobre-la-escritura-y-la-muerte/"/>
-    <published>2026-11-09T16:51:28+00:00</published>
-  </entry>
   <entry>
     <id>https://stephenking.com.ar/?p=34063</id>
     <title>“1408” tendrá secuela</title>
@@ -457,5 +426,44 @@
 		&lt;/div&gt;</content>
     <link href="https://stephenking.com.ar/2026/12/22/adios-a-lance-henriksen/"/>
     <published>2026-12-22T16:18:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://stephenking.com.ar/?p=34120</id>
+    <title>Edición limitada de ‘Storm of the Century’</title>
+    <updated>2026-12-25T14:00:41+00:00</updated>
+    <author>
+      <name>INSOMNIA</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://stephenking.com.ar/wp-content/uploads/2026/12/Storm-of-the-Century-limitead-00.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content"&gt;
+			
+&lt;p class="wp-block-paragraph"&gt;La editorial Winters Press anunció la primera edición limitada y firmada de&lt;em&gt; Storm of the Century (La tormenta del siglo)&lt;/em&gt;, el guion televisivo original de Stephen King estrenado en 1999 y ambientado en la isla de Little Tall, Maine.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;span id="more-34120"&gt;&lt;/span&gt;
+
+
+
+&lt;/p&gt;&lt;p class="wp-block-paragraph"&gt;Concebida como una pieza de colección de lujo, esta publicación recupera el prólogo original de King&lt;em&gt; («Before the Storm»)&lt;/em&gt; y suma textos inéditos de figuras clave: un prefacio del cineasta Mike Flanagan, un epílogo de Craig R. Baxley (director de la miniserie original) y una reflexión del editor Gerald Winters. Además, el volumen cuenta con catorce ilustraciones exclusivas en grafito a cargo del premiado artista Stephen Gervais —habitual colaborador visual del universo de King— y dos piezas adicionales creadas por Blue Winters.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La tirada total consta de 750 ejemplares divididos en tres estados de encuadernación con distintos niveles de exclusividad: la edición Wee Folks Day Care (650 copias encuadernadas en tela con sobrecubierta, estuche ilustrado y firmadas por Gervais, Flanagan, Baxley y Winters), la edición Little Tall Island (80 copias con lomo de cuero italiano envejecido, estuche tipo bandeja de emergencia civil y la firma de Stephen King sumada al resto del equipo) y la exclusiva edición Roanoke Colony (limitada a 20 copias numeradas en romanos, encuadernadas a mano en piel escocesa, presentadas en una caja tallada de arce rojo de Maine y también firmadas por el autor). Las ediciones superiores —y una de cada ocho copias de la edición regular, al azar— incluyen además objetos de colección inspirados en la historia, como una bolsa con una piedra blanca o negra de Andre Linoge, una tarjeta lenticular en 3D con cubos de madera que alternan entre «LINOGE» y «LEGION», una postal de Harborside fechada en enero de 1989 y un folleto de época de la tienda de Anderson.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Para evitar la reventa automatizada y dar igualdad de oportunidades a lectores de todo el mundo, Winters Press implementó un original sistema de sorteo llamado «The Andre Linoge Lottery: Give Me What I Want». En lugar de una compra tradicional por internet, los interesados deben enviar una postal física por correo tradicional a Bangor (Maine) antes del 14 de febrero de 2027 con sus datos de contacto —pudiendo duplicar sus chances si incluyen una breve nota manuscrita explicando qué significa Stephen King para ellos—, para que luego los seleccionados reciban instrucciones privadas y puedan concretar la adquisición de su ejemplar.&lt;/p&gt;
+
+
+
+
+
+&lt;p id="jp-relatedposts" class="jp-relatedposts"&gt;
+	&lt;/p&gt;&lt;h3 class="jp-relatedposts-headline"&gt;&lt;em&gt;Relacionado&lt;/em&gt;&lt;/h3&gt;
+		&lt;/div&gt;
+
+		&lt;/div&gt;</content>
+    <link href="https://stephenking.com.ar/2026/12/25/edicion-limitada-de-storm-of-the-century/"/>
+    <published>2026-12-25T14:00:41+00:00</published>
   </entry>
 </feed>

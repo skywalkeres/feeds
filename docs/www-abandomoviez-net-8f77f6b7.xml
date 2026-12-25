@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-24T19:13:57+00:00</updated>
+  <updated>2026-12-25T12:13:05+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,43 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48019</id>
-    <title>Alex Essoe y Graham McTavish protagonizan “Analog”, un thriller de ciencia ficción rodado en Tenerife</title>
-    <updated>2026-12-22T17:48:32+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48019.jpg" class="img-responsive center-block am-content-img-noticia" alt="Alex Essoe y Graham McTavish protagonizan “Analog”, un thriller de ciencia ficción rodado en Tenerife" title="Alex Essoe y Graham McTavish protagonizan “Analog”, un thriller de ciencia ficción rodado en Tenerife" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=668338" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="668338"&gt;Alex Essoe&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=18806" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="18806"&gt;Graham McTavish&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=539573" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="539573"&gt;Jack Barton&lt;/a&gt; encabezan &lt;i&gt;Analog&lt;/i&gt;, un &lt;b&gt;thriller de ciencia ficción distópica rodado en Tenerife&lt;/b&gt; que ya se encuentra en posproducción. Según adelanta en exclusiva &lt;a href="https://deadline.com/2026/12/jack-barton-graham-mctavish-alex-essoe-analog-sci-fi-film-1237256045/" target="_blank" rel="noopener noreferrer"&gt;Deadline&lt;/a&gt;, la película está dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=418566" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="418566"&gt;Flavio Pedota&lt;/a&gt; y plantea un futuro cercano en el que la identidad digital determina la existencia de cada persona.
-&lt;br&gt;
-&lt;br&gt;Barton interpreta a Kairo, una celebridad de internet cuya vida siguen a diario 50 millones de espectadores. Un apagón le deja fuera de su casa y de la red, pero su emisión continúa: &lt;b&gt;una réplica aparentemente perfecta ha ocupado su lugar&lt;/b&gt; y sigue retransmitiendo para sus seguidores.
-&lt;br&gt;
-&lt;br&gt;Expulsado a un mundo clandestino al margen de la tecnología, Kairo encuentra a Virgil, un hombre que ha perdido la esperanza de volver a conectarse, y a Beatrice, una antigua estrella de internet que reconoce quién es. Con una identidad prestada que caduca en cinco horas, deberá entrar en su vivienda, enfrentarse al doble y localizar a su hermano desaparecido antes de perder definitivamente su vida digital.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://www.abandomoviez.net/noticia.php?film=48019" class="am-entity-link am-entity-missing" data-tipo="persona" data-rol="guionista" data-nombre="Menelek Lumumba" data-id="0"&gt;Menelek Lumumba&lt;/a&gt; firma el guion junto a Pedota. La producción de Loma Films y E-Media Canary Projects está rodada en inglés y español, y completa su reparto con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=594770" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="594770"&gt;Tucker St. Ivany&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/noticia.php?film=48019" class="am-entity-link am-entity-missing" data-tipo="persona" data-rol="actor" data-nombre="Dani Frias" data-id="0"&gt;Dani Frias&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=440495" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="440495"&gt;Nick Devlin&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=304618" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="304618"&gt;Leonardo Ortizgris&lt;/a&gt;.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48019"/>
-    <published>2026-12-22T17:48:32+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48020</id>
     <title>Javier Bardem asegura que no conoce planes para una segunda temporada de “El cabo del miedo”</title>
@@ -501,5 +464,26 @@
 &lt;br /&gt;Y ahora sí: disfrutad, cuidad a los vuestros y &lt;b&gt;ojo con los langostinos, que el aviso ya tiene tradición&lt;/b&gt;. Mañana nos vemos por aquí, con o sin resaca. ¡Feliz Navidad, abandomovieros, y un abrazo muy fuerte de todo el equipo!</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48038"/>
     <published>2026-12-24T19:13:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48039</id>
+    <title>La nueva serie de “Harry Potter” ya está disponible en HBO Max con sus dos primeros episodios</title>
+    <updated>2026-12-25T12:13:05+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48039.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;b&gt;Los dos primeros episodios de la nueva serie de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4925" class="am-entity-link" data-tipo="serie" data-id="4925"&gt;Harry Potter&lt;/a&gt;&lt;/i&gt; ya están disponibles en HBO Max España&lt;/b&gt;. La plataforma ha estrenado hoy, 25 de diciembre, &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4925" class="am-entity-link" data-tipo="serie" data-id="4925"&gt;Harry Potter y la piedra filosofal&lt;/a&gt;&lt;/i&gt;, con sus capítulos iniciales accesibles desde las 9:00 de la mañana en la península y las 8:00 en Canarias.
+&lt;/p&gt;
+&lt;p&gt;La adaptación vuelve al comienzo de la historia: un niño criado por sus tíos recibe una carta de Hogwarts y descubre que pertenece a un mundo de magia que hasta entonces desconocía. Su llegada al colegio, la amistad con Ron y Hermione y los secretos que rodean su pasado vertebran esta primera temporada, escrita por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436496" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="436496"&gt;Francesca Gardiner&lt;/a&gt; y con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100953" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100953"&gt;Mark Mylod&lt;/a&gt; al frente de varios episodios.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/1_INwOr_gS8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=1_INwOr_gS8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El tercer episodio llegará el 4 de enero&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Después de este estreno doble, la serie continuará con &lt;/p&gt;&lt;p&gt;&lt;b&gt;un capítulo cada lunes a las 2:00 de la madrugada, hora peninsular&lt;/b&gt;, desde el 4 de enero. El calendario de los seis episodios restantes concluirá el &lt;b&gt;8 de febrero de 2027&lt;/b&gt;, cuando quedarán disponibles los ocho capítulos que componen la temporada.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673314" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673314"&gt;Dominic McLaughlin&lt;/a&gt; interpreta a Harry, acompañado de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673313" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673313"&gt;Arabella Stanton&lt;/a&gt; como Hermione y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673315" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673315"&gt;Alastair Stout&lt;/a&gt; como Ron. El profesorado de Hogwarts incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4437" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4437"&gt;John Lithgow&lt;/a&gt; como Dumbledore, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30852" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30852"&gt;Janet McTeer&lt;/a&gt; como McGonagall, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=463247" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="463247"&gt;Paapa Essiedu&lt;/a&gt; como Snape y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2938" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2938"&gt;Nick Frost&lt;/a&gt; como Hagrid.
+&lt;/p&gt;
+&lt;p&gt;La serie está incluida en todos los planes de HBO Max. Los suscriptores del &lt;/p&gt;&lt;p&gt;&lt;a href="https://help.hbomax.com/ES/Answer/Detail/000002823"&gt;plan Premium&lt;/a&gt; pueden verla en &lt;b&gt;4K UHD, con HDR10 o Dolby Vision y sonido Dolby Atmos&lt;/b&gt; en dispositivos compatibles.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48039"/>
+    <published>2026-12-25T12:13:05+00:00</published>
   </entry>
 </feed>
