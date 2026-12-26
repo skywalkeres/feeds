@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-25T20:20:18+00:00</updated>
+  <updated>2026-12-26T00:41:31+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,22 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2961322892449390766</id>
-    <title>Archon's Annual Archery Axe Travaganza - A charming action game for your Amiga!</title>
-    <updated>2026-12-19T16:55:09+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtEIsd8O1-XkL7y2ULjZbKF958BGOqmm6KNSDv_PI2YH7L0U1JxJrCLZMru1WZ23qx4CGo1gTajjOcvF99G8nEFUAYe3tJsTLDeHys3Nc5VTZGuzWGFoc2AsoUnhNSiynK6Px6HOVGBU86KKFhHAL40vtZAMyJ-69KRxqoXF7XaJzEd_PgeJXLYvW1jeI/w640-h180/Clipboard_12-19-2026_01.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2961322892449390766" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Archon’s Annual Archery Axe-travaganza, a new Commodore Amiga action release from Tedzogh, has arrived in public beta ahead of the 31 December AmiGameJam 9 deadline. Set in Archon Village, the game brings back Node for the settlement’s first annual tournament, this time backed by a roster of companions whose special perks are left for players to uncover themselves.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/VPZbQhJYpjI" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=VPZbQhJYpjI"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Players are up against the clock to pick off as many targets as they can, though keeping a clean scorecard is easier said than done with monsters prowling the grounds. Taking those baddies down pays out coins, giving competitors a chance to hit the shops for upgrades that can tip a tight run in their favour.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Credits&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;**Assets:**&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Based on the [Tiny Realm Asset Pack](https://wrabitart.itch.io/tiny-realm-asset-pack), with modifications and adaptations for our game by imjustpickle and aZtOcKdOg.&lt;/li&gt;&lt;li&gt;Additional graphics by imjustpickle and aZtOcKdOg.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;**Music &amp;amp; Sound Effects:**&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;keyj freely  (used with permission).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;**Programming:**&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;**Game Design:**&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Bad Pun Studio, consisting of the people credited above.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://tedzogh.itch.io/archon-annual-archery-axe-travaganza"&gt;Source &lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/archon-annual-archery-axe-travaganza.html"/>
-    <published>2026-12-19T16:55:09+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-1809088290407929195</id>
     <title>Balls Of Ice And Fury - South Park unofficially arrives on the Amiga AGA/OCS via Electric Black Sheep! {WIP}</title>
@@ -324,5 +308,16 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/akuji-demon-charming-platformer-as-port.html"/>
     <published>2026-12-25T20:20:18+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8501892475847950326</id>
+    <title>Amiga Phosphor Run AGA Enhanced - A rather cool Neon Vector styled Amiga racer by AI/Chrisgrc</title>
+    <updated>2026-12-26T00:41:31+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">Amiga Phosphor Run AGA Enhanced, the latest Commodore Amiga racer from developer Chrisgrc, brings bright coloured neon vectors to the Amiga 1200 and Amiga 4000. Originally built for the Atari STE as a throwback to old vector cabinets, this edition has been reworked around the AGA chipset with fresh colours, longer stages and an extra vehicle. Drivers tackle five timed backdrops—salt flats, a red</content>
+    <link href="https://www.indieretronews.com/2026/12/amiga-phosphor-run-amiga-aga-enhanced.html"/>
+    <published>2026-12-26T00:41:31+00:00</published>
   </entry>
 </feed>
