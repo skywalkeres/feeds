@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-25T17:59:53+00:00</updated>
+  <updated>2026-12-26T09:03:57+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,73 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48022</id>
-    <title>Un rumor apunta al desarrollo de “Iron Man 4” con Robert Downey Jr. como Tony Stark</title>
-    <updated>2026-12-22T21:49:07+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48022.jpg" /&gt;&lt;/p&gt;Marvel Studios estaría trabajando en &lt;i&gt;Iron Man 4&lt;/i&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=5821"&gt;Robert Downey Jr.&lt;/a&gt; se encontraría en conversaciones para volver a interpretar a Tony Stark. Así lo recoge &lt;a href="https://www.joblo.com/iron-man-4-rumor/" rel="noopener noreferrer" target="_blank"&gt;JoBlo&lt;/a&gt; a partir de una información de John Rocha: &lt;b&gt;por ahora se trata de un rumor, sin anuncio oficial de Marvel&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Rocha lanzó la información durante una emisión en directo del canal de Kristian Harloff, citando a sus propias fuentes. El comentario se ha difundido también en un fragmento compartido por Caleb Williams en X, donde se recoge la referencia a una cuarta película con Downey Jr.
-&lt;br /&gt;
-&lt;br /&gt;La última película en solitario del personaje fue &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=11939"&gt;Iron Man 3&lt;/a&gt;&lt;/i&gt;, estrenada en 2013. Downey Jr. había debutado como Stark en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=5072"&gt;Iron Man&lt;/a&gt;&lt;/i&gt; en 2008 y encabezó las tres entregas de la saga, antes de que el héroe continuase su recorrido dentro de las películas de los Vengadores.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48022"/>
-    <published>2026-12-22T21:49:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48023</id>
-    <title>Muere Clint Eastwood a los 96 años, leyenda del cine y director de “Sin perdón”</title>
-    <updated>2026-12-23T08:59:43+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48023.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9155"&gt;Clint Eastwood&lt;/a&gt; ha fallecido a los &lt;b&gt;96 años&lt;/b&gt;. El actor y director murió el martes 22 de diciembre, por causas naturales y de forma apacible, en su rancho de Carmel, California. Su portavoz familiar, Susie Arons, ha &lt;a href="https://www.nbcnewyork.com/entertainment/entertainment-news/clint-eastwood-actor-director/6587805/" rel="noopener noreferrer" target="_blank"&gt;confirmado el fallecimiento&lt;/a&gt; de una de las figuras que más han marcado el cine estadounidense durante las últimas seis décadas.
-&lt;br /&gt;
-&lt;br /&gt;Su silueta con poncho y sombrero en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=255"&gt;Por un puñado de dólares&lt;/a&gt;&lt;/i&gt;, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=307"&gt;La muerte tenía un precio&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=502"&gt;El bueno, el feo y el malo&lt;/a&gt;&lt;/i&gt; lo convirtió en un icono del western. Después llegaría &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=451"&gt;Harry el sucio&lt;/a&gt;&lt;/i&gt;, otro personaje inseparable de una carrera que acabó siendo tan importante detrás de la cámara como delante de ella. Eastwood ganó &lt;b&gt;cuatro Oscar&lt;/b&gt;: dos como director y otros dos como productor de las películas premiadas.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Del suspense de “Escalofrío en la noche” a “Sin perdón”&lt;/b&gt;Su debut como director llegó en 1971 con &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2731"&gt;Escalofrío en la noche&lt;/a&gt;&lt;/i&gt;, un thriller que conserva un lugar especial entre sus trabajos. Eastwood interpretaba a un locutor de radio acosado por una oyente, encarnada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9157"&gt;Jessica Walter&lt;/a&gt;, cuya obsesión convertía un encuentro casual en una pesadilla. Aquella primera película ya mostraba su interés por llevar a sus protagonistas a situaciones incómodas y violentas.
-&lt;br /&gt;
-&lt;br /&gt;Con &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=240"&gt;Sin perdón&lt;/a&gt;&lt;/i&gt; (1992) regresó al western para mirar de frente el coste de la violencia que había acompañado a tantos de sus personajes. La película le dio los Oscar a mejor dirección y mejor película, un doble reconocimiento que repetiría con &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=344"&gt;Million Dollar Baby&lt;/a&gt;&lt;/i&gt; (2004). Entre ambas rodó &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=5656"&gt;Mystic River&lt;/a&gt;&lt;/i&gt;, otro de los títulos fundamentales de su filmografía.
-&lt;br /&gt;
-&lt;br /&gt;Su última etapa dejó películas como &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=318"&gt;Gran Torino&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=69584"&gt;Jurado Nº 2&lt;/a&gt;&lt;/i&gt;. Esta última, estrenada en 2024 y dirigida cuando tenía 94 años, volvió a reunir varias de sus preocupaciones habituales: la culpa, la responsabilidad y las consecuencias de una decisión. Una despedida cinematográfica coherente con un autor que siguió trabajando mucho después de la edad en la que Hollywood suele apartar a sus veteranos.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48023"/>
-    <published>2026-12-23T08:59:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48024</id>
-    <title>“The Boy in the Iron Box” recibe la calificación R por violencia sangrienta y gore</title>
-    <updated>2026-12-23T09:37:41+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48024_af609fd04f5e.jpg" class="img-responsive center-block am-content-img-noticia" alt="“The Boy in the Iron Box” recibe la calificación R por violencia sangrienta y gore" title="“The Boy in the Iron Box” recibe la calificación R por violencia sangrienta y gore" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48970" class="am-entity-link" data-tipo="pelicula" data-id="48970"&gt;The Boy in the Iron Box&lt;/a&gt;&lt;/i&gt;, la nueva película de terror de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=665128" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="665128"&gt;David Prior&lt;/a&gt; para Netflix, ya tiene &lt;b&gt;calificación R en Estados Unidos&lt;/b&gt;. La &lt;a href="https://www.filmratings.com/all-search-results/?mr=R" target="_blank" rel="noopener noreferrer"&gt;MPA&lt;/a&gt; la ha clasificado por su violencia sangrienta intensa, gore, lenguaje y algunos desnudos, una combinación que apunta al lado más gráfico de esta historia de supervivencia.
-&lt;br&gt;
-&lt;br&gt;El responsable de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=32728" class="am-entity-link" data-tipo="pelicula" data-id="32728"&gt;The Empty Man: El mensajero del último día&lt;/a&gt;&lt;/i&gt; firma también el guion, basado en las novelas cortas que &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=41870" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="41870"&gt;Guillermo del Toro&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=201151" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="201151"&gt;Chuck Hogan&lt;/a&gt; publicaron en seis entregas en 2024. Del Toro participa además como productor de la adaptación.
-&lt;br&gt;
-&lt;br&gt;La historia sigue a un grupo de mercenarios cuyo avión se estrella en una cumbre remota cubierta de nieve. Entre el frío y los lobos, los supervivientes encuentran una fortaleza de piedra con pasadizos laberínticos que parece ofrecerles refugio. Sin embargo, &lt;b&gt;el peligro que les espera dentro es mucho peor que el que han dejado fuera&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=64471" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="64471"&gt;Rupert Friend&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8677" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8677"&gt;Kevin Durand&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=320279" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="320279"&gt;Jaeden Martell&lt;/a&gt; encabezan el reparto, acompañado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=17359" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="17359"&gt;Aksel Hennie&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=51660" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="51660"&gt;Jóhannes Haukur Jóhannesson&lt;/a&gt;, entre otros. Netflix todavía no ha anunciado una fecha oficial de estreno.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48024"/>
-    <published>2026-12-23T09:37:41+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48025</id>
     <title>Las tres primeras películas de “Jumanji” ya pueden verse gratis desde PlayMoviez</title>
@@ -462,5 +395,60 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48041"/>
     <published>2026-12-25T17:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48042</id>
+    <title>“Vengadores: Doomsday” lidera Nochebuena con 24,2 millones y alcanza los 1.200 millones mundiales</title>
+    <updated>2026-12-26T08:01:12+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48042.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; mantiene el primer puesto de la taquilla norteamericana con &lt;b&gt;24,2 millones de dólares recaudados el 24 de diciembre&lt;/b&gt;. Su acumulado alcanza los &lt;b&gt;519 millones en Estados Unidos y Canadá y los 1.200 millones en todo el mundo&lt;/b&gt; después de una semana en cartel, según los datos de &lt;a href="https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/"&gt;Variety&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La película venía de establecer el récord de estreno de fin de semana en Norteamérica, con 365 millones según las estimaciones del domingo. Ahora afronta su segundo fin de semana, para el que se prevén &lt;b&gt;entre 120 y 130 millones de dólares&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;“Jumanji” y “Licántropo” empiezan su recorrido navideño&lt;/b&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40829"&gt;Jumanji: Mundo abierto&lt;/a&gt;&lt;/i&gt; ha ingresado &lt;b&gt;5,6 millones de dólares en sus pases previos&lt;/b&gt;. Su estreno apunta a entre 50 y 60 millones durante el fin de semana.
+&lt;br /&gt;
+&lt;br /&gt;Por su parte, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt;, suma &lt;b&gt;2,3 millones en los pases previos&lt;/b&gt; y maneja una previsión de entre 18 y 20 millones para su debut norteamericano.
+&lt;br /&gt;
+&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;&lt;/i&gt; recaudó otros &lt;b&gt;7,1 millones el jueves&lt;/b&gt; y acumula 116 millones en Norteamérica y 250 millones mundiales. Para su segundo fin de semana se calculan entre 35 y 37 millones en Estados Unidos y Canadá.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48042"/>
+    <published>2026-12-26T08:01:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48043</id>
+    <title>“Enjambre” llega a Netflix: un thriller español sobre una comunidad rural de la que cuesta escapar</title>
+    <updated>2026-12-26T08:56:23+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48043.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49785" class="am-entity-link" data-tipo="pelicula" data-id="49785"&gt;Enjambre&lt;/a&gt;&lt;/i&gt; &lt;b&gt;ya está disponible en &lt;a href="https://www.netflix.com/es/title/82063841"&gt;Netflix España&lt;/a&gt;&lt;/b&gt;. El thriller rural de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=363553" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="363553"&gt;Óscar Bernàcer&lt;/a&gt;, protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=76645" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="76645"&gt;Pablo Molinero&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=544299" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="544299"&gt;Cristina Fernández Pintado&lt;/a&gt;, propone una escapada al campo que termina poniendo en peligro aquello que su protagonista más necesita conservar: su libertad.
+&lt;/p&gt;
+&lt;p&gt;La historia sigue a Lluc, un hombre que lo ha perdido todo y acepta la oportunidad de instalarse en Malpàs. En esta aldea aislada, Alba ha construido una comunidad que parece ofrecer una segunda oportunidad a quienes no encuentran su sitio fuera. Lluc aprende sus normas y establece una relación con Silvia, interpretada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=388759" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="388759"&gt;María Maroto&lt;/a&gt;, pero &lt;b&gt;la aparente armonía empieza a dejar al descubierto sus secretos&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Tvp0dCKUtZk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Tvp0dCKUtZk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una segunda oportunidad bajo las reglas del enjambre&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La organización de las abejas sirve como referencia para una sociedad en la que cada miembro tiene una función y el interés colectivo se impone al individuo. Ese equilibrio sostiene una historia que enfrenta la promesa de seguridad con el control que ejerce quien dirige el grupo.
+
+&lt;/p&gt;&lt;p&gt;Es el &lt;/p&gt;&lt;p&gt;&lt;b&gt;primer largometraje de ficción de Bernàcer&lt;/b&gt;, con guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=363552" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="363552"&gt;Joana M. Ortueta&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=121357" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="121357"&gt;Jorge Juan Martínez&lt;/a&gt;. Rodada en la Comunidad Valenciana, llegó a los cines españoles el pasado 4 de septiembre de la mano de A Contracorriente Films.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48043"/>
+    <published>2026-12-26T08:56:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48044</id>
+    <title>Primer teaser de “Satan’s Slaves: Origin”, la precuela de “Los hijos de Satán” dirigida por Joko Anwar</title>
+    <updated>2026-12-26T09:03:57+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48044.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=58601" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="58601"&gt;Joko Anwar&lt;/a&gt; lleva su saga de terror a un pasado mucho más lejano en el primer teaser de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=50081" class="am-entity-link" data-tipo="pelicula" data-id="50081"&gt;Satan’s Slaves: Origin&lt;/a&gt;&lt;/i&gt;, la tercera entrega de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=35721" class="am-entity-link" data-tipo="pelicula" data-id="35721"&gt;Los hijos de Satán&lt;/a&gt;&lt;/i&gt;. La nueva película funciona como una &lt;b&gt;&lt;a href="https://www.dreadcentral.com/trailer/602040/satans-slaves-origin-teaser-trailer/"&gt;precuela independiente&lt;/a&gt;&lt;/b&gt; que busca el origen del culto y del pacto demoníaco de las anteriores.
+&lt;/p&gt;
+&lt;p&gt;La historia arranca en &lt;/p&gt;&lt;p&gt;&lt;b&gt;Estrasburgo en 1518&lt;/b&gt;, con un episodio de histeria colectiva inspirado en un suceso real. Desde allí se traslada a un faro encantado en la costa sur de Java durante el siglo XVII. El cambio de épocas y escenarios amplía una mitología que hasta ahora habíamos conocido a través del sufrimiento de una familia.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/G1bXJHZrYIc" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=G1bXJHZrYIc"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La maldición vuelve a su origen&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Anwar escribe y dirige esta nueva entrega, que continúa la franquicia tras &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=35721" class="am-entity-link" data-tipo="pelicula" data-id="35721"&gt;Los hijos de Satán&lt;/a&gt;&lt;/i&gt; (2017) y &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43699" class="am-entity-link" data-tipo="pelicula" data-id="43699"&gt;Los hijos de Satán 2&lt;/a&gt;&lt;/i&gt; (2022). &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=455699" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="455699"&gt;Asmara Abigail&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30035" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30035"&gt;Fachry Albar&lt;/a&gt; forman parte del reparto.
+&lt;/p&gt;
+&lt;p&gt;Rapi Films ha publicado el avance oficial y estrenará la película en los cines de &lt;/p&gt;&lt;p&gt;&lt;b&gt;Indonesia el 5 de marzo de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48044"/>
+    <published>2026-12-26T09:03:57+00:00</published>
   </entry>
 </feed>
