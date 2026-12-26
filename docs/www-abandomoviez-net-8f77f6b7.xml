@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-26T17:06:53+00:00</updated>
+  <updated>2026-12-26T22:02:01+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,24 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48027</id>
-    <title>Las primeras críticas de “Licántropo” se dividen ante el terror extremo de Robert Eggers</title>
-    <updated>2026-12-23T17:29:52+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48027.jpg" /&gt;&lt;/p&gt;Las primeras críticas de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, la nueva película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt;, describen una experiencia &lt;b&gt;especialmente violenta, sombría y difícil de digerir&lt;/b&gt;. Las reseñas publicadas y recogidas en &lt;a href="https://www.rottentomatoes.com/m/werwulf/reviews" rel="noopener noreferrer" target="_blank"&gt;Rotten Tomatoes&lt;/a&gt; muestran una recepción dividida: su capacidad para incomodar entusiasma a parte de la crítica, mientras otros consideran que la brutalidad acaba ahogando el relato.
-&lt;br /&gt;
-&lt;br /&gt;Entre las valoraciones más favorables figura el &lt;b&gt;5/5 de Little White Lies&lt;/b&gt;, que destaca una experiencia perturbadora capaz de provocar repulsión y fascinación a la vez. &lt;b&gt;The Scotsman le concede un 4/5&lt;/b&gt; y subraya hasta dónde llega el despliegue de sangre y vísceras. The Playlist, con una B, celebra su eficacia aterradora, aunque la sitúa entre esas películas a las que no resulta fácil querer volver.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Una misma brutalidad, valoraciones opuestas&lt;/b&gt;En el extremo contrario, &lt;b&gt;The Guardian la puntúa con un 2/5&lt;/b&gt; y considera que las motivaciones se diluyen entre tanta violencia. &lt;b&gt;The Telegraph baja hasta el 1/5&lt;/b&gt;, rechazando su acumulación de miseria medieval. También hay reservas sobre el equilibrio entre forma e historia: Variety cuestiona la tensión del relato, mientras Vulture elogia el control de Eggers sobre la puesta en escena, pero rechaza el resultado emocional.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16830"&gt;Aaron Taylor-Johnson&lt;/a&gt; recibe algunos de los elogios más claros. En su &lt;a href="https://deadline.com/2026/12/werwulf-review-aaron-taylor-johnson-raw-naked-robert-eggers-1237256742/" rel="noopener noreferrer" target="_blank"&gt;crítica para Deadline&lt;/a&gt;, Pete Hammond destaca la entrega física del actor y el trabajo de maquillaje y criaturas. También valora que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=349598"&gt;Lily-Rose Depp&lt;/a&gt; aporte un resquicio de humanidad a un mundo dominado por la desesperación, aunque advierte de que su crudeza puede resultar excesiva incluso para espectadores habituales de terror.
-&lt;br /&gt;
-&lt;br /&gt;Ambientada en la Inglaterra medieval y escrita por Eggers junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=111295"&gt;Sjón&lt;/a&gt;, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt; cuenta también con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=849"&gt;Willem Dafoe&lt;/a&gt; en el reparto. Universal Pictures la estrenará en los &lt;b&gt;cines españoles el 8 de enero de 2027&lt;/b&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48027"/>
-    <published>2026-12-23T17:29:52+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48028</id>
     <title>“Nunca olvides que te quiero”, lo nuevo de Shyamalan, recibe la calificación PG-13</title>
@@ -463,5 +445,42 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48046"/>
     <published>2026-12-26T17:06:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48047</id>
+    <title>“Harry Potter” ya rueda su segunda temporada y Mark Mylod destaca a Kit Harington como Lockhart</title>
+    <updated>2026-12-26T22:02:01+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48047.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Harry Potter” ya rueda su segunda temporada y Mark Mylod destaca a Kit Harington como Lockhart" title="“Harry Potter” ya rueda su segunda temporada y Mark Mylod destaca a Kit Harington como Lockhart" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4925" class="am-entity-link" data-tipo="serie" data-id="4925"&gt;Harry Potter&lt;/a&gt;&lt;/i&gt; ya tiene en marcha el rodaje de su segunda temporada. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100953" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100953"&gt;Mark Mylod&lt;/a&gt; ha explicado en una entrevista con &lt;a href="https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-mark-mylod-episode-1-2-interview/"&gt;TheWrap&lt;/a&gt; que alterna el trabajo en Leeds con los últimos retoques musicales de los episodios siete y ocho de la primera entrega, todavía en posproducción.
+&lt;br&gt;
+&lt;br&gt;Una de las incorporaciones que más entusiasman al realizador es &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1684" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1684"&gt;Kit Harington&lt;/a&gt;, que interpreta a &lt;b&gt;Gilderoy Lockhart en la adaptación del segundo libro&lt;/b&gt;. Mylod, que ya había trabajado con él, asegura estar deseando mostrar su versión del personaje: &lt;i&gt;“Está fantástico y es absolutamente hilarante”&lt;/i&gt;.
+&lt;br&gt;
+&lt;br&gt;La edad del reparto infantil también marca el ritmo de producción. Mylod quiere avanzar lo más deprisa posible sin sacrificar la calidad, porque los protagonistas siguen creciendo mientras se preparan las siguientes entregas.
+&lt;br&gt;
+&lt;br&gt;&lt;b&gt;Los dos primeros episodios ya están disponibles en HBO Max España&lt;/b&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673314" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673314"&gt;Dominic McLaughlin&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673313" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673313"&gt;Arabella Stanton&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673315" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673315"&gt;Alastair Stout&lt;/a&gt; como Harry, Hermione y Ron. Los seis capítulos restantes de esta primera temporada se estrenarán semanalmente los lunes, del 4 de enero al 8 de febrero.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48047"/>
+    <published>2026-12-26T22:02:01+00:00</published>
   </entry>
 </feed>

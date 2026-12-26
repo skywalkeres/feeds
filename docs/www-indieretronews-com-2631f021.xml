@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-26T00:41:31+00:00</updated>
+  <updated>2026-12-26T17:47:32+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,70 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1809088290407929195</id>
-    <title>Balls Of Ice And Fury - South Park unofficially arrives on the Amiga AGA/OCS via Electric Black Sheep! {WIP}</title>
-    <updated>2026-12-19T17:37:27+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuCdqqoWiPkDBAZz_m8alN7IyJYozn2upTH4rTrUhMnOkQqJ9RKDBnLPmXs-vNEXjFeSd-EYZA4KjuYzduXBcsXe5cmkIyfYtkGfXGUsXQMxXcFsi5OuFY5JXYCDPPINTA6_dGNZ-0dEBp8mDyxm4ALthrE_-ZXLEP1L4yR4s8icfyE2F2-SzCtLk_0EI/w640-h508/balls.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1809088290407929195" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;If you love watching South Park and find it hilarious, then it's well worth checking out Electric Black Sheep's latest Commodore Amiga AGA/OCS South Park tribute called Balls of Ice and Fury. Built purely as a non-profit labour of love—with no affiliation with, endorsement from, or sponsorship by Comedy Partners (Paramount Global) or South Park Digital Studios—the project leans on old-school graft: the art hand-crafted, and the maps, gameplay, and overall design come from human hands. The code however is roughly 30 to 40 per cent AI-assisted code, backed by tinkering and playtesting.&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/w_jC0DiHMVk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=w_jC0DiHMVk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;South Park fans get a surprisingly varied menu of ways to mess about, starting with solo and two-player co-op story runs alongside a head-to-head arena mode. Anyone looking for shorter gameplay however, can jump into a wave shooter, try to keep Timmy " TIMMMEHH "safe in base defence, or scramble to stop mysterious visitors from pinching the herd in Cow Stealer.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code 30-40% of code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://electricblacksheep.itch.io/balls-of-ice-and-fury"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/balls-of-ice-and-fury-south-park.html"/>
-    <published>2026-12-19T17:37:27+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-3707666655036463977</id>
-    <title>Knights of the Round - A fantastic Arcade game is getting an unofficial AI/sebagiova Amiga AGA port</title>
-    <updated>2026-12-20T11:50:15+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixc2Aq-YQax8cJe4prxOsoPxpCK29AQL5T-cIFGQn6NBf2scUxfsnFxgsiEmyqrSH0ErHX8EHzMLVKiQiNibh-rvrhP1ZfWmAWoz9xtQC8yZNPKNRB0jFFz5ZKRxtfyqzLyhs_MFJziK1MbkAtrHOQkN-0a7aRZ5GNrtiGByG6nefb0jSLzrudOBwg8Io/w640-h386/ahhh.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-3707666655036463977" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;An unofficial Amiga AGA port of Knights of the Round, developed by sebagiova with AI-assisted coding, is in the works! Bringing Capcom's 1991 arcade brawler to the Amiga 1200. Rewritten in 68020 assembly after studying the coin-op original, this fan conversion lets you step into the boots of Arthur, Lancelot, or Perceval—solo or with a mate—and fight through seven stages toward Garibaldi, retaining staples like enemies, bosses, horses, level-ups, and evolving armour. &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bGkf0fTDU3U" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bGkf0fTDU3U"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the creator he is aiming to target 25 fps with 256-colour multi-layer backgrounds, an intro, kingdom map, music, and sound effects, with requirements of an Amiga 1200 equipped with 2 MB of Chip RAM and 8 MB of Fast RAM. Anyone keen to try it out can grab a free WHDLoad taster via Knights of the Round (A1200) on itch.io, though that early build only includes levels 3 and 4. While the finished version is slated to pack in all seven stages and every boss, sebagiova has flagged that he may ask for financial support&lt;/p&gt;&lt;p&gt;Thanks AmigaGuru for the heads up!&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://sebagiova.itch.io/knights-of-the-round-a1200"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/knights-of-round-fantastic-arcade-game.html"/>
-    <published>2026-12-20T11:50:15+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2394956789509228463</id>
-    <title>F1 (AGA) Amiga - An enhanced AGA version of a classic Amiga racing game via AmigaJay</title>
-    <updated>2026-12-20T12:41:46+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY6aysTgBdUfwkjWQC0BErzGm_6rZ2xTXsNddDEazkrqdas7DdpDjKf_YKOsbxQlisU7BfkyEWyCAJ2Qnl9xmVCk7aBmUhcXp5mAz5vUg_VHkjviqz7wKQMpmDbG_nu9bl_wlav4Ltr6oSczocJkFHr4Y6LKBLQRmXYtB2V2gLDBSRSbPJkK6WgtGMuQY/w640-h230/aheee.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2394956789509228463" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;AmigaJay has just released F1 (AGA) Amiga, a major overhaul of the classic Domark racer. While keeping the original game’s iconic steering wheel, gloves, and dashboard artwork intact, this release takes full advantage of the AGA chipset to give the track a vibrant new lease of life. You will immediately notice smoother Copper gradients across the blue skies, richer green grass with graduated shading, and a much more detailed, shaded asphalt road surface. The update also irons out old visual quirks by matching horizon colours for seamless scenery transitions and fixing the colour banding that used to appear when driving downhill, alongside giving the tyres, three-shade traffic lights, and HUD a fresh coat of paint topped off with a metallic gold F1 logo.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/j0oFUGicvc8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=j0oFUGicvc8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The presentation outside the cockpit has been given just as much care and attention too, featuring a sleek dark charcoal-to-warm-copper gradient on the menus and gleaming gold Domark background lettering. Even the animated "RACE" and "GAME OVER" text has received a metallic gold and bronze makeover to match the new aesthetic. For those who prefer racing head-to-head on the sofa, AmigaJay has also overhauled the two-player mode, fixing the split-screen Copper timing and applying the same enhanced gradients to both players' screens for a much smoother multiplayer experience.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://amigajay.itch.io/f1-aga-amiga"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/f1-aga-amiga-enhanced-aga-version-of.html"/>
-    <published>2026-12-20T12:41:46+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5303523804980678311</id>
-    <title>Multi-Moley Xmas - A Christmas bonanza supporting Weston Park Cancer Care</title>
-    <updated>2026-12-21T17:42:27+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1KVxY83o7CdKuCX7bocC8j1t9_C4dzV7BTQVl5b9cjPyZmVyGtV-EN7LGHlWZhcsURyHPN05HD7prO96yt4enkpOu_ZQXCc1CIZz6ySzZ79S7K6pSZUl_317w0gw2th7HdbulpB1o5GjnhiHOxZn2Xx7DDkgoemQ5bQi0TIH7eWg7tY0wpCaU7P8DNWs/w640-h334/moley.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5303523804980678311" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Festive gaming nostalgia is making a charitable return this holiday season with the release of the Multi-Moley Xmas bundle. Originally given away on a Your Sinclair cover tape back in December 1987, the classic seasonal platformer has been rounded up into a massive retro selection box. Alongside the original, you can dive into ports for the Spectrum Next, Atari 8-bit, Atari Jaguar, Atari Lynx, Game Boy, Game Boy Color, and two distinct versions for the Commodore 64—with the developers hoping to add even more planned ports to the collection as they wrap up development.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;On top of the digital goodness the bundle also includes a printable 12-page Gremlin colouring book designed to keep both kids and grown-up retro fans entertained over the holidays. Best of all, the entire project is raising money for a great cause: every penny raised (minus standard itch.io platform fees) goes straight to Weston Park Cancer Care, a charity based right in Monty Mole's hometown of Sheffield.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1)&lt;a href="https://gremlingraphics.itch.io/moley-xmas"&gt; Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/multi-moley-xmas-christmas-bonanza.html"/>
-    <published>2026-12-21T17:42:27+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-994062999877392379</id>
     <title>Celeste C64 - A Commodore 64 adaptation of the PICO-8 classic</title>
@@ -329,5 +265,69 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/amiga-phosphor-run-amiga-aga-enhanced.html"/>
     <published>2026-12-26T00:41:31+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6037997769401625527</id>
+    <title>Full Void - Another World &amp; Flashback inspiration in dev for Amiga and it looks rather decent!</title>
+    <updated>2026-12-26T10:18:29+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCNJI5EB8-MPeix29XWzHx-gXoVF274A65HmyLlxByly7Fa_SVRAGbTs0isZAwywuKp3yAn9wdHID0Jo8TWkB5RqmcVF0isluCBwgH8nZ5VhV8X6LKHFaBuBbDlNgskhi-Jc1n7g57onT0UVXST9lrNQDxLbm1mGgqN4iqf5BBgBo8LcLL3-hfAEoHMbs/w640-h360/ahhh.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6037997769401625527" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;OutOfTheBit has dropped a festive work-in-progress demo of Full Void for Commodore Amiga 1200 and 4000 owners, bringing the console and &lt;a href="https://store.steampowered.com/app/1859580/Full_Void/"&gt;PC&lt;/a&gt; cinematic platformer back to the hardware that inspired it in the first place. Drawing on the spirit of classics like Another World and Flashback, the studio's free taster drops you into a bleak dystopian future where a rogue AI keeps humanity in a soothing, sneaky trap. You play as a scared, lone teenager fighting to stay free and piece together what broke this society, with the download packing the opening cutscene and the full first level as a teased demo.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/LFwym3RbaaQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=LFwym3RbaaQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;According to the creator via the main itch io page, the build runs on a custom Amiga engine aimed at AGA hardware, leaning on the Copper, Blitter, and Paula chips to carry the original pixel art and soundtrack. One quick heads-up however before you judge the visuals: any trailer you spot is from the console release, while the screenshots doing the rounds come straight from the Amiga demo. So give the demo a go and look forward to a full release at some point down the line.&lt;/p&gt;&lt;div class="separator"&gt;&lt;div class="separator"&gt;&lt;ul&gt;&lt;li&gt;Target machine   Amiga 1200 with AGA and 2 MB Chip RAM. No Fast RAM required. Use a keyboard or a joystick in port 2.&lt;/li&gt;&lt;li&gt;Floppy Edition   Three game disks, a blank save disk and a Workbench installer.&lt;/li&gt;&lt;li&gt;Hard Drive Edition   A ready-to-copy drawer with higher-quality audio and a longer title track.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;&lt;p class="separator"&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://outofthebit.itch.io/full-void-amiga"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/full-void-another-world-flashback.html"/>
+    <published>2026-12-26T10:18:29+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8337071117057939797</id>
+    <title>Sucker Kid - 90's Soccer Kid modernized with wide-screen PC support!</title>
+    <updated>2026-12-26T11:22:00+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqqZh-sUbQyuaCArRkcFHGzMVL2pS7uGaOqGWswYwNYbRqrwQE7-uuJkvEnPxIj0NSoFx-t9wHesTDAl8iRPTPlG1EOAxhg5FBjGrP1CCIEImb34zgVjO5v9v14OVtCoiFDyeyKmv2hnIWdrUCGyhPdQu2Hzq37kr5vZ8PSviYt8mC0_546e7I9Ftx4bo/w640-h262/soccer.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8337071117057939797" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Almost There Games has released Sucker Kid, a widescreen and modernized reimplementation of Krisalis Software's 1993 Amiga platformer Soccer Kid. Set around the 1994 World Cup final, the premise kicks off when an alien pirate named Scab swipes the trophy, crashes into an asteroid and scatters the remains across England, Italy, Russia, Japan and the United States—leaving one overly optimistic lad and his football to clean up the mess. Rather than wiping out the charm of the original, this release keeps the colourful cartoon art, animations, music, sound effects and cutscenes intact while pushing higher resolutions and frame rates, complete with fullscreen or windowed play, an optional CRT filter, save slots, achievements and customisable kit colours.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjmh9rHaUlL3B5K4M1vi4jTw49Ee3YmFjMgb2ETGp7C7b_nmEj5l3IGjEJWfPrFUXhLAwLfksKvw04BkOcve8I7Balz9LB7XI3h2lnVj0zdn6r_EAT94RnVoLW2s25PWwD-lpN4KQwBPLCQg5Nh6v8fRrHm_He6f9bv6zkosugEYFHgRS45RXqAIm8gXA/s1920/KQTSGL.jpg"&gt;&lt;img border="0" data-original-height="1080" data-original-width="1920" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjmh9rHaUlL3B5K4M1vi4jTw49Ee3YmFjMgb2ETGp7C7b_nmEj5l3IGjEJWfPrFUXhLAwLfksKvw04BkOcve8I7Balz9LB7XI3h2lnVj0zdn6r_EAT94RnVoLW2s25PWwD-lpN4KQwBPLCQg5Nh6v8fRrHm_He6f9bv6zkosugEYFHgRS45RXqAIm8gXA/w640-h360/KQTSGL.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Across 15 stages, players can pick between Easy and Classic difficulty (with checkpoints and high scores on the softer setting) and play on modern keyboards or controllers using the full set of pitch tricks. Dribbling past enemies, sliding tackles, keepie-uppies, chips, flying headers, overhead kicks and balancing on the ball to reach higher ledges are all included to make this a feature packed release as a nod to a great Amiga classic.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://almost-there-games.itch.io/sucker-kid"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/sucker-kid-90s-soccer-kid-modernized.html"/>
+    <published>2026-12-26T11:22:00+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5214329367265967423</id>
+    <title>Banshee - An incredible Shoot 'em up gets a 50fps patch improvement via AI/Sviru</title>
+    <updated>2026-12-26T12:45:30+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijwWNjzbZwnHj00G2J9IOSCNzE7D51_ChKH_gRs1NmK9ZwKRJg5H0Ko7X3XT8qLSvpogk5DjSa5tgqAheaVO55QCVj6X1Rmtu7u34RHM8K_OPCv2EkAG9hy9IMIYWkansbM0_2BTQexp4XDI2obuya47aXtYvkboAcH7cnAYE-cktjogWf_KcGlB_vdBE/w640-h514/bansheee.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5214329367265967423" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Core Design's incredible 1994 AGA shoot 'em up Banshee has received a 50fps WHDLoad patch from sviru, doubling the motion of planes, enemies, bullets, and explosions from 25fps while leaving the original rules, speed, and artwork intact. Pair that with AGA quarter-pixel sideways scrolling—gliding 1.5 pixels a frame instead of hopping 3 pixels every other frame—and one of the Amiga 1200's best-looking shooters suddenly feels a lot less choppy. Don't believe me? Then check out the gameplay video below and see for yourselves.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ghxbfqWYVxA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ghxbfqWYVxA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to the discussion page via EAB which is very technical and can be skipped if you just want to play the patched game! Sviru replaced the rendering path with roughly 1,200 lines of 68020 assembler which all 11 original drawing routines now report to, dropping the old six-bitplane full-screen copies that used to chew through about 60% of the game's time. The CPU and blitter now share the load—with the CPU wiping backgrounds from a fast-RAM copy, CPU caches switched on, triple buffering building a cushion of lighter frames, and old idle wait times put to work—cutting the cost of a frame by roughly 45% on an emulated A1200. Getting it over the line however meant disassembling the main loop, drawing code, scrolling, and level changes, redirecting 21 hooks into the new engine, writing more than 70 test, build, and measurement scripts, replaying recorded runs frame by frame, and keeping WHDLoad's snoop and blitter-wait checks clean on an emulated 68060.... &lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://eab.abime.net/showthread.php?t=125089"&gt;Discussion&lt;/a&gt; 2) &lt;a href="https://sviru007.github.io/amiga-50fps/banshee.html"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/banshee-incredible-shoot-em-up-gets.html"/>
+    <published>2026-12-26T12:45:30+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1360429487382078008</id>
+    <title>Leisure Suit Larry: In the Land of the Lounge Lizards for the C64!</title>
+    <updated>2026-12-26T17:47:32+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZH2e1APWwHuF7lMvhiWW0IPUU3-2vlJV2K8lhLYjf92c9ITVug-SNUtVrJ_z5rVupx_hMj3YFanD7QXdSoUEka2X-le_34-LhAVZ3JI_0SFRKwCFS6r2KJuGkXDtWGuPyL9goIDd9n7zzxqx3S_K9Grt-bT9Jru-Wu3kJ7S_kQq6UAZnZxL4MqG9ZHJk/w640-h296/leisure.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1360429487382078008" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;After nearly four decades, RetroBytes has brought Larry Laffer and Leisure Suit Larry: In the Land of the Lounge Lizards over to the Commodore 64, proving the perennial bachelor hasn't aged a day past 38 or budged from the pavement outside Lefty's. For a bloke whose idea of bedtime reading is Know Your RS-232 Serial Port, he has always struggled to make a real connection—yet tonight he's ditched his cardigan for a white polyester suit, thrown on his heaviest gold chains, and rolled into Lost Wages with a wedding chapel already lined up and one night left to land a date. Players are back to hailing cabs, working the dance floor, sweet-talking the locals, and trying to figure out what a convenience store like the Quiki Mart is doing in a game about romance.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/_901yfrgNjM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=_901yfrgNjM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Released for free on Christmas Day across WiC64, disk images, and cartridge formats, RetroBytes' Commodore 64 port reimagines Al Lowe's 1987 Sierra classic with redrawn visuals for the C64 with soundtrack powered by the SID chip. The developers have also tweaked several of the original puzzles, meaning anyone hoping to breeze through using a dusty 1987 handwritten walkthrough had better hope they jotted their notes down in pencil. Originally created by Al Lowe as an adult-themed comedy series inspired by the text adventure Softporn Adventure, the franchise follows the misadventures of Larry Laffer—a balding, middle-aged hopeless romantic famous for his double entendres and signature leisure suits.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://retrobytesonline.itch.io/leisure-suit-larry-in-the-land-of-the-lounge-lizards"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/leisure-suit-larry-in-land-of-lounge.html"/>
+    <published>2026-12-26T17:47:32+00:00</published>
   </entry>
 </feed>
