@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-27T14:46:22+00:00</updated>
+  <updated>2026-12-27T20:05:36+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,22 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8475382303346766465</id>
-    <title>Wings of Fear II - A fantastic Shoot 'em up for the Amiga by Roartj!</title>
-    <updated>2026-12-22T13:50:36+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj1TKIvavyOAg2rtgnJ6yeMjU8Zs-NrQTwFIhgqsVPUqvgc9dls6Yn1XshKeTluijkyE8BmCV2vdoggO4eOaZjbpd0R9EfLrkPQUqtJX3lILZA1KPg7goeqWeZEWiBKRzDv5paj8WxfPPtey4jYraq9eLrKLRZVZ56YxhPouf7Lpe7LPkqkdWloWFzT3M/w640-h610/wings.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8475382303346766465" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Fans of Roartj’s hit top-down shoot 'em up Wings of Fear have plenty to celebrate, as the developer has officially launched a brand-new sequel for the Commodore Amiga. Wings of Fear II created in Earok's Scorpion Engine expands on the original game with 14 action-packed side scrolling levels, three massive bosses, two platforming stages, and three bonus stages! While the full game is available now for just $5, players are strongly encouraged to download the free demo first to ensure everything runs smoothly on their specific setup and it's something they'd enjoy. Notably, the WHDLoad version of the demo even throws in a built-in trainer, which is absent from the full retail release.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/62Jxm1lYxHY" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=62Jxm1lYxHY"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Thanks to the conversion work from AmigaVault, the sequel is accessible across WHDLoad, HDF, and Amiga CD formats. The game has been tested on 020, 030, 040, and 060 processors, though anyone running a 060 CPU will need to disable the cache to get it running properly. As for modern mini-consoles, an A500 Mini version has been left out of this release since it isn't functioning as intended, while testing on a dedicated A1200 version is still underway.&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;b&gt;Credits : &lt;/b&gt;&lt;/p&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;Author: Roartj&lt;/li&gt;&lt;li&gt;Game design, graphics&amp;amp;code: Roar Tjerhom&lt;/li&gt;&lt;li&gt;Title music: Marton Imre Gaspar&lt;/li&gt;&lt;li&gt;Code&amp;amp;misc: Michael Dawes&lt;/li&gt;&lt;li&gt;In game music: Frank Ewil Larsen &lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://roartj.itch.io/wings-of-fear-ii"&gt;Source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/wings-of-fear-ii-fantastic-shoot-em-up.html"/>
-    <published>2026-12-22T13:50:36+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-6396575500449179997</id>
     <title>Xenon 2 Megablast - Manic retro shoot 'em up gets a 50fps Amiga AGA patch via sviru</title>
@@ -373,5 +357,32 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/miner-gommy-another-fabulous-zx.html"/>
     <published>2026-12-27T14:46:22+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4188861110786920133</id>
+    <title>Swainy: Cockney Geezer - A new ZX Spectrum game from Gettodachoppa</title>
+    <updated>2026-12-27T20:05:36+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5rNJZ_dtybi-xlx9N5CbFK-hDQ0F5KlBYh6Wpw9KuSh3XCCb2oWtjvvVR1HT8yxnyhabBk2lOS8ryJc6hCYEczESMYAqG5p667MhMavdQnyxLiqNn3WAXwMCacREDhY-omXQMFvnXV1vegYp9Dh2GoMERe2f1m2EMsfOC4xzTzOzm6a2zOOTbvHalKf4/w640-h316/swan.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4188861110786920133" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Fresh onto itch.io from developer Gettodachoppa is Swainy: Cockney Geezer, a 2027 ZX Spectrum detective caper about a returned Hackney local trying to keep his new East London private eye agency afloat. A quick milk run ends with Swainy locked out and the six brass letters prised off his door, forcing him to trade favours with eccentric neighbours—from a caff owner in a pie emergency and a gnome-less pensioner to a window-smashing pawnbroker and an unretiring 68-year-old goalkeeper—before a call over a stolen pike named Kevin drags him into a much bigger case, all while everyone mistakes him for a bloke off the telly.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwFfzjS0IVN06YvK7DelWwQPaAcUbNzBYZD2rPiSN2zPORxfnceKNN7mvtD9wCq818B1FzFuNaOy5YlboBnVfqPdLgAu8C9GZ0chTNVPqRCLzpTIY3TyF3ndXvFRfFGCRD-XeHeMt5he8qFYxNzWGSv94RkZQCbOhEPue307RZ6teHZH7KzaRIW1SkEK8/s1152/fyM4V_.jpg" imageanchor="1"&gt;&lt;img border="0" data-original-height="864" data-original-width="1152" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwFfzjS0IVN06YvK7DelWwQPaAcUbNzBYZD2rPiSN2zPORxfnceKNN7mvtD9wCq818B1FzFuNaOy5YlboBnVfqPdLgAu8C9GZ0chTNVPqRCLzpTIY3TyF3ndXvFRfFGCRD-XeHeMt5he8qFYxNzWGSv94RkZQCbOhEPue307RZ6teHZH7KzaRIW1SkEK8/w640-h480/fyM4V_.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Reading the page further, the pitch reads like an overstuffed retro sandbox spanning a prologue, five chapters, and a proper ending across 16 outdoor areas, plus shops, pubs, and dodgy lock-ups. Furthermore, players are promised boss fights, puzzles, disguises, and slipping past the Old Bill alongside downtime minigames like darts, bowling, basketball, pool, penalties, fishing, and lock-picking, rounded out by 84 collectibles—including gnomes, Speccy tapes, and pub glasses—128K music, and plenty of groan-worthy jokes!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Developer Notes : &lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Swainy is based on a real mate of mine and the Hackney we remember. The idea, characters, story direction and playtesting are mine. The code, graphics, music and most of the dialogue were made with Claude, an AI assistant, working from my ideas and feedback.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://gettodachoppa.itch.io/swainy-cockney-geezer"&gt;Website&lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="4188861110786920133"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/swainy-cockney-geezer-new-zx-spectrum.html"/>
+    <published>2026-12-27T20:05:36+00:00</published>
   </entry>
 </feed>

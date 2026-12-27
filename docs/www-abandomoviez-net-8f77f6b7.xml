@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-27T17:19:29+00:00</updated>
+  <updated>2026-12-27T20:59:59+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,98 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48035</id>
-    <title>Joe Russo defiende “Vengadores: Doomsday” tras las críticas: “Son películas para niños”</title>
-    <updated>2026-12-24T09:08:11+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48035.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=52336" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="52336"&gt;Joe Russo&lt;/a&gt; ha defendido el enfoque de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; después de su recepción crítica. En una entrevista con &lt;i&gt;The New York Times&lt;/i&gt;, cuyas declaraciones &lt;a href="https://www.joblo.com/avengers-doomsday-kids-movies/" target="_blank" rel="noopener noreferrer"&gt;recoge JoBlo&lt;/a&gt;, el cineasta recuerda que estas producciones buscan ante todo conectar con una sensibilidad infantil, aunque también las disfruten espectadores adultos.
-&lt;/p&gt;
-&lt;p&gt;&lt;i&gt;“Creo que a veces la gente olvida que estas son películas para niños”&lt;/i&gt;, afirma Russo. El director añade que le alegra que los adultos las vean, pero sitúa su objetivo en &lt;b&gt;apelar al niño de diez años que hay dentro de cada espectador&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;  
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/kZ2Nhqkx3-I" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=kZ2Nhqkx3-I"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Russo también explica que él y &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100745" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100745"&gt;Anthony Russo&lt;/a&gt; trabajan para audiencias de todo el mundo, de edades y situaciones económicas muy diferentes. Por eso defiende presentar determinados temas de una manera que un espectador de diez años pueda seguir la historia.
-&lt;/p&gt;
-&lt;p&gt;Las reservas hacia &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=41408" class="am-entity-link" data-tipo="pelicula" data-id="41408"&gt;Doomsday&lt;/a&gt;&lt;/i&gt; se han concentrado en el guion, la acumulación de personajes y su dependencia de la siguiente entrega. Entre las valoraciones favorables, el reparto y las grandes secuencias de acción han encontrado defensores, con elogios a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=5821" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="5821"&gt;Robert Downey Jr.&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8721" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8721"&gt;Chris Evans&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48035"/>
-    <published>2026-12-24T09:08:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48036</id>
-    <title>Tráiler doblado en español de “Perspectiva”, con Denzel Washington y Robert Pattinson</title>
-    <updated>2026-12-24T13:31:44+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48036.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;b&gt;Ya podéis ver el tráiler doblado en español de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=77716" class="am-entity-link" data-tipo="indie" data-id="77716"&gt;Perspectiva&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, el thriller de atracos dirigido por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=56064" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="56064"&gt;Fernando Meirelles&lt;/a&gt; y protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3498" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3498"&gt;Denzel Washington&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10476" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="10476"&gt;Robert Pattinson&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=537866" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="537866"&gt;Daisy Edgar-Jones&lt;/a&gt;. La película llegará a &lt;b&gt;Netflix el 15 de enero de 2027&lt;/b&gt; con una historia en la que el golpe pone a prueba tanto las lealtades de sus participantes como una relación sentimental.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10476" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="10476"&gt;Robert Pattinson&lt;/a&gt; interpreta a Noah, un antiguo capitán del ejército que encuentra dificultades para adaptarse a la vida civil. Christian Carter, un experimentado ladrón al que da vida &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3498" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3498"&gt;Denzel Washington&lt;/a&gt;, lo recluta para asaltar el banco más rico de Manhattan. El problema es que Rose, la novia de Noah, trabaja allí como cajera. Entre el plan de Christian y su vínculo con ella, Noah tendrá que decidir en quién puede confiar para salir con vida.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/kAQ5popqFes" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=kAQ5popqFes"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un atraco contado desde el punto de vista de Noah&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La narración adopta una estructura no lineal y sigue casi por completo la perspectiva del personaje de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10476" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="10476"&gt;Robert Pattinson&lt;/a&gt;. En una &lt;a href="https://www.netflix.com/tudum/articles/the-take-release-date-cast-news"&gt;entrevista con Tudum&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=56064" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="56064"&gt;Fernando Meirelles&lt;/a&gt; explica que el espectador solo dispone de la información que conoce Noah. Esa limitación convierte la confianza en una pieza central del relato, que combina el suspense del robo con la historia de amor.
-&lt;/p&gt;
-&lt;p&gt;El guion está firmado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=109284" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="109284"&gt;Simon Kinberg&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=226523" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="226523"&gt;Danai Gurira&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=9666" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="9666"&gt;Sean Harris&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=38956" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="38956"&gt;Moisés Arias&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=41170" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="41170"&gt;Justin Kirk&lt;/a&gt; completan el reparto de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=77716" class="am-entity-link" data-tipo="indie" data-id="77716"&gt;Perspectiva&lt;/a&gt;&lt;/i&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48036"/>
-    <published>2026-12-24T13:31:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48037</id>
-    <title>Scarlett Johansson describe el intenso rodaje de “Scapegoat”, lo nuevo de Ari Aster</title>
-    <updated>2026-12-24T16:30:48+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48037.jpg" class="img-responsive center-block am-content-img-noticia" alt="Scarlett Johansson describe el intenso rodaje de “Scapegoat”, lo nuevo de Ari Aster" title="Scarlett Johansson describe el intenso rodaje de “Scapegoat”, lo nuevo de Ari Aster" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=3026" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="3026"&gt;Scarlett Johansson&lt;/a&gt; está rodando en Nueva York &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49914" class="am-entity-link" data-tipo="pelicula" data-id="49914"&gt;Scapegoat&lt;/a&gt;&lt;/i&gt;, la nueva película de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=468692" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="468692"&gt;Ari Aster&lt;/a&gt;. En una &lt;a href="https://ew.com/scarlett-johansson-explains-finally-making-horror-movie-the-exorcist-martyrs-exclusive-12377955"&gt;entrevista exclusiva con Entertainment Weekly&lt;/a&gt;, la actriz describe una experiencia exigente.
-&lt;br&gt;
-&lt;br&gt;&lt;b&gt;“Es un rodaje intenso. Cada día pienso: no sé cómo voy a terminar esta película”&lt;/b&gt;, explica Johansson. Cuando acabe, le gustaría desconectar con un baño de sonido o una sesión de privación sensorial.
-&lt;br&gt;
-&lt;br&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49914" class="am-entity-link" data-tipo="pelicula" data-id="49914"&gt;Scapegoat&lt;/a&gt;&lt;/i&gt; reúne también a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436140" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="436140"&gt;Jacob Elordi&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2182" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2182"&gt;Jude Law&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=33180" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="33180"&gt;Ella Purnell&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30509" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30509"&gt;Caleb Landry Jones&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=472512" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="472512"&gt;Himesh Patel&lt;/a&gt; se incorporó recientemente al reparto para sustituir a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=210988" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="210988"&gt;Samba Schutte&lt;/a&gt;, que abandonó la producción por un conflicto de agenda.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=468692" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="468692"&gt;Ari Aster&lt;/a&gt; firma asimismo el guion de este proyecto de A24 y Square Peg, con su colaborador habitual &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=586452" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="586452"&gt;Lars Knudsen&lt;/a&gt; entre los productores. La historia sigue sin una sinopsis oficial y la película todavía no tiene fecha de estreno anunciada.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48037"/>
-    <published>2026-12-24T16:30:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48038</id>
-    <title>¡Feliz Navidad, abandomovieros! Otra Nochebuena juntos</title>
-    <updated>2026-12-24T19:13:57+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48038.jpg" /&gt;&lt;/p&gt;Nos hemos puesto a releer nuestras felicitaciones antiguas y, en &lt;a href="https://www.abandomoviez.net/noticia.php?film=15"&gt;la de 2003&lt;/a&gt;, ya os estábamos dando la lata con los langostinos. Más de veinte años después, aquí seguimos. Con otras películas de las que hablar, unos cuantos cambios en la web y la misma ilusión por asomarnos cada día a ver quién anda por aquí.
-&lt;br /&gt;
-&lt;br /&gt;Hay nicks que ya nos resultan familiares, aunque no nos hayamos visto nunca la cara. Gente que lleva años entrando, que desaparece una temporada y vuelve, que recomienda una película o encuentra tiempo para contestar a otro usuario. Releyendo aquellas noticias, también nos hemos quedado un rato en los comentarios: entre las bromas había muchos saludos de gente que se reconocía de un año para otro. Da gusto encontrarse eso.
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Gracias a quienes hacéis posible Abandomoviez cada día&lt;/b&gt;: a los moderadores y colaboradores, a quienes completáis fichas, escribís críticas, enviáis curiosidades o nos avisáis cuando metemos la pata. Y a quienes simplemente entráis a leer. No hace falta dejar un comentario para formar parte de este sitio.
-&lt;br /&gt;
-&lt;br /&gt;Este año nos apetecía pediros un pequeño recuerdo: si os pasáis por los comentarios, contadnos cómo llegasteis a la web o qué os viene a la cabeza al pensar en vuestros primeros días por aquí. Seguro que sale alguna historia que merece la pena rescatar.
-&lt;br /&gt;
-&lt;br /&gt;Os deseamos una buena noche con los vuestros, con sobremesa larga, alguna risa y una película si el cuerpo lo pide. Un abrazo también a quienes os toque trabajar, estéis lejos de casa o este año no tengáis demasiadas ganas de celebraciones. Ojalá encontréis un rato agradable a vuestra manera.
-&lt;br /&gt;
-&lt;br /&gt;Y ahora sí: disfrutad, cuidad a los vuestros y &lt;b&gt;ojo con los langostinos, que el aviso ya tiene tradición&lt;/b&gt;. Mañana nos vemos por aquí, con o sin resaca. ¡Feliz Navidad, abandomovieros, y un abrazo muy fuerte de todo el equipo!</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48038"/>
-    <published>2026-12-24T19:13:57+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48039</id>
     <title>La nueva serie de “Harry Potter” ya está disponible en HBO Max con sus dos primeros episodios</title>
@@ -463,5 +371,80 @@
 &lt;br /&gt;La serie adapta las novelas criminales de Viveca Sten. Su primera entrega superó los &lt;b&gt;38 millones de visualizaciones&lt;/b&gt; y entró en el top diez de 84 países, según &lt;a href="https://about.netflix.com/en/news/netflix-reveals-premiere-date-for-season-2-of-swedish-crime-hit-the-are-murders"&gt;Netflix&lt;/a&gt;. La nueva temporada incorpora a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=272174"&gt;Simon J. Berger&lt;/a&gt; y está dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=656537"&gt;Joakim Eliasson&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=916035"&gt;Johan Lundin&lt;/a&gt;.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48054"/>
     <published>2026-12-27T17:19:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48055</id>
+    <title>Taquilla USA: “Vengadores: Doomsday” lidera con 118 millones y “Jumanji” debuta con 56 millones</title>
+    <updated>2026-12-27T19:57:15+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48055.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; mantiene el primer puesto de la taquilla de Estados Unidos y Canadá con &lt;b&gt;118 millones de dólares durante el fin de semana del 25 al 27 de diciembre&lt;/b&gt;. Las estimaciones del domingo recogidas por &lt;a href="https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"&gt;Variety&lt;/a&gt; sitúan a Marvel por delante de todos los estrenos navideños, pese a una caída del 68% respecto a su apertura.
+&lt;br /&gt;
+&lt;br /&gt;La película ya acumula &lt;b&gt;unos 637 millones en Norteamérica y 1.540 millones en todo el mundo&lt;/b&gt; después de dos fines de semana. Ese recorrido la convierte en el segundo mayor lanzamiento del año en el mercado norteamericano. El descenso es pronunciado, pero parte de un estreno de 365 millones que había concentrado una enorme demanda inicial.
+&lt;br /&gt;
+&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40829"&gt;Jumanji: Mundo abierto&lt;/a&gt;&lt;/i&gt; entra segunda con &lt;b&gt;56 millones&lt;/b&gt;. A ellos añade 58 millones de otros mercados, para un arranque mundial de 114 millones. La aventura vuelve a reunir a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=8086"&gt;Dwayne Johnson&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=6680"&gt;Kevin Hart&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7357"&gt;Jack Black&lt;/a&gt;, esta vez con el juego invadiendo el mundo real. Su debut queda por debajo de la anterior entrega, aunque las vacaciones todavía le ofrecen un amplio margen de recorrido.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;“Dune” resiste mejor la caída y “Licántropo” encuentra su hueco&lt;/b&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;&lt;/i&gt; ocupa el tercer puesto con &lt;b&gt;39,3 millones&lt;/b&gt; y cede un 50% en su segundo fin de semana, una bajada más moderada que la de Marvel. La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58228"&gt;Denis Villeneuve&lt;/a&gt; alcanza los 348,8 millones mundiales.
+&lt;br /&gt;
+&lt;br /&gt;El estreno de terror es &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, cuarta con &lt;b&gt;20 millones&lt;/b&gt;. La nueva película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt; mejora las previsiones del sábado y se acerca a los 21,6 millones del primer fin de semana de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=33417"&gt;Nosferatu&lt;/a&gt;&lt;/i&gt;. Con un presupuesto de 50 millones, obtiene una B en CinemaScore, por encima de la B- de su anterior película.
+&lt;br /&gt;
+&lt;br /&gt;Cierra los cinco primeros puestos &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=64648"&gt;Angry Birds 3: La película&lt;/a&gt;&lt;/i&gt;, con 9,65 millones durante el fin de semana y 16,9 millones desde su estreno del miércoles, según la actualización de &lt;a href="https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"&gt;Deadline&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;PuestoPelículaFin de semana (dólares)1&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;118 millones2&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40829"&gt;Jumanji: Mundo abierto&lt;/a&gt;56 millones3&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;39,3 millones4&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;20 millones5&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=64648"&gt;Angry Birds 3: La película&lt;/a&gt;9,65 millones</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48055"/>
+    <published>2026-12-27T19:57:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48056</id>
+    <title>“GROTESQQQUE” ya está en Netflix con una historia de vampiros de 28 minutos</title>
+    <updated>2026-12-27T20:54:32+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48056_grotesqqque_20261227.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=52738" class="am-entity-link" data-tipo="pelicula" data-id="52738"&gt;GROTESQQQUE&lt;/a&gt; ya está disponible en &lt;a href="https://www.netflix.com/es/title/83185761" target="_blank" rel="noopener noreferrer"&gt;Netflix España&lt;/a&gt;. &lt;b&gt;“Nocturno: noche grotesca” dura 28 minutos&lt;/b&gt; y es una de las tres historias independientes de esta antología de animación, que la plataforma permite ver por separado.
+&lt;/p&gt;
+&lt;p&gt;Su protagonista es Ayame, una vampira que convive con tres chicas a las que ha transformado en un mundo donde los humanos han desaparecido. Los cambios que empieza a experimentar Ayame amenazan con romper su convivencia.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/8jOO9ONJr3M" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=8jOO9ONJr3M"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Tres historias para elegir por dónde empezar&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La antología también ofrece &lt;/p&gt;&lt;p&gt;&lt;i&gt;Á(E)LIENS&lt;/i&gt;, de 41 minutos, sobre una extraterrestre que busca amigos en la Tierra con ayuda de un funcionario, y &lt;i&gt;YOROSHIKU★GIRL&lt;/i&gt;, de 35 minutos, centrada en una joven atrapada en una competición mortal entre mujeres.
+&lt;/p&gt;
+&lt;p&gt;El proyecto está impulsado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=947577" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="947577"&gt;Atsushi Nishigori&lt;/a&gt; y animado por &lt;b&gt;CloverWorks&lt;/b&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=291395" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="291395"&gt;Takahiro Miura&lt;/a&gt; al frente del segundo relato. Concebida como una película para su estreno en los cines japoneses, aquí llega dividida en tres episodios y con doblaje en castellano.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48056"/>
+    <published>2026-12-27T20:54:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48057</id>
+    <title>David Fincher sigue renegando de su debut cinematográfico: “Alien 3”</title>
+    <updated>2026-12-27T20:57:00+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48057_alien3_20261227.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52502"&gt;David Fincher&lt;/a&gt; sigue sin saber muy bien dónde meterse cuando alguien le dice que le gusta &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=19"&gt;Alien 3&lt;/a&gt;. Durante una charla con el reparto de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48591"&gt;Las nuevas desventuras de Cliff Booth&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=386427"&gt;Corey Fogelmanis&lt;/a&gt; defendió la tercera entrega de la saga y el cineasta respondió &lt;b&gt;cubriéndose la cara con las manos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La conversación forma parte de &lt;a href="https://www.netflix.com/es/title/84256718" rel="noopener noreferrer" target="_blank"&gt;&lt;i&gt;Leyendas de Hollywood (y otras historias)&lt;/i&gt;&lt;/a&gt;, el especial de Netflix que reúne al director con sus actores. Fogelmanis destacó las interpretaciones de la película de 1992, que describió como nacidas &lt;b&gt;“del alma”&lt;/b&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4027"&gt;Brad Pitt&lt;/a&gt; se sumó a la broma recordando que Fincher había sido despedido tres veces de aquella producción: &lt;i&gt;“No te pueden despedir más veces de una misma película”&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Un debut del que Fincher sigue distanciado&lt;/b&gt;El elogio toca una de las experiencias más amargas de su carrera. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=19"&gt;Alien 3&lt;/a&gt; fue su primer largometraje y quedó marcado por los cambios de guion y los conflictos con el estudio. La posterior versión ampliada de 2003, conocida como &lt;i&gt;Assembly Cut&lt;/i&gt;, tampoco contó con su participación.
+&lt;br /&gt;
+&lt;br /&gt;El mes pasado, Fincher &lt;a href="https://www.abandomoviez.net/noticia.php?film=47741"&gt;recordaba el planteamiento que había defendido para Ripley&lt;/a&gt;: enfrentarse al xenomorfo junto a unos presos a los que nadie acudiría a rescatar. Aquella idea dejaba atrás el despliegue militar para encerrar a sus personajes en una colonia penitenciaria, sin armas ni ayuda exterior.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48057"/>
+    <published>2026-12-27T20:57:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48058</id>
+    <title>Las críticas de Skullboo:  “Klara y el sol” o como acabar con una insolación de azúcar</title>
+    <updated>2026-12-27T20:59:59+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48058.jpg" /&gt;&lt;/p&gt;Saludos, mortales. Soy &lt;b&gt;Skullboo&lt;/b&gt; y he terminado  &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45190"&gt;Klara y el sol&lt;/a&gt;&lt;/i&gt; con la sensación de haberme bebido un litro de zumo de flores mientras alguien me repetía que la vida es maravillosa. Os podéis imaginar cómo le sienta eso a un esqueleto.
+&lt;br /&gt;
+&lt;br /&gt;La película adapta la novela de Kazuo Ishiguro y sigue a Klara, una «amiga artificial» interpretada por &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=340246"&gt;Jenna Ortega&lt;/a&gt;&lt;/b&gt;. Funciona con energía solar, observa a los humanos con curiosidad y acaba acompañando a Josie, una adolescente enferma. La idea tiene gancho: una máquina creada para hacer compañía llega a una familia que, precisamente, no sabe muy bien cómo cuidarse entre sí.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Demasiado azúcar para tanta sombra&lt;/b&gt;Hay momentos en los que la mirada inocente de Klara y ese mundo de colores casi de cuento me recordaron a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=15160"&gt;Amélie&lt;/a&gt;&lt;/i&gt;. También hay preguntas bastante menos amables bajo la superficie: qué significa comprar compañía, cuánto vale una persona cuando deja de ser útil y qué estamos dispuestos a hacer por alguien a quien queremos. Ahí había material para una película con una sonrisa en la cara y un pequeño puñal escondido en la espalda.
+&lt;br /&gt;
+&lt;br /&gt;Pero &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=87880"&gt;Taika Waititi&lt;/a&gt;&lt;/b&gt; prefiere la sonrisa. Cada vez que la historia se acerca a algo incómodo, llega una ocurrencia, una imagen bonita o un empujoncito emocional para que no nos quedemos demasiado tiempo pensando en ello. Jenna Ortega se entrega a los gestos y la curiosidad de Klara, y el aspecto visual tiene personalidad, pero tanta ternura acaba empachando. La película quiere conmoverme con tanta insistencia que llega un momento en que me entran ganas de pedirle un vaso de agua.
+&lt;br /&gt;
+&lt;br /&gt;Y eso es lo que más me fastidia: &lt;i&gt;Klara y el sol&lt;/i&gt; tiene ideas originales. Me habría gustado que confiara más en ellas, que dejara asomar algo de mala leche detrás de su fachada luminosa. Su mundo invita a hacer preguntas; la película parece más interesada en abrazarnos antes de que terminemos de formularlas.
+&lt;br /&gt;
+&lt;br /&gt;   
+&lt;br /&gt;&lt;b&gt;Veredicto de Skullboo&lt;/b&gt;Le doy un &lt;b&gt;5&lt;/b&gt; porque su punto de partida, Klara y algunos hallazgos visuales merecen el aprobado. Pero he salido de ella recordando más el empacho que las preguntas que planteaba. Con un poco menos de azúcar y algo más de veneno, quizá habría brillado de verdad.
+&lt;br /&gt;&lt;b&gt;☠️☠️☠️☆☆ — 5/10&lt;/b&gt;Ahora, si me disculpáis, voy a ponerme a la sombra. He tenido sol suficiente para una temporada.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48058"/>
+    <published>2026-12-27T20:59:59+00:00</published>
   </entry>
 </feed>
