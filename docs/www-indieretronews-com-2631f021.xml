@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-27T20:05:36+00:00</updated>
+  <updated>2026-12-28T20:50:52+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,102 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6396575500449179997</id>
-    <title>Xenon 2 Megablast - Manic retro shoot 'em up gets a 50fps Amiga AGA patch via sviru</title>
-    <updated>2026-12-22T14:20:16+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgi4y0_gDmGV2PNiDHX_K1MuKOv2t-H7H74FKrp9tKty6EcnaEJLDuw0qKPUf_B5ktrivEAML9P6lOSsJNvK6vLG9fO59QBx57tBQaUYN5k_XaY36bEbBc9tbO5G9Fl4fbWCqYsOvm6DDoaJtZDWZA4UrkPVQuURecklaAFo0b4H82RcNwziXXv6WCvVmg/w640-h386/Clipboard01.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6396575500449179997" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;If you spent the year 1989 blasting your way through Xenon 2: Megablast—the iconic shoot-'em-up from The Bitmap Brothers that landed on everything from the Amiga and Atari ST to the IBM PC, Sega Master System, Mega Drive, and Sharp X68000—then there is a major new upgrade worth checking out over on the English Amiga Board (EAB) forums. Developer sviru, working alongside AI tools, has disassembled the classic Amiga shooter and completely rewritten its in-game rendering engine to deliver a silky-smooth 50fps AGA patch.&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/9H6FCmNhJcs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=9H6FCmNhJcs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to Sviru, this is an enhanced patch that tears down the classic shoot-'em-up's old rendering bottlenecks by disassembling the game and rewriting its in-game drawing code. Amiga players get roughly triple the smoothness—48 to 50 frames a second instead of the original 17—paired with a taller 270-line view that adds 70 extra lines ahead where both your ship and shots can actually reach, all without altering the core game pace. Furthermore, the patch splits the background and objects into separate AGA layers so terrain only redraws once per game step rather than every frame, pairs a faster tile loop with extra screen buffers and wide AGA display fetches, skips work on off-screen objects, and delivers roughly 75% more drawing headroom from optimisation alone—complete with an F9 toggle so you can flip the upgrade on and off mid-fight to spot the difference live.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://eab.abime.net/showthread.php?t=125024"&gt;Discussion&lt;/a&gt; 2) &lt;a href="https://sviru007.github.io/amiga-50fps/xenon2.html"&gt;Website&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/xenon-2-megablast-manic-retro-shoot-em.html"/>
-    <published>2026-12-22T14:20:16+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1087069232990076919</id>
-    <title>Alex Kidd GX in a Miracle AI World GX – An AI conversion bringing the SMS classic over to the Amstrad GX4000! [UPDATE]</title>
-    <updated>2026-12-22T14:37:01+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcdVZFO32qH_52DAxPx6KqxyY8JE6_RRFrijOX2pxYQov4DO1txnt_J31IQsAZ-EWVTNxdqESXqkHxgwssDV4dQZvhyyvvfpb8MkrKpOEub6IqXKcnr13AF65-FBIR8um4FEAitF6IGxm_WxF4fr14YqTZ5gNlyAYgO1wyaAExo7pTanR36-Xn6v0-Ohg/w640-h478/alexxx.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1087069232990076919" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Overange has sparked quite a stir in the Amstrad scene by bringing SEGA’s classic Alex Kidd in Miracle World to the 64K CPC464 Plus and Amstrad GX4000 under the title Alex Kidd GX. What began some months ago as a simple experiment to see how hard it would be to convert a Master System title has quickly snowballed into a full-blown port featuring all 17 original levels. Built on top of the Sonic GX engine—courtesy of NoRecess464 and the Condense team—the game isn't running through clunky emulation, but is instead has been rewritten from the ground up in native Z80 assembly to work within the GX4000's specific hardware and memory bank limits.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/-NJxeXEce8A" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=-NJxeXEce8A"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The real twist behind this rapid progress, however, is how the code is actually being written. Overange has been completely upfront about relying heavily on artificial intelligence to do the programming grunt work. Using ChatGPT to help brainstorm tasks and draft instructions, the developer hands the heavy lifting over to Anthropic’s Claude to generate the game code. Overange acts as the quality assurance tester, running the builds on both the WinAPE emulator and real GX4000 hardware via PicoCart and Flash cartridges, then feeding screenshots, video clips, and bug reports back to the AI to refine the game.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheZh4gSmpvOVG9zB0YKkOzuAcakl6lmZl1-WRI3cdFwvU2laxfJtrU3Byxcqdsyinn5Il7RbxcGe_shLj4bGXf-U-1l2Z81MXEBegkByRg2MQOJHB46AUMB62YbgG0EFKTxBR14JOX0hPMogdB2yq5bzTvN8e9wXMB0X6Ud5EfZq4oz9mgk3M1M5mtzDg/s645/7068bbb844a8ebaef0ac99426693a2672df46579.png"&gt;&lt;img border="0" data-original-height="490" data-original-width="645" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheZh4gSmpvOVG9zB0YKkOzuAcakl6lmZl1-WRI3cdFwvU2laxfJtrU3Byxcqdsyinn5Il7RbxcGe_shLj4bGXf-U-1l2Z81MXEBegkByRg2MQOJHB46AUMB62YbgG0EFKTxBR14JOX0hPMogdB2yq5bzTvN8e9wXMB0X6Ud5EfZq4oz9mgk3M1M5mtzDg/w640-h486/7068bbb844a8ebaef0ac99426693a2672df46579.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;While using AI to write code is nothing new, Overange recently experienced a jaw-dropping moment that showed just how autonomous these tools have become. After reporting a glitch, Claude requested direct access to the developer's PC to investigate the issue firsthand. Without being told which drive or folder the software was hidden in, the AI took control of the mouse cursor, tracked down the WinAPE emulator on its own, booted up the ROM, and literally played through the tricky section of the game to recreate the bug. It is a slightly eerie yet fascinating glimpse into the future of retro development, proving that human creativity paired with machine autonomy can change the way we think of game development in this modern age.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://overange.itch.io/alex-kidd-gx"&gt;Source&lt;/a&gt;  [RELEASED]&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/11/alex-kidd-gx-in-miracle-ai-world-gx-ai.html"/>
-    <published>2026-12-22T14:37:01+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-3843952563122363033</id>
-    <title>Christmas Defender -  Defender-inspired game for the Amiga via AI/qupe75</title>
-    <updated>2026-12-23T12:39:20+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCPMgOHHAj13XeAvcCR1CZ47O7f-TaO9hQ7Lv8nDKv32X0byq9a43FEPkjXBmQU3dih3QbZ_IQODmSWjZm8g83-420EbZrPFV_RtdgK5Io8PXbfzo8A0E4BAfnAapZiiSLD4Ui1b-tYLAZxSfoM1Hss6K9Ajx7EegkztwDPu67INvdzTL_t7FvivAs3Is/w640-h514/christmas%20defender.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-3843952563122363033" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Christmas Defender - Amiga, a festive horizontal shoot 'em up from developer qupe75, has arrived on itch.io just in time for the Christmas festivities. Drawing on Defender's formula, the game puts players behind the reins with Santa and his reindeer across 40 stages and five themed worlds, racing to recover scattered gifts while dodging thieving elves and five animated bosses. Built with AI-assisted code and graphics for AGA hardware—aimed at a Commodore Amiga A1200 or compatible setup with a 68020-class CPU, 2 MB Chip RAM, PAL display, and joystick—it pairs brisk bidirectional scrolling with tense delivery runs where careless fire can ruin parcels and leave householders fuming.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFFztMECeCtLYMOy4NeR434sVq-I_shCYzgwHv6YQmqZXAlKYa6IC0KwIlU5GJxrHrPmGROchVOuT3JnAglTu0uIL5W5m2JSYrqBjzYSTb3H6b5kvNJCVowd-aSFGEH6tkkmiYKYQ_idOJ5eJUK6dxH1AVF4dupuAhNJ4cob7UcXnyQopRD6yKZ1E8moY/s704/acPQ6e.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="566" data-original-width="704" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFFztMECeCtLYMOy4NeR434sVq-I_shCYzgwHv6YQmqZXAlKYa6IC0KwIlU5GJxrHrPmGROchVOuT3JnAglTu0uIL5W5m2JSYrqBjzYSTb3H6b5kvNJCVowd-aSFGEH6tkkmiYKYQ_idOJ5eJUK6dxH1AVF4dupuAhNJ4cob7UcXnyQopRD6yKZ1E8moY/w640-h514/acPQ6e.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;You have 150 presents to track down and drop off, backed by weapon upgrades, power-ups, screen-clearing Christmas crackers, score-based extra lives, three continues, a high-score table, 16 unlockable achievements, and two endings. Presentation includes parallax scrolling, falling snow, individual 24-bit AGA palettes per world, full-colour screens, and a festive audio, giving both real Amigas and emulators something lively to chew through over the holidays. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Graphics&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://qupe75.itch.io/christmas-defender"&gt;Source &lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/christmas-defender-defender-inspired.html"/>
-    <published>2026-12-23T12:39:20+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1572076144816718558</id>
-    <title>Aircorgi - A Fort Apocalypse meets Airwolf kind of game for the Amiga, Atari 8-bit and C64 by AI/CorgiMind</title>
-    <updated>2026-12-23T14:31:17+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivrQbXGicPBVhyphenhyphenkv3G1T92hbZe_lS-h-z6pCryKhBGu9Uuehvysl7I054iSIHoBuHkeYnE2vVbWJnmsR9CEujmZC_WNfVv42J-WBoMjxS3MMoD4E0bVhcS0OVDO2wpcKcFxz6xGXPd8QK0rLY9UuF7DizTNQDFcEAPE88eJrWAyYN3UIRcb0J5K4YddR0/w640-h436/air.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1572076144816718558" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Aircorgi: Tank's Cavern Rescue, a new release from CorgiMind for the Amiga AGA, Atari 8-bit, and Commodore 64, mashes it up with Fort Apocalypse and Airwolf with a corgi in the cockpit. Born out of fond childhood cave runs—and the lingering urge to hurl a joystick at the wall—the project arrives about 40 years late to settle a few old scores. You fly a helicopter with a single spare seat as Tank the corgi, starting by lifting a rabbit off a ledge and getting both of you back to the base roof before chasing down 12 more animals across 30 rooms.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/s4pVlDjaP_Q" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=s4pVlDjaP_Q"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Getting everyone home takes timing against 21 armoured turrets, patrol drones, hunters, sentry guns, and mines, plus shooting through energy barriers before they seal back up and waiting on gates. Grazing a cavern wall won't end your run and enemy fire chews through your shield, though flying into a mine is still on you—and lining up a close-range shot on a room's flashing kill switch triples how often the turrets fire. NORMAL limits downdrafts to two rooms, EASY keeps those gusts while softening enemy damage, and OLDSKL drops a constant downdraft into every room for players who miss the bite of Airwolf, all on a three-life bank with an extra life at 5,000 points.&lt;/p&gt;&lt;p&gt;&lt;b&gt;How it was made according to the creator&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;I designed Aircorgi and worked with Claude Code on the assembly. I’m also the rather demanding QA department. I’ve flown Tank into a lot of walls so you don’t have to.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://corgimind.itch.io/aircorgi"&gt; Source &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/aircorgi-fort-apocalypse-meets-airwolf.html"/>
-    <published>2026-12-23T14:31:17+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-879124110014892108</id>
-    <title>The Secret of Monkey Island project for the Commodore 64 looks incredible, and it's nearly here!</title>
-    <updated>2026-12-23T16:39:12+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB_S6CkRBvHTP_-Jw7YY5NcPY152pk6oqsKOOC_3bAaIwLytQwU7GfWnBVTmWMAbsXegRXCM-Xqjw7l2OFYE_xf5R6_MUeSOVs8_5VCNY5g6U0-eG3A7RPdtP-k57lHUIJ15yR2txMFP9gT6d5ms3pfxQv7GbePhVrzO_l0uCAKiNQwZQBEbDh6txenDE/w640-h396/secret.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-879124110014892108" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;The Secret of Monkey Island is getting a full Commodore 64 conversion from Joachim Ljunggren (The Sarge), Andreas Larsson (Jackasser), and Benni Dibb (Nordischsound), and early signs suggest it's going to be a stunner. Ljunggren is taking on the mammoth job of hand-drawing every backdrop, animation, and character for the classic hardware, backed up by Larsson on code and Dibb on music. While there's still no firm release date other than it's nearly done, the new artwork and gameplay footage keeps Adventure fans on the edge of their seats.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;On the development front, the team says the whole adventure is already playable from opening to credits with some minor things to fix, with every room and room animation finished in painstaking pixel art. Nearly all the interactive items are in place as well. What's left before launch is wrapping up the animation editor so character sprites can get going, and bring in some extra ambience to fill out of silent parts in the game.&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;So watch this space for more as this is coming very soon to a C64 near you!&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://pixeldust.se/#projekt/vmwacprwyljr"&gt;Website  &lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/the-secret-of-monkey-island-project-for.html"/>
-    <published>2026-12-23T16:39:12+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-1300635683293914742</id>
-    <title>Toki C64 Remastered - Another big hitter appears on IndieRetroNews it looks AWESOME! (Download NOW)</title>
-    <updated>2026-12-23T17:59:38+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfaXjmb-7rGdgtfjLFPIHpTwHWKMGqXRebLBe2_qdpbzJIcmQZlUs_uiJjMEjdrSibkVVya2CHHGBjwLlSZ0IHO13YmpuVnosHLT8Fps-FWH1Vj_-cC1yv0WxK1Vim5PpWXg2JcxJuBmmfDm0kH0tnks6LBpQcWScDuQj2lTcTFz3odnTU6V7849D2IcE/w640-h320/toki.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-1300635683293914742" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Toki was an awesome arcade shooter platformer that was released way back in 1989 by a designer by the name of Akira Sakuma for systems such as the NES, Sega Mega Drive, Atari Lynx, Atari ST, Amiga &amp;amp; Commodore 64. In it you played as an enhanced Ape transformed from a Human that could shoot energy balls from his mouth defeating strange creatures and finally an evil Wizard. Well If you remember this truly great game, you'll be pleased to know that as a Christmas week special, Toki C64 Remastered has appeared! A radical overhaul of the 1991 conversion of Toki for the Commodore 64&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/p-a9kx5_fhQ" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=p-a9kx5_fhQ"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;When Ocean originally brought TAD's arcade hit (JuJu Densetsu) home in 1991, the C64 cartridge was decent enough on the surface, even borrowing solid backgrounds and music from the Amiga release, yet rough, washed-out sprites, thin audio, hair-trigger controls, dodgy collision detection, and stray bugs often robbed players of lives for no good reason. That frustration is exactly what pushed retro developer and Zzap! Italia journalist Davide Bottino to begin the project on February 6, 2023. Rather than starting from a blank slate to chase a pixel-for-pixel coin-op clone, Bottino set out to take Ocean's 1991 code and turn it into the polished release the studio might have delivered given extra time and resources, eventually teaming up with a crew of talented C64 scene coders to get it across the finish line.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkZdz-2fxJlQwDt62MrRsBvwZPaUWChqD9eRx2vV2A2xc619IQNp5tx_S1mzcOQMJjqerq3V7EOWcUqIE2lYgWqtFMchRy41vfM0ef7LngQznslbeP9tMoYYYtdm7VpgaB2Upfqikx31TWdv9uPvGK0XV2x7DYKHo2WlF9z4b4uDpBucWwO_cGNlGK8rE/s1928/fau9AP.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="636" data-original-width="1928" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkZdz-2fxJlQwDt62MrRsBvwZPaUWChqD9eRx2vV2A2xc619IQNp5tx_S1mzcOQMJjqerq3V7EOWcUqIE2lYgWqtFMchRy41vfM0ef7LngQznslbeP9tMoYYYtdm7VpgaB2Upfqikx31TWdv9uPvGK0XV2x7DYKHo2WlF9z4b4uDpBucWwO_cGNlGK8rE/w640-h212/fau9AP.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZVwp3x21hHTAOhim6JDxPeRF6765YDQUYuxUfrklUbFNYkBhEO3du0gCrlgfqxItNjZN005CMnbtqHPuOmdsoKKI5qJnuFZff-Yb-ILhVI4so8LKGfOKPxGO13WUzR0rdL0mnrFBgPoTDvcHdSmDyPEJ2KWNoMxuDBnVwoyVM0qk1vBimYxAckdkIpOg/s1928/BGoUrD.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="636" data-original-width="1928" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZVwp3x21hHTAOhim6JDxPeRF6765YDQUYuxUfrklUbFNYkBhEO3du0gCrlgfqxItNjZN005CMnbtqHPuOmdsoKKI5qJnuFZff-Yb-ILhVI4so8LKGfOKPxGO13WUzR0rdL0mnrFBgPoTDvcHdSmDyPEJ2KWNoMxuDBnVwoyVM0qk1vBimYxAckdkIpOg/w640-h212/BGoUrD.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIt3VOi5WrQL4nZMZt-816OOIYfWvcbO59903Ukf9w5chzUzqMOJVQZWuA-Lr8_9Xhb25CZbrJqTUAbu5PegD9JMSzhinuN6XgcWhIGa_Hq4dk42cmy9-JIu6CuhHQ202sn_5kYV2q2XvRvAD1ozCnhX6_-SIwjKEMMxi7fMA8eIWqyhvxpuo5fnfa9TE/s1928/b3qjo6.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="636" data-original-width="1928" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIt3VOi5WrQL4nZMZt-816OOIYfWvcbO59903Ukf9w5chzUzqMOJVQZWuA-Lr8_9Xhb25CZbrJqTUAbu5PegD9JMSzhinuN6XgcWhIGa_Hq4dk42cmy9-JIu6CuhHQ202sn_5kYV2q2XvRvAD1ozCnhX6_-SIwjKEMMxi7fMA8eIWqyhvxpuo5fnfa9TE/w640-h212/b3qjo6.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;The finished overhaul touches virtually everything you see, hear, and play. Sprites and backdrops have been redrawn to match the arcade vibe alongside coin-op music and most of the original sound effects, while gameplay gets a major tune-up with punchier shooting, proper head stomps, fairer collisions, two-button jumping, reworked bosses for the first two levels, and four bug-free difficulty modes ranging from Easy to Very Hard—all wrapped up with an animated intro, intermission map, continue screen, ending sequence, and options menu... And that's a just a small taste of what's on offer, so head on over to the link below and check it out, you'll be glad you did!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Credits&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Toki C64 Remastered (2026)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Project and graphics: Davide Bottino&lt;/li&gt;&lt;li&gt;Disassembly and coding (in order of joining): Mariano Cigliano, Pasquale Sannino, Euan Gamble, Knight Rider, Oziphantom, Antonio Savona, CrystalCT, AI tools&lt;/li&gt;&lt;li&gt;Music: Aldo Chiummo&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Toki, original C64 version (Ocean, 1991)&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Coding: Al Dukes&lt;/li&gt;&lt;li&gt;Backgrounds: Bill Harbison&lt;/li&gt;&lt;li&gt;Music: Keith Tinman&lt;/li&gt;&lt;li&gt;Special thanks: Luca Antignano, Martin Piper, David Simmons&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://daves-retro-forge.itch.io/toki-c64-remastered"&gt;Source&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/toki-c64-remastered-another-big-hitter.html"/>
-    <published>2026-12-23T17:59:38+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-8238352408755141543</id>
     <title>Ghouls 'n Ghosts - Modern Vintage Gamer releases a much improved Amiga OCS port of an Arcade classic!</title>
@@ -384,5 +288,167 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/swainy-cockney-geezer-new-zx-spectrum.html"/>
     <published>2026-12-27T20:05:36+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5894176172506191228</id>
+    <title>Rastan - Taito’s 1987 arcade game gets an AI/Sebagiova Amiga AGA conversion</title>
+    <updated>2026-12-28T12:03:47+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZ4aCODcN_EfPUGMUjlh67DUZ7ITMwIJdfFdZV2aWAOGt7z-AMrGWZ4uC79RK-zcHAKpgnYTevYC8w-SJ3Bg4tg7nVUT9hhfZ08Brf05LJaD6SSlqo4fi7c8XJaGllr73P_x1OKiBzqwu4rpUeNOHvRqd25NfitasPQSYvXxi9nsf56Hjr8uEPUFLOvRM/w494-h640/rastan.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5894176172506191228" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Sebagiova has released an AI-assisted fan conversion of Taito's 1987 arcade classic Rastan for the Commodore Amiga 1200. Aimed at AGA machines equipped with Fast RAM and benchmarked at genuine A1200 speeds rather than relying on an overpowered emulator, the port covers all six worlds—each built around the outdoors, a castle, and a guardian's lair—while keeping original enemy waves, traps, weapons, and items intact. Visuals include copper-gradient skies and water, shimmering surfaces, parallax backgrounds, and a custom sprite engine designed to deal with busy screens without bogging down, all squeezed onto two floppy disks via heavy compression alongside an OS-friendly WHDLoad hard-drive release.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/dlufRnp5db0" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=dlufRnp5db0"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Set in a grim fantasy frame, the story follows a reigning King Rastan reminiscing about his earlier life as a ruthless knave who leaned on banditry and murder just to get through lean times before taking a lucrative deal to clear monsters out of Ceim. Battling hordes of mythical foes such as chimeras and harpies, his campaign builds toward a showdown with a massive, fire-breathing red dragon whose magic dominates lesser beasts; once he claims his reward, he sets out to found a kingdom of his own.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Please note, current feedback from readers are mentioning that Rastan's movement is stuttery, and the music is poor. Whereas overall gameplay and converted graphics are cool!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://sebagiova.itch.io/rastan-saga-port-to-amiga-aga"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="5894176172506191228"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/rastan-taitos-1987-arcade-game-gets.html"/>
+    <published>2026-12-28T12:03:47+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5166523599342728876</id>
+    <title>Truxton - A Mega Drive to Amiga AGA conversion has appeared via AI/sviru</title>
+    <updated>2026-12-28T12:35:16+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzNtBs1jodTJsfTX-WPGTafpet1HuKML954ff295n0gqsFYtde4AgTogBMtMSyuH7Luu4bdqY6hQOPQUW_fkTULcGAk0jAI8PvQT7oxsP95jOVTy59LXszTdjlUw5NRgEcmjpC4_asQSDvqFlZ_MGUD_AJkG7cVSv_iXLEZINWAb4UYamrihhs14aeSLM/w640-h586/trux.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5166523599342728876" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Sviru has released a 50 fps WHDLoad AGA conversion of Truxton for the Commodore Amiga, bringing the Sega Mega Drive version of Toaplan's 1988 vertical shooter (known in Japan as Tatsujin) to a system that never got an official port. Originally released in arcades by Taito in Japan and Europe—and distributed by Midway in North America—the game puts pilot Tatsuo in the Super Fighter against Dogurava's Gidan forces invading Borogo, and this release keeps all three weapons at every upgrade tier, skull bombs, big bosses, audio, and 6-bitplane playfield colours, trimming only the side panel to hardware sprites.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/GgtpfYUGkt8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=GgtpfYUGkt8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to Sviru, this project pairs a ground-up AGA engine—about 4,700 lines of 68020 assembler with roughly 6,000 mapped 68000 instructions that let the Amiga run the game logic natively while routing 132 console hardware calls into the new layer. Furthermore it gets even more technical with Triple buffering, 32-bit fetches, interrupt-fed blitter lists, an on-the-fly tile-to-bitplane conversion, and covered-area tracking which help it hold close to 50 fps on a standard A1200 setup (68EC020 with 4 MB fast RAM). In terms of testing there's been more than 20 internal builds, 120-plus tests and measurement scripts, WHDLoad hardware checks, and frame-by-frame replay profiling—see the English Amiga Board Truxton AGA thread for patcher notes and community feedback.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Requirements&lt;/b&gt; : AGA Amiga, 68020+, 2 MB chip RAM + 4 MB fast RAM, WHDLoad, about 3 MB of disk space. And your own Mega Drive / Genesis ROM of the game (524,288 bytes, CRC32 5BD0882D), the patcher checks it for you.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://eab.abime.net/showthread.php?t=125081"&gt;Discussion&lt;/a&gt; 2) &lt;a href="https://sviru007.github.io/amiga-50fps/truxton.html"&gt;Website&lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="5166523599342728876"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/truxton-mega-drive-to-amiga-aga.html"/>
+    <published>2026-12-28T12:35:16+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6169574913049729207</id>
+    <title>Void Lancer - This upcoming Commodore Amiga Shoot 'em up via AI/Snow Team looks rather decent!</title>
+    <updated>2026-12-28T13:11:59+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOZeXiEgN7lK5o5DrlInjx8HN0i7Cx1jj6IjnkgKslm6pQidEB2-cC9PCJNuCBBHW25WtOjnNFOs0ZPHgCdxBEUcfyX0r1hqU2pVULdGoMMj2pVSNzpTgOwNph31BHnGsbKT2naZi1kAnRA21EzxCr1Z-lCQqH-GPI1Tn8U43MVazWNE9uzQ6vxpbMnsE/w640-h456/void.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6169574913049729207" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Snow-Team has unveiled VOID LANCER 3, a brand-new horizontal shoot 'em up scheduled to launch in January 2027 for the Commodore Amiga 1200. Following up two earlier Commodore 64 entries, the single-player AGA title is built to run at 50 frames per second in PAL on a completely stock A1200 with 2 MB of Chip RAM, requiring no accelerators, expansions, or extra memory. Players pilot a lone ship across eight distinct worlds—from a living hive and a bone foundry to lava seas, frozen nights, ruined deserts, the ocean abyss, a flooded gorge, and finally into space toward a hatching Moon—blasting through destructible walls of web, magma, and ice while customizing five weapon systems across three styles each before every stage.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;High quality GIF, takes awhile to load&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ru7yqJKjHzw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ru7yqJKjHzw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Going well beyond the Commodore 64 versions, this one will have parallax scrolling, copper-lit skies, and massive animated bosses at the end of every stage. Furthermore the game will be distributed with self-booting two-disk floppy images, a standard hard disk installer, and a WHDLoad package. As for Audio, floppy users get four-channel tracker music composed for the Amiga's native sound chip, while Amiga gamers running the WHDLoad version from a hard drive with Fast RAM unlock sampled recordings of the full soundtrack. Full details, an original 4:3 gameplay trailer, and launch updates are available on the VOID LANCER 3 official website.&lt;/p&gt;&lt;p&gt;[ Article will be updated when game is launched ]&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://www.voidlancer3.com/"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="6169574913049729207"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/void-lancer-this-upcoming-commodore.html"/>
+    <published>2026-12-28T13:11:59+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-686548990730555280</id>
+    <title>Prince of Persia - A brilliant albeit highly challenging classic comes to the GX4000 via AI/Ixien</title>
+    <updated>2026-12-28T13:37:55+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg10S9B5Gn2YVWrlM922Ry-_-omXwWdE0DJwCiVWVDSyWUG1QUWuTovpyjJDCSgxXTEZEGb9oykCyOCmCiY52oI9KMW7Kuo9slncQo40juwoasScxIHOzJerILzANI9Sd1pKElVB2mxJ0ZRQu5AJU1vBfI6UQSiMtZwuOmc9g9qCBdwxCCDztztn94SDmw/w640-h400/PRINCE.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-686548990730555280" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Ixien has brought Broderbund’s unforgiving classic Prince of Persia over to the Amstrad GX4000, finally cracking a conversion puzzle that sat on the shelf for years. While an Amstrad CPC to GX4000 port had long been talked about, the game’s strict one-hour real-time clock meant a basic patch or level select would have broken the tension—so without proper saving, the project stayed on ice atleast until now. Hardware support from PicoGX changed the equation, turning what would have been a bare-bones wrap into a full overhaul that can be seen in the video below.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/BVIMuFfHbDc" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=BVIMuFfHbDc"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;This release swaps out the old keyboard-shortcut guesswork, offering both English and French editions alongside joypad-friendly controls and a character carousel for high-score names. Players get a new front-end menu and an in-game pause menu to save from Level 2 (rather than Level 3), resume, restart, check the clock, or bail out, backed by faster ROM-based loading and ASIC-driven screen fades that keep animations flowing across the levels. For anyone who finds the game way too difficult, built-in pokes add infinite energy and infinite time.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBBRQ5h7PQSVuep4oTiFj3xkoJgS6FHlPKyL42v6POwHAIsrBhlDvT1hLAu1rV_WuhcjISfuMJJGgkCaQ2zPkQiceLwR9FkNulDgDYiseql50b4ipkjqCPNROh3UTkUh6ktoNLVQRuIkZeXaDykZ-oc4iG-Ukq1Hm_z9Jq2wTEAkEriu3YmUZSAQa79ns/s1458/princeofpersia.jpg"&gt;&lt;img border="0" data-original-height="883" data-original-width="1458" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBBRQ5h7PQSVuep4oTiFj3xkoJgS6FHlPKyL42v6POwHAIsrBhlDvT1hLAu1rV_WuhcjISfuMJJGgkCaQ2zPkQiceLwR9FkNulDgDYiseql50b4ipkjqCPNROh3UTkUh6ktoNLVQRuIkZeXaDykZ-oc4iG-Ukq1Hm_z9Jq2wTEAkEriu3YmUZSAQa79ns/w640-h388/princeofpersia.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;The biggest quality-of-life leap however is sound, with ixien retiring the CPC edition’s notorious single-track limitation in favour of a 22-track, three-channel AY score adapted from MIDI in Arkos Tracker with corrected event triggers and intact sound effects. Updated logos and story screens were also drawn with familiar graphics tools rather than generated, with ixien stressing that AI only assisted on the integration side—even after a PicoGX 1.2.2 firmware hiccup briefly broke saving and caused a few cold sweats.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://forum.cpcwiki.eu/t/games-converted-for-the-gx4000-or-created-for-the-topic/286/235"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="686548990730555280"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/prince-of-persia-brilliant-albeit.html"/>
+    <published>2026-12-28T13:37:55+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-7529709799202322827</id>
+    <title>Blaze and Frost - A modernized Ultra widescreen PC version of an Amiga classic</title>
+    <updated>2026-12-28T20:37:53+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcDYbF__lwp-IC_JZJSNi8I4kPtDMoCY6dviCol3VDXyYgcnobr5EgNWlaBXZTzf8gh7AkefCaoOL3KwXx1qm3ivllBu0PP-Jb28r4GPUMXwixXLy2kJJz8l7129_tWvtCTMhMcAFq-E-id5y7sOHhiz39wcmkdrdjaxsxC-jHv5uZ5zzu-Fqgac6VQtc/w640-h360/Krpacc.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-7529709799202322827" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Almost There Games has released Blaze and Frost on PC, a modern reimplementation of Fire &amp;amp; Ice: The Daring Adventures of Cool Coyote, the celebrated 1992 Amiga platformer from Graftgold and Renegade Software. This latest modernization spans the entire 30-stage campaign across seven settings, such as the frozen Arctic, Scottish castles, underwater caverns, Amazonian rainforests, ancient Inca temples, floating islands, and Egypt's scorching deserts. This is all paired with the original animations, shifting day-and-night cycles, sound effects, the Jason Page soundtrack, widescreen high-resolution play, modern frame rates, fullscreen or windowed support and so much more.&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5YxWs8yI5Qb2XV_LS2wamyFw12XGRiR500gZ94Ru497KFQXMHwjxlarbbVhpf9MOS5FcBSMkQZItk4Z2QyooKSewyVNBerUdutknPwGFtRVzmJ3f_hV8rH_JzrTX5qHyCYUOB-senhNYfrZOwgxMoGckap-OtZE6JEXeWe3sTbUJbQLBXE10mjz0xG3s/s1920/MsUNMX.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="1080" data-original-width="1920" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5YxWs8yI5Qb2XV_LS2wamyFw12XGRiR500gZ94Ru497KFQXMHwjxlarbbVhpf9MOS5FcBSMkQZItk4Z2QyooKSewyVNBerUdutknPwGFtRVzmJ3f_hV8rH_JzrTX5qHyCYUOB-senhNYfrZOwgxMoGckap-OtZE6JEXeWe3sTbUJbQLBXE10mjz0xG3s/w640-h360/MsUNMX.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv3HFUJohUmTGrnd7aW6JbYhiH1xW1ucM1aK5Uqn-zvVgT2z8BYucuYkUX0IroiTjhWtH-couTKz8xyS_uqYNTohIIGPrBBj_UkYnhl8y3TnkucsUGPRTeHHPRKsR70R7q3LaRmkAE1Z61XClRz_ZPG1QJNNRi1RBMX0ayn21ukIRGEXk5kHTqJ_0N7Lg/s1920/X8W_sa.png" imageanchor="1"&gt;&lt;img border="0" data-original-height="1080" data-original-width="1920" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv3HFUJohUmTGrnd7aW6JbYhiH1xW1ucM1aK5Uqn-zvVgT2z8BYucuYkUX0IroiTjhWtH-couTKz8xyS_uqYNTohIIGPrBBj_UkYnhl8y3TnkucsUGPRTeHHPRKsR70R7q3LaRmkAE1Z61XClRz_ZPG1QJNNRi1RBMX0ayn21ukIRGEXk5kHTqJ_0N7Lg/w640-h360/X8W_sa.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;The story goes that the evil fire wizard Suten has broken free and hides on Earth, prompting his rival Glemm to look for a smart, nimble local champion—and after writing off all of humanity, he recruits a blue coyote playing piano in an igloo! Once on the move, players must freeze enemies with ice pellets and smash them before they thaw, gather six key pieces to open each exit, hunt for secret exits, warp portals, and find collectibles. Stranded coyote puppies can also be rescued for extra lives, though their bravery is selective: they'll gladly wade into an army of hostile creatures, yet moving platforms are apparently terrifying.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://almost-there-games.itch.io/blaze-and-frost"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="7529709799202322827"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/blaze-and-frost-modernized-ultra.html"/>
+    <published>2026-12-28T20:37:53+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-7139379095598241230</id>
+    <title>Topscorer - The Football Management Sim for the C64 by Roman Werner &amp; Team</title>
+    <updated>2026-12-28T20:50:52+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMgP1pvkqvouQf27u9aO66iPAktc_PShDqQ3C06ONO0lx2IfEbFPQIukEZMctHQ-LDeXa9mTGV6HeDiWd5X6-vWnFzGiGwn4uTWv7b4BDMyJyLZXbMhr-ok74rk1mZAIJmouKP8MjO0jZrLt3djM1ashz8QWM5fEkFSMqR4ObLuZm3M_F5-ybSAdrx5Nc/w640-h454/Football.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-7139379095598241230" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;If you're a fan of football ( I can't stand it ) , then come and check out Topscorer, an ambitious management sim from developer Roman Werner. Coded in assembly and built specifically for the British game rather than serving as a simple port of his German release Torjäger, the title drops you straight in with a tight budget, an expectant board, and three 20-team divisions to conquer. Beyond balancing the books, expanding your stadium, and bringing fresh talent through a three-tier youth academy, the game also adds a neat little touch with four training minigames, a custom league editor, and a daily newspaper packed with over 100 off-pitch stories. Matchdays are equally unpredictable as well, featuring everything from traffic-delayed referees to chicken-suited streakers!&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/qQuWkrXiyFs" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=qQuWkrXiyFs"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Two years in the making alongside co-designer Timo Weingärtner, Topscorer boasts a top tier pedigree in its presentation. Legendary artist Ogan Kandemiroglu, famous for his iconic Turrican box art, hand-painted the cover from scratch, while the SID chip gets a workout thanks to a new conversion of Chris Hülsbeck’s "Getting There" alongside original music and sound effects by Ben Dibbert. While the art and audio were crafted entirely by human hands, Werner also leaned on AI behind the scenes to untangle tricky memory-management hurdles during coding, assist with bug testing, and polish the English translation. &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://romwer.itch.io/topscorer"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="7139379095598241230"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/topscorer-football-management-sim-for.html"/>
+    <published>2026-12-28T20:50:52+00:00</published>
   </entry>
 </feed>

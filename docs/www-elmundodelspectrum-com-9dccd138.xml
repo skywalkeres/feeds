@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-23T16:34:48+00:00</updated>
+  <updated>2026-12-28T18:00:09+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,192 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709893</id>
-    <title>The Great Giana Sisters llega por fin al ZX Spectrum: la conversión del clásico que nunca vio la luz</title>
-    <updated>2026-11-10T12:18:59+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-spectrum-cassette.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Tras casi cuatro décadas de espera, el mítico The Great Giana Sisters (el Mario Bros para ordenadores) llega por fin al ZX Spectrum. El desarrollador kirby2000 (Pete Naylor) acaba de publicar una conversión muy buena de un juego anunciado en revistas pero que nunca llegó a ver la luz.&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;Un clásico que nunca debió faltar en el Spectrum&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;em&gt;The Great Giana Sisters&lt;/em&gt; nació en 1987 de la mano del estudio alemán Time Warp (bajo el sello Rainbow Arts). Diseñado por Armin Gessert y Manfred Trenz, con una banda sonora inolvidable de Chris Huelsbeck, el juego era la respuesta europea al vacío que existía en ordenadores domésticos: no había &lt;em&gt;Super Mario Bros&lt;/em&gt; en C64, Amiga o Atari ST.&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-large"&gt;&lt;img decoding="async" src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-spectrum-1024x800.png" alt="Grear Giana Sisters Spectrum" class="wp-image-197709898" srcset="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-spectrum-1024x800.png 1024w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-spectrum-300x234.png 300w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-spectrum-768x600.png 768w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-spectrum.png 1142w" sizes="(max-width: 1024px) 100vw, 1024px"&gt;&lt;figcaption class="wp-element-caption"&gt;Estéticamente es muy fiel a las capturas que se vieron en revistas&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Rainbow Arts pidió directamente un clon “legalmente distinguible” de Mario, y el resultado fue uno de los plataformas más adictivos y pulidos de la era de los 8 bits. Giana (y su hermana María en modo dos jugadores) sueña y se adentra en un mundo repleto de plataformas, bloques, enemigos estrafalarios (buhos, ojos, langostas, abejas…), power-ups y secretos. El objetivo: encontrar el diamante mágico que le permita despertar.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Fue un éxito inmediato en Commodore 64, Amiga, Atari ST, Amstrad CPC y MSX. Pero Nintendo no tardó en reaccionar. Tras la llegada al mercado británico (a través de Go! / U.S. Gold), Rainbow Arts recibió una “carta desagradable” de Nintendo que detallaba las similitudes de diseño de niveles con &lt;em&gt;Super Mario Bros.&lt;/em&gt; No hubo demanda formal, pero sí un acuerdo extrajudicial y la retirada del juego de las tiendas. El eslogan de la caja británica (“The Brothers are History!”) no ayudó. La versión de ZX Spectrum, que ya estaba en marcha y anunciada, corrió la misma suerte. Si hubieran sido un poco más rápidos también hubiera salido para nuestra máquina y luego hubieran circulado copias pero nada, se perdió en el olvido.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En &lt;em&gt;Crash&lt;/em&gt; número 54 (julio de 1988, página 110) apareció el preview del juego para Spectrum. La revista lo presentaba como la llegada inminente de las “hermanas punk” de Rainbow Arts, un plataformas horizontal de 32 niveles en el que Giana debía explorar un mundo de pesadilla lleno de criaturas y trampas para encontrar el diamante mágico. Se destacaba el estilo cartoon, los power-ups y la jugabilidad adictiva al más puro estilo Mario. Un mes después, en el &lt;em&gt;Crash&lt;/em&gt; 55 (agosto de 1988), el juego recibió una reseña completa y un &lt;strong&gt;Crash Smash del 92%&lt;/strong&gt;, con elogios a su variedad, animación y adictividad (“en términos de jugabilidad, esos Super Mario Bros. han encontrado la horma de su zapato”). Sinclair User y Your Sinclair también lo analizaron.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Nadie sabía entonces que aquella versión nunca llegaría a las tiendas y que no sobreviviría ninguna copia comercial.&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-full is-resized"&gt;&lt;img loading="lazy" decoding="async" src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-anuncio-spectrum.jpg" alt="Grear Giana Sisters Spectrum" class="wp-image-197709896" srcset="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-anuncio-spectrum.jpg 500w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-anuncio-spectrum-208x300.jpg 208w" sizes="auto, (max-width: 500px) 100vw, 500px"&gt;&lt;figcaption class="wp-element-caption"&gt;Anuncio que salió en revistas&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;h3 class="wp-block-heading"&gt;La conversión de 2026: completa y muy bien hecha&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La nueva versión de kirby2000 no es un simple homenaje: es una conversión que recrea &lt;strong&gt;las 33 fases&lt;/strong&gt;, las salas bonus, los warps ocultos y &lt;strong&gt;los 8 power-ups&lt;/strong&gt; originales. Incluye tabla de high-scores, soporte de joystick (Kempston, Sinclair y Cursor) o teclas personalizables, y modo dos jugadores en la mayoría de las versiones.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El paquete incluye cuatro versiones para cubrir todas las necesidades:&lt;/p&gt;
-
-
-
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;&lt;strong&gt;48K multiload&lt;/strong&gt;: cada fase carga desde cinta (un jugador, efectos beeper).&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;strong&gt;48K single load&lt;/strong&gt;: todo el juego en una sola carga (~4 minutos) o snapshot .z80. Un jugador o dos.&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;strong&gt;128K&lt;/strong&gt;: música AY completa, animaciones extra, elevadores animados, más enemigos y presentación mejorada. Una o dos cargas (~12 minutos) o .z80.&lt;/li&gt;
-
-
-
-&lt;li&gt;&lt;strong&gt;+3 disk&lt;/strong&gt;: todo lo anterior más carga en unos 8 segundos.&lt;/li&gt;
-&lt;/ul&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Además se ofrecen dos carátulas y pantallas de carga: la británica de Rainbow Arts y la alemana de Time Warp, cada una con su inlay imprimible. Los juegos son idénticos y en inglés.&lt;/p&gt;
-
-
-&lt;div class="wp-block-image"&gt;
-&lt;figure class="aligncenter size-full is-resized"&gt;&lt;img loading="lazy" decoding="async" src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-crash.jpg" alt="Grear Giana Sisters Spectrum" class="wp-image-197709895" srcset="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-crash.jpg 378w, https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/great-giana-sisters-crash-213x300.jpg 213w" sizes="auto, (max-width: 378px) 100vw, 378px"&gt;&lt;figcaption class="wp-element-caption"&gt;La reseña que salió en Crash con captura y todo&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/div&gt;
-
-
-&lt;p class="wp-block-paragraph"&gt;Técnicamente está muy bien resuelto. El autor ha trabajado a partir de capturas y reseñas de la época, layouts de la versión Amstrad y audio de la Atari ST, con ayuda de IA en la codificación. El resultado es jugable, fluido (dentro de las limitaciones del Spectrum) y fiel al espíritu original. Los que lo han probado destacan precisamente eso: que se siente bien tanto a nivel técnico como jugable, algo que no siempre se logra en estas conversiones de juegos “perdidos”.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Es un proyecto de aficionado, no comercial, y se descarga desde la página oficial en itch.io:&lt;br&gt;&lt;strong&gt;&lt;a href="https://kirby2000.itch.io/great-giana-sisters-zx" target="_blank" rel="noopener"&gt;https://kirby2000.itch.io/great-giana-sisters-zx&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Casi 38 años después de que se anunciara y se reseñara, &lt;em&gt;The Great Giana Sisters&lt;/em&gt; está por fin en el Spectrum.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/the-great-giana-sisters-llega-por-fin-al-zx-spectrum-la-conversion-del-clasico-que-nunca-vio-la-luz/"/>
-    <published>2026-11-10T12:18:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709901</id>
-    <title>La maldición de Dusarlyn, nueva aventura de Retroworks</title>
-    <updated>2026-11-12T10:41:04+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/La-maldicion-de-Dusarlyn.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Si hay algo que nos gusta tanto como los juegos de plataformas de &lt;strong&gt;Retroworks &lt;/strong&gt;son sus juegos de aventura. Estamos de enhorabuena, &lt;strong&gt;La maldición de Dusarlyn&lt;/strong&gt; es un pedazo de título para Spectrum que cumple nuestras mayores expectativas.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;No falla. Este lanzamiento cuenta con un nivel técnico top y con un trasfondo cuidado y realizado con mucho mimo, por supuesto de forma artesanal como siempre. Pero veamos qué nos ofrece.&lt;/p&gt;
-
-
-
-
-
-&lt;h2 class="wp-block-heading"&gt;A tope&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Retroworks sigue sin descanso. Tras el reciente &lt;em&gt;&lt;a href="https://www.elmundodelspectrum.com/shadows-of-belial-vuelve-sir-fred-vuelve-retroworks/" data-type="post" data-id="197709732"&gt;Shadows of Belial&lt;/a&gt;&lt;/em&gt;, el grupo nos presenta &lt;strong&gt;La maldición de Dusarlyn&lt;/strong&gt;, una aventura para ZX Spectrum 128K que apuesta por un planteamiento poco habitual: controlar a dos personajes cuyos caminos y destinos están entrelazados.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Por un lado tenemos a Wëanor, un guerrero que debe salir del palacio, hablar con los habitantes, ayudarles, localizar altares y reunir poder para su espada, armadura y el medallón de Dusarlyn. Por el otro está Fynar, un mago que se mueve por una torre, estudia la esfera mágica conocida como kishá y utiliza su poder para influir en los seres que se cruzarán en el camino del guerrero (modificando su velocidad o resistencia, o restaurando valores vitales).&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El equilibrio es la clave. El tiempo que pasamos con uno afecta al otro y mantener a ambos con vida hasta el final resulta imprescindible para alcanzar el oráculo y romper la maldición que pesa sobre el reino. Los controles son los clásicos (Q, A, O, P + acción e inventario, compatibles también con joystick Sinclair o Kempston) y el juego exige ir alternando entre la exploración y el combate del guerrero y la gestión mágica del mago.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Tras La maldición de Dusarlyn&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El sello de Retroworks se nota. Guion, código y gráficos de Sejuan, música y player de Wyz, carátula y arte de Pagantipaco, con colaboración de Mikomedes, Utopian, Metalbrain y el resto del equipo habitual. El resultado tiene ese sabor de aventura clásica: exploración, conversaciones, objetos que mejoran al personaje y un sistema de magia que conecta directamente ambas historias. Quién nos iba a decir que tantos años después el Spectrum contaría con tantos títulos de este género que era más habitual de NES u otras plataformas.&lt;/p&gt;
-
-
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Valoración&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Qué podemos decir en este apartado que ya no hayamos dicho de este grupo de desarrollo. Técnicamente el juego luce de maravilla. Gráficamente es detallado y está repleto de sprites y elementos en pantalla. Hay color por todas partes.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La jugabilidad es cuidada y tienes que estar muy atento para «interaccionar» con personas y objetos. El sonido ambienta y está presente de forma constante.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Esos elementos de inventario con ilustraciones. Elementos de aventura tipo rol. Todo ello perfectamente combinado creando un mundo en 128k simplemente alucinante.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Y bueno, eso de tener dos líneas argumentales… qué decir. Innovar en estos tiempos es complicado. Agradecemos el trabajo de este grupo y su deseo siempre de ofrecer nuevas propuestas.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En El Mundo del Spectrum les apoyamos desde tiempos inmemoriales pero es que nunca fallan.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.retroworks.es/php/game.php?id=20" rel="noopener"&gt;&lt;strong&gt;La maldición de Dusarlyn&lt;/strong&gt; ya está disponible de forma gratuita en la web de Retroworks&lt;/a&gt;, tanto para descargar como para jugar online a través de RetroworksPlay.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/la-maldicion-de-dusarlyn-nueva-aventura-de-retroworks/"/>
-    <published>2026-11-12T10:41:04+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709931</id>
     <title>Escape from Omega Base: un Doom vectorial que vuela en un Spectrum 48K</title>
@@ -2030,5 +1844,207 @@
 	&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/el-mundo-del-spectrum-os-desea-una-feliz-navidad/"/>
     <published>2026-12-23T16:34:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710037</id>
+    <title>DUNGEON MASTER, el revolucionario juego de rol de Atari ST, llega al ZX Spectrum</title>
+    <updated>2026-12-28T11:57:39+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/dungeon-master-spectrum.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;OutSoftware vuelve a sorprendernos. Tras las conversiones de títulos tan emblemáticos como &lt;a href="https://www.elmundodelspectrum.com/maniac-mansion-llega-al-zx-spectrum/" data-type="post" data-id="197709834"&gt;Maniac Mansion&lt;/a&gt;, &lt;a href="https://www.elmundodelspectrum.com/xenon-2-megablast-llega-por-fin-al-zx-spectrum-128k/" data-type="post" data-id="197709936"&gt;Xenon 2 Megablast&lt;/a&gt; o &lt;a href="https://www.elmundodelspectrum.com/the-secret-of-monkey-island-llega-al-zx-spectrum-128k/" data-type="post" data-id="197709952"&gt;The Secret of Monkey Island&lt;/a&gt; (entre otros), el grupo italiano continúa ampliando el catálogo de nuestro querido Spectrum con ayuda de la inteligencia artificial. En esta ocasión le toca el turno a uno de los juegos más importantes de la historia del rol por ordenador: &lt;strong&gt;Dungeon Master&lt;/strong&gt;.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En 1987, mientras muchos de nosotros disfrutábamos en nuestros Spectrums, en el terreno de los ordenadores de 16 bits comenzaban a aparecer propuestas que anticipaban el futuro de los videojuegos. Una de ellas fue Dungeon Master, desarrollado por FTL Games y lanzado originalmente para Atari ST.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Resulta fascinante comprobar cómo, en aquel mismo año, ya existían juegos que nos permitían recorrer extensas mazmorras en primera persona, explorar complejos mapeados con libertad, gestionar un grupo de personajes, lanzar hechizos, resolver enigmas y enfrentarnos a criaturas en tiempo real.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Dungeon Master supuso toda una revolución. Aunque la perspectiva tridimensional ya se había utilizado anteriormente en juegos de rol, la combinación de gráficos detallados, combate en tiempo real, efectos sonoros, gestión de inventarios y una intuitiva interfaz controlada mediante el ratón conseguía una inmersión extraordinaria para la época. Nuestros personajes necesitaban alimentarse, descansar y mejorar sus habilidades mediante la práctica, mientras que las antorchas se consumían y los enemigos no esperaban pacientemente a que tomáramos nuestras decisiones.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Su influencia sería enorme en títulos posteriores como Eye of the Beholder o Lands of Lore, convirtiéndose en uno de los grandes referentes del género.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Y ahora, casi cuatro décadas después, podemos adentrarnos en sus mazmorras desde un ZX Spectrum de 128K. La conversión de OutSoftware se encuentra todavía en una fase preliminar y sus responsables anuncian futuras mejoras. Por el momento podemos descargarla en formato MGT, compatible con las interfaces de disco +D y DISCiPLE. También se han publicado adaptaciones para Sinclair QL y SAM Coupé.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Una vez más, la inteligencia artificial está facilitando el desarrollo de proyectos que hace apenas unos años nos habría costado imaginar. Será interesante comprobar hasta dónde puede llegar esta adaptación y cuánto de la profundidad jugable del original es posible trasladar a nuestro querido ordenador de 8 bits.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Quién nos iba a decir en 1987 que algún día tendríamos Dungeon Master en nuestro Spectrum.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://outsoftware.it/es/juegos/dungeon-master-sinclair-zx-spectrum-128k/" target="_blank" rel="noreferrer noopener"&gt;Podéis descargar esta primera versión de forma gratuita desde la web de OutSoftware&lt;/a&gt;.&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/dungeon-master-el-revolucionario-juego-de-rol-de-atari-st-llega-al-zx-spectrum/"/>
+    <published>2026-12-28T11:57:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710041</id>
+    <title>Umbra: un sorprendente reto técnico inspirado en ELITE llega al Spectrum</title>
+    <updated>2026-12-28T18:00:09+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/umbra-spectrum.gif"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;¿Os imagináis un &lt;a href="https://www.elmundodelspectrum.com/elite-1985-firebird/"&gt;Elite&lt;/a&gt; con naves de polígonos sólidos, planetas sombreados, nebulosas y una sorprendente fluidez funcionando en un ZX Spectrum de toda la vida? Pues echad un vistazo a &lt;strong&gt;Umbra&lt;/strong&gt;, un nuevo juego de exploración y combate espacial que nos ha llamado especialmente la atención.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.elmundodelspectrum.com/elite-1985-firebird/"&gt;El mítico Elite de David Braben e Ian Bell&lt;/a&gt; supuso una auténtica revolución en los años 80. Más de cuatro décadas después Umbra es un homenaje en toda regla que lleva un paso más allá la representación gráfica de su universo.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El juego, publicado por el desarrollador conocido como SlavaCherk en redes sociales, funciona en un ZX Spectrum de 128K a sus habituales 3,5 MHz, sin necesidad de ampliaciones de hardware ni aceleradores.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Uno de los aspectos más sorprendentes es, sin duda, su motor gráfico tridimensional. Según su autor, estas son las cifras de rendimiento:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Entre 21 y 23 imágenes por segundo de media durante los combates.&lt;/li&gt;
+
+
+
+&lt;li&gt;Entre 25 y 43 imágenes por segundo durante el vuelo libre.&lt;/li&gt;
+
+
+
+&lt;li&gt;Hasta 50 imágenes por segundo durante los saltos hiperespaciales.&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Las animaciones publicadas por el desarrollador han sido capturadas a velocidad real, sin aceleración posterior.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Un universo por explorar&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En Umbra podremos recorrer un mapa estelar compuesto por 32 estrellas, combatir contra piratas y alienígenas, recuperar mercancías de las naves destruidas, comerciar, reparar nuestra nave y mejorar su equipamiento.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;También tendremos que realizar maniobras de atraque en estaciones espaciales. Y aquí encontramos uno de los guiños más evidentes al clásico Elite: el acompañamiento musical de El Danubio Azul de Johann Strauss.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;La inteligencia artificial y el desarrollo de juegos para Spectrum&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La irrupción de la inteligencia artificial generativa en el desarrollo de videojuegos para sistemas de 8 bits está abriendo un nuevo capítulo en la escena homebrew. En el caso de Umbra, su autor ha compartido información adicional sobre el proyecto a través de su perfil en X.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El proyecto plantea una cuestión especialmente interesante: ¿hasta dónde podremos llevar las capacidades de nuestro querido Spectrum con la ayuda de las herramientas de programación actuales?&lt;/p&gt;
+
+
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Cómo descargar y jugar a Umbra&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Umbra se puede descargar gratuitamente desde su repositorio oficial en GitHub. El juego se distribuye en un archivo TAP de apenas 59 KB.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Para jugar en un emulador como Fuse tendremos que seguir estos pasos:&lt;/p&gt;
+
+
+
+&lt;ol start="1" class="wp-block-list"&gt;
+&lt;li&gt;Seleccionar un ZX Spectrum 128K o +2.&lt;/li&gt;
+
+
+
+&lt;li&gt;Abrir el archivo umbra.tap.&lt;/li&gt;
+
+
+
+&lt;li&gt;Seleccionar Tape Loader en el menú del Spectrum si la carga no comienza automáticamente.&lt;/li&gt;
+
+
+
+&lt;li&gt;Pulsar espacio en la pantalla de presentación.&lt;/li&gt;
+&lt;/ol&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En cuanto a los controles, el juego ofrece bastantes posibilidades:&lt;/p&gt;
+
+
+
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;QAOP, cursores, joystick Kempston o ratón Kempston: pilotar la nave.&lt;/li&gt;
+
+
+
+&lt;li&gt;Espacio, 0 o botón del joystick: disparar y seleccionar opciones.&lt;/li&gt;
+
+
+
+&lt;li&gt;M: lanzar misiles.&lt;/li&gt;
+
+
+
+&lt;li&gt;B o Enter: activar el impulso de velocidad.&lt;/li&gt;
+
+
+
+&lt;li&gt;J o H: realizar un salto hiperespacial.&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Hay que tener en cuenta que el juego no es compatible con los modelos de 48K y que, por el momento, su autor únicamente confirma haberlo probado en emuladores. Queda pendiente comprobar su funcionamiento en máquinas reales.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Desde luego, viendo las imágenes en movimiento, cuesta creer que detrás de todo esto se encuentre un Z80 funcionando a 3,5 MHz.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¿Un nuevo heredero espiritual de Elite? &lt;a href="https://github.com/slvslvslv/zx-umbra" target="_blank" rel="noreferrer noopener"&gt;Os animamos a descargarlo&lt;/a&gt;, probarlo y contarnos vuestras impresiones.&lt;/p&gt;
+
+
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/umbra-un-sorprendente-reto-tecnico-inspirado-en-elite-llega-al-spectrum/"/>
+    <published>2026-12-28T18:00:09+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-28T09:47:15+00:00</updated>
+  <updated>2026-12-28T18:14:39+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,99 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48045</id>
-    <title>Horror Inc. demanda a Paramount por los ingresos de las ocho primeras películas de “Viernes 13”</title>
-    <updated>2026-12-26T17:04:05+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48045.jpg" class="img-responsive center-block am-content-img-noticia" alt="Horror Inc. demanda a Paramount por los ingresos de las ocho primeras películas de “Viernes 13”" title="Horror Inc. demanda a Paramount por los ingresos de las ocho primeras películas de “Viernes 13”" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    Las ocho primeras películas de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=106" class="am-entity-link" data-tipo="pelicula" data-id="106"&gt;Viernes 13&lt;/a&gt;&lt;/i&gt; están en el centro de una nueva disputa judicial. &lt;b&gt;Horror Inc. ha demandado a Paramount Pictures&lt;/b&gt; por presuntos incumplimientos en el reparto de sus ingresos. La acción se presentó el 22 de diciembre ante el Tribunal Superior de Los Ángeles y afecta a los títulos estrenados entre 1980 y 1989.
-&lt;br&gt;
-&lt;br&gt;La compañía sostiene que casi &lt;b&gt;77 millones de dólares en ingresos brutos&lt;/b&gt; quedaron fuera de los estados utilizados para calcular su participación. Uno de los puntos que cuestiona es el tratamiento del streaming como vídeo doméstico, una clasificación que, según su demanda, habría permitido al estudio retener el 80% de esos ingresos.
-&lt;br&gt;
-&lt;br&gt;Horror Inc. solicita &lt;b&gt;10 millones de dólares en daños, un juicio con jurado y la terminación de los acuerdos de distribución&lt;/b&gt;. Los 77 millones corresponden a los ingresos cuya contabilidad discute, no a la indemnización solicitada.
-&lt;br&gt;
-&lt;br&gt;&lt;b&gt;Paramount rechaza las acusaciones&lt;/b&gt;. En su respuesta a &lt;a href="https://www.thewrap.com/industry-news/public-policy-legal/friday-the-13th-paramount-profits-lawsuit/"&gt;TheWrap&lt;/a&gt;, el estudio afirma que ha cumplido sus acuerdos y que las reclamaciones carecen de fundamento. El caso gira en torno a la explotación del catálogo original de la saga.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48045"/>
-    <published>2026-12-26T17:04:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48046</id>
-    <title>Tráiler de “Awaken the Reaper”, el terror psicológico con Lance Henriksen y Louis Gossett Jr.</title>
-    <updated>2026-12-26T17:06:53+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48046.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=142" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="142"&gt;Lance Henriksen&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1773" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1773"&gt;Louis Gossett Jr.&lt;/a&gt; comparten reparto en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46123" class="am-entity-link" data-tipo="pelicula" data-id="46123"&gt;Awaken the Reaper&lt;/a&gt;&lt;/i&gt;, cuyo &lt;b&gt;tráiler oficial ya está disponible&lt;/b&gt;. El thriller de terror psicológico, uno de los últimos trabajos de Henriksen, tendrá su presentación en Nueva York el próximo &lt;b&gt;9 de enero de 2027&lt;/b&gt; en el festival Dances With Films.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/noticia.php?film=48046" class="am-entity-link am-entity-missing" data-tipo="persona" data-rol="actor" data-nombre="Joe Winchell" data-id="0"&gt;Joe Winchell&lt;/a&gt; interpreta a Keith, un treintañero que sigue viviendo con sus padres y trabaja en un empleo sin futuro. Conocer a Sarah parece abrirle una salida a esa vida estancada, pero la mujer desaparece. Su búsqueda le obliga a atravesar &lt;b&gt;una sucesión de horrores reales e imaginados&lt;/b&gt; para descubrir qué ha sido de ella.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/43Zs3beiknM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=43Zs3beiknM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una historia de terror con un origen personal&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;El guionista y director &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=55111" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="55111"&gt;Dave Campfield&lt;/a&gt; ha explicado a &lt;a href="https://rue-morgue.com/lance-henriksens-final-film-awaken-the-reaper-sees-new-york-premiere-next-month-watch-the-trailer/"&gt;Rue Morgue&lt;/a&gt; que la película nace de experiencias de su vida y del recuerdo de su hermano Mark. El rodaje comenzó a finales de 2022 y continuó de forma intermitente durante los años siguientes, financiado con recursos propios.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10591" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="10591"&gt;Robin Curtis&lt;/a&gt; también forma parte del reparto. El &lt;a href="https://danceswithfilms.com/ny2027-awaken-the-reaper/"&gt;pase neoyorquino&lt;/a&gt; está programado a las 23:30 en la sección Midnight de Dances With Films y presentará una película de 103 minutos.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48046"/>
-    <published>2026-12-26T17:06:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48047</id>
-    <title>“Harry Potter” ya rueda su segunda temporada y Mark Mylod destaca a Kit Harington como Lockhart</title>
-    <updated>2026-12-26T22:02:01+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48047.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Harry Potter” ya rueda su segunda temporada y Mark Mylod destaca a Kit Harington como Lockhart" title="“Harry Potter” ya rueda su segunda temporada y Mark Mylod destaca a Kit Harington como Lockhart" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4925" class="am-entity-link" data-tipo="serie" data-id="4925"&gt;Harry Potter&lt;/a&gt;&lt;/i&gt; ya tiene en marcha el rodaje de su segunda temporada. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100953" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100953"&gt;Mark Mylod&lt;/a&gt; ha explicado en una entrevista con &lt;a href="https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-mark-mylod-episode-1-2-interview/"&gt;TheWrap&lt;/a&gt; que alterna el trabajo en Leeds con los últimos retoques musicales de los episodios siete y ocho de la primera entrega, todavía en posproducción.
-&lt;br&gt;
-&lt;br&gt;Una de las incorporaciones que más entusiasman al realizador es &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1684" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1684"&gt;Kit Harington&lt;/a&gt;, que interpreta a &lt;b&gt;Gilderoy Lockhart en la adaptación del segundo libro&lt;/b&gt;. Mylod, que ya había trabajado con él, asegura estar deseando mostrar su versión del personaje: &lt;i&gt;“Está fantástico y es absolutamente hilarante”&lt;/i&gt;.
-&lt;br&gt;
-&lt;br&gt;La edad del reparto infantil también marca el ritmo de producción. Mylod quiere avanzar lo más deprisa posible sin sacrificar la calidad, porque los protagonistas siguen creciendo mientras se preparan las siguientes entregas.
-&lt;br&gt;
-&lt;br&gt;&lt;b&gt;Los dos primeros episodios ya están disponibles en HBO Max España&lt;/b&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673314" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673314"&gt;Dominic McLaughlin&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673313" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673313"&gt;Arabella Stanton&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673315" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673315"&gt;Alastair Stout&lt;/a&gt; como Harry, Hermione y Ron. Los seis capítulos restantes de esta primera temporada se estrenarán semanalmente los lunes, del 4 de enero al 8 de febrero.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48047"/>
-    <published>2026-12-26T22:02:01+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48048</id>
     <title>“Vengadores: Doomsday” apunta a 125 millones en su segundo fin de semana en Norteamérica</title>
@@ -474,5 +381,61 @@
 &lt;br /&gt;El guion está firmado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=59699"&gt;Mike Flanagan&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=114952"&gt;Hossein Amini&lt;/a&gt;, a partir de una historia de Flanagan. Junto a Harries participan &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=421820"&gt;Naomi Ackie&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=38421"&gt;David Dencik&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=33371"&gt;Max Minghella&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=13777"&gt;Eddie Marsan&lt;/a&gt;.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48064"/>
     <published>2026-12-28T09:47:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48065</id>
+    <title>Los cines españoles preparan un sistema de reembolso si la película no te gusta</title>
+    <updated>2026-12-28T12:31:19+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48065_6567ef2fc52a.jpg" /&gt;&lt;/p&gt;  Comprar una entrada dejará de ser una apuesta a ciegas. Varias salas españolas preparan un sistema de reembolso para quienes descubran, una vez empezada la película, que no les está gustando. Para solicitarlo será necesario abandonar la sesión durante los primeros treinta minutos y conservar la entrada.
+&lt;br /&gt;
+&lt;br /&gt;La iniciativa busca que los espectadores se animen a probar películas que normalmente descartarían por miedo a perder el dinero. El reembolso se realizará mediante el mismo método de pago utilizado en la compra, aunque los gastos de gestión de las entradas adquiridas por Internet quedarán fuera de la devolución.
+&lt;br /&gt;
+&lt;br /&gt;La solicitud se tramitará en taquilla, donde bastará con presentar la entrada y explicar brevemente el motivo. No será necesario justificar que la película es mala: &lt;b&gt;será suficiente con que no haya cumplido las expectativas del espectador&lt;/b&gt;. Eso sí: las palomitas consumidas no entrarán en el reembolso, aunque el cliente asegure que tampoco eran lo que esperaba.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;Para evitar abusos, cada persona podrá acogerse al sistema una vez al mes. Tampoco será posible solicitar la devolución y regresar después a la misma sesión, una condición pensada para quienes quieran darle una segunda oportunidad a la película justo después de recuperar su dinero.
+&lt;br /&gt;
+&lt;br /&gt;El programa comenzará con una selección de establecimientos que ya pueden consultarse en el &lt;a href="#am-inocente" id="am-cines-enlace"&gt;&lt;b&gt;listado de cines adheridos y condiciones de devolución&lt;/b&gt;&lt;/a&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48065"/>
+    <published>2026-12-28T12:31:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48066</id>
+    <title>“La maldición de Widow’s Bay” prevé rodar su segunda temporada en abril de 2027</title>
+    <updated>2026-12-28T14:38:35+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48066.jpg" /&gt;&lt;/p&gt;La segunda temporada de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=6232"&gt;La maldición de Widow’s Bay&lt;/a&gt;&lt;/i&gt; tiene previsto comenzar su rodaje en &lt;b&gt;abril de 2027&lt;/b&gt;. &lt;a class="am-entity-link am-entity-missing" href=""&gt;Kate O’Flynn&lt;/a&gt;, que interpreta a Patricia, ha situado en ese mes su regreso al trabajo en la comedia de terror de Apple TV, cuya primera entrega se estrenó el pasado abril.
+&lt;br /&gt;
+&lt;br /&gt;La actriz lo ha explicado en una &lt;a href="https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/" rel="noopener noreferrer" target="_blank"&gt;entrevista con IndieWire&lt;/a&gt;, en la que también ha mostrado sus ganas de reencontrarse con un equipo que conoce bien el particular mundo de la serie. La continuación está renovada desde junio, antes de que terminase la emisión de la primera temporada.
+&lt;br /&gt;
+&lt;br /&gt;El calendario encaja con lo que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=6700"&gt;Matthew Rhys&lt;/a&gt; adelantó en octubre a &lt;a href="https://thedirect.com/article/widows-bay-season-2-release-window-apple-tv-matthew-rhys-exclusive" rel="noopener noreferrer" target="_blank"&gt;The Direct&lt;/a&gt;: el actor esperaba empezar a grabar a finales de abril y situaba el estreno en &lt;b&gt;2028&lt;/b&gt;. Apple todavía no ha anunciado una fecha para los nuevos episodios.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;El regreso a una isla que no debería recibir turistas&lt;/b&gt;Creada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=230520"&gt;Katie Dippold&lt;/a&gt;, la serie sigue a Tom Loftis, el alcalde de una pequeña comunidad insular de Nueva Inglaterra que quiere atraer visitantes para reactivar su economía. Sus vecinos insisten en que el lugar está maldito y, cuando el turismo empieza a despegar, las leyendas locales comienzan a hacerse realidad.
+&lt;br /&gt;
+&lt;br /&gt;Esa mezcla de &lt;b&gt;terror sobrenatural y comedia de personajes&lt;/b&gt; cerró su primera temporada con diez episodios y consiguió &lt;a href="https://www.abandomoviez.net/noticia.php?film=46984"&gt;14 premios Emmy&lt;/a&gt;, incluido el de mejor comedia y los de interpretación para Rhys, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1966"&gt;Stephen Root&lt;/a&gt; y O’Flynn. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=481941"&gt;Hiro Murai&lt;/a&gt;, también productor ejecutivo, dirigió cinco capítulos de la primera entrega, disponible en Apple TV.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48066"/>
+    <published>2026-12-28T14:38:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48067</id>
+    <title>Nuevo teaser subtitulado en español de “Wolf Creek 3”: Mick Taylor vuelve a la caza</title>
+    <updated>2026-12-28T18:14:39+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48067.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Mick Taylor vuelve a cruzarse con quienes eligen Australia para pasar sus vacaciones. Cineverse ha presentado un &lt;b&gt;nuevo teaser de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=29454" class="am-entity-link" data-tipo="pelicula" data-id="29454"&gt;Wolf Creek 3&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, titulada &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=29454" class="am-entity-link" data-tipo="pelicula" data-id="29454"&gt;Wolf Cre3k&lt;/a&gt;&lt;/i&gt;, que traemos &lt;b&gt;subtitulado en español&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=11668" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="11668"&gt;John Jarratt&lt;/a&gt; recupera al asesino del sombrero y la sonrisa amable, con estreno en Estados Unidos previsto para el &lt;b&gt;19 de marzo de 2027&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p&gt;La nueva historia sigue a una familia de turistas estadounidenses que entra sin saberlo en su territorio de caza. Los dos hijos acabarán solos y perseguidos en la inmensidad australiana, obligados a sobrevivir en un entorno que Mick conoce mucho mejor que ellos.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/_eo4Uj_DUDk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=_eo4Uj_DUDk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Greg McLean cede la dirección, pero sigue detrás de la saga&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=245588" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="245588"&gt;Sean Lahiff&lt;/a&gt; dirige esta tercera entrega a partir de un guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=559210" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="559210"&gt;Duncan Samarasinghe&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=54416" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="54416"&gt;Greg McLean&lt;/a&gt;, creador de la franquicia y director de las dos primeras películas, continúa vinculado como productor.
+&lt;/p&gt;
+&lt;p&gt;Junto a Jarratt participan &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=26584" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="26584"&gt;Laura Gordon&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=41760" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="41760"&gt;Ditch Davey&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=581776" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="581776"&gt;Stacy Clausen&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=682389" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="682389"&gt;Charli Penton&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=518521" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="518521"&gt;Meg Fraser&lt;/a&gt;. La película se anunció inicialmente como &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=29454" class="am-entity-link" data-tipo="pelicula" data-id="29454"&gt;Wolf Creek: Legacy&lt;/a&gt;&lt;/i&gt; y retoma la vertiente cinematográfica del personaje, que debutó en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=3758" class="am-entity-link" data-tipo="pelicula" data-id="3758"&gt;Wolf Creek&lt;/a&gt;&lt;/i&gt; en 2005 y regresó en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=10688" class="am-entity-link" data-tipo="pelicula" data-id="10688"&gt;Wolf Creek 2&lt;/a&gt;&lt;/i&gt; y una serie de dos temporadas.
+&lt;/p&gt;
+&lt;p&gt;En España todavía no se ha anunciado una fecha de estreno.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48067"/>
+    <published>2026-12-28T18:14:39+00:00</published>
   </entry>
 </feed>
