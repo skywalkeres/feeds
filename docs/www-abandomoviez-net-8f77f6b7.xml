@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-27T20:59:59+00:00</updated>
+  <updated>2026-12-28T09:47:15+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,114 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48039</id>
-    <title>La nueva serie de “Harry Potter” ya está disponible en HBO Max con sus dos primeros episodios</title>
-    <updated>2026-12-25T12:13:05+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48039.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;b&gt;Los dos primeros episodios de la nueva serie de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4925" class="am-entity-link" data-tipo="serie" data-id="4925"&gt;Harry Potter&lt;/a&gt;&lt;/i&gt; ya están disponibles en HBO Max España&lt;/b&gt;. La plataforma ha estrenado hoy, 25 de diciembre, &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4925" class="am-entity-link" data-tipo="serie" data-id="4925"&gt;Harry Potter y la piedra filosofal&lt;/a&gt;&lt;/i&gt;, con sus capítulos iniciales accesibles desde las 9:00 de la mañana en la península y las 8:00 en Canarias.
-&lt;/p&gt;
-&lt;p&gt;La adaptación vuelve al comienzo de la historia: un niño criado por sus tíos recibe una carta de Hogwarts y descubre que pertenece a un mundo de magia que hasta entonces desconocía. Su llegada al colegio, la amistad con Ron y Hermione y los secretos que rodean su pasado vertebran esta primera temporada, escrita por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436496" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="436496"&gt;Francesca Gardiner&lt;/a&gt; y con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=100953" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="100953"&gt;Mark Mylod&lt;/a&gt; al frente de varios episodios.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/1_INwOr_gS8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=1_INwOr_gS8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;El tercer episodio llegará el 4 de enero&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Después de este estreno doble, la serie continuará con &lt;/p&gt;&lt;p&gt;&lt;b&gt;un capítulo cada lunes a las 2:00 de la madrugada, hora peninsular&lt;/b&gt;, desde el 4 de enero. El calendario de los seis episodios restantes concluirá el &lt;b&gt;8 de febrero de 2027&lt;/b&gt;, cuando quedarán disponibles los ocho capítulos que componen la temporada.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673314" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673314"&gt;Dominic McLaughlin&lt;/a&gt; interpreta a Harry, acompañado de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673313" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673313"&gt;Arabella Stanton&lt;/a&gt; como Hermione y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=673315" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="673315"&gt;Alastair Stout&lt;/a&gt; como Ron. El profesorado de Hogwarts incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4437" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4437"&gt;John Lithgow&lt;/a&gt; como Dumbledore, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30852" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30852"&gt;Janet McTeer&lt;/a&gt; como McGonagall, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=463247" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="463247"&gt;Paapa Essiedu&lt;/a&gt; como Snape y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2938" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2938"&gt;Nick Frost&lt;/a&gt; como Hagrid.
-&lt;/p&gt;
-&lt;p&gt;La serie está incluida en todos los planes de HBO Max. Los suscriptores del &lt;/p&gt;&lt;p&gt;&lt;a href="https://help.hbomax.com/ES/Answer/Detail/000002823"&gt;plan Premium&lt;/a&gt; pueden verla en &lt;b&gt;4K UHD, con HDR10 o Dolby Vision y sonido Dolby Atmos&lt;/b&gt; en dispositivos compatibles.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48039"/>
-    <published>2026-12-25T12:13:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48040</id>
-    <title>“Monitor” presenta su primer teaser con una web de terror que pide acceso a tu cámara</title>
-    <updated>2026-12-25T17:57:46+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48040_01eda53758d4.jpg" /&gt;&lt;/p&gt;El primer teaser de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=47881"&gt;Monitor&lt;/a&gt;&lt;/i&gt; ya se proyecta en Estados Unidos antes de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, y su campaña tiene una segunda parte fuera del cine: &lt;b&gt;una web que termina solicitando acceso a la cámara del visitante&lt;/b&gt;. La propuesta convierte al espectador en destinatario de la amenaza que anuncia la película.
-&lt;br /&gt;
-&lt;br /&gt;Según relata &lt;a href="https://www.dreadcentral.com/trailer/602234/monitor-teaser-it-sees-you-website/"&gt;Dread Central&lt;/a&gt;, la experiencia comienza introduciendo un nombre y viendo unas imágenes de pantallas que se repiten dentro de otras pantallas. Después llegan mensajes personalizados, la invitación a compartir el vídeo y, si se continúa, la petición de activar la cámara. Todo forma parte de la promoción alojada en &lt;a href="https://itseesyou.com/"&gt;ItSeesYou.com&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La campaña juega con la premisa del largometraje: &lt;b&gt;un vídeo inquietante libera una presencia capaz de desplazarse entre pantallas y perseguir a quienes lo ven&lt;/b&gt;. Sus responsables son &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=645809"&gt;Matt Black (II)&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=645810"&gt;Ryan Polly&lt;/a&gt;, que amplían aquí su cortometraje original.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=510361"&gt;Brittany O’Grady&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=534701"&gt;Taz Skylar&lt;/a&gt; forman parte del reparto. Searchlight estrenará la película el &lt;b&gt;16 de abril de 2027 en Estados Unidos&lt;/b&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48040"/>
-    <published>2026-12-25T17:57:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48041</id>
-    <title>“Sugar”, “Materia oscura” y “Citadel” han sido canceladas sin anuncios de las plataformas</title>
-    <updated>2026-12-25T17:59:53+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48041_d5c71ddf83c9.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;b&gt;No habrá tercera temporada&lt;/b&gt; de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=5235" class="am-entity-link" data-tipo="serie" data-id="5235"&gt;Sugar&lt;/a&gt;&lt;/i&gt;, &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=5148" class="am-entity-link" data-tipo="serie" data-id="5148"&gt;Materia oscura&lt;/a&gt;&lt;/i&gt; ni &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4946" class="am-entity-link" data-tipo="serie" data-id="4946"&gt;Citadel&lt;/a&gt;&lt;/i&gt;. Un &lt;a href="https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/sugar-canceled-apple-tv/"&gt;reportaje de Deadline&lt;/a&gt; ha desvelado el final de estas producciones, cuyas cancelaciones no habían sido anunciadas públicamente por sus plataformas.
-&lt;/p&gt;
-&lt;p&gt;En Apple TV, la decisión afecta tanto al detective interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1803" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1803"&gt;Colin Farrell&lt;/a&gt; como al thriller de realidades alternativas protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4067" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4067"&gt;Joel Edgerton&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2046" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2046"&gt;Jennifer Connelly&lt;/a&gt;. Ambas estrenaron su segunda temporada este año y se quedan sin continuación.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Vj8yzvaH4gI" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Vj8yzvaH4gI"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Prime Video también da por terminada &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=4946" class="am-entity-link" data-tipo="serie" data-id="4946"&gt;Citadel&lt;/a&gt;&lt;/i&gt;, la serie de espionaje con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=263300" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="263300"&gt;Richard Madden&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=18481" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="18481"&gt;Priyanka Chopra Jonas&lt;/a&gt;. Su segunda temporada había llegado en mayo, tres años después de la primera.
-&lt;/p&gt;
-&lt;p&gt;El reportaje describe una práctica cada vez más habitual: &lt;/p&gt;&lt;p&gt;&lt;b&gt;dejar que una serie termine sin comunicar formalmente su cancelación&lt;/b&gt;. Las decisiones no se han tomado necesariamente ahora; en algunos casos llevaban meses sin hacerse públicas. Para quien esperaba noticias de una renovación, el resultado es una espera que se prolonga incluso cuando la plataforma ya ha decidido pasar página.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48041"/>
-    <published>2026-12-25T17:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48042</id>
-    <title>“Vengadores: Doomsday” lidera Nochebuena con 24,2 millones y alcanza los 1.200 millones mundiales</title>
-    <updated>2026-12-26T08:01:12+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48042.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; mantiene el primer puesto de la taquilla norteamericana con &lt;b&gt;24,2 millones de dólares recaudados el 24 de diciembre&lt;/b&gt;. Su acumulado alcanza los &lt;b&gt;519 millones en Estados Unidos y Canadá y los 1.200 millones en todo el mundo&lt;/b&gt; después de una semana en cartel, según los datos de &lt;a href="https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/"&gt;Variety&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La película venía de establecer el récord de estreno de fin de semana en Norteamérica, con 365 millones según las estimaciones del domingo. Ahora afronta su segundo fin de semana, para el que se prevén &lt;b&gt;entre 120 y 130 millones de dólares&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;“Jumanji” y “Licántropo” empiezan su recorrido navideño&lt;/b&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40829"&gt;Jumanji: Mundo abierto&lt;/a&gt;&lt;/i&gt; ha ingresado &lt;b&gt;5,6 millones de dólares en sus pases previos&lt;/b&gt;. Su estreno apunta a entre 50 y 60 millones durante el fin de semana.
-&lt;br /&gt;
-&lt;br /&gt;Por su parte, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt;, suma &lt;b&gt;2,3 millones en los pases previos&lt;/b&gt; y maneja una previsión de entre 18 y 20 millones para su debut norteamericano.
-&lt;br /&gt;
-&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;&lt;/i&gt; recaudó otros &lt;b&gt;7,1 millones el jueves&lt;/b&gt; y acumula 116 millones en Norteamérica y 250 millones mundiales. Para su segundo fin de semana se calculan entre 35 y 37 millones en Estados Unidos y Canadá.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48042"/>
-    <published>2026-12-26T08:01:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48043</id>
-    <title>“Enjambre” llega a Netflix: un thriller español sobre una comunidad rural de la que cuesta escapar</title>
-    <updated>2026-12-26T08:56:23+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48043.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49785" class="am-entity-link" data-tipo="pelicula" data-id="49785"&gt;Enjambre&lt;/a&gt;&lt;/i&gt; &lt;b&gt;ya está disponible en &lt;a href="https://www.netflix.com/es/title/82063841"&gt;Netflix España&lt;/a&gt;&lt;/b&gt;. El thriller rural de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=363553" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="363553"&gt;Óscar Bernàcer&lt;/a&gt;, protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=76645" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="76645"&gt;Pablo Molinero&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=544299" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="544299"&gt;Cristina Fernández Pintado&lt;/a&gt;, propone una escapada al campo que termina poniendo en peligro aquello que su protagonista más necesita conservar: su libertad.
-&lt;/p&gt;
-&lt;p&gt;La historia sigue a Lluc, un hombre que lo ha perdido todo y acepta la oportunidad de instalarse en Malpàs. En esta aldea aislada, Alba ha construido una comunidad que parece ofrecer una segunda oportunidad a quienes no encuentran su sitio fuera. Lluc aprende sus normas y establece una relación con Silvia, interpretada por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=388759" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="388759"&gt;María Maroto&lt;/a&gt;, pero &lt;b&gt;la aparente armonía empieza a dejar al descubierto sus secretos&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Tvp0dCKUtZk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Tvp0dCKUtZk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Una segunda oportunidad bajo las reglas del enjambre&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La organización de las abejas sirve como referencia para una sociedad en la que cada miembro tiene una función y el interés colectivo se impone al individuo. Ese equilibrio sostiene una historia que enfrenta la promesa de seguridad con el control que ejerce quien dirige el grupo.
-
-&lt;/p&gt;&lt;p&gt;Es el &lt;/p&gt;&lt;p&gt;&lt;b&gt;primer largometraje de ficción de Bernàcer&lt;/b&gt;, con guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=363552" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="363552"&gt;Joana M. Ortueta&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=121357" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="121357"&gt;Jorge Juan Martínez&lt;/a&gt;. Rodada en la Comunidad Valenciana, llegó a los cines españoles el pasado 4 de septiembre de la mano de A Contracorriente Films.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48043"/>
-    <published>2026-12-26T08:56:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48044</id>
-    <title>Primer teaser de “Satan’s Slaves: Origin”, la precuela de “Los hijos de Satán” dirigida por Joko Anwar</title>
-    <updated>2026-12-26T09:03:57+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48044.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=58601" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="58601"&gt;Joko Anwar&lt;/a&gt; lleva su saga de terror a un pasado mucho más lejano en el primer teaser de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=50081" class="am-entity-link" data-tipo="pelicula" data-id="50081"&gt;Satan’s Slaves: Origin&lt;/a&gt;&lt;/i&gt;, la tercera entrega de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=35721" class="am-entity-link" data-tipo="pelicula" data-id="35721"&gt;Los hijos de Satán&lt;/a&gt;&lt;/i&gt;. La nueva película funciona como una &lt;b&gt;&lt;a href="https://www.dreadcentral.com/trailer/602040/satans-slaves-origin-teaser-trailer/"&gt;precuela independiente&lt;/a&gt;&lt;/b&gt; que busca el origen del culto y del pacto demoníaco de las anteriores.
-&lt;/p&gt;
-&lt;p&gt;La historia arranca en &lt;/p&gt;&lt;p&gt;&lt;b&gt;Estrasburgo en 1518&lt;/b&gt;, con un episodio de histeria colectiva inspirado en un suceso real. Desde allí se traslada a un faro encantado en la costa sur de Java durante el siglo XVII. El cambio de épocas y escenarios amplía una mitología que hasta ahora habíamos conocido a través del sufrimiento de una familia.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/G1bXJHZrYIc" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=G1bXJHZrYIc"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;La maldición vuelve a su origen&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Anwar escribe y dirige esta nueva entrega, que continúa la franquicia tras &lt;/p&gt;&lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=35721" class="am-entity-link" data-tipo="pelicula" data-id="35721"&gt;Los hijos de Satán&lt;/a&gt;&lt;/i&gt; (2017) y &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=43699" class="am-entity-link" data-tipo="pelicula" data-id="43699"&gt;Los hijos de Satán 2&lt;/a&gt;&lt;/i&gt; (2022). &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=455699" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="455699"&gt;Asmara Abigail&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30035" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30035"&gt;Fachry Albar&lt;/a&gt; forman parte del reparto.
-&lt;/p&gt;
-&lt;p&gt;Rapi Films ha publicado el avance oficial y estrenará la película en los cines de &lt;/p&gt;&lt;p&gt;&lt;b&gt;Indonesia el 5 de marzo de 2027&lt;/b&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48044"/>
-    <published>2026-12-26T09:03:57+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48045</id>
     <title>Horror Inc. demanda a Paramount por los ingresos de las ocho primeras películas de “Viernes 13”</title>
@@ -446,5 +338,141 @@
 &lt;br /&gt;&lt;b&gt;☠️☠️☠️☆☆ — 5/10&lt;/b&gt;Ahora, si me disculpáis, voy a ponerme a la sombra. He tenido sol suficiente para una temporada.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48058"/>
     <published>2026-12-27T20:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48059</id>
+    <title>“Bitelchús Bitelchús” y “Wicked” encabezan siete nuevas películas gratis en Playmoviez</title>
+    <updated>2026-12-28T08:06:11+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48059.jpg" /&gt;&lt;/p&gt;Fantasmas que vuelven a meterse donde no los llaman, aprendices de bruja y una epidemia que convierte cualquier ciudad en una carrera por sobrevivir. Las nuevas incorporaciones de &lt;a href="https://www.abandomoviez.net/play/"&gt;Playmoviez&lt;/a&gt; reúnen &lt;b&gt;siete películas para ver gratis en España&lt;/b&gt;, con propuestas de terror, fantasía y ciencia ficción para montar una sesión a medida.
+&lt;br /&gt;
+&lt;br /&gt;En esta ocasión, RTVE Play aporta dos títulos de 2024 y Atresplayer completa el recorrido con cinco aventuras que pasan por Hogwarts, un mundo invadido por zombis y el enfrentamiento entre Batman y Superman. Cada película cuenta con su enlace de acceso en Playmoviez para llegar al servicio que la ofrece.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=10687"&gt;&lt;/a&gt;01Bitelchús 2: Bitelchús Bitelchús (2024)&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=45120"&gt;Tim Burton&lt;/a&gt; recupera a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3175"&gt;Michael Keaton&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=157"&gt;Winona Ryder&lt;/a&gt; para otra visita al mundo de los muertos, ahora con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=340246"&gt;Jenna Ortega&lt;/a&gt; en la familia. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=10687"&gt;Bitelchús Bitelchús&lt;/a&gt; vuelve a mezclar problemas familiares, humor macabro y un fantasma al que nunca conviene pedir ayuda. Una opción para quienes busquen monstruos y travesuras antes que terror puro.
+&lt;br /&gt;
+&lt;br /&gt;Disponible gratis en RTVE Play. &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-10687"&gt;Ver “Bitelchús 2: Bitelchús Bitelchús” en Playmoviez&lt;/a&gt;&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=15713"&gt;&lt;/a&gt;02Wicked (2024)Antes de convertirse en las brujas que conocemos, Elphaba y Glinda fueron dos estudiantes con muy poco en común. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=435051"&gt;Cynthia Erivo&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=310688"&gt;Ariana Grande&lt;/a&gt; protagonizan &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=15713"&gt;Wicked&lt;/a&gt;, la adaptación del musical dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58514"&gt;Jon M. Chu&lt;/a&gt;, que sigue el nacimiento de su amistad en la Universidad de Shiz. Es la &lt;b&gt;primera entrega, estrenada en 2024&lt;/b&gt;, y propone una sesión de dos horas y cuarenta minutos en Oz.
+&lt;br /&gt;
+&lt;br /&gt;Disponible gratis en RTVE Play. &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-15713"&gt;Ver “Wicked” en Playmoviez&lt;/a&gt;&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=8242"&gt;&lt;/a&gt;03Guerra Mundial Z (2013)&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4027"&gt;Brad Pitt&lt;/a&gt; interpreta a un antiguo investigador de Naciones Unidas que debe separarse de su familia para buscar una salida a una pandemia zombi. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=8242"&gt;Guerra Mundial Z&lt;/a&gt;, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54426"&gt;Marc Forster&lt;/a&gt;, plantea la crisis a escala internacional: viajar, averiguar cómo se propaga y encontrar una respuesta mientras el mundo se viene abajo. Encaja si apetece acción de supervivencia con la amenaza cambiando de escenario.
+&lt;br /&gt;
+&lt;br /&gt;Disponible gratis en Atresplayer. &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-8242"&gt;Ver “Guerra Mundial Z” en Playmoviez&lt;/a&gt;&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=3249"&gt;&lt;/a&gt;04Harry Potter y la cámara secreta (2002)El segundo curso en Hogwarts empieza con una advertencia de Dobby y acaba poniendo al colegio frente a un secreto enterrado en su propia historia. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=3249"&gt;Harry Potter y la cámara secreta&lt;/a&gt; mantiene a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54184"&gt;Chris Columbus&lt;/a&gt; tras la cámara y a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10469"&gt;Daniel Radcliffe&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10473"&gt;Rupert Grint&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10470"&gt;Emma Watson&lt;/a&gt; en el trío protagonista. La investigación de los ataques permite volver al castillo con una aventura de misterio y criaturas.
+&lt;br /&gt;
+&lt;br /&gt;Disponible gratis en Atresplayer. &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-3249"&gt;Ver “Harry Potter y la cámara secreta” en Playmoviez&lt;/a&gt;&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=14051"&gt;&lt;/a&gt;05El último cazador de brujas (2015)La inmortalidad de Kaulder tiene poco de premio: lleva siglos combatiendo brujas y viendo desaparecer a quienes le importan. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4917"&gt;Vin Diesel&lt;/a&gt; protagoniza &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=14051"&gt;El último cazador de brujas&lt;/a&gt;, una aventura sobrenatural dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53067"&gt;Breck Eisner&lt;/a&gt; que lleva esa lucha hasta el mundo actual. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2758"&gt;Elijah Wood&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=330715"&gt;Rose Leslie&lt;/a&gt; acompañan al actor en una historia de maldiciones y del regreso de una vieja enemiga.
+&lt;br /&gt;
+&lt;br /&gt;Disponible gratis en Atresplayer. &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-14051"&gt;Ver “El último cazador de brujas” en Playmoviez&lt;/a&gt;&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=11125"&gt;&lt;/a&gt;06Terminator Génesis (2015)Kyle Reese vuelve a viajar a 1984 para proteger a Sarah Connor, pero esta vez el pasado no encaja con lo que esperaba encontrar. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=11125"&gt;Terminator Génesis&lt;/a&gt; utiliza esa alteración para reorganizar los acontecimientos de la saga, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=39449"&gt;Emilia Clarke&lt;/a&gt; como Sarah y el regreso de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1710"&gt;Arnold Schwarzenegger&lt;/a&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=61039"&gt;Alan Taylor&lt;/a&gt; dirige esta entrega, que apuesta por las paradojas temporales y los cambios de alianzas.
+&lt;br /&gt;
+&lt;br /&gt;Disponible gratis en Atresplayer. &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-11125"&gt;Ver “Terminator Génesis” en Playmoviez&lt;/a&gt;&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=23183"&gt;&lt;/a&gt;07Batman v Superman: El amanecer de la justicia (2016)¿Quién pone límites a alguien con el poder de Superman? Ese temor lleva al Batman de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3012"&gt;Ben Affleck&lt;/a&gt; a enfrentarse al héroe interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16310"&gt;Henry Cavill&lt;/a&gt; en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=23183"&gt;Batman v Superman: El amanecer de la justicia&lt;/a&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52526"&gt;Zack Snyder&lt;/a&gt; construye el choque a partir de la desconfianza hacia el Hombre de Acero, mientras el mundo discute si necesita a un salvador al que nadie puede controlar.
+&lt;br /&gt;
+&lt;br /&gt;Disponible gratis en Atresplayer. &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-23183"&gt;Ver “Batman v Superman: El amanecer de la justicia” en Playmoviez&lt;/a&gt;&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;El resto de películas disponibles se puede consultar en &lt;b&gt;&lt;a href="https://www.abandomoviez.net/play/"&gt;el catálogo de Playmoviez&lt;/a&gt;&lt;/b&gt;, con filtros para buscar por género y elegir la siguiente sesión.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48059"/>
+    <published>2026-12-28T08:06:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48060</id>
+    <title>El terror y la ciencia ficción coreanos suman 13,8 millones de entradas con “Colony”, “Hope” y “Salmokji”</title>
+    <updated>2026-12-28T08:30:27+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48060.jpg" /&gt;&lt;/p&gt;A pocos días de cerrar 2026, &lt;b&gt;tres películas surcoreanas de terror y ciencia ficción se han hecho un hueco entre las diez más vistas del año en su país&lt;/b&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48289"&gt;Colony&lt;/a&gt;, conocida en España como &lt;i&gt;Zona cero&lt;/i&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45182"&gt;Hope&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49417"&gt;Salmokji: Whispering Water&lt;/a&gt; suman 13.805.513 entradas, según el &lt;a href="https://www.koreanfilm.or.kr/eng/news/boxOffice_Yearly.jsp" rel="noopener noreferrer" target="_blank"&gt;registro anual del Consejo de Cine Coreano&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Cada una de ellas ha vendido más entradas en Corea del Sur que &lt;i&gt;Toy Story 5&lt;/i&gt;, que registra 2.952.749. Los zombis de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=275358"&gt;Yeon Sang-ho&lt;/a&gt;, las criaturas de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57797"&gt;Na Hong-jin&lt;/a&gt; y el terror sobrenatural de un embalse han encontrado público con propuestas muy distintas.
+&lt;br /&gt;
+&lt;br /&gt;Puesto anualPelículaEntradas en Corea del Sur4Colony / Zona cero5.954.5275Hope4.609.1029Salmokji: Whispering Water3.241.884
+&lt;br /&gt;
+&lt;br /&gt;La más vista de las tres es &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48289"&gt;Zona cero&lt;/a&gt;, el regreso del director de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=32609"&gt;Train to Busan&lt;/a&gt; al cine zombi. Esta vez, el brote encierra a los supervivientes en un edificio sellado mientras los infectados evolucionan. Su recorrido internacional empezó antes de llegar a las salas coreanas, con ventas a &lt;b&gt;124 países y territorios&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Del terror de bajo presupuesto a la superproducción&lt;/b&gt;El caso de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49417"&gt;Salmokji: Whispering Water&lt;/a&gt; tiene especial interés por su escala: costó unos &lt;b&gt;3.000 millones de wones&lt;/b&gt;, sin contar la publicidad. La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=139343"&gt;Lee Sang-min&lt;/a&gt; lleva a un equipo de grabación hasta un embalse para investigar una figura extraña aparecida en sus imágenes. Según el balance de &lt;a href="https://www.koreatimes.co.kr/entertainment/films/20261227/fear-sold-at-koreas-box-office-in-2026" rel="noopener noreferrer" target="_blank"&gt;The Korea Times&lt;/a&gt;, superó su umbral estimado de rentabilidad, unas 800.000 entradas, en una semana.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45182"&gt;Hope&lt;/a&gt; juega en otra escala económica. La amenaza que irrumpe en una localidad costera forma parte de una producción cuyo presupuesto rondó los &lt;b&gt;50.000 millones de wones&lt;/b&gt;. Sus 4,6 millones de entradas la colocan quinta del año, aunque quedan por debajo de los cinco millones que el mismo diario sitúa como punto de equilibrio estimado para su mercado doméstico.
+&lt;br /&gt;
+&lt;br /&gt;Para el público español, las dos propuestas más grandes ya han tenido recorrido: &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45182"&gt;Hope&lt;/a&gt; llegó a los cines el 30 de octubre, mientras que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48289"&gt;Zona cero&lt;/a&gt; se estrenó en alquiler digital en octubre.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48060"/>
+    <published>2026-12-28T08:30:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48061</id>
+    <title>Billie Lourd recuerda a Carrie Fisher diez años después de su muerte</title>
+    <updated>2026-12-28T08:30:59+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48061_0c08b0bc75dd.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=386622"&gt;Billie Lourd&lt;/a&gt; ha recordado a su madre, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1641"&gt;Carrie Fisher&lt;/a&gt;, al cumplirse &lt;b&gt;diez años de su fallecimiento&lt;/b&gt;, ocurrido el 27 de diciembre de 2016, cuando tenía 60 años. La actriz ha compartido un &lt;a href="https://www.instagram.com/p/DhdPzpFq1VN/" rel="noopener noreferrer" target="_blank"&gt;mensaje en Instagram&lt;/a&gt; junto a un adorno navideño con una fotografía de las dos.
+&lt;br /&gt;
+&lt;br /&gt;Lourd explica que hay días en los que siente que sabe manejar la pérdida y otros en los que todo vuelve a parecer reciente. &lt;b&gt;“El duelo no tiene límite de tiempo”&lt;/b&gt;, escribe.
+&lt;br /&gt;
+&lt;br /&gt;También recuerda que sus hijos no pudieron conocer a Fisher, pero que el cariño que recibió de ella sigue presente en su forma de cuidarlos. Su mensaje termina con una frase dirigida a quienes atraviesan una pérdida: &lt;i&gt;“Las personas pueden morir, pero el amor nunca muere”&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Leia, la escritura y una carrera más allá de la galaxia&lt;/b&gt;Fisher tenía 20 años cuando se estrenó &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=296"&gt;La guerra de las galaxias&lt;/a&gt; en 1977. Volvió a interpretar a Leia en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=297"&gt;El imperio contraataca&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=298"&gt;El retorno del Jedi&lt;/a&gt;, y décadas después recuperó al personaje como general de la Resistencia. Lourd también formó parte de esa última trilogía, en la que encarnó a la teniente Connix.
+&lt;br /&gt;
+&lt;br /&gt;Fuera de la saga, Fisher desarrolló una carrera como escritora y guionista, con la novela que llevó al cine como &lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=4925"&gt;Postales desde el filo&lt;/a&gt;, y habló abiertamente de sus problemas de salud mental. El 4 de mayo de 2023 recibió su estrella póstuma en el Paseo de la Fama de Hollywood: Lourd recogió el reconocimiento acompañada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=583"&gt;Mark Hamill&lt;/a&gt;, con un vestido que llevaba la imagen de Leia.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48061"/>
+    <published>2026-12-28T08:30:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48062</id>
+    <title>Michael Johnston olvidaba sus frases en “La Momia 4” por quedarse mirando a Brendan Fraser</title>
+    <updated>2026-12-28T08:31:24+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48062_90c116ad6248.jpg" /&gt;&lt;/p&gt;Compartir escenas con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3624"&gt;Brendan Fraser&lt;/a&gt; hacía que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=380696"&gt;Michael Johnston&lt;/a&gt; olvidara a veces sus frases en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=26267"&gt;La Momia: El Libro de los Muertos&lt;/a&gt;. Así lo ha contado en una entrevista exclusiva con &lt;a href="https://people.com/michael-johnston-dream-come-true-working-with-brendan-fraser-for-new-mummy-movie-exclusive-12407021" rel="noopener noreferrer" target="_blank"&gt;People&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;“Me decían: ‘Oye, di tu frase’. Y yo: ‘Perdón, perdón. Estoy viendo La Momia’”&lt;/b&gt;, recuerda entre bromas el actor.
+&lt;br /&gt;
+&lt;br /&gt;Johnston, protagonista de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48920"&gt;Obsession&lt;/a&gt;, ya había aclarado en &lt;a href="https://www.attitude.co.uk/culture/michael-johnston-not-brendan-fraser-rachel-weiszs-son-the-mummy-536445/" rel="noopener noreferrer" target="_blank"&gt;su entrevista con Attitude&lt;/a&gt; que interpreta a un personaje nuevo y &lt;b&gt;no al hijo de Rick y Evelyn&lt;/b&gt;. Allí también explicó que el equipo buscaba recuperar la fórmula aventurera de la saga, con peleas, persecuciones y menos exposición.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;El reencuentro de Rick y Evelyn&lt;/b&gt;La nueva entrega vuelve a reunir a Fraser con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3628"&gt;Rachel Weisz&lt;/a&gt;, que no compartía una película de la franquicia con él desde &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=803"&gt;El regreso de la momia&lt;/a&gt; (2001). También recupera a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3626"&gt;John Hannah&lt;/a&gt; como Jonathan, el hermano de Evelyn, dentro de un reparto que combina a los veteranos con nuevas incorporaciones.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=189511"&gt;Matt Bettinelli-Olpin&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225529"&gt;Tyler Gillett&lt;/a&gt;, el dúo conocido como Radio Silence, dirigen la película a partir de un guion de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=114038"&gt;David Coggeshall&lt;/a&gt;. La producción ha pasado por Londres y Marruecos, donde &lt;a href="https://www.abandomoviez.net/noticia.php?film=47398"&gt;desplegó un equipo de más de 1.200 personas&lt;/a&gt;. Universal tiene previsto estrenarla en los cines españoles el &lt;b&gt;15 de octubre de 2027&lt;/b&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48062"/>
+    <published>2026-12-28T08:31:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48063</id>
+    <title>David Howard Thornton responde a Robert Eggers tras sus críticas a “Terrifier”</title>
+    <updated>2026-12-28T08:31:47+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48063_16x9_1bbb55b8bba8.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=384604"&gt;David Howard Thornton&lt;/a&gt;, el actor que interpreta a Art el payaso en &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30330"&gt;Terrifier&lt;/a&gt;, ha respondido a las críticas de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt; a la saga. En un mensaje de Facebook recogido por &lt;a href="https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994/" rel="noopener noreferrer" target="_blank"&gt;Deadline&lt;/a&gt;, el intérprete reivindica el entretenimiento del slasher clásico y dirige su réplica hacia &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Thornton sostiene que sus películas no necesitan recurrir a escenas de violencia sexual contra menores y animales para sobrepasar los límites del género. &lt;b&gt;“Solo creemos en la diversión del slasher de la vieja escuela”&lt;/b&gt;, escribe, en alusión al contenido de la nueva película de hombres lobo de Eggers.
+&lt;br /&gt;
+&lt;br /&gt;El origen de la respuesta está en &lt;a href="https://www.abandomoviez.net/noticia.php?film=48053"&gt;las declaraciones que publicamos ayer&lt;/a&gt;: durante una entrevista con &lt;i&gt;TIME&lt;/i&gt;, Eggers afirmó que no disfruta con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30330"&gt;Terrifier&lt;/a&gt; porque percibe su violencia como una celebración del gore. También dejó claro que &lt;b&gt;respetaba a quienes disfrutan de esas películas&lt;/b&gt; y citó a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53782"&gt;Michael Haneke&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54003"&gt;Gaspar Noé&lt;/a&gt; como ejemplos del cine extremo que sí le interesa.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Brad Miska discrepa de Eggers, pero sigue admirando su cine&lt;/b&gt;Otra respuesta ha llegado de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=272743"&gt;Brad Miska&lt;/a&gt;, productor ejecutivo de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41382"&gt;Terrifier 3&lt;/a&gt;. En un &lt;a href="https://www.dreadcentral.com/news/602276/robert-eggers-terrifier-comments-response/" rel="noopener noreferrer" target="_blank"&gt;artículo publicado en Dread Central&lt;/a&gt;, explica que no se siente ofendido y que sigue siendo un gran admirador de Eggers. Su desacuerdo está en reducir la saga al gore: reivindica el duelo de Sienna y sus conflictos familiares como parte de lo que cuentan estas películas.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt; se estrenó en Estados Unidos el 25 de diciembre y llegará a los cines españoles el &lt;b&gt;8 de enero&lt;/b&gt; de la mano de Universal. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16830"&gt;Aaron Taylor-Johnson&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=349598"&gt;Lily-Rose Depp&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=849"&gt;Willem Dafoe&lt;/a&gt; protagonizan esta historia de terror ambientada en la Inglaterra medieval.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48063"/>
+    <published>2026-12-28T08:31:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48064</id>
+    <title>“Clayface” llegará en DVD, Blu-ray y 4K UHD el 27 de enero, con una edición steelbook</title>
+    <updated>2026-12-28T09:47:15+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48064.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48074"&gt;Clayface&lt;/a&gt;&lt;/i&gt; llegará al formato físico en España el &lt;b&gt;27 de enero de 2027&lt;/b&gt;. Warner Bros. Home Entertainment y Arvi Licensing han anunciado su lanzamiento en &lt;b&gt;DVD, Blu-ray, 4K Ultra HD + Blu-ray y un steelbook limitado&lt;/b&gt;, con la preventa ya abierta en los puntos de venta habituales.
+&lt;br /&gt;
+&lt;br /&gt;La película dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=55334"&gt;James Watkins&lt;/a&gt; y protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=300832"&gt;Tom Rhys Harries&lt;/a&gt; convierte el origen del villano de Gotham en una historia de terror corporal. Su protagonista, Matt Hagen, pasa de ser una estrella emergente de Hollywood a convertirse en un monstruo sediento de venganza, en un relato sobre la pérdida de identidad y el lado oscuro de la ambición científica.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Escenas eliminadas y la creación del monstruo&lt;/b&gt;Las ediciones en &lt;b&gt;Blu-ray y 4K UHD&lt;/b&gt; incluirán contenidos adicionales que recorren tanto la historia del personaje como el trabajo necesario para trasladar su transformación a la pantalla:
+&lt;br /&gt;
+&lt;br /&gt;&lt;ul&gt;&lt;li&gt;Comentario del director James Watkins.&lt;/li&gt;&lt;li&gt;Escenas eliminadas.&lt;/li&gt;&lt;li&gt;Reportajes detrás de cámaras sobre el legado de Clayface en DC.&lt;/li&gt;&lt;li&gt;La transformación de Matt Hagen.&lt;/li&gt;&lt;li&gt;La creación de Gotham.&lt;/li&gt;&lt;/ul&gt;
+&lt;br /&gt;Tanto el &lt;b&gt;4K UHD sencillo como el steelbook&lt;/b&gt; incluirán dos discos: la película en Ultra HD y su versión en Blu-ray. La edición metálica incorporará además una &lt;b&gt;funda exterior transparente APET o-ring&lt;/b&gt;. La versión 4K UHD + Blu-ray &lt;a href="https://www.amazon.es/dp/B0HW56XCX9?tag=abandomoviez-21" rel="sponsored noopener noreferrer" target="_blank"&gt;&lt;b&gt;ya puede reservarse en Amazon&lt;/b&gt;&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;En Blu-ray y UHD, la película mantiene su formato panorámico &lt;b&gt;2,76:1&lt;/b&gt;. El sonido en castellano será &lt;b&gt;Dolby Digital 5.1&lt;/b&gt;, mientras que la versión original en inglés contará con &lt;b&gt;Dolby Atmos-TrueHD&lt;/b&gt;; ambas ediciones incluirán subtítulos en castellano. El DVD ofrecerá audio en castellano e inglés en Dolby Digital 5.1 y subtítulos en castellano.
+&lt;br /&gt;
+&lt;br /&gt;El guion está firmado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=59699"&gt;Mike Flanagan&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=114952"&gt;Hossein Amini&lt;/a&gt;, a partir de una historia de Flanagan. Junto a Harries participan &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=421820"&gt;Naomi Ackie&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=38421"&gt;David Dencik&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=33371"&gt;Max Minghella&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=13777"&gt;Eddie Marsan&lt;/a&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48064"/>
+    <published>2026-12-28T09:47:15+00:00</published>
   </entry>
 </feed>
