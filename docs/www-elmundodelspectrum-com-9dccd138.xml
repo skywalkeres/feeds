@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-28T18:00:09+00:00</updated>
+  <updated>2026-12-29T18:39:16+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,76 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709931</id>
-    <title>Escape from Omega Base: un Doom vectorial que vuela en un Spectrum 48K</title>
-    <updated>2026-11-13T18:17:04+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/rsz_escape-from-omega-base.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;De entre los amantes del homebrew hay un nicho de fans que buscan siempre títulos que desborden la capacidad del Spectrum. De esos que cuando los cargas dices: «Uauuu, es increíble que esto funcione en un ZX Spectrum». Y entre ellos los hay que buscan &lt;a href="https://www.elmundodelspectrum.com/doom-en-el-spectrum-con-la-nueva-y-sorprendente-demo-del-motor-quake/"&gt;juegos tipo Doom&lt;/a&gt;, también llamados «juegos en primera persona» o «shooters vectoriales». Pues bien, para ellos os anunciamos el lanzamiento de &lt;strong&gt;Escape from Omega Base&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Desarrollado por Francesco Scagnelli (ZXCesco), este arcade-adventure en primera persona con gráficos 3D vectoriales (wireframe) está pensado para el ZX Spectrum 48K. La ambientación es pura ciencia ficción. 2091: Te encuentras atrapado en la estación espacial Omega Base, orbitando la Tierra. Un virus ha infectado el ordenador central, los robots araña de mantenimiento se han vuelto locos y el reactor está a punto de explotar. Tienes exactamente 14 minutos y 59 segundos para escapar.&lt;/p&gt;
-
-
-
-
-
-&lt;h3 class="wp-block-heading"&gt;¿Qué hace el juego?&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Seis niveles en tiempo real con movimiento continuo y fluido. En los cinco primeros debes encontrar la llave del color correspondiente y abrir la puerta adecuada. Los enemigos son arañas robot que en los primeros niveles puedes saltar; a partir del quinto se vuelven demasiado grandes. En el nivel final hay que recoger dos células de energía y llegar al módulo de escape antes de que la base vuele por los aires. Si el temporizador llega a cero… explosión y a empezar de nuevo.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Dos dificultades: Normal (tres vidas) y Hard (dos vidas, más enemigos y más rápidos). Controles clásicos (QAOP por defecto, Kempston, redefinibles) y un pequeño truco del desarrollador: en el menú de inicio pulsa 9 para desactivar las colisiones si quieres explorar con más tranquilidad.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed is-provider-youtube wp-block-embed-youtube"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;El milagro técnico&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lo que más está llamando la atención es lo bien que va. En un 48K, con gráficos vectoriales en primera persona y movimiento real, el juego se siente ágil, casi «mercenary on speed» como ha comentado algún jugador en itch.io. No es un shooter con disparos (no hay arma), sino una exploración y huida pura, pero la sensación de estar dentro de un laberinto 3D vectorial en un Spectrum es una pasada.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El proyecto lleva la etiqueta de AI-assisted (algo cada vez más habitual en la escena actual) y ya va por la versión 1.4, con varias actualizaciones rápidas desde su publicación a finales de octubre de 2026.&lt;/p&gt;
-
-
-
-&lt;h3 class="wp-block-heading"&gt;Descarga&lt;/h3&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El juego es gratuito y está disponible en itch.io en formato .TAP y .TZX:&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;a target="_blank" rel="noopener" href="https://zxcesco.itch.io/escape-from-omega-base"&gt;zxcesco.itch.io/escape-from-omega-base&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/escape-from-omega-base-un-doom-vectorial-que-vuela-en-un-spectrum-48k/"/>
-    <published>2026-11-13T18:17:04+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709936</id>
     <title>Xenon 2 Megablast llega por fin al ZX Spectrum 128K</title>
@@ -2046,5 +1976,58 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/umbra-un-sorprendente-reto-tecnico-inspirado-en-elite-llega-al-spectrum/"/>
     <published>2026-12-28T18:00:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710061</id>
+    <title>ALUCINANTE Arcade Planet en Sevilla</title>
+    <updated>2026-12-29T18:39:16+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/rsz_arcade-planet-sevilla-juanfra.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;article id="the-post" class="container-wrapper post-content tie-standard"&gt;
+
+		
+
+		&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;Con motivo del cambio de localización, visitamos el &lt;strong&gt;Arcade Planet&lt;/strong&gt; de Sevilla, esta vez con nuestro compañero y amigo &lt;strong&gt;Juan Francisco Torres&lt;/strong&gt; para ver cómo ha quedado.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Una experiencia alucinante para todos los amantes de las recreativas. Lo que veréis en este extenso vídeo es un número de arcades enorme repleto de éxitos que os harán volver a otra época.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Agradecemos a Mario Torres su labor como cámara en este vídeo. Aquel bebé de cuando comenzamos en &lt;a href="https://www.elmundodelspectrum.com/el-mundo-del-spectrum-podcast/"&gt;El Mundo del Spectrum Podcast&lt;/a&gt; se ha hecho mayor y cámara en mano seguirá a su padre para que no nos perdamos ni un detalle. ¡Gracias Mario!&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Esperamos que os guste nuestro nuevo vídeo del canal de Youtube de El Mundo del Spectrum que va directo a nuestra &lt;a href="https://www.elmundodelspectrum.com/television/"&gt;Televisión&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
+
+&lt;/p&gt;&lt;/figure&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;p class="clearfix"&gt;&lt;/p&gt;
+		
+
+		
+
+		
+	&lt;/article&gt;
+
+	
+	&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/alucinante-arcade-planet-en-sevilla/"/>
+    <published>2026-12-29T18:39:16+00:00</published>
   </entry>
 </feed>

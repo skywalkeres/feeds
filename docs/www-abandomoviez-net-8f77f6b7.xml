@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-29T07:52:22+00:00</updated>
+  <updated>2026-12-29T18:57:30+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,92 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48053</id>
-    <title>Robert Eggers explica por qué no le gustan las películas de “Terrifier”</title>
-    <updated>2026-12-27T16:39:00+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48053.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt; no comparte el entusiasmo por &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30330"&gt;Terrifier&lt;/a&gt;&lt;/i&gt;. En una entrevista con &lt;a href="https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/"&gt;TIME&lt;/a&gt;, el director afirma: &lt;b&gt;“Odio las películas de Terrifier”&lt;/b&gt;, aunque aclara que respeta a sus seguidores.
-&lt;br /&gt;
-&lt;br /&gt;El cineasta rechaza la violencia que percibe como una celebración del gore. En cambio, cita a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53782"&gt;Michael Haneke&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54003"&gt;Gaspar Noé&lt;/a&gt; como referentes de un cine extremo que explora la condición humana.
-&lt;br /&gt;
-&lt;br /&gt;La saga de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=187938"&gt;Damien Leone&lt;/a&gt; ha convertido a Art el payaso, interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=384604"&gt;David Howard Thornton&lt;/a&gt;, en uno de los rostros más reconocibles del slasher reciente. El largometraje de 2016 dio paso a otras dos entregas protagonizadas por el personaje, con el exceso sangriento como una de sus principales señas de identidad.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;“Licántropo” llegará a España el 8 de enero&lt;/b&gt;Eggers prepara ahora la llegada a los cines españoles de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, prevista para el &lt;b&gt;8 de enero&lt;/b&gt; de la mano de Universal Pictures. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16830"&gt;Aaron Taylor-Johnson&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=349598"&gt;Lily-Rose Depp&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=849"&gt;Willem Dafoe&lt;/a&gt; encabezan esta historia de hombres lobo ambientada en la Inglaterra medieval, que ya se ha estrenado en Estados Unidos.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48053"/>
-    <published>2026-12-27T16:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48054</id>
-    <title>“Los crímenes de Åre” estrena hoy su segunda temporada en Netflix con seis nuevos episodios</title>
-    <updated>2026-12-27T17:19:29+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48054.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=5579"&gt;Los crímenes de Åre&lt;/a&gt;&lt;/i&gt; regresa hoy a &lt;a href="https://www.netflix.com/es/title/81748580"&gt;Netflix España&lt;/a&gt; con &lt;b&gt;su segunda temporada, compuesta por seis episodios&lt;/b&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=656538"&gt;Carla Sehn&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=516518"&gt;Kardo Razzazi&lt;/a&gt; vuelven como Hanna Ahlander y Daniel Lindskog, dos policías que investigan lo que se esconde detrás de la imagen de postal de una estación de esquí sueca.
-&lt;br /&gt;
-&lt;br /&gt;La nueva entrega avanza un año y plantea dos investigaciones en vísperas de Navidad. Una promotora inmobiliaria aparece muerta en la suite de un hotel de lujo; después, el fallecimiento de una joven trabajadora de temporada abre otro frente. A los sospechosos y los viejos conflictos se suma la complicada relación entre Hanna y Daniel, cada vez más difícil de separar del trabajo.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Nieve, secretos y una pareja de investigadores con problemas propios&lt;/b&gt;Su propuesta encaja con quienes disfrutan del &lt;b&gt;policiaco nórdico de ritmo pausado&lt;/b&gt;: seguir pistas, observar las relaciones entre vecinos y descubrir qué oculta una comunidad aparentemente tranquila. El paisaje nevado y la vida en una localidad turística forman parte de ese atractivo, mientras las investigaciones conviven con las dificultades personales de sus protagonistas.
-&lt;br /&gt;
-&lt;br /&gt;Para quien todavía no la conozca, la primera temporada tiene &lt;b&gt;solo cinco capítulos&lt;/b&gt;. Presenta a Hanna después de su suspensión en la policía de Estocolmo y de una ruptura sentimental: busca refugio en la casa de su hermana, pero la desaparición de una adolescente la lleva a colaborar con Daniel. Aunque ahora llegan nuevos casos, empezar por esos episodios permite conocer el origen de su relación.
-&lt;br /&gt;
-&lt;br /&gt;La serie adapta las novelas criminales de Viveca Sten. Su primera entrega superó los &lt;b&gt;38 millones de visualizaciones&lt;/b&gt; y entró en el top diez de 84 países, según &lt;a href="https://about.netflix.com/en/news/netflix-reveals-premiere-date-for-season-2-of-swedish-crime-hit-the-are-murders"&gt;Netflix&lt;/a&gt;. La nueva temporada incorpora a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=272174"&gt;Simon J. Berger&lt;/a&gt; y está dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=656537"&gt;Joakim Eliasson&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=916035"&gt;Johan Lundin&lt;/a&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48054"/>
-    <published>2026-12-27T17:19:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48055</id>
-    <title>Taquilla USA: “Vengadores: Doomsday” lidera con 118 millones y “Jumanji” debuta con 56 millones</title>
-    <updated>2026-12-27T19:57:15+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48055.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt; mantiene el primer puesto de la taquilla de Estados Unidos y Canadá con &lt;b&gt;118 millones de dólares durante el fin de semana del 25 al 27 de diciembre&lt;/b&gt;. Las estimaciones del domingo recogidas por &lt;a href="https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"&gt;Variety&lt;/a&gt; sitúan a Marvel por delante de todos los estrenos navideños, pese a una caída del 68% respecto a su apertura.
-&lt;br /&gt;
-&lt;br /&gt;La película ya acumula &lt;b&gt;unos 637 millones en Norteamérica y 1.540 millones en todo el mundo&lt;/b&gt; después de dos fines de semana. Ese recorrido la convierte en el segundo mayor lanzamiento del año en el mercado norteamericano. El descenso es pronunciado, pero parte de un estreno de 365 millones que había concentrado una enorme demanda inicial.
-&lt;br /&gt;
-&lt;br /&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40829"&gt;Jumanji: Mundo abierto&lt;/a&gt;&lt;/i&gt; entra segunda con &lt;b&gt;56 millones&lt;/b&gt;. A ellos añade 58 millones de otros mercados, para un arranque mundial de 114 millones. La aventura vuelve a reunir a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=8086"&gt;Dwayne Johnson&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=6680"&gt;Kevin Hart&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7357"&gt;Jack Black&lt;/a&gt;, esta vez con el juego invadiendo el mundo real. Su debut queda por debajo de la anterior entrega, aunque las vacaciones todavía le ofrecen un amplio margen de recorrido.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;“Dune” resiste mejor la caída y “Licántropo” encuentra su hueco&lt;/b&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;&lt;/i&gt; ocupa el tercer puesto con &lt;b&gt;39,3 millones&lt;/b&gt; y cede un 50% en su segundo fin de semana, una bajada más moderada que la de Marvel. La película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58228"&gt;Denis Villeneuve&lt;/a&gt; alcanza los 348,8 millones mundiales.
-&lt;br /&gt;
-&lt;br /&gt;El estreno de terror es &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;&lt;/i&gt;, cuarta con &lt;b&gt;20 millones&lt;/b&gt;. La nueva película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=225645"&gt;Robert Eggers&lt;/a&gt; mejora las previsiones del sábado y se acerca a los 21,6 millones del primer fin de semana de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=33417"&gt;Nosferatu&lt;/a&gt;&lt;/i&gt;. Con un presupuesto de 50 millones, obtiene una B en CinemaScore, por encima de la B- de su anterior película.
-&lt;br /&gt;
-&lt;br /&gt;Cierra los cinco primeros puestos &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=64648"&gt;Angry Birds 3: La película&lt;/a&gt;&lt;/i&gt;, con 9,65 millones durante el fin de semana y 16,9 millones desde su estreno del miércoles, según la actualización de &lt;a href="https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"&gt;Deadline&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;PuestoPelículaFin de semana (dólares)1&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;118 millones2&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=40829"&gt;Jumanji: Mundo abierto&lt;/a&gt;56 millones3&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44770"&gt;Dune: Parte tres&lt;/a&gt;39,3 millones4&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48258"&gt;Licántropo&lt;/a&gt;20 millones5&lt;a class="am-entity-link" href="https://www.abandomoviez.net/indie/pelicula.php?film=64648"&gt;Angry Birds 3: La película&lt;/a&gt;9,65 millones</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48055"/>
-    <published>2026-12-27T19:57:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48056</id>
-    <title>“GROTESQQQUE” ya está en Netflix con una historia de vampiros de 28 minutos</title>
-    <updated>2026-12-27T20:54:32+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48056_grotesqqque_20261227.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=52738" class="am-entity-link" data-tipo="pelicula" data-id="52738"&gt;GROTESQQQUE&lt;/a&gt; ya está disponible en &lt;a href="https://www.netflix.com/es/title/83185761" target="_blank" rel="noopener noreferrer"&gt;Netflix España&lt;/a&gt;. &lt;b&gt;“Nocturno: noche grotesca” dura 28 minutos&lt;/b&gt; y es una de las tres historias independientes de esta antología de animación, que la plataforma permite ver por separado.
-&lt;/p&gt;
-&lt;p&gt;Su protagonista es Ayame, una vampira que convive con tres chicas a las que ha transformado en un mundo donde los humanos han desaparecido. Los cambios que empieza a experimentar Ayame amenazan con romper su convivencia.
-
-&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/8jOO9ONJr3M" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=8jOO9ONJr3M"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Tres historias para elegir por dónde empezar&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La antología también ofrece &lt;/p&gt;&lt;p&gt;&lt;i&gt;Á(E)LIENS&lt;/i&gt;, de 41 minutos, sobre una extraterrestre que busca amigos en la Tierra con ayuda de un funcionario, y &lt;i&gt;YOROSHIKU★GIRL&lt;/i&gt;, de 35 minutos, centrada en una joven atrapada en una competición mortal entre mujeres.
-&lt;/p&gt;
-&lt;p&gt;El proyecto está impulsado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=947577" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="947577"&gt;Atsushi Nishigori&lt;/a&gt; y animado por &lt;b&gt;CloverWorks&lt;/b&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=291395" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="291395"&gt;Takahiro Miura&lt;/a&gt; al frente del segundo relato. Concebida como una película para su estreno en los cines japoneses, aquí llega dividida en tres episodios y con doblaje en castellano.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48056"/>
-    <published>2026-12-27T20:54:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48057</id>
-    <title>David Fincher sigue renegando de su debut cinematográfico: “Alien 3”</title>
-    <updated>2026-12-27T20:57:00+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48057_alien3_20261227.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52502"&gt;David Fincher&lt;/a&gt; sigue sin saber muy bien dónde meterse cuando alguien le dice que le gusta &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=19"&gt;Alien 3&lt;/a&gt;. Durante una charla con el reparto de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48591"&gt;Las nuevas desventuras de Cliff Booth&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=386427"&gt;Corey Fogelmanis&lt;/a&gt; defendió la tercera entrega de la saga y el cineasta respondió &lt;b&gt;cubriéndose la cara con las manos&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La conversación forma parte de &lt;a href="https://www.netflix.com/es/title/84256718" rel="noopener noreferrer" target="_blank"&gt;&lt;i&gt;Leyendas de Hollywood (y otras historias)&lt;/i&gt;&lt;/a&gt;, el especial de Netflix que reúne al director con sus actores. Fogelmanis destacó las interpretaciones de la película de 1992, que describió como nacidas &lt;b&gt;“del alma”&lt;/b&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4027"&gt;Brad Pitt&lt;/a&gt; se sumó a la broma recordando que Fincher había sido despedido tres veces de aquella producción: &lt;i&gt;“No te pueden despedir más veces de una misma película”&lt;/i&gt;.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Un debut del que Fincher sigue distanciado&lt;/b&gt;El elogio toca una de las experiencias más amargas de su carrera. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=19"&gt;Alien 3&lt;/a&gt; fue su primer largometraje y quedó marcado por los cambios de guion y los conflictos con el estudio. La posterior versión ampliada de 2003, conocida como &lt;i&gt;Assembly Cut&lt;/i&gt;, tampoco contó con su participación.
-&lt;br /&gt;
-&lt;br /&gt;El mes pasado, Fincher &lt;a href="https://www.abandomoviez.net/noticia.php?film=47741"&gt;recordaba el planteamiento que había defendido para Ripley&lt;/a&gt;: enfrentarse al xenomorfo junto a unos presos a los que nadie acudiría a rescatar. Aquella idea dejaba atrás el despliegue militar para encerrar a sus personajes en una colonia penitenciaria, sin armas ni ayuda exterior.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48057"/>
-    <published>2026-12-27T20:57:00+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48058</id>
     <title>Las críticas de Skullboo:  “Klara y el sol” o como acabar con una insolación de azúcar</title>
@@ -397,5 +311,130 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48072"/>
     <published>2026-12-29T07:52:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48073</id>
+    <title>Lucasfilm solicita la marca “Lando Star Wars” mientras resurgen los rumores sobre la película</title>
+    <updated>2026-12-29T15:11:17+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48073.jpg" class="img-responsive center-block am-content-img-noticia" alt="Lucasfilm solicita la marca “Lando Star Wars” mientras resurgen los rumores sobre la película" title="Lucasfilm solicita la marca “Lando Star Wars” mientras resurgen los rumores sobre la película" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    Lucasfilm ha presentado una &lt;b&gt;solicitud de marca para “Lando Star Wars”&lt;/b&gt; en Estados Unidos. El expediente, fechado el &lt;b&gt;22 de diciembre de 2026&lt;/b&gt; y todavía pendiente de examen, vuelve a poner el foco en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45410" class="am-entity-link" data-tipo="pelicula" data-id="45410"&gt;Lando&lt;/a&gt;&lt;/i&gt;, la película vinculada a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=82789" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="82789"&gt;Donald Glover&lt;/a&gt; que lleva años en desarrollo.
+&lt;br&gt;
+&lt;br&gt;La solicitud puede consultarse en el &lt;a href="https://tmsearch.uspto.gov/search/search-results/50284006" target="_blank" rel="noopener noreferrer"&gt;registro de la USPTO&lt;/a&gt; y abarca servicios de producción y distribución de películas y programas de televisión, entre otras actividades de entretenimiento. &lt;b&gt;Es una petición de protección comercial del nombre&lt;/b&gt;; el documento no anuncia que la película haya recibido luz verde para rodarse.
+&lt;br&gt;
+&lt;br&gt;En paralelo, Daniel Richtman asegura que Lucasfilm está reactivando el largometraje con Glover, según recoge &lt;a href="https://www.joblo.com/lando-calrissian-movie-update/" target="_blank" rel="noopener noreferrer"&gt;JoBlo&lt;/a&gt;. La información continúa en el terreno del rumor y el medio recuerda que el mismo informador ya había apuntado a ese movimiento más de un año atrás.
+&lt;br&gt;
+&lt;br&gt;El proyecto se anunció en &lt;b&gt;2020 como una serie limitada para Disney+&lt;/b&gt;, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=326542" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="326542"&gt;Justin Simien&lt;/a&gt; al frente de su desarrollo. Más tarde, Donald y Stephen Glover asumieron la escritura, y en &lt;b&gt;2023 se conoció su transformación en película&lt;/b&gt;. El actor había estrenado su versión del contrabandista en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=29622" class="am-entity-link" data-tipo="pelicula" data-id="29622"&gt;Han Solo: Una historia de Star Wars&lt;/a&gt;&lt;/i&gt; (2018), tomando el relevo de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1645" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1645"&gt;Billy Dee Williams&lt;/a&gt; como el joven Lando Calrissian.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48073"/>
+    <published>2026-12-29T15:11:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48074</id>
+    <title>Michael C. Hall cree que “Dexter” pudo tener un final histórico en su cuarta temporada</title>
+    <updated>2026-12-29T15:32:20+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48074.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=5694"&gt;Michael C. Hall&lt;/a&gt; cree que &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=2"&gt;Dexter&lt;/a&gt;&lt;/i&gt; tuvo una oportunidad de despedirse en su cuarta temporada. En el pódcast &lt;a href="https://www.youtube.com/watch?v=XeLVhh4dag4" rel="noopener noreferrer" target="_blank"&gt;Happy Sad Confused&lt;/a&gt;, con Josh Horowitz, lo resume así: &lt;b&gt;“Si hubiéramos parado después de la cuarta temporada, creo que habría formado parte de los dos mejores finales televisivos de la historia”&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La comparación remite a &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=115"&gt;A dos metros bajo tierra&lt;/a&gt;&lt;/i&gt;, donde también fue protagonista. En &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=2"&gt;Dexter&lt;/a&gt;&lt;/i&gt;, aquel cierre culminaba la temporada del asesino Trinity, interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4437"&gt;John Lithgow&lt;/a&gt;. La serie continuó cuatro temporadas más y terminó en 2013.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Las razones para volver a Dexter&lt;/b&gt;Hall considera que el exilio elegido para el personaje en 2013 tenía sentido narrativo, aunque falló su ejecución. El mal sabor que dejó aquel final y la pregunta sobre qué había sido de Dexter influyeron en su decisión de regresar en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=4503"&gt;Dexter: New Blood&lt;/a&gt;&lt;/i&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La idea que desembocó en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=5320"&gt;Dexter: Resurrección&lt;/a&gt;&lt;/i&gt; surgió después, mientras rodaba un videoclip con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=101460"&gt;Marcos Siega&lt;/a&gt; en Times Square. Hall planteó la posibilidad de que el personaje siguiera vivo; Siega le animó a hablar con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=136436"&gt;Clyde Phillips&lt;/a&gt;, y aquella conversación abrió otra etapa de la historia.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48074"/>
+    <published>2026-12-29T15:32:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48075</id>
+    <title>Jack Black quiere que Inde Navarrette gane el Oscar por “Obsession”</title>
+    <updated>2026-12-29T15:35:38+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48075.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7357"&gt;Jack Black&lt;/a&gt; tiene una favorita para el &lt;b&gt;Oscar a la mejor actriz de 2027: &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=545093"&gt;Inde Navarrette&lt;/a&gt;, por &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48920"&gt;Obsession&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;. Durante su visita al pódcast &lt;a href="https://podcasts.apple.com/gb/podcast/jack-black-on-snl-jason-momoa-vs-the-rock-and/id1603639502?i=1000809208322" rel="noopener noreferrer" target="_blank"&gt;Fly on the Wall&lt;/a&gt;, de Dana Carvey y David Spade, el actor defendió que buena parte de la fuerza de la película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=584067"&gt;Curry Barker&lt;/a&gt; nace de su protagonista. &lt;b&gt;“Es el motor de esa película”&lt;/b&gt;, aseguró.
+&lt;br /&gt;
+&lt;br /&gt;Black se detuvo especialmente en los momentos en los que la personalidad de Nikki deja entrever grietas y aparece la persona atrapada bajo el efecto del deseo que la domina. Para él, esa combinación de matices y pérdida de control eleva el trabajo de Navarrette: &lt;b&gt;“Es una interpretación aterradora”&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Navarrette ya compite por el Globo de Oro&lt;/b&gt;La actriz figura entre las nominadas a &lt;b&gt;mejor interpretación femenina en una película musical o comedia&lt;/b&gt; en los Globos de Oro. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48920"&gt;Obsession&lt;/a&gt;&lt;/i&gt; suma además candidaturas a mejor película de esa categoría y al reconocimiento al logro cinematográfico y de taquilla. La gala se celebrará el &lt;b&gt;10 de enero&lt;/b&gt;; las nominaciones de los Oscar se anunciarán el &lt;b&gt;21 de enero&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Navarrette interpreta a Nikki, la chica de la que está enamorado Bear, encarnado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=380696"&gt;Michael Johnston&lt;/a&gt;. Cuando el joven utiliza un misterioso objeto para conseguir que ella le corresponda, su deseo se cumple con consecuencias cada vez más siniestras. Esa transformación convierte a Nikki en el centro del horror de la película.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48075"/>
+    <published>2026-12-29T15:35:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48076</id>
+    <title>“Noche de paz 2” ya se puede reservar en digital en España</title>
+    <updated>2026-12-29T18:57:02+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48076.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45309" class="am-entity-link" data-tipo="pelicula" data-id="45309"&gt;Noche de paz 2&lt;/a&gt;&lt;/i&gt; empieza a preparar su llegada a los hogares: &lt;b&gt;en España ya se puede reservar en formato digital&lt;/b&gt;. El regreso de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=40661" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="40661"&gt;David Harbour&lt;/a&gt; como Papá Noel dará el salto a la compra digital tras su estreno en los cines españoles del pasado 4 de diciembre.
+&lt;/p&gt;
+&lt;p&gt;En Estados Unidos, Universal ha fijado el &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.joblo.com/violent-night-2-digital-release/" target="_blank" rel="noopener noreferrer"&gt;&lt;b&gt;lanzamiento digital para el 5 de enero de 2027&lt;/b&gt;&lt;/a&gt;, al que seguirán las ediciones en 4K UHD y Blu-ray el 26 de enero.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/KdrbJl1kgWw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=KdrbJl1kgWw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Escenas eliminadas y una visita al centro comercial&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Los extras anunciados para las ediciones estadounidenses incluyen &lt;/p&gt;&lt;p&gt;&lt;b&gt;doce escenas eliminadas y ampliadas&lt;/b&gt;, además de reportajes dedicados al pasado vikingo de Santa, las secuencias de acción y la construcción del centro comercial. Se suma un audiocomentario de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=57870" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="57870"&gt;Tommy Wirkola&lt;/a&gt;, la productora &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=137084" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="137084"&gt;Kelly McCormick&lt;/a&gt; y los guionistas &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=68957" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="68957"&gt;Pat Casey&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=33002" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="33002"&gt;Josh Miller&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;Esta vez, Santa pierde sus poderes y debe enfrentarse a los criminales que han tomado un centro comercial. &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12359" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12359"&gt;Kristen Bell&lt;/a&gt; se incorpora como la señora Claus para acompañarle en una misión que mezcla peleas, humor negro y violencia navideña, con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=1508" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="1508"&gt;Jared Harris&lt;/a&gt; entre los nuevos rostros del reparto.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48076"/>
+    <published>2026-12-29T18:57:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48077</id>
+    <title>Alex Garland preparó al reparto de “Elden Ring” con cenas y partidas al videojuego</title>
+    <updated>2026-12-29T18:57:30+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48077.jpg" class="img-responsive center-block am-content-img-noticia" alt="Alex Garland preparó al reparto de “Elden Ring” con cenas y partidas al videojuego" title="Alex Garland preparó al reparto de “Elden Ring” con cenas y partidas al videojuego" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=107294" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="107294"&gt;Alex Garland&lt;/a&gt; encontró una forma muy directa de acercar al reparto al mundo de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46920" class="am-entity-link" data-tipo="pelicula" data-id="46920"&gt;Elden Ring&lt;/a&gt;&lt;/i&gt;: &lt;b&gt;organizar cenas en las que los actores le veían jugar al videojuego&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=569665" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="569665"&gt;Cailee Spaeny&lt;/a&gt; ha contado que aquellas reuniones tuvieron lugar antes del rodaje de la adaptación de A24 y sirvieron también para estrechar la relación entre los intérpretes.
+&lt;br&gt;
+&lt;br&gt;La actriz lo explicó en una entrevista con &lt;a href="https://www.youtube.com/watch?v=AO9xqiJR_OA" target="_blank" rel="noopener noreferrer"&gt;Awards Radar&lt;/a&gt;, recogida por &lt;a href="https://www.joblo.com/elden-ring-cailee-spaeny-alex-garland/" target="_blank" rel="noopener noreferrer"&gt;JoBlo&lt;/a&gt;. Spaeny destacó tanto la belleza del juego como su dificultad, y bromeó con que prefería quedarse con los karts: &lt;b&gt;“Es uno de los juegos más difíciles. Yo me quedo con Mario Kart”&lt;/b&gt;.
+&lt;br&gt;
+&lt;br&gt;Más allá de la anécdota, Spaeny dejó una pista sobre el tono que espera de la película: &lt;b&gt;“Creo que va a ser algo lynchiano”&lt;/b&gt;. La intérprete confía en que Garland traslade a la pantalla la extrañeza de ese universo de fantasía oscura, aunque todavía no se ha mostrado un avance de la adaptación.
+&lt;br&gt;
+&lt;br&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=46920" class="am-entity-link" data-tipo="pelicula" data-id="46920"&gt;Elden Ring&lt;/a&gt;&lt;/i&gt; terminó su rodaje este verano y cuenta con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=385863" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="385863"&gt;Kit Connor&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=13765" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="13765"&gt;Ben Whishaw&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=23415" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="23415"&gt;Tom Burke&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=80681" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="80681"&gt;Nick Offerman&lt;/a&gt;, entre otros. Garland firma el guion y la dirección de esta producción de A24 y Bandai Namco, cuyo &lt;b&gt;estreno estadounidense está previsto para el 3 de marzo de 2028&lt;/b&gt;.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48077"/>
+    <published>2026-12-29T18:57:30+00:00</published>
   </entry>
 </feed>

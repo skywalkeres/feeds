@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-28T20:50:52+00:00</updated>
+  <updated>2026-12-29T14:27:30+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,70 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8238352408755141543</id>
-    <title>Ghouls 'n Ghosts - Modern Vintage Gamer releases a much improved Amiga OCS port of an Arcade classic!</title>
-    <updated>2026-12-23T22:21:42+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhotLEpSMhLMG399CQko02Szjx5N1QRqPFQg1ZvI0jV3lQRhqGwhWGfdC9R5aFDtzkmh_RNceL5cdlRMf0WP0NS-dQuGlc8g4sSrjisVkmUj47O-Q9rznXP9f5gDDYSPmFmaaRQ2FH-DCkjVUg9CSfhIkSh6hGWXWHwc2xtSklb6h5pU5WRWKil_jVJid4/w518-h640/ghouls.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8238352408755141543" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Modern Vintage Gamer has rolled out a native Commodore Amiga port of the Mega Drive/Genesis version of Ghouls 'n Ghosts, aiming to give the arcade classic a far stronger showing on the machine than players are used to. Across all three editions—backed by PAL and NTSC support plus a choice between the Genesis score and Tim Follin's soundtrack—the five-stage runs from graveyard to castle stays intact, right down to the second-loop routine that veterans will recognise immediately. Because no ready-made binaries are posted on the page, anyone wanting to play has to bring their own Genesis ROM and run it through the Ghoul Builder tool.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/v_0nCm4TrsY" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=v_0nCm4TrsY"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The real headline is how much of the engineering stayed anchored to OCS hardware, running in five bitplanes (32 colours) with the fifth dedicated to parallax scrolling and Level 1's swaying trees and rain still in place. An AGA build uses dual playfield mode to trade a bit of colour fidelity for near-flawless speed—after a six-bitplane, 64-colour test proved too sluggish to bother with—while the main goal of getting a brisk frame rate out of a stock OCS system that largely holds up. You will still hit slowdown in busier fights however, particularly the notorious Level 5 sub-boss rush, but with most optimisations already squeezed for diminishing returns, MVG says it was time to release the game today!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Text&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;And on that note, from myself at IndieRetroNews, I wish you a very Merry Christmas and a Happy New Year! :)&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt;: 1) &lt;a href="https://modernvintagegamer.itch.io/ghouls-n-ghosts-amiga"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/ghouls-n-ghosts-modern-vintage-gamer.html"/>
-    <published>2026-12-23T22:21:42+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5608734574818728050</id>
-    <title>Wonder Boy Remake - A fabulous remake for the Amstrad 128k</title>
-    <updated>2026-12-25T19:27:41+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisbWmWTgH8AUnfap3byJXXehyMubXhbsC6AX3ssQkpr54umffvVNxZ09f0B8FJ5b2-aRe5J9NLk-4suoGSvtw3GSblGa6RsUyrvte5T74N0fKgCnFt5ptrKgTJ43ADSBAHjiB-bMGckQm9KEGdkhc1b9w_7Fk23ZdqWe9uulce3azhKX8fOk61WIoGczc/w640-h494/wonder.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5608734574818728050" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;One such game I used to love was that fantastic platformer ' Wonder Boy ' designed by Ryuichi Nishizawa. A game which started its life as a skateboarding rock jumping and axe bashing platformer, that later became the adventure platformer with RPG elements, Wonderboy in Monsterland. And it's the original Wonderboy which is getting an announcement, as thanks to the creator Benjamin Yoris@BenYoris letting us know, this classic skateboarding platformer which many of us still love to this day, has been re-released as a much improved 128k version!&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/nBgrUmhsMtI" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=nBgrUmhsMtI"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;After 7 years of hard graft, Wonder Boy for Amstrad CPC 128K is finally out, for free! Not only does this latest release include highly improved details, sprites, smoother scrolling, and a great soundtrack, but all 16 levels are here with 4 bosses and zero AI. So head on over to the link below and check out this latest game by Ivan Duchauffour (GurneyH) for Code &amp;amp; Optimization, Benjamin Yoris (OneVision) for GFX and Game/Level Design, and the late Stéphane François (e-dredon) for music.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Links 1) &lt;a href="https://djnz.iiivan.org/fr/productions/wonder-boy/"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/wonder-boy-remake-fabulous-remake-for.html"/>
-    <published>2026-12-25T19:27:41+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2830821508786858261</id>
-    <title>Dragon Spirit - A 50fps enhanced AGA patch of a classic top down scrolling Amiga shoot 'em up!</title>
-    <updated>2026-12-25T19:42:49+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaY5wfgWH9xS0KATOPGGhMPSr9mT9pGLCYNTVGGFDu8JORnmcP3v0PZwWQm7Booe3tgiHRcR4n1ef1FCzk5lcXYgioEd61y4k-MdnYxkI1dKZn-qwNkDXhNEu62V3ZWRLhpMrM83e_nlmwMk0ATlepvkcIGcZGC6gTceg4RTuI9tQDUbNwK29IHdzGnUI/w640-h400/DragonSpirit0.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2830821508786858261" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Well this is glorious news and as a personal request of mine, Dragon Spirit from 1987 has been tweaked to be more enjoyable with 50fps, brighter colours and sound effects on both sides by sviru. This game was first released way back in 1987 by Namco as a top scrolling Dragon shoot em up and was ported over to many different systems such as the Amstrad CPC, Commodore Amiga, Commodore 64, DOS, Atari ST, X68000, PC Engine/TurboGrafx-16 and ZX Spectrum. However when I played it all those years ago, the scrolling was awfully slow and my personal request was to give it a bit of a speed boost, hence this release.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/YHCh7DAei4k" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=YHCh7DAei4k"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The overhaul bumps animation from roughly 14 frames per second to a smooth 50, lifts the washed-out palette from around half brightness, opens up sound effects across both channels instead of leaving them stuck on the left, and adds 15 extra lines to the vertical playfield. Pacing also stays locked to a stock A1200 feel even on a 68060, while you can hit F9 to toggle the 50fps drawing on and off for live comparisons or F8 to jump straight to the next stage. To patch your own copy, you'll need an AGA Amiga with a 68020+ processor, 2 MB of chip RAM (no fast RAM required), and WHDLoad install 1.3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://sviru007.github.io/amiga-50fps/dragon-spirit.html"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/dragon-spirit-50fps-enhanced-aga-patch.html"/>
-    <published>2026-12-25T19:42:49+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5170742615111385643</id>
-    <title>Akuji the Demon - A charming platformer as a port for the Amiga and Sega Mega Drive</title>
-    <updated>2026-12-25T20:20:18+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4yh4pCiipjTWw2aFCGIGVBSyFiY7IYh2M360cdCfOSD64DUfP5-QXj6qun6rrc2xXAQx6N-iQv5tJto1CpV_WeWVCkhSO0p8MkKm-d24koJuvUwd_LLIDXxhfAjKetHqi7fHh0sQZAjZ2AYlvFNWCL168hXTxor8KYHp3ySQ4Mq8GY40z2M8F2rA8aPA/w640-h448/bUQwPJ.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5170742615111385643" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;IcarusLab has rolled out a fan port of Akuji the Demon for the Commodore Amiga and Sega Mega Drive, reimagining E. Hashimoto's (Buster) charming freeware Windows platformer. You step into the boots of a small, big-caped pink demon who has lost most of his powers, wandering through ruins, caves, forests, and an old castle to uncover abilities that unlock fresh routes. The build keeps the original rooms, enemies, and dialogue intact while translating the old MIDI soundtrack into MOD files, with a handful of towering bosses blocking the way.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/Tv7qaRVAn1M" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Tv7qaRVAn1M"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;While it says released under status, development is still underway however—eight areas and five bosses are live so far, while the final boss and ending haven't landed yet—so you are invited to report anything broken in the comments. On the Amiga side, the checklist is straightforward: an Amiga 500 with 1 MB of memory (512K chip plus 512K slow) or an emulator, a joystick (pushing up jumps, though a second button is handy), and a write-enabled disk so saves actually stick. All credit for the original game, art, and music remains with Hashimoto on this free, unofficial fan release.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://icaruslab.itch.io/akuji-the-demon-amiga"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/akuji-demon-charming-platformer-as-port.html"/>
-    <published>2026-12-25T20:20:18+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-8501892475847950326</id>
     <title>Amiga Phosphor Run AGA Enhanced - A rather cool Neon Vector styled Amiga racer by AI/Chrisgrc</title>
@@ -450,5 +386,115 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/topscorer-football-management-sim-for.html"/>
     <published>2026-12-28T20:50:52+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-4678177401480958712</id>
+    <title>The Maze of Galious - Konami's 1987 MSX classic (Knightmare II) comes to the Amiga 500 via AI/Peppe74</title>
+    <updated>2026-12-29T13:41:08+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3vmorp3c8rBdkkIsnOcmqWPJxXA5a3mcC6kPYNe6AfvkAY70n_uapuHTa10SnQg-pluiZHSWecr6xhA3AR7GgFcvugMqgkmSvoqI15omUWmGaCBVZnOY0oxNlEX7IUJW0J7omfYLnuxTYJpvRez40hCbCLrurH5YPdAyNAlrt3zHDtu2bPD2yxhMw8Kc/w640-h230/MAZE.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-4678177401480958712" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Peppe74 has converted over Konami's 1987 MSX classic The Maze of Galious (Knightmare II) to the Commodore Amiga in a faithful fan-made conversion developed to run on a stock Amiga 500 with just 512 KB of Chip RAM. According to the creator, the project statically recompiles the original Z80 game logic into 68000 code while rebuilding the graphics, sound, controls, and menus to make it as accurate as possible. Players return to the sprawling, interconnected castle across 10 worlds to tackle traps, secrets, and Great Demons in a rescue mission for their son, Pampas.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk32CvINhFXjovxkd7cZ17UkRNeI16L7haQo2aKdNUoxX8pld8pXCZTWkaO34UZLcsgehod3jJaQ7_rinhJwAYgLYZpzCDRYNbCDEcRrt-ECYsm3bkUqz5hn_XPbL20yqNNFiMSmM3GhJxBK5tFFWhQelcSmFKlQwJsamFjeOOAFTb9o4t_rPpnNtb1ok/s1381/MAZ2E.jpg"&gt;&lt;img border="0" data-original-height="1052" data-original-width="1381" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk32CvINhFXjovxkd7cZ17UkRNeI16L7haQo2aKdNUoxX8pld8pXCZTWkaO34UZLcsgehod3jJaQ7_rinhJwAYgLYZpzCDRYNbCDEcRrt-ECYsm3bkUqz5hn_XPbL20yqNNFiMSmM3GhJxBK5tFFWhQelcSmFKlQwJsamFjeOOAFTb9o4t_rPpnNtb1ok/w640-h488/MAZ2E.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;The conversion goes even further letting you flip between Popolon and Aphrodite on the inventory screen (F1) so you can trade off Popolon's higher jumps and quicker rock-breaking against Aphrodite's extra projectiles and stronger underwater play. If that wasn't enough, there's also an optional item-and-weapon sidebar you can toggle anytime (F10), Demeter's Shrine for the original password saves, and support for both 50 Hz and 60 Hz setups.&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://peppe74.itch.io/the-maze-of-galious"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="4678177401480958712"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/the-maze-of-galious-konamis-1987-msx.html"/>
+    <published>2026-12-29T13:41:08+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5591392247618026623</id>
+    <title>Indiana Jones and the Last Crusade – Amiga AGA Enhanced Edition with 256 colours!</title>
+    <updated>2026-12-29T13:53:06+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFbUnoqTu1556kXH57kRt3S8bjWZ6sKsgNfs-LDUa1wOFJ79yuq1-_kU6FxS-YgfrXWlicLJrLcJndU_G5WwpNcBDX_TxMjy2zoZIKZl8VZL4htsbBXEe1p3rhl0WBudq5qu2gg9lGbePw-W35aUfpeMynfJeNqH6r22fyurl4xFpjCpLQTB41NNhoQ2E/w640-h480/INDY0.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5591392247618026623" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Another Amiga news story and it's not even the new year yet! As thall72 has released Indiana Jones and the Last Crusade – Amiga AGA Enhanced Edition, finally bringing the lush 256-colour visuals and CD soundtrack of Japan's 1990 FM Towns release to Commodore Amiga AGA. Back in 1989, Amiga owners only got the 32-colour edition of the graphic adventure, leaving the richest version locked to overseas hardware for decades. Rather than wrapping the game in an emulator, thall72 built a dedicated engine from scratch in C and assembly, so the full globetrotting quest—from Barnett College and the Venice catacombs through Castle Brunwald, Berlin, the Zeppelin, the biplane, and the final three trials—runs natively on a standard AGA Amiga.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuqK94gJYnBUK5KisCFOL8hiLIN6m6WiKeIXYT0v-shaZqEUMTbAWrEy5CAEIyIS840Mcqu-DKgY8aqDXrCWe4FXhyphenhyphenZwvt8BLk2rV7BUykIU2E3QcQsYLfAT1bDGTfM2HJ0OzGNa2OAU-qV2e5yKlWPhyphenhyphen06jffQ0ify0TVCXijcLmXsRa6KJvEpLGazes/s1600/indyt9.jpg" imageanchor="1"&gt;&lt;img border="0" data-original-height="1200" data-original-width="1600" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuqK94gJYnBUK5KisCFOL8hiLIN6m6WiKeIXYT0v-shaZqEUMTbAWrEy5CAEIyIS840Mcqu-DKgY8aqDXrCWe4FXhyphenhyphenZwvt8BLk2rV7BUykIU2E3QcQsYLfAT1bDGTfM2HJ0OzGNa2OAU-qV2e5yKlWPhyphenhyphen06jffQ0ify0TVCXijcLmXsRa6KJvEpLGazes/w640-h480/indyt9.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Alongside the upgraded artwork, the release streams the stereo CD soundtrack straight from your hard drive with zero loading pauses and mixes up to eight FM Towns sound effects simultaneously. You can still earn Indy Quotient points by talking, tricking, or punching your way past guards and can save or load normally through the built-in menu, minus the old red-lens copy protection screen. Wrapping up the release and as an extra added bonus, there are two full-colour PDF extras: a 28-page big-box style manual and a newly written 24-page replica of Henry's Grail Diary packed with poems, letters, clippings, and sketches you will actually need to pick the true Grail.&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://thall72.itch.io/indiana-jones-and-the-last-crusade-amiga-aga-enhanced-edition"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="5591392247618026623"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/indiana-jones-and-last-crusade-amiga.html"/>
+    <published>2026-12-29T13:53:06+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2880706192943142287</id>
+    <title>BLAZE RETURNS - Kick ass in this new fighting game from Rick BZH</title>
+    <updated>2026-12-29T14:05:34+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEib5xD8h1UhELcytaRBXAXMHWfYjQ74qxyDXU8TfgFz1pxZBGXAy5iS4YS41evG39DndrkPZq5X5jk-4zkkKHu5Q2rcNFlRraVA001nTlbslxxBbSYd066QKABtrx2uH6vR_KZKu6OHYlJfnmxTeZwvq4PQYejU55c0nMXw8D0ACQHF9yUApY6gH17BsTA/w640-h226/blaaze.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2880706192943142287" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Developer Rick BzH has launched through itch io, Blaze Returns, an original one-player fighting game developed for the Commodore Amiga 500. Drawing inspiration from the golden age of arcade brawlers, the game brings this 16-bit combat brawler to the Commodore hardware across six distinct stages. Created in France by beat-'em-up fan Rick BzH as an unofficial Streets of Rage sequel, the free release pairs custom hand-crafted character sprites and backgrounds with an original soundtrack by Purple Motion to hopefully capture an authentic retro arcade feel.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/C_b9rf6vhsw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=C_b9rf6vhsw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;While Rick BzH still used Claudia to assist with the coding that may put some people off, every visual asset and piece of music however, was custom made for the project—making this new Amiga 500 brawler an accessible, no-cost pickup for fans of classic street-fighting action. So if this sounds like your sort of game, all you'll need is an Amiga OCS set up with an additional 512 KB of Slow RAM.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1)&lt;a href="https://rick-bzh.itch.io/blaze-returns-amiga-ocs"&gt; Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="2880706192943142287"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/blaze-returns-kick-ass-in-this-new.html"/>
+    <published>2026-12-29T14:05:34+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-108322226483986227</id>
+    <title>ZX-Umbra - This ZX Spectrum Elite inspiration will blow your mind!</title>
+    <updated>2026-12-29T14:27:30+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBAXpLyUg9mMrteK1u7OnjEQfF6JGajCzcjhfOjsv0VOZV2Kh6FD3qX9DhmFasuxU-vdEfF3ZZFG303DOwTW1Xa-BoibW6_2wzLvirYJ80CO1JPWhYLwR3ZkCTTGMAAbAL_OS0tvGYS0HlkeXeRHAsxlyqv19-IupL2uQ0R5Ml1OUXuDX4UXCsoPydPFs/w1200-h630-p-k-no-nu/ships.gif"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-108322226483986227" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;Developer slvslvslv has unveiled ZX-Umbra (also referred to as Umbra), an ambitious 3D space flight and trading game for the ZX Spectrum 128, +2, +2A, and +3 inspired by the classic Elite. Built by prompting Opus 5.6 to pull out every optimization hack and coding trick available, the project renders solid-filled ships, shaded planets, nebulae, and round explosions on an unmodified 3.5 MHz machine—pushing roughly 21–23 frames per second during dogfights, 25–43 in open space, and a full 50 in hyperspace, with brief dips only when two large vessels get up close or on station screens for +2A and +3 models.&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;
+
+&lt;/p&gt; &lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;In the game, players launch into deep space to battle pirates and aliens, scoop up loose cargo, and dock at stations—accompanied by Johann Strauss's The Blue Danube—to sell loot, repair hulls, and buy ship upgrades before plotting jumps across a 32-star map where systems marked DEADLY hide alien encounters. Tested exclusively in emulators so far rather than on real hardware, the release is a standalone project unrelated to Darkside29Soft's ZX Spectrum title of the same name. &lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://github.com/slvslvslv/zx-umbra"&gt;Website&lt;/a&gt; 2) &lt;a href="https://x.com/SlavaCherk"&gt;Twitter&lt;/a&gt;&lt;/p&gt; 
+&lt;p class="post-reactions-bar" data-post-id="108322226483986227"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/zx-umbra-this-zx-spectrum-elite.html"/>
+    <published>2026-12-29T14:27:30+00:00</published>
   </entry>
 </feed>
