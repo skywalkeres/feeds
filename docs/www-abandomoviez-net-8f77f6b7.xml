@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-28T23:04:57+00:00</updated>
+  <updated>2026-12-29T07:52:22+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,69 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48051</id>
-    <title>Las 9 peores películas de terror y fantástico que han pasado por los cines españoles en 2026</title>
-    <updated>2026-12-27T11:08:49+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48051.jpg" /&gt;&lt;/p&gt;El regreso a Silent Hill, otra oportunidad para Hellboy y la reunión de los protagonistas de Scary Movie tenían ingredientes para convertirse en acontecimientos del año. También han terminado encontrando un hueco en el balance menos amable de 2026: el de &lt;b&gt;las películas de género que peor han conectado con el público&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Repasamos nueve títulos estrenados en salas españolas durante este año, desde producciones pequeñas hasta nuevas entregas de franquicias conocidas. Una cuenta atrás en la que el terror español tiene bastante presencia y que demuestra lo poco que garantiza un nombre reconocible cuando se apagan las luces.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=49621"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER09Su propio infierno&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52914"&gt;Nicolas Winding Refn&lt;/a&gt; firma una de las propuestas más singulares de esta selección: una metrópolis futurista cubierta por una niebla misteriosa, una entidad mortal y dos búsquedas familiares que desembocan en el horror. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=469583"&gt;Sophie Thatcher&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=466577"&gt;Charles Melton&lt;/a&gt; encabezan &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49621"&gt;Su propio infierno&lt;/a&gt;&lt;/i&gt;, cuyo cruce de ciencia ficción y pesadilla sobrenatural no ha conseguido una acogida a la altura de su ambición.
-&lt;br /&gt;
-&lt;br /&gt; Es, además, la entrada que más se aleja de los fantasmas domésticos y las secuelas que dominan el resto de la lista.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=49091"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER08Dulce sabor a muerteUn heladero, un pueblo costero y una excusa para que &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=20002"&gt;Eli Roth&lt;/a&gt; monte una carnicería de verano. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49091"&gt;Dulce sabor a muerte&lt;/a&gt;&lt;/i&gt; combina humor negro, violencia y dulces muy poco recomendables en una apuesta por el exceso que también tiene sus defensores. 
-&lt;br /&gt;
-&lt;br /&gt;Su presencia aquí recuerda que el gore puede ser el gran reclamo de una película y, al mismo tiempo, no bastar para ganarse al público.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=44113"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER07Hellboy: El hombre retorcidoEl personaje vuelve con el rostro de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=331634"&gt;Jack Kesy&lt;/a&gt; y una aventura dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53264"&gt;Brian Taylor&lt;/a&gt;, ambientada en los Apalaches de los años cincuenta. Brujería, comunidades aisladas y una amenaza sobrenatural marcan &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44113"&gt;Hellboy: El hombre retorcido&lt;/a&gt;&lt;/i&gt;, que busca acercarse al terror rural. Ese cambio de escala le da una identidad distinta, aunque tampoco ha logrado reconciliar al personaje con el público. 
-&lt;br /&gt;
-&lt;br /&gt;Su producción es anterior, pero su llegada a los cines españoles en 2026 la incluye en este repaso.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=28048"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER06Scary MovieLa vuelta de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10151"&gt;Anna Faris&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10203"&gt;Regina Hall&lt;/a&gt; y los hermanos &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10218"&gt;Marlon Wayans&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10220"&gt;Shawn Wayans&lt;/a&gt; era el gran reclamo de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=28048"&gt;Scary Movie&lt;/a&gt;&lt;/i&gt;. La sexta entrega recupera a sus protagonistas para enfrentarlos a nuevas amenazas y parodiar las tendencias recientes del terror, incluidos los propios regresos de las sagas.
-&lt;br /&gt;
-&lt;br /&gt; La nostalgia ha despertado curiosidad, pero no ha devuelto el entusiasmo de sus comienzos. En una comedia de estas características, reconocer a los personajes es solo la mitad del trabajo: la otra es volver a hacer reír.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=37238"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER05Strangers: Capítulo final&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52498"&gt;Renny Harlin&lt;/a&gt; cierra su trilogía con &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=37238"&gt;Strangers: Capítulo final&lt;/a&gt;&lt;/i&gt;, de nuevo con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=377576"&gt;Madelaine Petsch&lt;/a&gt; frente a los asesinos enmascarados. La supervivencia y los secretos que rodean a sus perseguidores conducen el desenlace de esta nueva etapa de la franquicia. El cierre tampoco ha conseguido cambiar su recepción. 
-&lt;br /&gt;
-&lt;br /&gt;La apuesta era sostener durante tres entregas el miedo a unos desconocidos cuya amenaza resultaba inquietante precisamente por lo poco que sabíamos de ellos.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=49206"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER04El vestido&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=13456"&gt;Belén Rueda&lt;/a&gt; protagoniza esta historia de una madre que se instala con su hija en una casa aislada después de divorciarse. El hallazgo de un vestido azul y la aparición del fantasma de una niña abren la puerta a los secretos del lugar. Dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=667421"&gt;Jacob Santana&lt;/a&gt;, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49206"&gt;El vestido&lt;/a&gt;&lt;/i&gt; reúne varios elementos muy familiares del terror sobrenatural.
-&lt;br /&gt;
-&lt;br /&gt; Su recepción la coloca entre los estrenos españoles más flojos del año, pese a contar con una protagonista estrechamente vinculada al género.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=28061"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER03Return to Silent HillLa vuelta de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52720"&gt;Christophe Gans&lt;/a&gt; a Silent Hill era uno de los reclamos más claros de 2026 para los aficionados al terror y los videojuegos. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=28061"&gt;Return to Silent Hill&lt;/a&gt;&lt;/i&gt; sigue a James Sunderland, interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=42674"&gt;Jeremy Irvine&lt;/a&gt;, en su búsqueda de un amor perdido dentro de una población transformada en pesadilla. El regreso ha terminado siendo una de las grandes decepciones de la temporada. 
-&lt;br /&gt;
-&lt;br /&gt;La combinación de material reconocible y cambios en la historia ha vuelto a poner sobre la mesa la difícil relación entre las adaptaciones y los seguidores del juego.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=49201"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER02La ahorcada&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=31586"&gt;Amaia Salamanca&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=932"&gt;Eduardo Noriega&lt;/a&gt; encabezan &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49201"&gt;La ahorcada&lt;/a&gt;&lt;/i&gt;, la incursión de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53997"&gt;Miguel Ángel Lamata&lt;/a&gt; en el terror sobrenatural. La muerte de una cantante abandonada por su amante no pone fin a su relación: su presencia continúa ligada a la mansión y empieza a atormentar a la familia.
-&lt;br /&gt;
-&lt;br /&gt; Amor destructivo, venganza y apariciones componen una propuesta que ha encontrado poco respaldo entre los espectadores. Otro ejemplo de lo difícil que resulta sorprender con una casa encantada cuando sus recursos resultan tan conocidos.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=48132"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER01Bajo tus piesUn piso de lujo con un alquiler sospechosamente bajo parece una oportunidad irresistible para una madre y sus hijos. El problema empieza cuando los ancianos que viven debajo se entrometen en sus vidas. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=105234"&gt;Cristian Bernard&lt;/a&gt; dirige a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2834"&gt;Maribel Verdú&lt;/a&gt; en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=48132"&gt;Bajo tus pies&lt;/a&gt;&lt;/i&gt;, que ocupa el primer puesto de nuestra selección.
-&lt;br /&gt;
-&lt;br /&gt; La premisa conecta con un miedo cotidiano muy reconocible: descubrir que tu propia casa ha dejado de ser un refugio. Ese punto de partida prometedor no ha evitado que termine entre los estrenos de terror peor recibidos del año.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48051"/>
-    <published>2026-12-27T11:08:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48052</id>
-    <title>“Harry Potter” reúne a 2,7 millones de espectadores en Reino Unido y hace historia en Navidad</title>
-    <updated>2026-12-27T16:37:07+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48052.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=4925"&gt;Harry Potter&lt;/a&gt;&lt;/i&gt; ha comenzado su recorrido en HBO Max con &lt;b&gt;2,7 millones de espectadores en Reino Unido durante su primer día&lt;/b&gt;. El dato corresponde al episodio inaugural, según la medición de Barb recogida por &lt;a href="https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o"&gt;BBC News&lt;/a&gt;, y sitúa el regreso a Hogwarts entre los grandes estrenos televisivos de estas Navidades.
-&lt;br /&gt;
-&lt;br /&gt;La cifra supone el mayor registro británico de una serie de HBO desde el final de &lt;i&gt;Juego de Tronos&lt;/i&gt; en 2019. Además, la nueva adaptación se ha convertido en &lt;b&gt;la primera producción exclusiva de streaming que entra en el top diez de lo más visto en Reino Unido el día de Navidad&lt;/b&gt;, una lista tradicionalmente dominada por BBC e ITV.
-&lt;br /&gt;
-&lt;br /&gt;Con ese resultado ocuparía la octava posición, por delante del concurso &lt;i&gt;The 1% Club&lt;/i&gt; y de &lt;i&gt;Coronation Street&lt;/i&gt;. La comparación combina el visionado acumulado del estreno en streaming con las audiencias medias de las emisiones televisivas; los 2,7 millones corresponden únicamente al mercado británico.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;El regreso a Hogwarts continuará el 4 de enero&lt;/b&gt;El estreno doble del 25 de diciembre ha dado paso a una pausa antes de retomar la emisión semanal. En España, los dos primeros episodios ya están disponibles en HBO Max y el tercero llegará el &lt;b&gt;4 de enero, a las 2:00 de la madrugada, hora peninsular&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La primera temporada adapta &lt;i&gt;La piedra filosofal&lt;/i&gt; a lo largo de ocho capítulos y concluirá el &lt;b&gt;8 de febrero&lt;/b&gt;. La plataforma ya trabaja también en la segunda entrega, cuyo rodaje está en marcha mientras se completan los últimos trabajos de posproducción de la primera.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48052"/>
-    <published>2026-12-27T16:37:07+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48053</id>
     <title>Robert Eggers explica por qué no le gustan las películas de “Terrifier”</title>
@@ -423,5 +360,42 @@
 &lt;br /&gt;El guion está firmado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=56271"&gt;Robert Archer Lynn&lt;/a&gt; y la película tiene una duración de &lt;b&gt;104 minutos&lt;/b&gt;.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48070"/>
     <published>2026-12-28T23:04:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48071</id>
+    <title>“Los juegos del hambre: Amanecer en la cosecha” ya está disponible en digital en Estados Unidos</title>
+    <updated>2026-12-29T07:49:38+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48071.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44802" class="am-entity-link" data-tipo="pelicula" data-id="44802"&gt;Los juegos del hambre: Amanecer en la cosecha&lt;/a&gt;&lt;/i&gt; ya puede verse en casa en &lt;b&gt;Estados Unidos&lt;/b&gt;. La precuela protagonizada por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=663686" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="663686"&gt;Joseph Zada&lt;/a&gt; ha llegado al mercado digital este &lt;b&gt;28 de diciembre&lt;/b&gt;, algo más de un mes después de su estreno en cines. &lt;b&gt;En España todavía no hay una fecha anunciada para su lanzamiento digital.&lt;/b&gt;
+&lt;/p&gt;
+&lt;p&gt;La película se ofrece en tiendas como Apple TV, Prime Video y Fandango at Home, mediante compra o alquiler. La edición estadounidense incorpora &lt;/p&gt;&lt;p&gt;&lt;b&gt;13 minutos de escenas eliminadas y más de dos horas de contenidos sobre el rodaje&lt;/b&gt; 
+&lt;/p&gt;
+&lt;p&gt;La historia retrocede &lt;/p&gt;&lt;p&gt;&lt;b&gt;24 años respecto a la aventura de Katniss Everdeen&lt;/b&gt; para seguir al joven Haymitch Abernathy, elegido como tributo del Distrito 12 en los quincuagésimos Juegos del Hambre, el Segundo Vasallaje de los Veinticinco. Es el pasado del personaje que años después se convertirá en mentor, antes de que su experiencia en la arena marque el resto de su vida.
+&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=53479" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="53479"&gt;Francis Lawrence&lt;/a&gt; dirige esta adaptación de la novela de Suzanne Collins, con un reparto que incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=444498" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="444498"&gt;Whitney Peak&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=323429" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="323429"&gt;Mckenna Grace&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=14170" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="14170"&gt;Elle Fanning&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=31396" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="31396"&gt;Jesse Plemons&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2215" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2215"&gt;Ralph Fiennes&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;   &lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/WO4tOCiDEd8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=WO4tOCiDEd8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48071"/>
+    <published>2026-12-29T07:49:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48072</id>
+    <title>Sony retira una película de “Demon Slayer” de 103 minutos creada por un fan con inteligencia artificial</title>
+    <updated>2026-12-29T07:52:22+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48072.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Sony Music Entertainment Japan ha solicitado la retirada de una película no oficial de &lt;i&gt;Demon Slayer&lt;/i&gt; creada con inteligencia artificial. El vídeo, de &lt;b&gt;103 minutos&lt;/b&gt;, adaptaba el desenlace del manga y fue publicado el 26 de diciembre por Ezjie. Según &lt;a href="https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/" target="_blank" rel="noopener noreferrer"&gt;Variety&lt;/a&gt;, los enlaces originales de YouTube y X han dejado de estar disponibles por una reclamación de derechos de autor.
+&lt;/p&gt;
+&lt;p&gt;Su creador asegura que trabajó solo durante &lt;/p&gt;&lt;p&gt;&lt;b&gt;cinco días&lt;/b&gt; y gastó unos &lt;b&gt;2.000 dólares en créditos&lt;/b&gt;. El montaje reúne 1.519 clips generados, sin contar intentos fallidos, con voces japonesas y subtítulos en inglés y japonés.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/bPx2JY_m0qw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=bPx2JY_m0qw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Ezjie defendió después que era un proyecto sin ánimo de lucro, realizado mientras esperaba las películas oficiales. También reconoció el trabajo de los artistas y aseguró que la IA no sustituiría a la animación dibujada a mano.
+
+&lt;/p&gt;&lt;p&gt;El vídeo recreaba el arco &lt;/p&gt;&lt;p&gt;&lt;i&gt;Sunrise Countdown&lt;/i&gt;, todavía pendiente de adaptación cinematográfica oficial. La saga continúa en el cine con la trilogía iniciada por &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48088" class="am-entity-link" data-tipo="pelicula" data-id="48088"&gt;Guardianes de la noche: Kimetsu no Yaiba - La fortaleza infinita&lt;/a&gt;&lt;/i&gt;, estrenada en 2025.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48072"/>
+    <published>2026-12-29T07:52:22+00:00</published>
   </entry>
 </feed>
