@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-29T14:27:30+00:00</updated>
+  <updated>2026-12-29T23:03:02+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,22 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8501892475847950326</id>
-    <title>Amiga Phosphor Run AGA Enhanced - A rather cool Neon Vector styled Amiga racer by AI/Chrisgrc</title>
-    <updated>2026-12-26T00:41:31+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSTdYVOlQjswic9HH5hG4F7j0V8C5J-IaHHOZFxL9PaL2GQPAuc1Az9_vG8m4c1K42S2y1wA4Eul-O7ia7Eu1-0oP8KXy_-D0vLdlOvsixv-VELUSGFpfsLOnd60JdpLjCtZ7wtl2HRBs8GZOhuVvix9ToveRMtX3eExobkA5uZyxkZTiFCsVUQlquNZo/w640-h360/kF1mst.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8501892475847950326" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Amiga Phosphor Run AGA Enhanced, the latest Commodore Amiga racer from developer Chrisgrc, brings bright coloured neon vectors to the Amiga 1200 and Amiga 4000. Originally built for the Atari STE as a throwback to old vector cabinets, this edition has been reworked around the AGA chipset with fresh colours, longer stages and an extra vehicle. Drivers tackle five timed backdrops—salt flats, a red canyon, a night highway, a snowy mountain pass and a neon city—threading past cars, trucks and motorbikes while clipping turbo arrows and steering clear of the chevrons that slow you down.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ImIieUt7TDE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ImIieUt7TDE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Players can choose between a five-stage Race mode with time-boosting checkpoints and an Endless road that keeps escalating, supported by three difficulty settings, a formula racer, a sports car and a motorbike, plus saved best times and distances. You can also toggle between the full-colour Enhanced look and a Classic mode of thin lines on black—offered in five colours or colour bands inspired by vintage vector overlays—all paired with stereo sound effects and six original music tracks streaming from the hard disk.&lt;/p&gt;&lt;p&gt;&lt;b&gt;System Requirements :&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;An Amiga with the AGA chipset (A1200 or A4000), PAL&lt;/li&gt;&lt;li&gt;Kickstart 3.1 or newer&lt;/li&gt;&lt;li&gt;At least 2 MB of FAST RAM (a plain A1200 needs a memory card or an accelerator)&lt;/li&gt;&lt;li&gt;A hard disk with about 41 MB free&lt;/li&gt;&lt;li&gt;An accelerator or a PiStorm is recommended: up to 50 frames per second. An A1200 with only fast RAM runs at about 25.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;AI Disclosure&lt;span&gt;	&lt;/span&gt;AI Assisted, Code, Graphics, Sounds, Text&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Made with the help of an AI assistant&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1)&lt;a href="https://chrisgrc.itch.io/amiga-phosphorrun-aga"&gt; Source &lt;/a&gt; Thanks Walter Mamo for the heads up&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/amiga-phosphor-run-amiga-aga-enhanced.html"/>
-    <published>2026-12-26T00:41:31+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-6037997769401625527</id>
     <title>Full Void - Another World &amp; Flashback inspiration in dev for Amiga and it looks rather decent!</title>
@@ -496,5 +480,32 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/zx-umbra-this-zx-spectrum-elite.html"/>
     <published>2026-12-29T14:27:30+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-7863940659489784229</id>
+    <title>Marble Madness - Now running at an almost flawless 25fps on a basic Amiga 500 with only 512K of chip RAM</title>
+    <updated>2026-12-29T23:03:02+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAHlEB6DcbFDDLstYpW8H3NMFEHWjmGlDknAh8s25CAVTpofLm_gTwdhIjQ9Z51SNZB7pPMu7CfYCPolo0yBDxqFrbSSn2ZXeVbn3IfughOzzHTL79_CBsZmUZRVeKejeP6N23HZ3N2QzGD7rtLl3N_5YPffSxoxrHlzKLtnfW6lLemJPl3g-JVdPrFEg/w640-h346/MARBEE.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-7863940659489784229" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;A clever new memory patch from the YouTube channel Rob’s Stuff has given the classic 1986 Electronic Arts release of Marble Madness for the Commodore Amiga a bit of a performance push, aiming for a remarkably consistent 25fps on a stock PAL Amiga 500 with just 512K of Chip RAM. Spurred on by a challenge from our IndieRetroNews reader named MidWinter, who suspected the notoriously sluggish OCS conversion had plenty of untapped potential, Rob Brooks dove into the code to iron out its erratic performance—which previously hovered around 16fps and frequently dipped as low as 12fps. By reworking how the Motorola 68000 shares its workload, optimising Copper timing for screen refreshes, and cleverly freeing up an extra 40 KiB of memory for audio, the patch transforms the notorious arcade port into a far smoother experience without needing any expansion memory.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/CApTXyodGR8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=CApTXyodGR8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To show off the upgrade, Rob shared a full tool-assisted playthrough running from a cold boot in FS-UAE, taking a single marble all the way from the Practice course through to the Ultimate level. Out of 4,194 timed updates captured across all 50 PAL refreshes per second, only 18 frames ever slipped to three refreshes instead of two, proving just how rock-solid the new frame pacing really is. If you want to try it out however, you can grab the patch for free, provided you own an original copy of the game and have a compatible 880 KiB ADF file (CRC32 EA72B71F) ready to modify.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://www.youtube.com/watch?v=CApTXyodGR8"&gt;Source&lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="7863940659489784229"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2026/12/marble-madness-now-running-at-almost.html"/>
+    <published>2026-12-29T23:03:02+00:00</published>
   </entry>
 </feed>
