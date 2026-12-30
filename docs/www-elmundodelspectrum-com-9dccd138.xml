@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-29T18:39:16+00:00</updated>
+  <updated>2026-12-30T09:39:37+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,110 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709936</id>
-    <title>Xenon 2 Megablast llega por fin al ZX Spectrum 128K</title>
-    <updated>2026-11-17T11:44:42+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/xenon-2-spectrum-ingame.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Outsoftware vuelve a sorprendernos con otra conversión para nuestro querido Spectrum. Esta vez le toca el turno a Xenon 2 Megablast, uno de los matamarcianos más recordados de finales de los 80, que ya podemos disfrutar en una versión para ZX Spectrum 128K.&lt;/strong&gt;&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Parece que Outsoftware no tiene intención de tomarse un descanso. En las últimas semanas os hemos hablado en varias ocasiones de este proyecto italiano, primero por su impresionante trabajo de preservación y conversiones, después por la inesperada llegada de &lt;a href="https://www.elmundodelspectrum.com/maniac-mansion-llega-al-zx-spectrum/" data-type="post" data-id="197709834"&gt;Maniac Mansion al Spectrum&lt;/a&gt; y, más recientemente, por la renovación de su &lt;a href="https://www.elmundodelspectrum.com/una-bbs-como-las-de-antano-lista-para-trastear-desde-un-spectrum-real/" data-type="post" data-id="197709887"&gt;BBS&lt;/a&gt;, a la que podemos conectarnos incluso desde una máquina original.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Pues bien, Simone vuelve a la carga y esta vez lo hace con un título que muchos recordamos de nuestros tiempos con los ordenadores de 16 bits: &lt;strong&gt;Xenon 2 Megablast&lt;/strong&gt;.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Un clásico de los Bitmap Brothers que nunca llegó al Spectrum&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lanzado originalmente en 1989 para Amiga y Atari ST (aunque la versión PC fue la que me enamoró), Xenon 2 Megablast fue uno de los grandes exponentes de los juegos de disparos con desplazamiento vertical. Sus detallados gráficos, sus escenarios repletos de enemigos y, por supuesto, su inolvidable banda sonora basada en el tema Megablast de Bomb the Bass lo convirtieron en uno de los títulos más reconocibles de los Bitmap Brothers.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed aligncenter is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lo curioso es que Xenon 2 estuvo cerca de aparecer en nuestro Spectrum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En 1991, Dave Spicer desarrolló una demostración técnica para Spectrum 128K que incluía desplazamiento a pantalla completa y gráficos realizados por Jason Brashill. El resultado era prometedor, pero Mirrorsoft rechazó la propuesta y el proyecto terminó cancelándose. Aquella versión nunca llegó a convertirse en un juego comercial, aunque sus demostraciones fueron recuperadas años después.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Ahora, 35 años más tarde, tenemos una nueva oportunidad de jugar a Xenon 2 en nuestro ordenador de ocho bits favorito.&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Una nueva conversión para Spectrum 128K&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La versión de Outsoftware recupera la acción del clásico matamarcianos, con nuestra nave enfrentándose a formaciones enemigas mientras avanzamos por diferentes escenarios alienígenas.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El juego incorpora una pantalla de presentación, menú de selección de controles y un sistema de multicarga desde disco para acceder a los diferentes niveles.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Como viene siendo habitual en los últimos trabajos de Outsoftware, se ha prestado especial atención a la compatibilidad con diferentes sistemas de almacenamiento. El juego está disponible en cinco formatos: MGT (+D/DISCiPLE), DSK (Spectrum +3), OPD (Opus Discovery), TRD (TR-DOS) y KDI (Kempston Disc).&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La versión para Spectrum +3 utiliza dos caras de disco, mientras que todas las ediciones se distribuyen conjuntamente en un único archivo ZIP.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;En cuanto a los controles, podemos jugar con teclado, Kempston, Cursor o Sinclair 2, además de redefinir las teclas a nuestro gusto. La configuración predeterminada utiliza las habituales QAOP para mover la nave y SPACE para disparar.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Y hay otro detalle que empieza a resultar familiar en los trabajos recientes de Outsoftware: &lt;strong&gt;el uso de herramientas de inteligencia artificial como apoyo al desarrollo&lt;/strong&gt;. De hecho, la propia pantalla de carga incluye la referencia «created with Claude + Code».&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Ya disponible para descargar&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;La conversión &lt;a href="https://outsoftware.it/es/juegos/xenon-2-megablast-sinclair-zx-spectrum-128k/" rel="noopener"&gt;está disponible en la web oficial de Outsoftware&lt;/a&gt;, donde podemos encontrar los archivos necesarios para los distintos sistemas de disco, además de capturas e instrucciones para poner el juego en marcha.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Con este nuevo lanzamiento, Outsoftware continúa ampliando su catálogo de conversiones para máquinas clásicas, demostrando que todavía quedan muchos títulos por recuperar y adaptar a nuestro Spectrum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Después de Maniac Mansion, Blake’s 7 y ahora Xenon 2 Megablast, tenemos curiosidad por saber cuál será su próximo proyecto aunque ya podemos ver por ahí un interesante &lt;a href="https://outsoftware.it/es/juegos/tiny-quest-sinclair-zx-spectrum-128k/" rel="noopener"&gt;Tiny Quest&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Mientras tanto, ya tenemos otro juego que probar. ¿Quién nos iba a decir en 1991 que acabaríamos viendo Xenon 2 funcionando en un Spectrum en 2026?&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/xenon-2-megablast-llega-por-fin-al-zx-spectrum-128k/"/>
-    <published>2026-11-17T11:44:42+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709908</id>
     <title>Alien (1984) Mind Games</title>
@@ -2029,5 +1925,105 @@
 	&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/alucinante-arcade-planet-en-sevilla/"/>
     <published>2026-12-29T18:39:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710065</id>
+    <title>The Abyss of Dedalo: los Mojon Twins nos pierden en un laberinto</title>
+    <updated>2026-12-30T09:39:37+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/12/the-abyss-of-dedalo.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;¡Los Mojon Twins vuelven a la carga! Y esta vez nos traen una aventura en la que tendremos que enfrentarnos a un laberinto imposible, liberar catorce almas, esquivar a un minotauro cabreado y, por si todo esto fuera poco, sobrevivir con un bocadillo de chopped de IFA 😂 caducado. ¿Se puede pedir algo más?&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Su nuevo trabajo se llama &lt;strong&gt;The Abyss of Dedalo&lt;/strong&gt; y está desarrollado para ZX Spectrum 48K. Un lanzamiento que recupera ese humor tan particular de los Mojonos que tanto nos gusta y que, una vez más, demuestra que siguen teniendo muchas cosas que contarle a nuestro querido ordenador.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Un laberinto, catorce almas y un minotauro con muy malas pulgas&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;La aventura nos traslada hasta la misteriosa isla de Eskrotos 😂, en la provincia de Badajoz (cómo no!). Allí se encuentra el Laberinto Sagrado, una construcción atribuida al mismísimo Dédalo, quien, según cuenta la historia, debió de levantarse una mañana con bastante resaca cuando decidió ponerse manos a la obra.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Nuestro protagonista es Sifrido el Perdido, condenado a muerte por subir vídeos de gameplays de juegos homebrew de apenas dos minutos sin molestarse siquiera en leer las instrucciones ni conocer su historia. Una sentencia que quizá algunos aficionados deberían tomarse como advertencia.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Para conseguir escapar tendremos que liberar las almas de catorce doncellas atrapadas en el laberinto y enfrentarnos a sus numerosos peligros. El último obstáculo será Mauro el Minotauro, que tampoco atraviesa precisamente su mejor momento: está bastante enfadado porque la Vaca que Ríe ya no se ríe de sus ocurrencias.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Por los pasillos también encontraremos a Christos Fiordos, una peculiar presencia que puede orientarnos durante nuestro recorrido, aunque los propios Mojonos ya nos advierten de que tampoco conviene hacerle demasiado caso. Cuando empieza a hablar, parece que no hay quien lo pare.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
+
+&lt;/p&gt;&lt;/figure&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Objetos, exploración y mucho humor marca de la casa&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Para sobrevivir tendremos que aprovechar los objetos que encontremos durante la exploración. Entre ellos están el hacha arrojadiza, las llaves para abrir puertas, un escudo defensivo capaz de protegernos y aturdir a los atacantes y, por supuesto, nuestro inseparable bocadillo de chopped.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;También podremos comerlo o esparcir migas por el suelo. Porque en un laberinto de estas características cualquier recurso puede venir bien.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El control se realiza mediante las teclas O, P, Q y A para desplazarnos, ESPACIO para utilizar objetos, W para cambiar de objeto y E para comer.&lt;/p&gt;
+
+
+
+&lt;h2 class="wp-block-heading"&gt;Un nuevo trabajo de la familia Mojon Twins&lt;/h2&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Detrás de esta producción encontramos nuevamente a los habituales de la casa. Wan (jfjara) se ha encargado de la idea, el código y los gráficos, mientras que Davidian (Murciano) firma la música. Na_th_an y Anjuel han colaborado en el desarrollo y los gráficos. Una gran familia que queremos mucho en El Mundo del Spectrum.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Y hay otro detalle que merece la pena destacar: los autores dejan expresamente claro que el juego se ha realizado sin inteligencia artificial generativa. «Y sin IA. Toma ya», como dicen ellos mismos.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;The Abyss of Dedalo está disponible en formato TAP para ZX Spectrum 48K, con versiones en español e inglés. Su descarga requiere una aportación mínima de 1 euro.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Además, los Mojon Twins ya han publicado una pequeña actualización para la versión española, la 1.1, que corrige un fallo gráfico en la pantalla del menú.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Hace apenas unos días disfrutábamos de la entrañable historia de Naya Goes To Sleep y ahora volvemos a encontrarnos con la otra cara de estos artistas: la imaginación desbordante, el humor irreverente y esa capacidad para convertir cualquier ocurrencia en un nuevo juego para nuestro Spectrum.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Desde El Mundo del Spectrum seguimos celebrando cada nuevo lanzamiento de estos amigos. Porque si algo tenemos claro es que mientras los Mojon Twins sigan haciendo de las suyas, siempre tendremos una buena excusa para volver a encender nuestro querido ZX Spectrum.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¡Larga vida a los Mojonos!&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/the-abyss-of-dedalo-los-mojon-twins-nos-pierden-en-un-laberinto/"/>
+    <published>2026-12-30T09:39:37+00:00</published>
   </entry>
 </feed>
