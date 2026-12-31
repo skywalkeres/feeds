@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-31T16:28:14+00:00</updated>
+  <updated>2026-12-31T19:21:41+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,77 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48079</id>
-    <title>“Bluefly” termina su rodaje: Russell Crowe y Priyanka Chopra se adentran en una selva de ciencia ficción</title>
-    <updated>2026-12-29T21:46:50+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48079_772749558d77.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Bluefly” termina su rodaje: Russell Crowe y Priyanka Chopra se adentran en una selva de ciencia ficción" title="“Bluefly” termina su rodaje: Russell Crowe y Priyanka Chopra se adentran en una selva de ciencia ficción" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=52825" class="am-entity-link" data-tipo="pelicula" data-id="52825"&gt;Bluefly&lt;/a&gt;&lt;/i&gt;, el thriller de ciencia ficción protagonizado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=13338" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="13338"&gt;Russell Crowe&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=18481" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="18481"&gt;Priyanka Chopra Jonas&lt;/a&gt;, &lt;b&gt;ha terminado su rodaje en la Gold Coast australiana&lt;/b&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=54755" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="54755"&gt;Nimród Antal&lt;/a&gt; dirige esta misión militar que se interna en un territorio donde la realidad empieza a fallar.
-&lt;br&gt;
-&lt;br&gt;La trama arranca con la desaparición de un avión militar de alta tecnología en el Congo. Un equipo de operaciones especiales debe recuperar la aeronave y eliminar cualquier rastro. Para llegar hasta ella avanzará río arriba entre milicias, mercenarios y piratas del petróleo, pero &lt;b&gt;la mayor amenaza es una fuerza oculta en la selva&lt;/b&gt;.
-&lt;br&gt;
-&lt;br&gt;Crowe interpreta a Benny, un antiguo piloto de pasado turbulento. Chopra encarna a Myla Reese, una intérprete de Naciones Unidas que conoce la zona y sospecha que Benny sabe más de lo que cuenta. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=10144" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="10144"&gt;Michael Chiklis&lt;/a&gt; da vida al agente gubernamental John Broyles.
-&lt;br&gt;
-&lt;br&gt;&lt;a href="https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/" target="_blank" rel="noopener"&gt;Variety ha revelado en exclusiva&lt;/a&gt; que &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30111" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="30111"&gt;Michael Sirow&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=786647" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="786647"&gt;Tennyson Crowe&lt;/a&gt;, hijo de Russell Crowe, también integran el reparto. Firman el guion &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=117506" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="117506"&gt;David Frigerio&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59387" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="59387"&gt;William Eubank&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=321870" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="321870"&gt;Carlyle Eubank&lt;/a&gt;.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48079"/>
-    <published>2026-12-29T21:46:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48080</id>
-    <title>6 películas de terror, fantasía y suspense que acaban de aterrizar en Prime Video</title>
-    <updated>2026-12-30T07:44:11+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48080.jpg" /&gt;&lt;/p&gt;Las nuevas incorporaciones de &lt;b&gt;Prime Video en España&lt;/b&gt; reúnen esta vez seis películas que se mueven entre el terror, la fantasía y el thriller. Hay maternidades convertidas en pesadilla, atracadores que se cruzan con un aquelarre, criaturas al otro lado de un faro y decisiones desesperadas que complican una investigación.
-&lt;br /&gt;
-&lt;br /&gt;El lote combina cine español, coproducciones y un thriller de supervivencia submarina, con propuestas de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54240"&gt;Juanma Bajo Ulloa&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=41869"&gt;Álex de la Iglesia&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=15477"&gt;Terry Gilliam&lt;/a&gt;, entre otros. Repasamos &lt;b&gt;seis títulos que ya pueden verse incluidos en la suscripción&lt;/b&gt;, con historias y tonos muy distintos para elegir según el plan.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=39788"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER01Baby (2020)Una joven con problemas de adicción vende a su bebé a una mujer que trafica con niños. Cuando se arrepiente e intenta recuperarlo, se adentra en un entorno cada vez más amenazante. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=39788"&gt;Baby&lt;/a&gt;&lt;/i&gt;, de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54240"&gt;Juanma Bajo Ulloa&lt;/a&gt;, convierte esa búsqueda en &lt;b&gt;un cuento oscuro sobre la maternidad, la culpa y el miedo&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Su particularidad es que cuenta la historia &lt;b&gt;sin diálogos&lt;/b&gt;: las imágenes, los sonidos y las miradas llevan el peso del relato. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=202672"&gt;Rosie Day&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=250925"&gt;Harriet Sansom Harris&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=80241"&gt;Natalia Tena&lt;/a&gt; protagonizan la propuesta más cercana a una pesadilla de esta selección.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=20676"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER02Las brujas de Zugarramurdi (2013)Un atraco a una tienda de compraventa de oro acaba llevando a sus responsables hasta un pueblo navarro donde les espera algo peor que la policía. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=41869"&gt;Álex de la Iglesia&lt;/a&gt; cruza &lt;b&gt;la comedia criminal con el terror de brujas y el canibalismo&lt;/b&gt; en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=20676"&gt;Las brujas de Zugarramurdi&lt;/a&gt;&lt;/i&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=19267"&gt;Hugo Silva&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=38069"&gt;Mario Casas&lt;/a&gt; encabezan la huida, mientras &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4543"&gt;Carmen Maura&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3538"&gt;Terele Pávez&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=39244"&gt;Carolina Bang&lt;/a&gt; ponen rostro al aquelarre. Para quienes prefieran el humor negro y el exceso, aquí la persecución termina convirtiéndose en una lucha por escapar de una amenaza sobrenatural.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=14009"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER03El hombre que mató a Don Quijote (2018)&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=79409"&gt;Adam Driver&lt;/a&gt; interpreta a un director de anuncios que regresa al pueblo donde rodó una película en su juventud. Allí se reencuentra con un viejo zapatero, interpretado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2035"&gt;Jonathan Pryce&lt;/a&gt;, que está convencido de ser Don Quijote y le toma por su escudero.
-&lt;br /&gt;
-&lt;br /&gt;En &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=14009"&gt;El hombre que mató a Don Quijote&lt;/a&gt;&lt;/i&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=15477"&gt;Terry Gilliam&lt;/a&gt; mezcla &lt;b&gt;aventura, humor y una realidad que se confunde con los delirios de sus personajes&lt;/b&gt;. Es el cambio de registro de la tanda: un viaje quijotesco en el que también pesan las consecuencias que aquel primer rodaje dejó en sus protagonistas.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=11886"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER04La piel fría (2017)Una isla remota, dos hombres refugiados en un faro y unas criaturas que emergen del mar al caer la noche. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=11886"&gt;La piel fría&lt;/a&gt;&lt;/i&gt; adapta la novela de Albert Sánchez Piñol con una historia de &lt;b&gt;asedio y supervivencia en la que el aislamiento también pasa factura&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=55471"&gt;Xavier Gens&lt;/a&gt; dirige a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=44109"&gt;David Oakes&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=17881"&gt;Ray Stevenson&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=39677"&gt;Aura Garrido&lt;/a&gt;. La convivencia entre los habitantes del faro y su relación con los seres marinos desplazan el conflicto más allá de resistir un ataque: el miedo a lo desconocido y la violencia de los propios humanos forman parte de la amenaza.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=31141"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER05Secuestro (2016)El hijo de una abogada aparece herido después de una desaparición y señala a un hombre como responsable. Cuando el sospechoso queda en libertad por falta de pruebas, su madre decide intervenir por su cuenta. Esa decisión desencadena el thriller &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=31141"&gt;Secuestro&lt;/a&gt;&lt;/i&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=62673"&gt;Blanca Portillo&lt;/a&gt; protagoniza esta película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=102743"&gt;Mar Targarona&lt;/a&gt;, con guion de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57734"&gt;Oriol Paulo&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9507"&gt;Jose Coronado&lt;/a&gt; en el reparto. &lt;b&gt;La investigación y las consecuencias de tomarse la justicia por su mano&lt;/b&gt; sostienen la opción más centrada en el suspense criminal de estas seis novedades.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=45166"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER06Atrapados en el abismo (2024)Sobrevivir al accidente es solo el principio. En &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=45166"&gt;Atrapados en el abismo&lt;/a&gt;&lt;/i&gt;, varios pasajeros quedan encerrados en un avión hundido en el océano Pacífico, con una bolsa de aire que les permite seguir respirando. Fuera les esperan los tiburones; dentro, &lt;b&gt;el oxígeno se agota y cada decisión puede dejarles sin salida&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54404"&gt;Claudio Fah&lt;/a&gt; dirige a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=396744"&gt;Sophie McIntosh&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=12334"&gt;Colm Meaney&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=36978"&gt;Phyllis Logan&lt;/a&gt; en una propuesta que mezcla catástrofe aérea, claustrofobia y ataques de escualos. Es la incorporación más orientada al survival de esta selección: escapar del fuselaje exige abandonar el único refugio que mantiene con vida al grupo.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48080"/>
-    <published>2026-12-30T07:44:11+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48081</id>
     <title>Tráiler de “Upiro”: vampiros en un convento español del siglo XVIII</title>
@@ -446,5 +375,71 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48098"/>
     <published>2026-12-31T16:28:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48099</id>
+    <title>Las 10 películas que han dominado Prime Video en 2026, de “Shelter” a “Ruta de escape”</title>
+    <updated>2026-12-31T19:15:31+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48099.jpg" /&gt;&lt;/p&gt;Un ladrón de joyas, un profesor perdido en el espacio y dos hermanos con pocas ganas de entenderse ocupan los primeros puestos del balance de películas de Prime Video de FlixPatrol. &lt;b&gt;“Ruta de escape”, “Proyecto salvación” y “Los hermanos demolición” encabezan esta clasificación mundial de 2026&lt;/b&gt;, que reúne superproducciones, espionaje y varias adaptaciones románticas.
+&lt;br /&gt;
+&lt;br /&gt;La lista recoge la tabla difundida el 30 de noviembre por &lt;a href="https://moviewiredaily.com/chris-hemsworths-140-minute-action-thriller-officially-crowned-the-biggest-streaming-hit-of-2026/"&gt;Movie Wire Daily a partir de FlixPatrol&lt;/a&gt;: suma puntos por la posición y permanencia de cada título en los tops diarios de distintos países.  . La recorremos del décimo puesto al primero.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=76768"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER10Shelter: El protector (2026)&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1750"&gt;Jason Statham&lt;/a&gt; intenta pasar desapercibido en una isla escocesa hasta que rescata a una niña del mar. El gesto pone en peligro su escondite y le obliga a enfrentarse al pasado del que llevaba tiempo huyendo.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=101696"&gt;Ric Roman Waugh&lt;/a&gt; dirige esta mezcla de acción y supervivencia: una casa aislada, una joven a la que proteger y enemigos que terminan encontrando el camino. Ocupa el décimo puesto con &lt;b&gt;14.394 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=79205"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER09Enfrentados: Marfil (2026)Detrás del título internacional &lt;i&gt;Drawn Together&lt;/i&gt; está esta adaptación de Mercedes Ron con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=404699"&gt;Ester Expósito&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=429685"&gt;Hugo Diego García&lt;/a&gt;. Tras un secuestro y una liberación sin explicación, Marfil Cortés debe aceptar la protección del guardaespaldas Sebastián Moore.
+&lt;br /&gt;
+&lt;br /&gt;La cercanía forzosa abre paso a la atracción, mientras las amenazas contra la hija del empresario siguen sin resolverse. El thriller romántico de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=556280"&gt;Óscar Pedraza&lt;/a&gt; alcanza la novena posición con &lt;b&gt;14.731 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=79109"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER08Sunrise. El último amanecer (2026)El octavo puesto cambia las persecuciones por un verano en Mallorca. Ry, una estudiante con una enfermedad crónica, viaja con su madre y conoce a Julián, una relación que le permite disfrutar del presente mientras su salud empieza a complicarse.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=575530"&gt;Maia Reficco&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21263"&gt;Eva Longoria&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=580507"&gt;Fernando Líndez&lt;/a&gt; protagonizan el drama romántico de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=344720"&gt;Carlson Young&lt;/a&gt;, conocido internacionalmente como &lt;i&gt;The Last Sunrise&lt;/i&gt;. Suma &lt;b&gt;16.216 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=77190"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER07Love Me, Love Me (2026)June se muda a Milán después de perder a su hermano y encuentra una nueva vida atravesada por un triángulo amoroso. La estabilidad que parece ofrecerle uno de los chicos compite con su atracción por otro, vinculado a las peleas clandestinas de MMA.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=100788"&gt;Roger Kumble&lt;/a&gt; dirige la adaptación de la novela de Stefania S., con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=590016"&gt;Mia Jenkins&lt;/a&gt; como protagonista. El romance juvenil ocupa el séptimo lugar con &lt;b&gt;16.358 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=74350"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER06La hipótesis del amor (2026)Un beso impulsivo acaba convirtiéndose en una relación de mentira entre dos científicos. El problema llega cuando mantener la farsa empieza a resultar más complicado que admitir lo que sienten. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=44019"&gt;Lili Reinhart&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=354754"&gt;Tom Bateman&lt;/a&gt; dan vida a Olive Smith y Adam Carlsen.
+&lt;br /&gt;
+&lt;br /&gt;La adaptación del libro de Ali Hazelwood, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=184348"&gt;Claire Scanlon&lt;/a&gt;, lleva la comedia romántica al entorno académico. Sus &lt;b&gt;17.023 puntos&lt;/b&gt; la sitúan sexta, muy cerca de la aventura de Eternia.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=8232"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER05He-Man y los Masters del Universo (2026)La Espada del Poder guía al príncipe Adam de vuelta a un hogar que ha caído bajo el dominio de Skeletor. Para recuperar Eternia deberá asumir su identidad como He-Man, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=379575"&gt;Nicholas Galitzine&lt;/a&gt; al frente y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1364"&gt;Jared Leto&lt;/a&gt; como su enemigo.
+&lt;br /&gt;
+&lt;br /&gt;La nueva versión de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=135887"&gt;Travis Knight&lt;/a&gt; introduce fantasía, criaturas y batallas en una lista dominada por historias más terrenales. Se coloca en el quinto puesto con &lt;b&gt;17.174 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=75397"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER04Jack Ryan, de Tom Clancy: Guerra encubierta (2026)&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=64631"&gt;John Krasinski&lt;/a&gt; recupera a Jack Ryan en un largometraje que continúa su etapa televisiva. Una conspiración le devuelve al espionaje y le enfrenta a un enemigo que parece conocer cada uno de sus movimientos.
+&lt;br /&gt;
+&lt;br /&gt;Regresan también &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=38014"&gt;Wendell Pierce&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=395"&gt;Michael Kelly&lt;/a&gt;, junto a la incorporación de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=16311"&gt;Sienna Miller&lt;/a&gt;. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=378014"&gt;Andrew Bernstein&lt;/a&gt; dirige esta nueva misión, cuarta en el balance con &lt;b&gt;19.774 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=73459"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER03Los hermanos demolición (2026)&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21578"&gt;Jason Momoa&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=42256"&gt;Dave Bautista&lt;/a&gt; interpretan a dos medio hermanos distanciados que vuelven a encontrarse tras el asesinato de su padre en Hawái. Uno es un detective impulsivo; el otro, un disciplinado Navy SEAL. Ponerse de acuerdo forma parte del problema.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=500206"&gt;Ángel Manuel Soto&lt;/a&gt; combina la investigación de una conspiración con comedia y acción. La pareja protagonista alcanza el tercer puesto del ranking con &lt;b&gt;23.057 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=40950"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER02Proyecto salvación (2026)Ryland Grace despierta solo en una nave espacial, lejos de la Tierra y sin recordar cómo ha llegado hasta allí. A medida que recupera la memoria, descubre que su misión está relacionada con una amenaza que podría apagar el Sol.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3623"&gt;Ryan Gosling&lt;/a&gt; protagoniza la adaptación de Andy Weir dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=58251"&gt;Phil Lord&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=14248"&gt;Christopher Miller&lt;/a&gt;. La ciencia ficción se queda a un paso de liderar la lista: obtiene &lt;b&gt;24.675 puntos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/indie/pelicula.php?film=72487"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER01Ruta de escape (2026)El primer puesto es para el thriller de atracos de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=232755"&gt;Bart Layton&lt;/a&gt;, basado en un relato de Don Winslow. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=18825"&gt;Chris Hemsworth&lt;/a&gt; interpreta a un ladrón que prepara un último gran golpe mientras un detective de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2512"&gt;Mark Ruffalo&lt;/a&gt; trata de encontrar el patrón que le permita detenerlo.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=6044"&gt;Halle Berry&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=292367"&gt;Barry Keoghan&lt;/a&gt; completan el núcleo de una historia de robos, seguros y planes que se cruzan. Con &lt;b&gt;28.536 puntos&lt;/b&gt;, &lt;i&gt;Crime 101&lt;/i&gt; encabeza el balance por delante de la misión espacial de Gosling.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48099"/>
+    <published>2026-12-31T19:15:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48100</id>
+    <title>¡Feliz 2027, abandomovieros! Por un año lleno de nuevas película y salud para disfrutarlas</title>
+    <updated>2026-12-31T19:21:41+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48100.jpg" /&gt;&lt;/p&gt;Antes de las uvas, queremos pasar un momento por aquí para desearos &lt;b&gt;un feliz 2027, abandomovieros&lt;/b&gt;. Hoy podemos dejar para mañana la discusión sobre cuál ha sido la película del año. Por una noche, seguro que nos ponemos de acuerdo en algo: &lt;b&gt;ojalá el próximo venga con salud y buenas noticias para todos&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Gracias por seguir haciendo Abandomoviez con nosotros.&lt;/b&gt; Por esa crítica que ayuda a elegir película, por corregir un dato, por completar una ficha y por recomendar algo que se nos había escapado. También a quienes nos leéis cada día sin escribir: nos alegra formar parte de vuestro rato de cine.
+&lt;br /&gt;
+&lt;br /&gt;Para 2027 os deseamos tiempo para disfrutarlo y gente con la que compartirlo. Que encontréis esa película a la que volver cuando hace falta, que os sorprenda alguna de la que no esperabais nada y que, si una sale mala, al menos dé para echar unas risas después.
+&lt;br /&gt;
+&lt;br /&gt;Disfrutad de esta noche y cuidad mucho de los vuestros. Mañana nos encontramos por aquí, seguramente con alguna película pendiente y pocas ganas de levantarnos del sofá.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;¡Feliz año nuevo, familia! Un abrazo de todo el equipo de Abandomoviez.&lt;/b&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48100"/>
+    <published>2026-12-31T19:21:41+00:00</published>
   </entry>
 </feed>
