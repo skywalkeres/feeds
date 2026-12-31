@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-30T21:14:12+00:00</updated>
+  <updated>2026-12-30T21:52:16+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,24 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48070</id>
-    <title>“Noche de paz” llega hoy a Netflix: John Woo convierte la Navidad en una venganza casi sin diálogos</title>
-    <updated>2026-12-28T23:04:57+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48070.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=44924"&gt;Noche de paz&lt;/a&gt;&lt;/i&gt; &lt;b&gt;ya está disponible en &lt;a href="https://www.netflix.com/es/title/81910220" rel="noopener noreferrer" target="_blank"&gt;Netflix España&lt;/a&gt;&lt;/b&gt;. El thriller de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=52678"&gt;John Woo&lt;/a&gt;, estrenado en 2023 y protagonizado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=33370"&gt;Joel Kinnaman&lt;/a&gt;, propone una alternativa a las celebraciones navideñas: un relato de duelo y venganza contado prácticamente sin diálogos.
-&lt;br /&gt;
-&lt;br /&gt;La historia arranca en Nochebuena, cuando un niño muere al quedar atrapado en un enfrentamiento entre bandas. Su padre también resulta herido y pierde la voz. Durante la recuperación, convierte la búsqueda de los responsables en su única prioridad y se somete a un entrenamiento para enfrentarse a ellos.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;La venganza se cuenta con imágenes&lt;/b&gt;La ausencia de conversaciones es el rasgo que distingue esta propuesta. Woo deja que los gestos, el montaje y el sonido expliquen el deterioro del protagonista y su preparación para la violencia. &lt;b&gt;El silencio no implica una película muda&lt;/b&gt;: hay disparos, peleas y ruido, pero los personajes apenas recurren a las palabras.
-&lt;br /&gt;
-&lt;br /&gt;Ese planteamiento coloca a Kinnaman en el centro de una historia sobre un hombre corriente que intenta transformarse en una máquina de matar. La película combina su preparación con las consecuencias de la pérdida en su entorno familiar, donde &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=42529"&gt;Catalina Sandino Moreno&lt;/a&gt; interpreta a su esposa. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=583483"&gt;Harold Torres&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=191494"&gt;Kid Cudi&lt;/a&gt; completan el reparto principal.
-&lt;br /&gt;
-&lt;br /&gt;El guion está firmado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=56271"&gt;Robert Archer Lynn&lt;/a&gt; y la película tiene una duración de &lt;b&gt;104 minutos&lt;/b&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48070"/>
-    <published>2026-12-28T23:04:57+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48071</id>
     <title>“Los juegos del hambre: Amanecer en la cosecha” ya está disponible en digital en Estados Unidos</title>
@@ -494,5 +476,42 @@
  &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48089"/>
     <published>2026-12-30T21:14:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48090</id>
+    <title>Lewis Tan asegura que “Mortal Kombat 3” ya tiene guion y adelanta nuevos luchadores</title>
+    <updated>2026-12-30T21:52:16+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48090.jpg" class="img-responsive center-block am-content-img-noticia" alt="Lewis Tan asegura que “Mortal Kombat 3” ya tiene guion y adelanta nuevos luchadores" title="Lewis Tan asegura que “Mortal Kombat 3” ya tiene guion y adelanta nuevos luchadores" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=230740" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="230740"&gt;Lewis Tan&lt;/a&gt; ha vuelto a agitar el futuro de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44808" class="am-entity-link" data-tipo="pelicula" data-id="44808"&gt;Mortal Kombat 3&lt;/a&gt;&lt;/i&gt;. El intérprete de Cole Young asegura que &lt;b&gt;el guion de la tercera entrega ya está escrito y contempla la incorporación de más personajes&lt;/b&gt;, sin detallar qué luchadores se sumarían al reparto.
+&lt;br&gt;
+&lt;br&gt;Durante una charla con los asistentes a Comic Con Ireland celebrada en noviembre, el actor también apuntó a comienzos de 2027 para conocer novedades. &lt;i&gt;«Deberíamos tener noticias pronto, a principios del año que viene»&lt;/i&gt;, adelantó Tan, según recoge &lt;a href="https://www.joblo.com/mortal-kombat-3-tease-lewis-tan/" target="_blank" rel="noopener"&gt;JoBlo&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;El proyecto lleva tiempo tomando forma sobre el papel. El guionista &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=112551" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="112551"&gt;Jeremy Slater&lt;/a&gt; ya había explicado que empezó a trabajar en esta continuación antes del estreno de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=40844" class="am-entity-link" data-tipo="pelicula" data-id="40844"&gt;Mortal Kombat 2&lt;/a&gt;&lt;/i&gt;. Por ahora, &lt;b&gt;New Line no ha anunciado oficialmente la tercera película&lt;/b&gt; ni ha fijado una fecha de estreno.
+&lt;br&gt;
+&lt;br&gt;La segunda entrega cerró su recorrido en las salas con cerca de &lt;b&gt;129,6 millones de dólares en todo el mundo&lt;/b&gt; y amplió el reparto con la llegada de Johnny Cage, interpretado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2932" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2932"&gt;Karl Urban&lt;/a&gt;.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48090"/>
+    <published>2026-12-30T21:52:16+00:00</published>
   </entry>
 </feed>
