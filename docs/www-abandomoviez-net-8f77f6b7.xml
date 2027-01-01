@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2026-12-31T19:21:41+00:00</updated>
+  <updated>2027-01-01T10:19:58+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,92 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48081</id>
-    <title>Tráiler de “Upiro”: vampiros en un convento español del siglo XVIII</title>
-    <updated>2026-12-30T11:49:15+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48081.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=48912" class="am-entity-link" data-tipo="pelicula" data-id="48912"&gt;Upiro&lt;/a&gt;&lt;/i&gt; presenta su tráiler con una amenaza que se cuela entre los muros de un monasterio de clausura. La película de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=181529" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="181529"&gt;Óscar Martín&lt;/a&gt;, cuyo avance ha estrenado RTVE, &lt;b&gt;llegará a los cines españoles el 12 de febrero de 2027&lt;/b&gt; y recupera un vampirismo ligado a la enfermedad, la superstición y el miedo religioso.
-&lt;/p&gt;
-&lt;p&gt;La historia se sitúa en 1755 y sigue a Ana, una joven novicia que llega a un convento donde varias religiosas padecen mordeduras y una extraña anemia. Un fraile franciscano investiga el origen de la dolencia, pero sus métodos chocan con el pensamiento científico de la Ilustración. La sospecha conduce hasta una antigua leyenda: &lt;/p&gt;&lt;p&gt;&lt;b&gt;un upiro sediento de sangre podría haberse infiltrado en la comunidad&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/oSzEGtmTYjA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=oSzEGtmTYjA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un vampiro alejado del romanticismo&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Martín ha explicado a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.rtve.es/noticias/20261229/rtvees-estrena-trailer-upiro-esperada-pelicula-sobre-vampiros-oscar-martin/17377276.shtml"&gt;RTVE&lt;/a&gt; que buscaba &lt;b&gt;“alejarnos del vampiro romántico y devolverlo a un territorio más primitivo e inquietante”&lt;/b&gt;. El guion de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=254382" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="254382"&gt;Elena Muñoz&lt;/a&gt; parte de un supuesto caso de vampirismo recogido por la Iglesia católica y lo convierte en un relato de terror histórico.
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=433495" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="433495"&gt;Pauline Brisy&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=483600" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="483600"&gt;Diego Anido&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=666204" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="666204"&gt;Victoria Cerrada&lt;/a&gt; encabezan el reparto, acompañados por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=64761" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="64761"&gt;María Galiana&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=12880" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="12880"&gt;Juanjo Puigcorbé&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=16339" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="16339"&gt;Javier Botet&lt;/a&gt;. Tras su paso por Fantastic Fest y Sitges, la película también formó parte de la clausura del XV Fanter Film Festival en Cáceres. Es el segundo largometraje del director de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=39778" class="am-entity-link" data-tipo="pelicula" data-id="39778"&gt;Amigo&lt;/a&gt;&lt;/i&gt;.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48081"/>
-    <published>2026-12-30T11:49:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48082</id>
-    <title>(sin título)</title>
-    <updated>2026-12-30T12:02:57+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48082.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="modal-body login-modal-body"&gt;
-
-				&lt;p&gt;&lt;a href="https://www.abandomoviez.net/auth/google_login.php?urlref=%2Fnoticia.php%3Ffilm%3D48082" class="login-google-btn"&gt;
-					&lt;span class="login-google-g"&gt;G&lt;/span&gt;
-					&lt;span&gt;Continuar con Google&lt;/span&gt;
-				&lt;/a&gt;
-
-
-				&lt;/p&gt;&lt;p class="login-modal-separator"&gt;
-					&lt;span&gt;o entra con tu cuenta&lt;/span&gt;
-				&lt;/p&gt;
-
-
-				
-
-
-				&lt;p class="login-modal-register"&gt;
-					¿Aún no tienes cuenta?
-					&lt;a href="https://www.abandomoviez.net/db/registrator.php"&gt;Crear cuenta&lt;/a&gt;
-				&lt;/p&gt;
-
-			&lt;/div&gt;
-
-		&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48082"/>
-    <published>2026-12-30T12:02:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48083</id>
-    <title>¿Cuáles han sido las mejores y peores películas de 2026? ¡Ya disponible nuestro AbandoPodcast!</title>
-    <updated>2026-12-30T13:03:55+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48083_8f1b74d40494.jpg" /&gt;&lt;/p&gt;Como viene siendo tradición por estas fechas, nos reunimos para despedir el año haciendo balance de todo lo que nos ha dejado cinematográficamente este 2026, que desde luego nos ha dado mucho de qué hablar.
-&lt;br /&gt;
-&lt;br /&gt;En esta nueva entrega de &lt;b&gt;AbandoPodcast&lt;/b&gt;, nos sentamos cuatro amigos de Abandomoviez para poner sobre la mesa nuestras tres películas favoritas del año y las tres que menos nos han gustado. Y como suele ocurrir en estos casos, lo que para unos ha sido una de las grandes sorpresas de la temporada, para otros ha supuesto una auténtica decepción.
-&lt;br /&gt;
-&lt;br /&gt;Por delante tenéis &lt;b&gt;casi dos horas de charla cinéfila&lt;/b&gt;, con recomendaciones, opiniones enfrentadas, alguna que otra reivindicación y, por supuesto, unas cuantas risas.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;También lo tenéis disponible en &lt;a href="https://www.ivoox.com/mejores-peores-peliculas-2026-audios-mp3_rf_186087126_1.html"&gt;&lt;b&gt;iVoox&lt;/b&gt;&lt;/a&gt;, desde donde podéis descargarlo o escucharlo más cómodamente mientras conducís, paseáis o hacéis cualquier otra cosa.
-&lt;br /&gt;
-&lt;br /&gt;Y ahora os toca a vosotros, abandomovieros. &lt;b&gt;¿Cuáles han sido vuestras tres mejores y tres peores películas de 2026?&lt;/b&gt; Os leemos en los comentarios.
-&lt;br /&gt;
-&lt;br /&gt;¡Feliz año nuevo a todos!</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48083"/>
-    <published>2026-12-30T13:03:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48084</id>
-    <title>Jeongyeon, de TWICE, debuta en el terror con la comedia coreana “New Recruit: Haunted Military Hospital”</title>
-    <updated>2026-12-30T15:48:58+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48084.jpg" /&gt;&lt;/p&gt;&lt;b&gt;&lt;a class="am-entity-link am-entity-missing" href=""&gt;Jeongyeon&lt;/a&gt;&lt;/b&gt;, integrante de TWICE, cambia los escenarios del K-pop por un hospital lleno de fantasmas en &lt;i&gt;New Recruit: Haunted Military Hospital&lt;/i&gt;, la comedia de terror que &lt;b&gt;se estrena hoy, 30 de diciembre, en los cines de Corea del Sur&lt;/b&gt;. Dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=335311"&gt;Min Jin-ki&lt;/a&gt;, supone el debut cinematográfico de la cantante, que interpreta a una oficial de enfermería llamada Yoo Jeong-yeon.
-&lt;br /&gt;
-&lt;br /&gt;La historia arranca cuando un accidente lleva a un grupo de soldados al hospital militar. Lo que parece una oportunidad estupenda para librarse durante unos días de la rutina del cuartel se complica con los rumores sobre el edificio: allí ingresan pacientes que nunca vuelven a salir con vida. Los fenómenos nocturnos y la presencia de un enfermo misterioso acabarán convirtiendo su convalecencia en una investigación sobre los secretos del lugar.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Del humor de cuartel a los fantasmas&lt;/b&gt;La película amplía el universo de &lt;i&gt;New Recruit&lt;/i&gt;, nacida como una animación para internet y convertida en una serie de acción real en 2022. Su aventura cinematográfica transcurre &lt;b&gt;entre la tercera y la cuarta temporada&lt;/b&gt;, recupera al reparto habitual, encabezado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=509501"&gt;Kim Min-ho&lt;/a&gt;, y añade a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=578971"&gt;Ryu Kyung-soo&lt;/a&gt; como el enigmático soldado Yoo Jae-hoon.
-&lt;br /&gt;
-&lt;br /&gt;Para el salto al cine, Min Jin-ki ha apostado por las historias de fantasmas del entorno militar, combinando los sustos con las situaciones absurdas que caracterizan a estos reclutas. El rodaje, además, se desarrolló en &lt;b&gt;un hospital real que había funcionado durante décadas&lt;/b&gt;: según explicó el director en la &lt;a href="https://www.koreatimes.co.kr/entertainment/films/20261125/popular-military-comedy-new-recruit-to-hit-big-screen-with-horror-twist"&gt;presentación de la película&lt;/a&gt;, el ambiente del edificio llegó a inquietar al propio equipo.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48084"/>
-    <published>2026-12-30T15:48:58+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48085</id>
     <title>“El cuerpo”: Quinn Shephard quiere que la serie de Netflix tenga cuatro temporadas</title>
@@ -441,5 +355,124 @@
 &lt;br /&gt;&lt;b&gt;¡Feliz año nuevo, familia! Un abrazo de todo el equipo de Abandomoviez.&lt;/b&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48100"/>
     <published>2026-12-31T19:21:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48101</id>
+    <title>“Frankenstein: El montaje del creador” ya está disponible en Netflix España</title>
+    <updated>2027-01-01T07:55:33+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48101.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;&lt;p&gt;
+    Netflix arranca el año devolviendo la vida a la criatura de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=41870" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="41870"&gt;Guillermo del Toro&lt;/a&gt;. &lt;b&gt;&lt;i&gt;Frankenstein: El montaje del creador&lt;/i&gt; ya está disponible en España&lt;/b&gt;, una nueva oportunidad para regresar a &lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44891" class="am-entity-link" data-tipo="pelicula" data-id="44891"&gt;Frankenstein&lt;/a&gt; con escenas que quedaron fuera del montaje estrenado en 2025.  
+&lt;/p&gt;
+&lt;p&gt;Conocida internacionalmente como &lt;/p&gt;&lt;p&gt;&lt;i&gt;The Reborn Cut&lt;/i&gt;, esta edición incorpora &lt;b&gt;metraje adicional y comentarios del propio cineasta&lt;/b&gt;. Como explica Netflix en &lt;a href="https://www.netflix.com/tudum/articles/frankenstein-the-reborn-cut-directors-commentary"&gt;Tudum&lt;/a&gt;, el nuevo montaje vuelve sobre el vínculo entre creador y criatura, pero también sobre la relación entre padres e hijos que atraviesa la película.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/lEQ5TNTZvVk" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=lEQ5TNTZvVk"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Otra visita al laboratorio de Guillermo del Toro&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=26912" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="26912"&gt;Oscar Isaac&lt;/a&gt; interpreta a Victor Frankenstein, el científico convencido de que puede vencer a la muerte, mientras &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=436140" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="436140"&gt;Jacob Elordi&lt;/a&gt; encarna a la criatura que debe afrontar las consecuencias de su experimento. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=326043" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="326043"&gt;Mia Goth&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=28099" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="28099"&gt;Christoph Waltz&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=149" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="149"&gt;Charles Dance&lt;/a&gt; completan los principales nombres del reparto de esta adaptación de Mary Shelley.
+&lt;/p&gt;
+&lt;p&gt;Del Toro sitúa el conflicto en lo que Victor transmite a su creación y en su incapacidad para asumir esa responsabilidad. &lt;/p&gt;&lt;p&gt;&lt;b&gt;El rechazo, la necesidad de afecto y la herencia de la violencia familiar&lt;/b&gt; dan forma a su lectura del monstruo. Los comentarios del director añaden ahora sus explicaciones a ese recorrido, una razón para volver a ella incluso si ya habéis visto la versión original.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48101"/>
+    <published>2027-01-01T07:55:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48102</id>
+    <title>8 películas que acaban de llegar gratis a PlayMoviez para arrancar 2027</title>
+    <updated>2027-01-01T09:33:26+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48102.jpg" /&gt;&lt;/p&gt;El año cambia, pero las ganas de encontrar una buena película para el sofá siguen intactas. &lt;b&gt;PlayMoviez arranca 2027 con nuevas incorporaciones gratuitas&lt;/b&gt; que van del terror de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=684"&gt;Cabin Fever&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1050"&gt;Escalofrío&lt;/a&gt;&lt;/i&gt; a los monstruos ochenteros, la comedia negra y el suspense con poderes psíquicos. Hay material para montar unas cuantas sesiones sin añadir otra cuota mensual.
+&lt;br /&gt;
+&lt;br /&gt;Estas son &lt;b&gt;ocho de las películas que acabamos de incorporar&lt;/b&gt; a nuestro videoclub, entre otras novedades que podéis consultar en &lt;a href="https://www.abandomoviez.net/play/"&gt;&lt;b&gt;PlayMoviez&lt;/b&gt;&lt;/a&gt;. A continuación os contamos qué propone cada una para que elijáis por dónde empezar.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=684"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER01Cabin Fever (2002)Una escapada a una cabaña en el bosque, cinco jóvenes y un virus que empieza a devorar la carne. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=684"&gt;Cabin Fever&lt;/a&gt;&lt;/i&gt;, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=20002"&gt;Eli Roth&lt;/a&gt;, convierte unas vacaciones entre amigos en una pesadilla de contagios, desconfianza y cuerpos que dejan de responder.
+&lt;br /&gt;
+&lt;br /&gt;Con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3222"&gt;Rider Strong&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=619"&gt;Jordan Ladd&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=3219"&gt;Cerina Vincent&lt;/a&gt;, es la propuesta más carnívora del lote: aislamiento, humor negro y una amenaza que puede estar en el compañero de al lado.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-684"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=1050"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER02Escalofrío (2001)Un hombre se presenta ante el FBI para contar una historia familiar terrible: su padre aseguraba recibir visiones que le ordenaban acabar con personas a las que identificaba como demonios. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=139"&gt;Bill Paxton&lt;/a&gt; dirige y protagoniza &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1050"&gt;Escalofrío&lt;/a&gt;&lt;/i&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4369"&gt;Matthew McConaughey&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4371"&gt;Powers Boothe&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;El gancho está en esa mezcla de confesión criminal, fanatismo religioso y miedo doméstico. Una elección para quienes prefieran el suspense de escuchar un relato inquietante y preguntarse hasta dónde pueden creer a quien lo cuenta.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-1050"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=1848"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER03Chicos monsters (1989)Debajo de la cama de Brian hay algo más que polvo: la entrada a un mundo de monstruos. Allí conoce a Maurice, una criatura con la que vivirá una aventura que recupera esa fantasía infantil de descubrir que los adultos no saben ni la mitad de lo que sucede en casa.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53443"&gt;Richard Greenberg&lt;/a&gt; dirige &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=1848"&gt;Chicos monsters&lt;/a&gt;&lt;/i&gt;, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=6715"&gt;Fred Savage&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=6716"&gt;Howie Mandel&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4920"&gt;Daniel Stern&lt;/a&gt;. Monstruos, travesuras y mundos paralelos para hacer una pausa entre los títulos más oscuros de esta selección.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-1848"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=3321"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER04Maleficio (2006)La casa de los Bell se convierte en el escenario de una persecución sobrenatural que se ensaña especialmente con una joven y su padre. Ambientada en el Tennessee del siglo XIX, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=3321"&gt;Maleficio&lt;/a&gt;&lt;/i&gt; propone una historia de familia acosada por una presencia que invade su vida cotidiana.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2436"&gt;Donald Sutherland&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1620"&gt;Sissy Spacek&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10642"&gt;Rachel Hurd-Wood&lt;/a&gt; encabezan el reparto a las órdenes de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53990"&gt;Courtney Solomon&lt;/a&gt;. Para quienes busquen casas amenazantes, maldiciones y terror de época.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-3321"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=3460"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER05Very Bad Things (1998)Una despedida de soltero en Las Vegas acaba con una muerte accidental. En lugar de llamar a la policía, los amigos deciden ocultar el cadáver, y esa primera decisión abre una cadena de problemas cada vez más difíciles de tapar.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2513"&gt;Peter Berg&lt;/a&gt; reúne a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1488"&gt;Christian Slater&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7228"&gt;Jon Favreau&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9278"&gt;Cameron Diaz&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=9648"&gt;Jeremy Piven&lt;/a&gt; en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=3460"&gt;Very Bad Things&lt;/a&gt;&lt;/i&gt;. Una comedia negra sobre el pánico a ser descubierto, las lealtades que se rompen y esa facilidad para empeorarlo todo cuando parece imposible caer más bajo.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-3460"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=4357"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER06Réquiem por un sueño (2000)&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54061"&gt;Darren Aronofsky&lt;/a&gt; sigue a cuatro personas cuyos deseos de alcanzar una vida mejor terminan atrapados en las adicciones. Una madre, su hijo, la novia de este y un amigo protagonizan &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=4357"&gt;Réquiem por un sueño&lt;/a&gt;&lt;/i&gt;, el drama más duro de esta tanda.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1527"&gt;Ellen Burstyn&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1364"&gt;Jared Leto&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2046"&gt;Jennifer Connelly&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=10218"&gt;Marlon Wayans&lt;/a&gt; ponen rostro a esa caída. Si la idea era empezar el año con algo ligero, conviene reservarla para otro momento: aquí los sueños se van convirtiendo en una pesadilla muy terrenal.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-4357"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=10800"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER07Una bala en la cabeza (2012)Un asesino a sueldo y un policía se ven obligados a colaborar contra un enemigo común. Esa alianza sostiene &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=10800"&gt;Una bala en la cabeza&lt;/a&gt;&lt;/i&gt;, la propuesta de acción de la lista, dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=54178"&gt;Walter Hill&lt;/a&gt; y protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=5414"&gt;Sylvester Stallone&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=23668"&gt;Sung Kang&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=21578"&gt;Jason Momoa&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1488"&gt;Christian Slater&lt;/a&gt; completan un reparto que cambia los fantasmas y los virus por venganza, delincuentes y enfrentamientos físicos. Una opción para quien quiera arrancar el año con una sesión de acción directa.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-10800"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;a class="plataforma-modal-open" href="https://www.abandomoviez.net/db/pelicula.php?film=16133"&gt;&lt;/a&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;TRÁILER08Premonición (2015)El FBI recurre a un hombre con capacidades extrasensoriales para intentar capturar a un asesino en serie. &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=16133"&gt;Premonición&lt;/a&gt;&lt;/i&gt; lleva la investigación criminal al terreno de las visiones y los poderes psíquicos, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=2202"&gt;Anthony Hopkins&lt;/a&gt; al frente.
+&lt;br /&gt;
+&lt;br /&gt;Dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=213688"&gt;Afonso Poyart&lt;/a&gt;, cuenta también con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=8662"&gt;Jeffrey Dean Morgan&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=24426"&gt;Abbie Cornish&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1803"&gt;Colin Farrell&lt;/a&gt;. El cierre de este repaso queda para quienes disfrutan siguiendo pistas y sospechosos, esta vez con una ayuda que se sale de los métodos habituales de la policía.
+&lt;br /&gt;
+&lt;br /&gt;&lt;a href="https://www.abandomoviez.net/play/pelicula/pelicula-16133"&gt;&lt;b&gt;Ver gratis desde PlayMoviez&lt;/b&gt;&lt;/a&gt;
+&lt;br /&gt;
+&lt;br /&gt;Podéis encontrar estas y el resto de propuestas disponibles en &lt;a href="https://www.abandomoviez.net/play/"&gt;&lt;b&gt;PlayMoviez&lt;/b&gt;&lt;/a&gt;. ¿Cuál va a ser vuestra primera sesión del año?</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48102"/>
+    <published>2027-01-01T09:33:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48103</id>
+    <title>“Sanguine” llegará en Blu-ray el 28 de febrero con funda limitada para las primeras 100 reservas</title>
+    <updated>2027-01-01T10:06:38+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48103.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49600"&gt;Sanguine&lt;/a&gt;&lt;/i&gt; llegará al Blu-ray en España el &lt;b&gt;28 de febrero de 2027&lt;/b&gt; de la mano de Gabita Barbieri Films, con un precio de &lt;b&gt;24,99 euros&lt;/b&gt;. La edición ya puede reservarse y tendrá un detalle para los coleccionistas que se adelanten: &lt;b&gt;las primeras 100 reservas incluirán una funda limitada y numerada&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;La película francesa de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=750173"&gt;Marion Le Coroller&lt;/a&gt; traslada el terror corporal a un servicio de urgencias especialmente exigente. Su protagonista es Margot, una joven médica que intenta hacerse un hueco en ese entorno hasta que empiezan a llegar pacientes de su edad con síntomas inexplicables. La situación se vuelve mucho más cercana cuando su propio cuerpo comienza a sufrir transformaciones alarmantes.
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Audio en castellano y francés y funda para las primeras reservas&lt;/b&gt;El Blu-ray incluirá &lt;b&gt;sonido DTS-HD Master Audio 5.1 tanto en castellano como en francés&lt;/b&gt;, subtítulos en castellano y una relación de imagen de 2.39:1. Se presenta en caja Amaray con un disco; la funda numerada está vinculada a las primeras 100 reservas.
+&lt;br /&gt;
+&lt;br /&gt;En los contenidos adicionales está confirmado el &lt;b&gt;tráiler&lt;/b&gt;, mientras que el resto de extras continúa en desarrollo. La reserva está abierta en la &lt;a href="https://gabitabarbierifilms.com/comprar/sanguine-2026/"&gt;&lt;b&gt;tienda de Gabita Barbieri Films&lt;/b&gt;&lt;/a&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Protagonizada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=553351"&gt;Mara Taquin&lt;/a&gt;, junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=5387"&gt;Karin Viard&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=589976"&gt;Kim Higelin&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=430084"&gt;Sami Outalbali&lt;/a&gt;, &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=49600"&gt;Sanguine&lt;/a&gt;&lt;/i&gt; pasó por Cannes, Sitges y nuestro Fanter Film Festival antes de estrenarse en los cines españoles el pasado 27 de noviembre. Su historia conecta las mutaciones y la enfermedad con la presión de un trabajo que lleva a sus jóvenes profesionales al límite.
+&lt;br /&gt;
+&lt;br /&gt;Podéis consultar todos los detalles en la &lt;a href="https://www.abandomoviez.net/formato-fisico/edicion/93e05b18a95871d1-sanguine-blu-ray-amaray/"&gt;&lt;b&gt;ficha de esta edición&lt;/b&gt;&lt;/a&gt; y seguir el resto de novedades de Blu-ray, 4K UHD y DVD en nuestro &lt;a href="https://www.abandomoviez.net/formato-fisico/?estado=proximos"&gt;&lt;b&gt;calendario de lanzamientos en formato físico&lt;/b&gt;&lt;/a&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48103"/>
+    <published>2027-01-01T10:06:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48104</id>
+    <title>“Ahsoka” presenta el tráiler final de su segunda temporada antes del estreno del 20 de enero</title>
+    <updated>2027-01-01T10:19:58+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48104.jpg" /&gt;&lt;/p&gt;Lucasfilm ha publicado el &lt;b&gt;tráiler final de la segunda temporada de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=4273"&gt;Ahsoka&lt;/a&gt;&lt;/i&gt;&lt;/b&gt;, que se estrenará en Disney+ el &lt;b&gt;20 de enero con dos episodios&lt;/b&gt;. El regreso de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1659"&gt;Hayden Christensen&lt;/a&gt; como Anakin Skywalker vuelve a situar la relación entre maestro y aprendiz en el centro de una historia marcada por la tentación del lado oscuro.
+&lt;br /&gt;
+&lt;br /&gt;La nueva temporada divide a sus protagonistas en dos frentes: Ahsoka, interpretada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=7475"&gt;Rosario Dawson&lt;/a&gt;, y Sabine Wren, a quien encarna &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=356891"&gt;Natasha Liu Bordizzo&lt;/a&gt;, recorren el peligroso mundo de Peridea. Mientras tanto, Hera, Ezra, Zeb y Chopper deben enfrentarse al Gran Almirante Thrawn, decidido a devolver su poder al Imperio y arrastrar a la Nueva República a una guerra.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;El &lt;a href="https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce"&gt;anuncio oficial de Lucasfilm&lt;/a&gt; destaca también los recuerdos de las Guerras Clon, con Anakin y la joven Ahsoka de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=447340"&gt;Ariana Greenblatt&lt;/a&gt;, y el peso de Dathomir y la magia de las Hermanas de la Noche en el conflicto. &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=68610"&gt;Rory McCann&lt;/a&gt; interpreta a Baylan Skoll, mientras &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=380367"&gt;Ivanna Sakhno&lt;/a&gt; regresa como Shin Hati.
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;b&gt;Bryce Dallas Howard presentará un pódcast después de cada episodio&lt;/b&gt;El estreno llegará acompañado de &lt;i&gt;Star Wars: Ahsoka Official Podcast&lt;/i&gt;, presentado por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=917"&gt;Bryce Dallas Howard&lt;/a&gt;. Disponible también en Disney+, analizará la temporada capítulo a capítulo y mostrará material del rodaje en los estudios Pinewood del Reino Unido.
+&lt;br /&gt;
+&lt;br /&gt;Entre los invitados estarán &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57072"&gt;Dave Filoni&lt;/a&gt;, creador y guionista de la serie, Dawson, Christensen y otros miembros del reparto. Las entregas del pódcast se publicarán después de cada nuevo episodio, empezando con el estreno doble del 20 de enero.
+&lt;br /&gt;
+&lt;br /&gt;Además de presentar este espacio, Howard dirige episodios de la segunda temporada junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57072"&gt;Dave Filoni&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=212621"&gt;Jennifer Getzinger&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=61535"&gt;Anders Engström&lt;/a&gt;.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48104"/>
+    <published>2027-01-01T10:19:58+00:00</published>
   </entry>
 </feed>
