@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2026-12-31T23:08:28+00:00</updated>
+  <updated>2027-01-01T10:43:00+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,59 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709942</id>
-    <title>Cómo se juega al ALIEN de ZX Spectrum</title>
-    <updated>2026-11-18T09:24:15+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/rsz_manual_de_alien_para_dummies.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;article id="the-post" class="container-wrapper post-content tie-standard"&gt;
-
-		
-
-		&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Tras el &lt;a href="https://www.elmundodelspectrum.com/alien-1984-mind-games/"&gt;Análisis de ALIEN (1984) Mind Games&lt;/a&gt; se dispusieron Javier Pinteño «Kidsaguf» (autor del artículo) y Alejandro Ibáñez a echar unas partidas para aprender a jugarlo.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Tenía fama de complicado y fuimos muchos los chavales que tuvimos la oportunidad de tenerlo sin manual de instrucciones. Te movías y hacías algunas cosas pero era muy frustrante.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Os avisamos que incluso sabiendo cómo se juega, es bastante difícil. Juzgad vosotros mismos.&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed aligncenter is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://www.youtube.com/watch?v=lfivcyXVop8" rel="noopener"&gt;Ver el vídeo en Youtube&lt;/a&gt;.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;p class="clearfix"&gt;&lt;/p&gt;
-		
-
-		
-
-		
-	&lt;/article&gt;
-
-	
-	&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/como-se-juega-al-alien-de-zx-spectrum/"/>
-    <published>2026-11-18T09:24:15+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709946</id>
     <title>Wolfenstein 3D se hace realidad en el ZX Spectrum</title>
@@ -1818,5 +1765,53 @@
 	&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/feliz-2027/"/>
     <published>2026-12-31T23:08:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710073</id>
+    <title>Zezito and the Lost Stars: un nuevo plataformas para Spectrum</title>
+    <updated>2027-01-01T10:43:00+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2027/01/zezito.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;Muchos juegos se nos quedaron en el tintero del 2026. Seguro que 2027 nos trae muchos lanzamientos pero de momento nos centramos en éste: &lt;strong&gt;Zezito and the Lost Stars&lt;/strong&gt;, un nuevo juego de plataformas desarrollado por Sandro Mestre, más conocido como Iapetus, para ZX Spectrum 48K, 128K y Timex TC2048.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;En esta aventura, la malvada bruja Malandra ha robado las estrellas del cielo y las ha escondido en su castillo. Aprovechando su ausencia para asistir a la reunión anual de brujas, nuestro protagonista deberá adentrarse en sus dominios y recuperar todas las estrellas, evitando peligrosos caracoles con pinchos y alocados murciélagos.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El título apuesta por la esencia de los plataformas clásicos, con coloridos gráficos de 8 bits y una ambientación que nos traslada a la época dorada de la microinformática.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Iapetus se ha encargado del diseño, la programación, los gráficos y el apartado sonoro. Las versiones para ZX Spectrum 48K y Timex TC2048 cuentan con música y efectos de sonido mediante beeper, mientras que la versión para Spectrum 128K aprovecha las posibilidades del chip de sonido AY-3-8912.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;Zezito and the Lost Stars&lt;/strong&gt; está disponible desde el pasado 21 de diciembre de 2026 en itch.io por un precio de 1,99 dólares, en inglés, español y portugués, y en formato TAP.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Además, su autor ha publicado una &lt;strong&gt;demo gratuita para cada una de las tres plataformas&lt;/strong&gt;, por lo que podemos probar el juego antes de adquirir la versión completa. &lt;a href="https://iapetus2019.itch.io/zezito-and-the-lost-stars-zx-spectrumtimex-tc2048" rel="noopener"&gt;Descarga aquí&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
+
+&lt;/p&gt;&lt;/figure&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/zezito-and-the-lost-stars-un-nuevo-plataformas-para-spectrum/"/>
+    <published>2027-01-01T10:43:00+00:00</published>
   </entry>
 </feed>

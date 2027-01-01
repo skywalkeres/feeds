@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2026-12-31T22:56:51+00:00</updated>
+  <updated>2027-01-01T12:23:07+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,60 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5894176172506191228</id>
-    <title>Rastan - Taito’s 1987 arcade game gets an AI/Sebagiova Amiga AGA conversion</title>
-    <updated>2026-12-28T12:03:47+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZ4aCODcN_EfPUGMUjlh67DUZ7ITMwIJdfFdZV2aWAOGt7z-AMrGWZ4uC79RK-zcHAKpgnYTevYC8w-SJ3Bg4tg7nVUT9hhfZ08Brf05LJaD6SSlqo4fi7c8XJaGllr73P_x1OKiBzqwu4rpUeNOHvRqd25NfitasPQSYvXxi9nsf56Hjr8uEPUFLOvRM/w494-h640/rastan.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5894176172506191228" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Sebagiova has released an AI-assisted fan conversion of Taito's 1987 arcade classic Rastan for the Commodore Amiga 1200. Aimed at AGA machines equipped with Fast RAM and benchmarked at genuine A1200 speeds rather than relying on an overpowered emulator, the port covers all six worlds—each built around the outdoors, a castle, and a guardian's lair—while keeping original enemy waves, traps, weapons, and items intact. Visuals include copper-gradient skies and water, shimmering surfaces, parallax backgrounds, and a custom sprite engine designed to deal with busy screens without bogging down, all squeezed onto two floppy disks via heavy compression alongside an OS-friendly WHDLoad hard-drive release.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/dlufRnp5db0" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=dlufRnp5db0"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Set in a grim fantasy frame, the story follows a reigning King Rastan reminiscing about his earlier life as a ruthless knave who leaned on banditry and murder just to get through lean times before taking a lucrative deal to clear monsters out of Ceim. Battling hordes of mythical foes such as chimeras and harpies, his campaign builds toward a showdown with a massive, fire-breathing red dragon whose magic dominates lesser beasts; once he claims his reward, he sets out to found a kingdom of his own.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Please note, current feedback from readers are mentioning that Rastan's movement is stuttery, and the music is poor. Whereas overall gameplay and converted graphics are cool!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://sebagiova.itch.io/rastan-saga-port-to-amiga-aga"&gt;Source&lt;/a&gt;&lt;/p&gt;
-&lt;p class="post-reactions-bar" data-post-id="5894176172506191228"&gt;
-&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
-&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;/p&gt;
-
-
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/rastan-taitos-1987-arcade-game-gets.html"/>
-    <published>2026-12-28T12:03:47+00:00</published>
-  </entry>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5166523599342728876</id>
-    <title>Truxton - A Mega Drive to Amiga AGA conversion has appeared via AI/sviru</title>
-    <updated>2026-12-28T12:35:16+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzNtBs1jodTJsfTX-WPGTafpet1HuKML954ff295n0gqsFYtde4AgTogBMtMSyuH7Luu4bdqY6hQOPQUW_fkTULcGAk0jAI8PvQT7oxsP95jOVTy59LXszTdjlUw5NRgEcmjpC4_asQSDvqFlZ_MGUD_AJkG7cVSv_iXLEZINWAb4UYamrihhs14aeSLM/w640-h586/trux.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5166523599342728876" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Sviru has released a 50 fps WHDLoad AGA conversion of Truxton for the Commodore Amiga, bringing the Sega Mega Drive version of Toaplan's 1988 vertical shooter (known in Japan as Tatsujin) to a system that never got an official port. Originally released in arcades by Taito in Japan and Europe—and distributed by Midway in North America—the game puts pilot Tatsuo in the Super Fighter against Dogurava's Gidan forces invading Borogo, and this release keeps all three weapons at every upgrade tier, skull bombs, big bosses, audio, and 6-bitplane playfield colours, trimming only the side panel to hardware sprites.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/GgtpfYUGkt8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=GgtpfYUGkt8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;According to Sviru, this project pairs a ground-up AGA engine—about 4,700 lines of 68020 assembler with roughly 6,000 mapped 68000 instructions that let the Amiga run the game logic natively while routing 132 console hardware calls into the new layer. Furthermore it gets even more technical with Triple buffering, 32-bit fetches, interrupt-fed blitter lists, an on-the-fly tile-to-bitplane conversion, and covered-area tracking which help it hold close to 50 fps on a standard A1200 setup (68EC020 with 4 MB fast RAM). In terms of testing there's been more than 20 internal builds, 120-plus tests and measurement scripts, WHDLoad hardware checks, and frame-by-frame replay profiling—see the English Amiga Board Truxton AGA thread for patcher notes and community feedback.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Requirements&lt;/b&gt; : AGA Amiga, 68020+, 2 MB chip RAM + 4 MB fast RAM, WHDLoad, about 3 MB of disk space. And your own Mega Drive / Genesis ROM of the game (524,288 bytes, CRC32 5BD0882D), the patcher checks it for you.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://eab.abime.net/showthread.php?t=125081"&gt;Discussion&lt;/a&gt; 2) &lt;a href="https://sviru007.github.io/amiga-50fps/truxton.html"&gt;Website&lt;/a&gt;&lt;/p&gt;
-&lt;p class="post-reactions-bar" data-post-id="5166523599342728876"&gt;
-&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
-&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;/p&gt;
-
-
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/truxton-mega-drive-to-amiga-aga.html"/>
-    <published>2026-12-28T12:35:16+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-6169574913049729207</id>
     <title>Void Lancer - This upcoming Commodore Amiga Shoot 'em up via AI/Snow Team looks rather decent!</title>
@@ -542,5 +488,59 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2026/12/nikolav-vampire-another-decent-c64-game.html"/>
     <published>2026-12-31T22:56:51+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-5375572487794060508</id>
+    <title>HAPPY NEW YEAR FROM INDIE RETRO NEWS! :)</title>
+    <updated>2027-01-01T11:25:43+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7w6subaRQZEf_mIqhJKw52oCskLvf2SwHyJNhea03jeGn0M1fOB8hR2UEfJ000Tb6wcmO-QQoIyEpWfcdQEFcca0ZvhuT-P86KsHa7BIvIFtt37vae3Q3f1EvOlDzEOhtmH2dUZXUpsUqtCH8LhaXwCI64zqxtt7Em3gTt1yzkVG9jYD__7o6HHffbk4/w640-h160/image_2ddd80dd.jpeg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-5375572487794060508" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;As the calendar turns over once again, I find myself feeling deeply grateful to still carry the same spark that first lit up my life decades ago. Thinking back to the very first time I powered on a computers and consoles in the 1980s with my Atari 2600 and then the Amstrad CPC and Amiga 500, I never could have imagined that all these years later, I would still be uncovering brand-new adventures for those beloved machines—let alone sharing them with kindred spirits from every corner of the globe.&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiL7HQPD4VZXVxBOWpIxzGy8XlgkKiAZPbxA40Rokyb8NrVv3HCvFXpb2CEmDYDG_WmG40dsp5HQc6XIh39N36KWJh3JPE5ETjzx3C6QyfOFchDZWcZIk4WMrw9bdjl7MpZl_EIOEd_n9eax7eXCD8A7vSqVAtmZ1yDkMCxRKFDnxhliNRjqOPxyiszhCo/s1344/image_ef4d181.jpeg" imageanchor="1"&gt;&lt;img border="0" data-original-height="756" data-original-width="1344" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiL7HQPD4VZXVxBOWpIxzGy8XlgkKiAZPbxA40Rokyb8NrVv3HCvFXpb2CEmDYDG_WmG40dsp5HQc6XIh39N36KWJh3JPE5ETjzx3C6QyfOFchDZWcZIk4WMrw9bdjl7MpZl_EIOEd_n9eax7eXCD8A7vSqVAtmZ1yDkMCxRKFDnxhliNRjqOPxyiszhCo/w640-h360/image_ef4d181.jpeg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Keeping this website alive takes up much of my spare time. Life gets busy, and balancing everyday responsibilities with a passion project isn't always easy, in fact it can be extremely stressful at times. Yet knowing you are out there, keeping these memories alive alongside me, makes every late night worth it. Behind every view, comment, and share is someone who remembers the magic of those early days—someone who still feels a rush from the hum of old hardware, those unmistakable synthesized melodies, and the warmth of glowing pixels. Knowing we share that bond means more to me than words can say. &lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_ZAoWNy6Vz4IDNuDmuJU_3aqTesU7DBxab4fI-_ngp_zMJnqk9SJ7YzRQ5qyGOKmpyk8FfCqGKiRl-kNFx35hJw_-btWzDssDaAfN3br5zvToaic36y0CG-xWFZl1ezGKRq5r2puRx7bqHJX540TeFvRH1zZ7VLVhiDaat8cMPL-hGy6OFGkyUbjdvF8/s640/INDY0.jpg" imageanchor="1"&gt;&lt;img border="0" data-original-height="480" data-original-width="640" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_ZAoWNy6Vz4IDNuDmuJU_3aqTesU7DBxab4fI-_ngp_zMJnqk9SJ7YzRQ5qyGOKmpyk8FfCqGKiRl-kNFx35hJw_-btWzDssDaAfN3br5zvToaic36y0CG-xWFZl1ezGKRq5r2puRx7bqHJX540TeFvRH1zZ7VLVhiDaat8cMPL-hGy6OFGkyUbjdvF8/w640-h480/INDY0.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;Thanks for being here, reading my stories, and coming along for the ride. Nobody knows what 2027 holds, but let's spend it digging up forgotten classics, finding new gems, and keeping our little gaming time capsule alive. Most of all, I wish you and your family good health, and plenty of great moments ahead. No matter how hectic life gets, always make time for what you love. We're all getting older, but the magic of these games never ages. &lt;/p&gt;&lt;p&gt;Happy New Year, my friends!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;If you'd like to support IndieRetroNews throughout 2027 please visit our Patreon Campaign (&lt;a href="https://www.patreon.com/c/IndieRetroNews"&gt;LINK&lt;/a&gt;) and subscribe to Saberman (&lt;a href="https://www.youtube.com/@Saberman"&gt;LINK&lt;/a&gt;) who keeps the world informed via our videos :)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="5375572487794060508"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2027/01/happy-new-year-from-indie-retro-news.html"/>
+    <published>2027-01-01T11:25:43+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-8912655780631661829</id>
+    <title>KING OF DRAGONS - Capcom's Arcade fantasy beat 'em up comes to the Amiga 1200 via AI/sebagiova</title>
+    <updated>2027-01-01T12:23:07+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi284BJiKDZ_KY0gsUTBcbxr91Blqcsj22zunwhpDzvzfccO8euUhDUr3E2F_3eEYCcl0aBQnDn-OU9khg2D_JxOLLM87AMBJQsPz5BmSwnpkYJMeyliHE0PV-EDTuE_eJP1XNlQErk4odWlFmrBroZQWuxV8WzMIDDRzC_ugAVNhSUWWDkMY8wQj5x0eo/w426-h640/kinggg.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-8912655780631661829" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Capcom's 1991 arcade fantasy beat em up The King of Dragons has unofficially arrived on the Amiga 1200 as KING OF DRAGONS A1200, a release credited to sebagiova that sends players back across the kingdom of Malus to take down Gildiss and his monster horde. Alongside the original beat 'em up's level-advancement upgrades and Yoko Shimomura's score—which previously saw a 1994 Super NES port and emulated appearances in Capcom compilations—this edition rescues two enemies left dormant in the coin-op code: Stone Golems rising out of Trent Woods on stage 7 and a Gargoyle bursting from its pedestal in the castle on stage 9, giving even seasoned arcade veterans something new to swing at.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/2xb12-lmusM" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=2xb12-lmusM"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;While I haven't had the chance to play it, or test for any issues, if you want to fire it up however, the requirements are as follows from the itch io page. An Amiga 1200 with 2 MB Chip RAM, 8 MB Fast RAM, WHDLoad, and roughly 130 MB of spare space. You will also need to bring your own Kickstart 3.1 ROM (kick40068.A1200) and drop its .RTB file into DEVS:Kickstarts, so it's best suited to those who already have a well-sorted Workbench setup.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://sebagiova.itch.io/king-of-dragon-amiga1200"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="8912655780631661829"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2027/01/king-of-dragons-capcoms-arcade-fantasy.html"/>
+    <published>2027-01-01T12:23:07+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2027-01-01T10:19:58+00:00</updated>
+  <updated>2027-01-01T11:40:39+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,25 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48085</id>
-    <title>“El cuerpo”: Quinn Shephard quiere que la serie de Netflix tenga cuatro temporadas</title>
-    <updated>2026-12-30T15:54:03+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48085.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
-    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=30836" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="30836"&gt;Quinn Shephard&lt;/a&gt; quiere acompañar a las protagonistas de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6520" class="am-entity-link" data-tipo="serie" data-id="6520"&gt;El cuerpo&lt;/a&gt;&lt;/i&gt; durante &lt;b&gt;cuatro temporadas&lt;/b&gt;. La creadora ha contado que su recorrido ideal seguiría el curso escolar y terminaría en el verano anterior a la universidad, aunque &lt;b&gt;Netflix solo ha renovado por ahora la segunda entrega&lt;/b&gt;.
-&lt;/p&gt;
-&lt;p&gt;&lt;i&gt;«Serían literalmente cuatro temporadas: otoño, invierno, primavera y después el verano antes de la universidad. Ese sería mi sueño»&lt;/i&gt;, ha explicado en una entrevista con &lt;a href="https://ew.com/the-body-creator-4-season-plan-12386179"&gt;Entertainment Weekly&lt;/a&gt;.
-&lt;/p&gt;
-&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/YXBe8bF-ZK0" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=YXBe8bF-ZK0"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un curso escolar entre visiones y culpa religiosa&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;Ambientada en 2004, la serie sigue a las integrantes de un equipo de baile de un colegio católico. Una iniciación que sale mal desencadena &lt;/p&gt;&lt;p&gt;&lt;b&gt;visiones proféticas y una creciente histeria colectiva&lt;/b&gt;, mientras las chicas lidian con sus amistades, el deseo, los secretos y la presión de pertenecer al grupo.
-&lt;/p&gt;
-&lt;p&gt;Shephard comparte las labores de showrunner con Gina Gammell, al frente de un reparto que incluye a &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=810253" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="810253"&gt;Kristina Bogic&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=810254" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="810254"&gt;Sara Boustany&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=595589" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="595589"&gt;Geena Meszaros&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=522522" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="522522"&gt;Sofia Wylie&lt;/a&gt;. Los &lt;b&gt;ocho episodios de la primera temporada&lt;/b&gt; están disponibles en Netflix desde el pasado 11 de noviembre.&lt;/p&gt;&lt;/div&gt;
-
- &lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48085"/>
-    <published>2026-12-30T15:54:03+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48086</id>
     <title>“Alien: Planeta Tierra”: Ahmed Elhaj se incorporaría a la segunda temporada</title>
@@ -474,5 +455,24 @@
 &lt;br /&gt;Además de presentar este espacio, Howard dirige episodios de la segunda temporada junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=57072"&gt;Dave Filoni&lt;/a&gt;, &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=212621"&gt;Jennifer Getzinger&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=61535"&gt;Anders Engström&lt;/a&gt;.</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48104"/>
     <published>2027-01-01T10:19:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48105</id>
+    <title>“Buddy” se estrenará directamente en digital en España el 4 de enero</title>
+    <updated>2027-01-01T11:40:39+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48105.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=49298" class="am-entity-link" data-tipo="pelicula" data-id="49298"&gt;Buddy&lt;/a&gt;&lt;/i&gt; se estrenará en España el próximo &lt;b&gt;4 de enero directamente en digital&lt;/b&gt;. La película de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=613291" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="613291"&gt;Casper Kelly&lt;/a&gt; lleva al terreno del terror uno de los escenarios más reconocibles de la televisión infantil: un programa de canciones, juegos y lecciones de convivencia presidido por una mascota que siempre parece estar de buen humor.
+&lt;/p&gt;
+&lt;p&gt;Ese anfitrión es Buddy, un unicornio naranja que comparte su colorido mundo con un grupo de niños. Sus jornadas transcurren entre bailes y sonrisas hasta que uno de ellos se niega a seguir el juego. A partir de ahí, la alegría obligatoria empieza a revelar su otra cara y &lt;/p&gt;&lt;p&gt;&lt;b&gt;el supuesto refugio infantil se convierte en un lugar del que hay que escapar&lt;/b&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/0mil0YgOtu8" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=0mil0YgOtu8"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un programa infantil con muy malas intenciones&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=269696" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="269696"&gt;Keegan-Michael Key&lt;/a&gt; pone voz al unicornio en versión original, dentro de un reparto que incluye a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=585794" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="585794"&gt;Delaney Quinn&lt;/a&gt;, &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=89501" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="89501"&gt;Cristin Milioti&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=11063" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="11063"&gt;Topher Grace&lt;/a&gt;, además de las voces de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=8271" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="8271"&gt;Michael Shannon&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=42500" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="42500"&gt;Patton Oswalt&lt;/a&gt;. La propuesta mezcla humor absurdo, violencia y nostalgia televisiva para darle la vuelta a la confianza que inspiran estos personajes.
+&lt;/p&gt;
+&lt;p&gt;En nuestra &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/noticia.php?film=47916"&gt;&lt;b&gt;crítica de Skullboo&lt;/b&gt;&lt;/a&gt; destacamos la imaginación de ese universo y su combinación de comedia y pesadilla, aunque su desenlace nos dejó más dudas. Ahora su llegada al mercado digital español permitirá descubrir qué esconde la sonrisa de Buddy.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48105"/>
+    <published>2027-01-01T11:40:39+00:00</published>
   </entry>
 </feed>
