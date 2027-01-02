@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2027-01-01T12:23:07+00:00</updated>
+  <updated>2027-01-01T20:17:37+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,33 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6169574913049729207</id>
-    <title>Void Lancer - This upcoming Commodore Amiga Shoot 'em up via AI/Snow Team looks rather decent!</title>
-    <updated>2026-12-28T13:11:59+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOZeXiEgN7lK5o5DrlInjx8HN0i7Cx1jj6IjnkgKslm6pQidEB2-cC9PCJNuCBBHW25WtOjnNFOs0ZPHgCdxBEUcfyX0r1hqU2pVULdGoMMj2pVSNzpTgOwNph31BHnGsbKT2naZi1kAnRA21EzxCr1Z-lCQqH-GPI1Tn8U43MVazWNE9uzQ6vxpbMnsE/w640-h456/void.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6169574913049729207" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Snow-Team has unveiled VOID LANCER 3, a brand-new horizontal shoot 'em up scheduled to launch in January 2027 for the Commodore Amiga 1200. Following up two earlier Commodore 64 entries, the single-player AGA title is built to run at 50 frames per second in PAL on a completely stock A1200 with 2 MB of Chip RAM, requiring no accelerators, expansions, or extra memory. Players pilot a lone ship across eight distinct worlds—from a living hive and a bone foundry to lava seas, frozen nights, ruined deserts, the ocean abyss, a flooded gorge, and finally into space toward a hatching Moon—blasting through destructible walls of web, magma, and ice while customizing five weapon systems across three styles each before every stage.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;High quality GIF, takes awhile to load&lt;/p&gt;&lt;p class="separator"&gt;&lt;br&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/ru7yqJKjHzw" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ru7yqJKjHzw"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Going well beyond the Commodore 64 versions, this one will have parallax scrolling, copper-lit skies, and massive animated bosses at the end of every stage. Furthermore the game will be distributed with self-booting two-disk floppy images, a standard hard disk installer, and a WHDLoad package. As for Audio, floppy users get four-channel tracker music composed for the Amiga's native sound chip, while Amiga gamers running the WHDLoad version from a hard drive with Fast RAM unlock sampled recordings of the full soundtrack. Full details, an original 4:3 gameplay trailer, and launch updates are available on the VOID LANCER 3 official website.&lt;/p&gt;&lt;p&gt;[ Article will be updated when game is launched ]&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://www.voidlancer3.com/"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p class="post-reactions-bar" data-post-id="6169574913049729207"&gt;
-&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
-&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;/p&gt;
-
-
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/void-lancer-this-upcoming-commodore.html"/>
-    <published>2026-12-28T13:11:59+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-686548990730555280</id>
     <title>Prince of Persia - A brilliant albeit highly challenging classic comes to the GX4000 via AI/Ixien</title>
@@ -542,5 +515,32 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2027/01/king-of-dragons-capcoms-arcade-fantasy.html"/>
     <published>2027-01-01T12:23:07+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-6765113287395022262</id>
+    <title>HOT NEWS as Final Fight MD has finally been launched for the SEGA Mega Drive</title>
+    <updated>2027-01-01T20:17:37+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihvvuuMeQwca6yHuyvjTc0l-7ZRuEVbgkG9rayERnCRCcit3rIJOnKoD1wKtSkCI7vQIYAyc0Sn-26KlZDtVcaAcRveTPzS9KXbKEJsDeuz-VzaLndnYpHM0t41ovxY2gqhr2z0KtzVAPzGIo96d82Afg-dS0bZcF_Q3PVtgYepqlYHcxjviAnFNQo9bE/w640-h448/mighty.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-6765113287395022262" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Final Fight MD, the homebrew port by MXRetroDev, has finally landed in Version 1.0 on 1 January 2027 for the Sega Mega Drive, rebuilt from the ground up with zero source code from the original arcade cabinet. While reaching 1.0 is a big moment, it's still an unofficial fan release, so expect the occasional rough edge—minor bugs can turn up, and the action won't always mirror the arcade original to the letter, even in Arcade mode. Even with that said, the roster and multiplayer ambition are huge: you get all stages, enemies, and bosses, four fighters to pick from (Guy, Cody, Haggar, and Maki), and three-player simultaneous action compatible with the Sega Team Player and EA 4-Way adapters, with every slot open to either a human or the CPU.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhunTj2XLAEnoIWbT9swCKpjpmjDQyLA5fyrDtiwNvO6ZPwagYh3LQcVIIZ3t8GCWmb62JynPOZd3W4uj57QlgqbgN61re64YoH2oatp4_GUri8r3yeziMkLKkLdvUMN2y9aUyKQ9NBrValGBpX3PqZho9XRPg71vcVVtu_v3BEk3fqVcn7obTf-y75Ejk/s1280/pC9f72.png"&gt;&lt;img border="0" data-original-height="896" data-original-width="1280" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhunTj2XLAEnoIWbT9swCKpjpmjDQyLA5fyrDtiwNvO6ZPwagYh3LQcVIIZ3t8GCWmb62JynPOZd3W4uj57QlgqbgN61re64YoH2oatp4_GUri8r3yeziMkLKkLdvUMN2y9aUyKQ9NBrValGBpX3PqZho9XRPg71vcVVtu_v3BEk3fqVcn7obTf-y75Ejk/w640-h448/pC9f72.png"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;The mode list goes well beyond that too, pairing Arcade and Mega campaigns with Survivor and Time Attack, plus unlockable Boss Rush, Bonus Attack, stage select, and playable scenarios in Avenue, Chinatown, Metro City Bridge, and Andore's Cage. Quality-of-life touches include three-slot SRAM saving, remappable controls with built-in turbo auto-fire, an EX performance option (locked 60 FPS or auto scaling between 30 and 60 FPS), a YM2612 jukebox, and ROM options featuring either direct arcade music or a cleaner recomposition by Edmo Caldas. Chasing all 60 achievements opens up extra perks too, while Mega mode brings its own chaotic modifiers—new Final Fight 2 and 3 boss tracks, juggling, extra moves, No Food, Random Enemies, and One Punch or God Mode (both of which turn off achievements).&lt;/p&gt;&lt;p&gt;So yes, this is one hell of a banger of a release to start 2027!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links &lt;/b&gt;:1) &lt;a href="https://mxretrodev.itch.io/final-fight-md"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="6765113287395022262"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2027/01/hot-news-as-final-fight-md-has-finally.html"/>
+    <published>2027-01-01T20:17:37+00:00</published>
   </entry>
 </feed>
