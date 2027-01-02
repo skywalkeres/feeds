@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2027-01-02T09:02:08+00:00</updated>
+  <updated>2027-01-02T16:21:04+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,68 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48091</id>
-    <title>Margot Robbie encabezará “Piratas del Caribe 6” y Johnny Depp negocia volver como Jack Sparrow</title>
-    <updated>2026-12-31T08:29:43+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48091.jpg" /&gt;&lt;/p&gt;&lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=19171"&gt;Piratas del Caribe 6&lt;/a&gt;&lt;/i&gt; empieza a perfilar su nueva tripulación. &lt;b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=82492"&gt;Margot Robbie&lt;/a&gt; encabezará el reparto&lt;/b&gt;, mientras &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=60"&gt;Johnny Depp&lt;/a&gt; negocia volver como Jack Sparrow, según la información publicada por &lt;a href="https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402/" rel="noopener" target="_blank"&gt;Deadline&lt;/a&gt;. La película combinaría así una nueva protagonista con el personaje más reconocible de la saga.
-&lt;br /&gt;
-&lt;br /&gt;La diferencia está en el peso que tendría Sparrow: &lt;b&gt;su presencia sería más reducida, aunque seguiría siendo esencial para la historia&lt;/b&gt;. Junto a Robbie también se busca a un protagonista masculino más joven, todavía sin nombre anunciado. El regreso de Depp continúa pendiente de acuerdo.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Depp quiere una despedida a la altura de Jack Sparrow&lt;/b&gt;El actor ya había expresado en noviembre su disposición a recuperar al capitán si el proyecto le permitía despedir la franquicia de una forma más satisfactoria. Su confianza en el productor &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=132800"&gt;Jerry Bruckheimer&lt;/a&gt; era uno de los motivos para mantener abierta esa puerta.
-&lt;br /&gt;
-&lt;br /&gt;La saga permanece alejada de los cines desde &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=16432"&gt;Piratas del Caribe 5: La venganza de Salazar&lt;/a&gt;&lt;/i&gt;, estrenada en 2017 y con casi &lt;b&gt;796 millones de dólares de recaudación mundial&lt;/b&gt;. La sexta entrega sigue en desarrollo y todavía no tiene fecha de estreno anunciada.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48091"/>
-    <published>2026-12-31T08:29:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48092</id>
-    <title>La nueva película de “Star Trek” tendrá un capitán veterano y un segundo al mando joven</title>
-    <updated>2026-12-31T08:31:43+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48092.jpg" /&gt;&lt;/p&gt;La próxima película de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=30811"&gt;Star Trek&lt;/a&gt;&lt;/i&gt; empieza a definir quién ocupará el puente de mando. Según &lt;a href="https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402/" rel="noopener" target="_blank"&gt;Deadline&lt;/a&gt;, dos de sus papeles principales serán &lt;b&gt;un capitán de edad avanzada y un segundo al mando joven que todavía está aprendiendo el oficio&lt;/b&gt;. Son los primeros perfiles concretos de los personajes creados por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=116646"&gt;Jonathan Goldstein&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=20265"&gt;John Francis Daley&lt;/a&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La película apostará por &lt;b&gt;personajes nuevos en lugar de buscar otros intérpretes para Kirk y Spock&lt;/b&gt;. La propuesta se desarrolla como una historia original dentro de este universo, sin partir de una de sus series ni continuar las aventuras de una tripulación conocida. Por ahora no se han anunciado actores para esos dos puestos.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;La Flota Estelar también tendrá problemas desde dentro&lt;/b&gt;Daley ya había adelantado que el guion examinará las contradicciones de una institución tan longeva como la Flota Estelar. Su intención es mostrar cómo algunos de sus integrantes pueden perjudicar los ideales que representa, aunque insiste en que &lt;b&gt;no busca una visión cínica ni nihilista de la franquicia&lt;/b&gt;.
-&lt;br /&gt;
-&lt;br /&gt;Otro de sus rasgos será una acción desarrollada &lt;b&gt;prácticamente en tiempo real&lt;/b&gt;. Goldstein y Daley se encargan del guion, la producción y la dirección de este nuevo largometraje, que todavía no tiene fecha de estreno anunciada.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48092"/>
-    <published>2026-12-31T08:31:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48093</id>
-    <title>El primer Doctor Doom pide el estreno oficial de “Los 4 fantásticos” de 1994</title>
-    <updated>2026-12-31T08:34:39+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48093.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=4585"&gt;Joseph Culp&lt;/a&gt;, el primer actor que interpretó al Doctor Doom en imagen real, vuelve a reclamar &lt;b&gt;la restauración y el estreno oficial de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=2019"&gt;Los 4 fantásticos&lt;/a&gt;&lt;/i&gt; de 1994&lt;/b&gt;. La adaptación producida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=1246"&gt;Roger Corman&lt;/a&gt; lleva más de tres décadas sin una distribución autorizada, pese a estar terminada.
-&lt;br /&gt;
-&lt;br /&gt;El actor ha retomado su campaña después de participar con un cameo en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=41408"&gt;Vengadores: Doomsday&lt;/a&gt;&lt;/i&gt;. En &lt;a href="https://www.instagram.com/p/DhhVGXXJduU/" rel="noopener" target="_blank"&gt;su publicación de Instagram&lt;/a&gt; cuenta que, durante el rodaje en Pinewood, pudo visitar la sala del trono del villano y sentarse en él. Su mensaje termina con una petición muy directa: &lt;i&gt;«Restauradla. Estrenadla. Celebradla»&lt;/i&gt;.
-&lt;br /&gt;
-&lt;br /&gt;La &lt;a href="https://www.change.org/p/release-the-fantastic-four-1994-movie-releasefantasticfour94" rel="noopener" target="_blank"&gt;recogida de firmas&lt;/a&gt;, iniciada en marzo de 2024, ya supera las &lt;b&gt;10.000 adhesiones verificadas&lt;/b&gt;. Culp pide a Constantin Film, Marvel y Disney que acuerden una restauración a partir de los mejores materiales conservados. Entre las posibilidades que propone figuran Disney+, proyecciones especiales y una edición para coleccionistas con entrevistas y material de archivo.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;La primera película de los Cuatro Fantásticos sigue esperando su estreno&lt;/b&gt;Dirigida por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=53534"&gt;Oley Sassone&lt;/a&gt;, aquella producción de bajo presupuesto presentó al equipo de Marvel mucho antes de sus posteriores adaptaciones cinematográficas. Su lanzamiento fue cancelado y, desde entonces, ha circulado mediante copias no oficiales.
-&lt;br /&gt;
-&lt;br /&gt;Su accidentada historia quedó recogida en 2015 en el documental &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=31001"&gt;Doomed: The Untold Story of Roger Corman’s The Fantastic Four&lt;/a&gt;&lt;/i&gt;.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48093"/>
-    <published>2026-12-31T08:34:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48094</id>
-    <title>El nuevo “Expediente X” de Ryan Coogler prepara su rodaje en Chicago para abril de 2027</title>
-    <updated>2026-12-31T13:22:42+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48094.jpg" /&gt;&lt;/p&gt;La nueva versión de &lt;i&gt;Expediente X&lt;/i&gt; impulsada por &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=280007"&gt;Ryan Coogler&lt;/a&gt; prepara su siguiente fase de rodaje en &lt;b&gt;Chicago&lt;/b&gt;. Según fuentes de &lt;a href="https://screenmag.com/ryan-cooglers-x-files-reboot-to-film-in-chicago-in-2027/" rel="noopener" target="_blank"&gt;Screen Magazine&lt;/a&gt;, el calendario provisional contempla comenzar el &lt;b&gt;13 de abril de 2027&lt;/b&gt; y terminar a finales de agosto.
-&lt;br /&gt;
-&lt;br /&gt;El cambio llegará después del piloto, filmado en Vancouver. Los episodios restantes tendrían su base en &lt;b&gt;The Fields Studios&lt;/b&gt;, con el rodaje repartido por el área de Chicago. Hulu aprobó la temporada el pasado octubre, una vez completado ese primer episodio.
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;&lt;b&gt;Dos nuevos agentes para reabrir los casos inexplicables&lt;/b&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=436533"&gt;Danielle Deadwyler&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=472512"&gt;Himesh Patel&lt;/a&gt; protagonizarán esta nueva etapa del universo de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=20"&gt;Expediente X&lt;/a&gt;&lt;/i&gt;. Interpretan a dos agentes del FBI muy distintos que terminan destinados a una división cerrada durante años, especializada en fenómenos sin explicación. Sus personajes serán nuevos, sin sustituir directamente a Mulder y Scully.
-&lt;br /&gt;
-&lt;br /&gt;Coogler escribió y dirigió el piloto y continuará como productor ejecutivo. &lt;a class="am-entity-link am-entity-missing" href=""&gt;Jennifer Yale&lt;/a&gt; ejercerá como showrunner, con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=23055"&gt;Chris Carter&lt;/a&gt;, creador de la serie original, también vinculado a la producción. La nueva serie todavía no tiene fecha de estreno anunciada.</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48094"/>
-    <published>2026-12-31T13:22:42+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48095</id>
     <title>Ryan Kruger muestra el teaser de su “Frankenhooker”, un proyecto que no llegó a hacerse</title>
@@ -468,5 +406,94 @@
 &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48110"/>
     <published>2027-01-02T09:02:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48111</id>
+    <title>Muere Raúl Cimas, actor y humorista de “Poquita fe”, a los 50 años</title>
+    <updated>2027-01-02T13:15:31+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48111.jpg" /&gt;&lt;/p&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=34920"&gt;Raúl Cimas&lt;/a&gt; &lt;b&gt;ha fallecido de forma repentina a los 50 años&lt;/b&gt; en su domicilio de Albalate de Zorita, en Guadalajara. Movistar Plus+ ha confirmado la muerte del actor y humorista durante la pasada madrugada. Según informa &lt;a href="https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html"&gt;EL PAÍS&lt;/a&gt;, que ha hablado con compañeros de profesión, sufrió un infarto.
+&lt;br /&gt;
+&lt;br /&gt;Nacido en Albacete en 1976, Cimas fue uno de los rostros del humor chanante junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=27754"&gt;Joaquín Reyes&lt;/a&gt; y &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=194011"&gt;Ernesto Sevilla&lt;/a&gt;. &lt;i&gt;La hora chanante&lt;/i&gt; y &lt;i&gt;Muchachada Nui&lt;/i&gt; lo acercaron al público con una forma de hacer comedia marcada por el absurdo, los personajes insólitos y las historias aparentemente cotidianas que terminaban tomando caminos imprevisibles.
+&lt;br /&gt;
+&lt;br /&gt;En los últimos años había encontrado otro de sus grandes papeles en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/dbs/serie.php?film=7629"&gt;Poquita fe&lt;/a&gt;&lt;/i&gt;, donde interpretaba a José Ramón junto a &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=68447"&gt;Esperanza Pedreño&lt;/a&gt;. La serie se estrenó en 2023 y tuvo una segunda temporada en 2025. También era una presencia habitual en &lt;i&gt;Ilustres ignorantes&lt;/i&gt;. Movistar ha lamentado que deja &lt;b&gt;“un vacío insustituible en el difícil arte de la comedia”&lt;/b&gt;.
+&lt;br /&gt;
+&lt;br /&gt;Su carrera también pasó por el fantástico y el thriller. Trabajó con &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=15047"&gt;Nacho Vigalondo&lt;/a&gt; en &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=14519"&gt;Extraterrestre&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=18333"&gt;Open Windows&lt;/a&gt;&lt;/i&gt;, y formó parte de &lt;i&gt;&lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/pelicula.php?film=35835"&gt;Tiempo después&lt;/a&gt;&lt;/i&gt;, la última película de &lt;a class="am-entity-link" href="https://www.abandomoviez.net/db/persona.php?id_persona=55474"&gt;José Luis Cuerda&lt;/a&gt;. La &lt;a href="https://www.academiadecine.com/2027/01/02/fallece-el-comico-y-actor-raul-cimas/"&gt;Academia de Cine&lt;/a&gt; ha recordado estos trabajos al despedir al intérprete.</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48111"/>
+    <published>2027-01-02T13:15:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48112</id>
+    <title>“El gemelo” llega a Netflix: Jamie Dornan se desdobla en un thriller de secretos familiares</title>
+    <updated>2027-01-02T16:19:28+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48112.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;i&gt;&lt;a href="https://www.abandomoviez.net/dbs/serie.php?film=6714" class="am-entity-link" data-tipo="serie" data-id="6714"&gt;El gemelo&lt;/a&gt;&lt;/i&gt; ya está disponible al completo en &lt;b&gt;Netflix España&lt;/b&gt;. La miniserie reúne a &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=24055" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="24055"&gt;Jamie Dornan&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=303903" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="303903"&gt;Mackenzie Davis&lt;/a&gt; en un thriller de seis episodios sobre un reencuentro familiar que acaba convertido en una peligrosa cadena de secretos.
+&lt;/p&gt;
+&lt;p&gt;Dornan interpreta a Adam y Lee, dos hermanos idénticos que llevan años distanciados. Adam está casado con Nicola, pero el matrimonio atraviesa una profunda crisis y ella mantuvo en el pasado una relación con Lee. Su regreso, un accidente y la necesidad de proteger a los hijos de Nicola obligarán a ambos a sostener una mentira durante una semana en la que cualquier error puede resultar decisivo.
+
+&lt;/p&gt;&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/OCdw-QVXUbU" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=OCdw-QVXUbU"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Un misterio completo en seis episodios&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La propuesta combina &lt;/p&gt;&lt;p&gt;&lt;b&gt;un triángulo sentimental, una investigación policial y el juego de identidades&lt;/b&gt; que permite el parecido entre los hermanos. La acción transcurre en la isla escocesa de Skye y sus capítulos duran entre 37 y 47 minutos: una opción para quienes buscan una historia breve que puedan empezar y terminar este fin de semana.
+&lt;/p&gt;
+&lt;p&gt;Dirigida por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=101445" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="101445"&gt;Jeremy Lovering&lt;/a&gt;, adapta la serie noruega &lt;i&gt;Twin&lt;/i&gt;, creada por Kristoffer Metcalfe. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=273095" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="273095"&gt;Iain De Caestecker&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=15142" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="15142"&gt;Gary Lewis&lt;/a&gt; completan el reparto principal. Los &lt;a href="https://www.netflix.com/es/title/81699678"&gt;seis episodios&lt;/a&gt; pueden verse desde el 1 de enero, con doblaje y subtítulos en castellano.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48112"/>
+    <published>2027-01-02T16:19:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48113</id>
+    <title>Cailee Spaeny sigue esperando noticias de “Alien: Romulus 2” y quiere regresar como Rain</title>
+    <updated>2027-01-02T16:20:10+00:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src="https://images.abandomoviez.net/noticias/noticia_48113.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="am-content-cuerpo"&gt;
+    &lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=569665" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="569665"&gt;Cailee Spaeny&lt;/a&gt; quiere volver a ponerse en la piel de Rain, pero sigue esperando una llamada que aclare el futuro de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44818" class="am-entity-link" data-tipo="pelicula" data-id="44818"&gt;Alien: Romulus 2&lt;/a&gt;&lt;/i&gt;. La actriz ha hablado de la continuación en el pódcast &lt;a href="https://www.youtube.com/watch?v=AO9xqiJR_OA&amp;amp;t=2070s"&gt;TV Topics, de Awards Radar&lt;/a&gt;, donde reconoce que todavía no tiene novedades que compartir sobre su regreso.
+&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;“Todavía estoy esperando noticias. Cruzo los dedos”&lt;/i&gt;, explica Spaeny. La intérprete recuerda con entusiasmo el rodaje de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=30458" class="am-entity-link" data-tipo="pelicula" data-id="30458"&gt;Alien: Romulus&lt;/a&gt;&lt;/i&gt; y deja claro que su deseo de continuar tiene mucho que ver con el cariño que siente por ese universo: &lt;i&gt;“Mi corazón sigue muy unido a esa franquicia”&lt;/i&gt;.
+&lt;/p&gt;
+&lt;p class="embed-responsive embed-responsive-16by9"&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/AO9xqiJR_OA" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=AO9xqiJR_OA"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;&lt;b&gt;Rain y Andy siguen esperando su siguiente viaje&lt;/b&gt;&lt;/h3&gt;&lt;p&gt;La continuación cuenta con un guion de &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=31323" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="31323"&gt;Fede Álvarez&lt;/a&gt; y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=111821" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="111821"&gt;Rodo Sayagues&lt;/a&gt;. Álvarez ya &lt;a href="https://www.abandomoviez.net/noticia.php?film=44369"&gt;explicó que su intención era ceder la dirección&lt;/a&gt; después de una sola entrega, aunque quiso escribir la siguiente historia para proteger el recorrido de los personajes que había presentado.
+&lt;/p&gt;
+&lt;p&gt;Rain y el sintético Andy, interpretado por &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=582524" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="582524"&gt;David Jonsson&lt;/a&gt;, eran el centro emocional de la película de 2024, que llevó a un grupo de jóvenes colonizadores a explorar una estación espacial infestada de criaturas. &lt;b&gt;La secuela sigue sin fecha de estreno&lt;/b&gt;, mientras la primera entrega cerró su recorrido comercial con más de 350 millones de dólares en todo el mundo.&lt;/p&gt;&lt;/div&gt;
+
+ &lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48113"/>
+    <published>2027-01-02T16:20:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48114</id>
+    <title>Muere Caroline Thompson, guionista de “Eduardo Manostijeras” y “Pesadilla antes de Navidad”, a los 70 años</title>
+    <updated>2027-01-02T16:21:04+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48114.jpg" class="img-responsive center-block am-content-img-noticia" alt="Muere Caroline Thompson, guionista de “Eduardo Manostijeras” y “Pesadilla antes de Navidad”, a los 70 años" title="Muere Caroline Thompson, guionista de “Eduardo Manostijeras” y “Pesadilla antes de Navidad”, a los 70 años" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=60517" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="60517"&gt;Caroline Thompson&lt;/a&gt;, guionista de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=1043" class="am-entity-link" data-tipo="pelicula" data-id="1043"&gt;Eduardo Manostijeras&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=1902" class="am-entity-link" data-tipo="pelicula" data-id="1902"&gt;Pesadilla antes de Navidad&lt;/a&gt;&lt;/i&gt;, &lt;b&gt;ha fallecido a los 70 años&lt;/b&gt;. La escritora murió el pasado 29 de diciembre a causa de la esclerosis lateral amiotrófica, según ha confirmado &lt;a href="https://www.thewrap.com/creative-content/movies/caroline-thompson-screenwriter-dies-at-70/"&gt;TheWrap&lt;/a&gt;. Su trayectoria estuvo ligada a varias de las películas que acercaron el cuento gótico a toda una generación.
+&lt;br&gt;
+&lt;br&gt;Su colaboración con &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=45120" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="45120"&gt;Tim Burton&lt;/a&gt; dejó una huella especialmente reconocible: el muchacho de manos cortantes que intenta encontrar su sitio entre los vecinos de una urbanización y el rey de Halloween que descubre la Navidad. En aquellas historias, los monstruos podían ser románticos, vulnerables y también profundamente solitarios. Thompson regresaría a ese territorio con el guion de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=2599" class="am-entity-link" data-tipo="pelicula" data-id="2599"&gt;La novia cadáver&lt;/a&gt;&lt;/i&gt;, junto a Pamela Pettler y &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=56066" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="56066"&gt;John August&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;También coescribió &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=4812" class="am-entity-link" data-tipo="pelicula" data-id="4812"&gt;La familia Addams&lt;/a&gt;&lt;/i&gt;, dirigida por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=53119" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="53119"&gt;Barry Sonnenfeld&lt;/a&gt;, y trabajó en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=6592" class="am-entity-link" data-tipo="pelicula" data-id="6592"&gt;City of Ember: En busca de la luz&lt;/a&gt;&lt;/i&gt; y &lt;i&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=12177" class="am-entity-link" data-tipo="indie" data-id="12177"&gt;El jardín secreto&lt;/a&gt;&lt;/i&gt;. Su filmografía permite recorrer distintas caras del fantástico familiar, desde el humor macabro hasta los mundos ocultos y las aventuras protagonizadas por niños.
+&lt;br&gt;
+&lt;br&gt;Thompson se puso además detrás de la cámara en &lt;i&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=10971" class="am-entity-link" data-tipo="indie" data-id="10971"&gt;Belleza negra&lt;/a&gt;&lt;/i&gt;, &lt;i&gt;&lt;a href="https://www.abandomoviez.net/indie/pelicula.php?film=1276" class="am-entity-link" data-tipo="indie" data-id="1276"&gt;Buddy&lt;/a&gt;&lt;/i&gt; y la versión televisiva de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=16897" class="am-entity-link" data-tipo="pelicula" data-id="16897"&gt;Blancanieves&lt;/a&gt;&lt;/i&gt; de 2001. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=4615" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="4615"&gt;Alan Cumming&lt;/a&gt;, que trabajó con ella en las dos primeras, la ha despedido recordando más de treinta años de amistad: &lt;i&gt;“No había nadie como ella”&lt;/i&gt;.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48114"/>
+    <published>2027-01-02T16:21:04+00:00</published>
   </entry>
 </feed>
