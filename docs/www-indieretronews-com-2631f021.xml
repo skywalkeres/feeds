@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.indieretronews.com/feeds/posts/default</id>
   <title>Indie Retro News (texto completo)</title>
-  <updated>2027-01-01T20:17:37+00:00</updated>
+  <updated>2027-01-02T11:52:36+00:00</updated>
   <author>
     <name>Indie Retro News</name>
   </author>
@@ -10,33 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-indieretronews-com-2631f021.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.indieretronews.com/feeds/posts/default</subtitle>
-  <entry>
-    <id>tag:blogger.com,1999:blog-1503226992848377894.post-686548990730555280</id>
-    <title>Prince of Persia - A brilliant albeit highly challenging classic comes to the GX4000 via AI/Ixien</title>
-    <updated>2026-12-28T13:37:55+00:00</updated>
-    <author>
-      <name>Unknown (noreply@blogger.com)</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg10S9B5Gn2YVWrlM922Ry-_-omXwWdE0DJwCiVWVDSyWUG1QUWuTovpyjJDCSgxXTEZEGb9oykCyOCmCiY52oI9KMW7Kuo9slncQo40juwoasScxIHOzJerILzANI9Sd1pKElVB2mxJ0ZRQu5AJU1vBfI6UQSiMtZwuOmc9g9qCBdwxCCDztztn94SDmw/w640-h400/PRINCE.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-686548990730555280" itemprop="articleBody"&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Ixien has brought Broderbund’s unforgiving classic Prince of Persia over to the Amstrad GX4000, finally cracking a conversion puzzle that sat on the shelf for years. While an Amstrad CPC to GX4000 port had long been talked about, the game’s strict one-hour real-time clock meant a basic patch or level select would have broken the tension—so without proper saving, the project stayed on ice atleast until now. Hardware support from PicoGX changed the equation, turning what would have been a bare-bones wrap into a full overhaul that can be seen in the video below.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/BVIMuFfHbDc" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=BVIMuFfHbDc"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;This release swaps out the old keyboard-shortcut guesswork, offering both English and French editions alongside joypad-friendly controls and a character carousel for high-score names. Players get a new front-end menu and an in-game pause menu to save from Level 2 (rather than Level 3), resume, restart, check the clock, or bail out, backed by faster ROM-based loading and ASIC-driven screen fades that keep animations flowing across the levels. For anyone who finds the game way too difficult, built-in pokes add infinite energy and infinite time.&lt;/p&gt;&lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBBRQ5h7PQSVuep4oTiFj3xkoJgS6FHlPKyL42v6POwHAIsrBhlDvT1hLAu1rV_WuhcjISfuMJJGgkCaQ2zPkQiceLwR9FkNulDgDYiseql50b4ipkjqCPNROh3UTkUh6ktoNLVQRuIkZeXaDykZ-oc4iG-Ukq1Hm_z9Jq2wTEAkEriu3YmUZSAQa79ns/s1458/princeofpersia.jpg"&gt;&lt;img border="0" data-original-height="883" data-original-width="1458" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBBRQ5h7PQSVuep4oTiFj3xkoJgS6FHlPKyL42v6POwHAIsrBhlDvT1hLAu1rV_WuhcjISfuMJJGgkCaQ2zPkQiceLwR9FkNulDgDYiseql50b4ipkjqCPNROh3UTkUh6ktoNLVQRuIkZeXaDykZ-oc4iG-Ukq1Hm_z9Jq2wTEAkEriu3YmUZSAQa79ns/w640-h388/princeofpersia.jpg"&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;The biggest quality-of-life leap however is sound, with ixien retiring the CPC edition’s notorious single-track limitation in favour of a 22-track, three-channel AY score adapted from MIDI in Arkos Tracker with corrected event triggers and intact sound effects. Updated logos and story screens were also drawn with familiar graphics tools rather than generated, with ixien stressing that AI only assisted on the integration side—even after a PicoGX 1.2.2 firmware hiccup briefly broke saving and caused a few cold sweats.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links :&lt;/b&gt;1) &lt;a href="https://forum.cpcwiki.eu/t/games-converted-for-the-gx4000-or-created-for-the-topic/286/235"&gt;Source &lt;/a&gt;&lt;/p&gt;
-&lt;p class="post-reactions-bar" data-post-id="686548990730555280"&gt;
-&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
-&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
-&lt;/p&gt;
-
-
-&lt;p&gt;&lt;/p&gt;
-&lt;/div&gt;
-
-
-&lt;/div&gt;</content>
-    <link href="https://www.indieretronews.com/2026/12/prince-of-persia-brilliant-albeit.html"/>
-    <published>2026-12-28T13:37:55+00:00</published>
-  </entry>
   <entry>
     <id>tag:blogger.com,1999:blog-1503226992848377894.post-7529709799202322827</id>
     <title>Blaze and Frost - A modernized Ultra widescreen PC version of an Amiga classic</title>
@@ -542,5 +515,32 @@
 &lt;/div&gt;</content>
     <link href="https://www.indieretronews.com/2027/01/hot-news-as-final-fight-md-has-finally.html"/>
     <published>2027-01-01T20:17:37+00:00</published>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-1503226992848377894.post-2938227708882152331</id>
+    <title>LOTUS TRILOGY (1, 2, 3) - Another 50FPS Amiga AGA enhancement patch from Sviru!</title>
+    <updated>2027-01-02T11:52:36+00:00</updated>
+    <author>
+      <name>Unknown (noreply@blogger.com)</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPRccu0kdztZL16_SYycZx17-JYkj3XBSipDaUGSUPys3r7JCnzFT7uMOlKUB9exB6yCV2ECQCLyUTnkFMI9dyHCBN-JNBaEM-qq-TInb0Aj9dmAA7AiBSXnJeRoMTDaZA3xQdBWpbjLoWacRSMZCuj_HcfWDAfwyb0TAzL_AC81yuw2qw0y3Vra3M7Ls/w640-h384/LOTUSS.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="post-body entry-content" id="post-body-2938227708882152331" itemprop="articleBody"&gt;
+&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Here's another sviru news update, as he has just released a 50FPS AGA enhancement patch for the classic Lotus Trilogy. While the 1990 original was limited to a sluggish 25 frames per second inside a cramped 320x96 letterbox window, this WHDLoad release completely transforms the experience. By ditching the static garage graphic, the road now fills the entire screen at a 320x256 resolution—giving players a view that is 2.7 times larger than before. Two-player split-screen races also get a decent upgrade too, jumping from a choppy, slowed-down 19fps to a rock-solid 50fps across two expanded 320x124 viewports. Even the audio gets a much-needed fix; thanks to a new software music mixer, you no longer have to choose between engine noises and tunes, as sound effects now play alongside your choice of all four CD player tracks, automatically cycling to the next song after every race.&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;a name="more"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="separator"&gt;&lt;/p&gt;&lt;p&gt;&lt;iframe src="https://www.youtube.com/embed/67dY59DXocE" width="560" height="315" allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=67dY59DXocE"&gt;▶ Ver vídeo en YouTube&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Furthermore, sviru completely disassembled the original code to study its race logic and rebuilt the graphics engine and audio mixer from scratch with the help of AI using 4,000 lines of pure 68020 assembler. The end result pushes more than five times as many pixels per second while keeping the exact same gameplay, rules, and all 32 tracks intact. To ensure everything ran smoothly, sviru even built custom testing scripts and had the ai test every single course in both one- and two-player modes. All three games in the trilogy are bundled together with new WHDLoad startup options that let you tweak road colours, select your starting track, and even toggle cheats.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Links&lt;/b&gt; :1) &lt;a href="https://sviru007.github.io/amiga-50fps/lotus-esprit.html"&gt;Source &lt;/a&gt;&lt;/p&gt;
+&lt;p class="post-reactions-bar" data-post-id="2938227708882152331"&gt;
+&lt;span class="pr-label"&gt;React to this post:&lt;/span&gt;
+&lt;button class="pr-btn" data-reaction="happy" type="button"&gt;😄 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="love" type="button"&gt;❤️ &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="wow" type="button"&gt;😮 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="sad" type="button"&gt;😢 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;button class="pr-btn" data-reaction="clap" type="button"&gt;👏 &lt;span class="pr-count"&gt;0&lt;/span&gt;&lt;/button&gt;
+&lt;/p&gt;
+
+
+&lt;p&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;</content>
+    <link href="https://www.indieretronews.com/2027/01/lotus-trilogy-1-2-3-another-50fps-amiga.html"/>
+    <published>2027-01-02T11:52:36+00:00</published>
   </entry>
 </feed>

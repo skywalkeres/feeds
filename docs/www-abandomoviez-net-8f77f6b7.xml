@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.abandomoviez.net/rss.php</id>
   <title>aBaNDoMoVieZ (texto completo)</title>
-  <updated>2027-01-01T20:09:08+00:00</updated>
+  <updated>2027-01-02T09:02:08+00:00</updated>
   <author>
     <name>aBaNDoMoVieZ</name>
   </author>
@@ -10,43 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-abandomoviez-net-8f77f6b7.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.abandomoviez.net/rss.php</subtitle>
-  <entry>
-    <id>https://www.abandomoviez.net/noticia.php?film=48090</id>
-    <title>Lewis Tan asegura que “Mortal Kombat 3” ya tiene guion y adelanta nuevos luchadores</title>
-    <updated>2026-12-30T21:52:16+00:00</updated>
-    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
-
-&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48090.jpg" class="img-responsive center-block am-content-img-noticia" alt="Lewis Tan asegura que “Mortal Kombat 3” ya tiene guion y adelanta nuevos luchadores" title="Lewis Tan asegura que “Mortal Kombat 3” ya tiene guion y adelanta nuevos luchadores" decoding="async" fetchpriority="high"&gt;
-        
-        
- 
-&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
-&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
-&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
-&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
-&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
-&lt;/dialog&gt;
-
-
-&lt;/span&gt;&lt;/div&gt;
-    
-    
-
-&lt;p class="am-content-cuerpo"&gt;
-    &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=230740" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="230740"&gt;Lewis Tan&lt;/a&gt; ha vuelto a agitar el futuro de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=44808" class="am-entity-link" data-tipo="pelicula" data-id="44808"&gt;Mortal Kombat 3&lt;/a&gt;&lt;/i&gt;. El intérprete de Cole Young asegura que &lt;b&gt;el guion de la tercera entrega ya está escrito y contempla la incorporación de más personajes&lt;/b&gt;, sin detallar qué luchadores se sumarían al reparto.
-&lt;br&gt;
-&lt;br&gt;Durante una charla con los asistentes a Comic Con Ireland celebrada en noviembre, el actor también apuntó a comienzos de 2027 para conocer novedades. &lt;i&gt;«Deberíamos tener noticias pronto, a principios del año que viene»&lt;/i&gt;, adelantó Tan, según recoge &lt;a href="https://www.joblo.com/mortal-kombat-3-tease-lewis-tan/" target="_blank" rel="noopener"&gt;JoBlo&lt;/a&gt;.
-&lt;br&gt;
-&lt;br&gt;El proyecto lleva tiempo tomando forma sobre el papel. El guionista &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=112551" class="am-entity-link" data-tipo="persona" data-rol="guionista" data-id="112551"&gt;Jeremy Slater&lt;/a&gt; ya había explicado que empezó a trabajar en esta continuación antes del estreno de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=40844" class="am-entity-link" data-tipo="pelicula" data-id="40844"&gt;Mortal Kombat 2&lt;/a&gt;&lt;/i&gt;. Por ahora, &lt;b&gt;New Line no ha anunciado oficialmente la tercera película&lt;/b&gt; ni ha fijado una fecha de estreno.
-&lt;br&gt;
-&lt;br&gt;La segunda entrega cerró su recorrido en las salas con cerca de &lt;b&gt;129,6 millones de dólares en todo el mundo&lt;/b&gt; y amplió el reparto con la llegada de Johnny Cage, interpretado por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=2932" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="2932"&gt;Karl Urban&lt;/a&gt;.&lt;/p&gt;
-
- 
-&lt;/div&gt;
-&lt;/div&gt;</content>
-    <link href="https://www.abandomoviez.net/noticia.php?film=48090"/>
-    <published>2026-12-30T21:52:16+00:00</published>
-  </entry>
   <entry>
     <id>https://www.abandomoviez.net/noticia.php?film=48091</id>
     <title>Margot Robbie encabezará “Piratas del Caribe 6” y Johnny Depp negocia volver como Jack Sparrow</title>
@@ -468,5 +431,42 @@
 &lt;/div&gt;</content>
     <link href="https://www.abandomoviez.net/noticia.php?film=48109"/>
     <published>2027-01-01T20:09:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abandomoviez.net/noticia.php?film=48110</id>
+    <title>“Hotel Hotel Hotel Hotel” llegará a los cines de Estados Unidos el 16 de abril</title>
+    <updated>2027-01-02T09:02:08+00:00</updated>
+    <content type="html">&lt;div&gt;&lt;div class="am-content-card"&gt;
+
+&lt;div class="am-news-cover"&gt;                    &lt;img src="https://images.abandomoviez.net/noticias/noticia_48110.jpg" class="img-responsive center-block am-content-img-noticia" alt="“Hotel Hotel Hotel Hotel” llegará a los cines de Estados Unidos el 16 de abril" title="“Hotel Hotel Hotel Hotel” llegará a los cines de Estados Unidos el 16 de abril" decoding="async" fetchpriority="high"&gt;
+        
+        
+ 
+&lt;span class="am-news-share-image am-title-facts"&gt;&lt;button type="button" class="am-ficha-share" id="amFichaShare" aria-label="Compartir noticia" title="Compartir noticia" aria-haspopup="dialog"&gt;&lt;i class="fa fa-share-alt" aria-hidden="true"&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;dialog id="amFichaShareDialog" class="am-ficha-share-dialog" aria-labelledby="amFichaShareHeading"&gt;
+&lt;p class="am-ficha-share-head"&gt;&lt;/p&gt;&lt;h2 id="amFichaShareHeading"&gt;Compartir noticia&lt;/h2&gt;&lt;button type="button" id="amFichaShareClose" aria-label="Cerrar"&gt;×&lt;/button&gt;
+&lt;p id="amFichaShareTitle"&gt;&lt;/p&gt;&lt;p id="amFichaShareLinks" class="am-ficha-share-links"&gt;&lt;/p&gt;
+&lt;p id="amFichaShareStatus" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/dialog&gt;
+
+
+&lt;/span&gt;&lt;/div&gt;
+    
+    
+
+&lt;p class="am-content-cuerpo"&gt;
+    &lt;b&gt;A24 estrenará &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=52665" class="am-entity-link" data-tipo="pelicula" data-id="52665"&gt;Hotel Hotel Hotel Hotel&lt;/a&gt;&lt;/i&gt; en los cines estadounidenses el 16 de abril de 2027&lt;/b&gt;, según recoge &lt;a href="https://www.worldofreel.com/blog/2026/12/31/a24-dates-michael-shanks-hotel-hotel-hotel-hotel-starring-daniel-kaluuya-for-april-16-2027"&gt;World of Reel&lt;/a&gt;. &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=27038" class="am-entity-link" data-tipo="persona" data-rol="actor" data-id="27038"&gt;Daniel Kaluuya&lt;/a&gt; protagoniza este thriller de ciencia ficción escrito y dirigido por &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=11078" class="am-entity-link" data-tipo="persona" data-rol="director" data-id="11078"&gt;Michael Shanks&lt;/a&gt;, que vuelve al largometraje después de &lt;i&gt;&lt;a href="https://www.abandomoviez.net/db/pelicula.php?film=45367" class="am-entity-link" data-tipo="pelicula" data-id="45367"&gt;Together&lt;/a&gt;&lt;/i&gt;.
+&lt;br&gt;
+&lt;br&gt;La historia parte de un encierro con una peculiar vía de escape. Un hombre despierta en una misteriosa habitación de hotel de la que no consigue salir y descubre que &lt;b&gt;su única ayuda serán otras versiones de sí mismo&lt;/b&gt;. El guion figuró en la Black List de 2021, la selección anual de libretos sin producir más valorados por profesionales de la industria.
+&lt;br&gt;
+&lt;br&gt;El proyecto se rodó en los Docklands Studios de Melbourne, donde utilizó los escenarios de producción virtual de NantStudios, tal y como confirmó &lt;a href="https://vicscreen.vic.gov.au/news/checking-in-acclaimed-victorian-filmmaker-michael-shanks-returns-to-melbourne-with-hotel-hotel-hotel-hotel"&gt;VicScreen&lt;/a&gt; durante la filmación. Detrás de la producción están Princess Pictures, Shanks Productions y HyperObject Industries, la compañía de &lt;a href="https://www.abandomoviez.net/db/persona.php?id_persona=59986" class="am-entity-link" data-tipo="persona" data-rol="productor" data-id="59986"&gt;Adam McKay&lt;/a&gt;.
+&lt;br&gt;
+&lt;br&gt;Shanks cambia así el terror corporal de una pareja que empieza a transformarse físicamente en &lt;i&gt;Together&lt;/i&gt; por un relato de encierro e identidades multiplicadas. &lt;b&gt;La fecha anunciada corresponde a Estados Unidos&lt;/b&gt;; por ahora no hay un estreno confirmado para España.&lt;/p&gt;
+
+ 
+&lt;/div&gt;
+&lt;/div&gt;</content>
+    <link href="https://www.abandomoviez.net/noticia.php?film=48110"/>
+    <published>2027-01-02T09:02:08+00:00</published>
   </entry>
 </feed>

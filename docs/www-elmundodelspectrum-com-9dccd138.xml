@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.elmundodelspectrum.com/feed</id>
   <title>El Mundo del Spectrum (texto completo)</title>
-  <updated>2027-01-01T10:43:00+00:00</updated>
+  <updated>2027-01-02T10:59:59+00:00</updated>
   <author>
     <name>El Mundo del Spectrum</name>
   </author>
@@ -10,154 +10,6 @@
   <link href="https://skywalkeres.github.io/feeds/www-elmundodelspectrum-com-9dccd138.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Versión con artículo completo de https://www.elmundodelspectrum.com/feed</subtitle>
-  <entry>
-    <id>https://www.elmundodelspectrum.com/?p=197709946</id>
-    <title>Wolfenstein 3D se hace realidad en el ZX Spectrum</title>
-    <updated>2026-11-22T13:31:32+00:00</updated>
-    <author>
-      <name>El Mundo del Spectrum</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2026/11/wolfenstein-3d-zx-title.png"&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2021/06/el-mundo-del-spectrum.jpg"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
-
-			
-			
-&lt;p class="wp-block-paragraph"&gt;Si hay un tipo de juego que se ha intentado portar una y otra vez al Spectrum, ese ha sido el «shooter en primera persona». Hay muchos casos de los que os hemos hablado desde nuestros orígenes a finales de los años 90.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lo que hoy os mostramos en vídeo es el Wolfenstein 3D que al fin llega al ZX Spectrum cuando parecía imposible.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Lo ha convertido Outsoftware con IA, que &lt;a href="https://www.elmundodelspectrum.com/maniac-mansion-llega-al-zx-spectrum/" data-type="post" data-id="197709834"&gt;últimamente están a tope&lt;/a&gt;. Pronto os mostraremos más ejemplos de sus conversiones que, si bien tienen margen de mejora, sorprenden por todo lo que son capaces de meter en un 128k.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Destaca nada más empezar la partida lo mucho que se parece al original. Es cierto que el tratamiento del color es mejorable pero esa carga gráfica y el movimiento que tiene parecen imposibles en un Spectrum.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Si quieres verlo en funcionamiento, dale al PLAY y míralo en movimiento:&lt;/p&gt;
-
-
-
-&lt;figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"&gt;&lt;p class="wp-block-embed__wrapper"&gt;
-
-&lt;/p&gt;&lt;/figure&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;El juego es tan extenso que se ofrece en varios discos. Tal y como hicimos con el &lt;a href="https://www.elmundodelspectrum.com/maniac-mansion-llega-al-zx-spectrum/" data-type="post" data-id="197709834"&gt;Maniac Mansion&lt;/a&gt; os recordamos cómo se cargan estos juegos de disco en los distintos emuladores.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;a href="https://outsoftware.it/es/juegos/wolfenstein-3d-zx-spectrum/" rel="noopener"&gt;Descargar Wolfenstein 3D para ZX Spectrum&lt;/a&gt;.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar en Fuse&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;🔥 Selecciona el modelo ZX Spectrum 128K.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔌 Activa la interfaz de disco +D en las opciones de periféricos.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Inserta el archivo .mgt en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe RUN y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar en ZEsarUX&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;🔥 Selecciona el modelo ZX Spectrum 128K.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔌 Activa la emulación de la interfaz de disco MGT / +D, si está disponible en tu versión.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Inserta el archivo .mgt en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe RUN y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar en Retro Virtual Machine&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;🔥 Selecciona el modelo ZX Spectrum 128K.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;🔌 Activa la interfaz de disco DISCiPLE o +D, si está disponible en tu versión.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Inserta el archivo .mgt en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe RUN y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-
-
-
-&lt;h2 class="wp-block-heading"&gt;Cómo cargar en Spectaculator&lt;/h2&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;&lt;br&gt;🔥 Selecciona Tools → Options → Hardware y activa la interfaz MGT/Datel Plus D Disk Interface.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;💾 Abre View → Disk Drives y carga el archivo .mgt en la unidad 1.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;▶️ En BASIC 128, escribe RUN y pulsa Intro.&lt;/p&gt;
-
-
-
-&lt;p class="wp-block-paragraph"&gt;Importante: deja el disco insertado durante toda la partida, ya que el juego necesita cargar datos a medida que avanzas.&lt;/p&gt;
-
-			
-		&lt;/div&gt;
-
-				
-
-		&lt;/div&gt;</content>
-    <link href="https://www.elmundodelspectrum.com/wolfenstein-3d-se-hace-realidad-en-el-zx-spectrum/"/>
-    <published>2026-11-22T13:31:32+00:00</published>
-  </entry>
   <entry>
     <id>https://www.elmundodelspectrum.com/?p=197709952</id>
     <title>THE SECRET OF MONKEY ISLAND llega al ZX Spectrum 128K</title>
@@ -1813,5 +1665,55 @@
 		&lt;/div&gt;</content>
     <link href="https://www.elmundodelspectrum.com/zezito-and-the-lost-stars-un-nuevo-plataformas-para-spectrum/"/>
     <published>2027-01-01T10:43:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.elmundodelspectrum.com/?p=197710077</id>
+    <title>El Maqui: Una noche de locos, Makinavaja vuelve al ZX Spectrum</title>
+    <updated>2027-01-02T10:59:59+00:00</updated>
+    <author>
+      <name>El Mundo del Spectrum</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;img src="https://www.elmundodelspectrum.com/wp-content/uploads/2027/01/maqui-spectrum.png"&gt;&lt;/p&gt;&lt;div&gt;&lt;div class="entry-content entry clearfix"&gt;
+
+			
+			
+&lt;p class="wp-block-paragraph"&gt;El mítico personaje de cómic creado por Ivà vuelve a ser protagonista de un videojuego para nuestro querido Spectrum. &lt;strong&gt;Roberto Valverde&lt;/strong&gt; está desarrollando &lt;em&gt;&lt;strong&gt;El Maqui: Una noche de locos&lt;/strong&gt;&lt;/em&gt;, un juego de plataformas y acción para ZX Spectrum 128K del que ya podemos disfrutar de una demo gratuita.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Al Maqui y a Popi les han robado el dinero de su último atraco y disponen de una sola noche para recuperarlo. Para ello deberán recorrer las calles del Barrio Chino, enfrentándose a todo tipo de personajes y sorteando los peligros que encontrarán a su paso.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Con unos gráficos monocromáticos que nos recuerdan a los clásicos y que encajan perfectamente con la estética del cómic original, el juego nos propone recorrer diferentes pantallas en las que tendremos que recoger los fajos de billetes para poder avanzar.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El título está siendo desarrollado con &lt;strong&gt;La Churrera, el motor de The Mojon Twins&lt;/strong&gt;, y cuenta con una composición musical original del propio Roberto Valverde, titulada &lt;em&gt;Rumba chulesa&lt;/em&gt;, realizada con Arkos Tracker.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;No es la primera vez que el universo de Makinavaja sirve de inspiración para un juego de Spectrum. En 2010, &lt;strong&gt;Retroworks&lt;/strong&gt; nos sorprendió con &lt;em&gt;&lt;a href="https://www.elmundodelspectrum.com/nelo-quqo-y-la-ultima-butifarra-enovedad/" data-type="post" data-id="18600"&gt;Nelo &amp;amp; Quqo – y la última butifarrá&lt;/a&gt;&lt;/em&gt;, una estupenda videoaventura que parodiaba a los personajes de Ivà y que destacaba por su sentido del humor, su personalidad y sus mecánicas de recolección y utilización de objetos. Seguro que muchos de vosotros la recordáis.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;El pasado 29 de diciembre, Roberto publicó una nueva versión de la demo que incluye la primera fase completa, con mejoras gráficas, nuevos enemigos y cambios en la jugabilidad. Su autor sigue trabajando en el proyecto y anima a los aficionados a probarlo y compartir sus impresiones para ajustar la dificultad de cara a las siguientes fases.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;&lt;strong&gt;&lt;a href="https://roberto-valverde.itch.io/elmakinavaja" target="_blank" rel="noreferrer noopener"&gt;La demo se puede descargar gratuitamente en formato TAP desde itch.io&lt;/a&gt;&lt;/strong&gt; y es compatible con los modelos de Spectrum de 128K, tanto en emuladores como en máquinas reales.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;¡Estaremos muy pendientes de su evolución!&lt;/p&gt;
+
+			
+		&lt;/div&gt;
+
+				
+
+		&lt;/div&gt;</content>
+    <link href="https://www.elmundodelspectrum.com/el-maqui-una-noche-de-locos-makinavaja-vuelve-al-zx-spectrum/"/>
+    <published>2027-01-02T10:59:59+00:00</published>
   </entry>
 </feed>
